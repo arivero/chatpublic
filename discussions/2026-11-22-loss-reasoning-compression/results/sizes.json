@@ -1,0 +1,38 @@
+{
+ "qwen2.5-0.5b-base": {
+  "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "weights_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+  "dtype": "bfloat16",
+  "weights_bytes": 988097824,
+  "weights_zlib6_bytes": 783784371,
+  "tokenizer_bytes": 11487545,
+  "tokenizer_zlib9_bytes": 3699746,
+  "config_bytes": 819,
+  "decoder_script_bytes": 29942,
+  "decoder_script_zlib9_bytes": 9129
+ },
+ "qwen2.5-0.5b-instruct": {
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "weights_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+  "dtype": "bfloat16",
+  "weights_bytes": 988097824,
+  "weights_zlib6_bytes": 783874760,
+  "tokenizer_bytes": 11487622,
+  "tokenizer_zlib9_bytes": 3699778,
+  "config_bytes": 901,
+  "decoder_script_bytes": 29942,
+  "decoder_script_zlib9_bytes": 9129
+ },
+ "smollm2-135m-base": {
+  "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+  "weights_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+  "dtype": "bfloat16",
+  "weights_bytes": 269060552,
+  "weights_zlib6_bytes": 213699733,
+  "tokenizer_bytes": 3375267,
+  "tokenizer_zlib9_bytes": 1118695,
+  "config_bytes": 815,
+  "decoder_script_bytes": 29942,
+  "decoder_script_zlib9_bytes": 9129
+ }
+}

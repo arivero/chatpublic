@@ -1,0 +1,4059 @@
+{
+ "n_tasks": 200,
+ "models": {
+  "qwen2.5-0.5b-base": {
+   "no_trace_bits": 1272.4393850564957,
+   "ref_trace_bits": 18651.4029006958,
+   "ref_answer_bits": 8.798852940381039,
+   "ref_bytes": 51446,
+   "own_items": 194,
+   "own_answer_bits": 2087.755959539354,
+   "own_trace_tokens": 19350,
+   "own_items_no_trace_bits": 1231.9750753641129,
+   "own_items_ref_answer_bits": 8.317844361823518,
+   "ref_bits_per_byte": 0.3627143364622358,
+   "items": [
+    {
+     "i": 0,
+     "no_trace_bits": 5.739596366882324,
+     "ref_trace_bits": 48.78634262084961,
+     "ref_answer_bits": 0.0069318232126533985,
+     "own_answer_bits": 15.79216194152832
+    },
+    {
+     "i": 1,
+     "no_trace_bits": 4.01826286315918,
+     "ref_trace_bits": 60.807373046875,
+     "ref_answer_bits": 0.005793347023427486,
+     "own_answer_bits": 12.357343673706055
+    },
+    {
+     "i": 2,
+     "no_trace_bits": 9.824179649353027,
+     "ref_trace_bits": 99.34241485595703,
+     "ref_answer_bits": 0.18369761109352112,
+     "own_answer_bits": 20.737340927124023
+    },
+    {
+     "i": 3,
+     "no_trace_bits": 4.001209259033203,
+     "ref_trace_bits": 38.55421829223633,
+     "ref_answer_bits": 0.0034285010769963264,
+     "own_answer_bits": 0.0004978625802323222
+    },
+    {
+     "i": 4,
+     "no_trace_bits": 4.0443196296691895,
+     "ref_trace_bits": 102.4979476928711,
+     "ref_answer_bits": 0.001710712444037199,
+     "own_answer_bits": 12.226557731628418
+    },
+    {
+     "i": 5,
+     "no_trace_bits": 5.428216934204102,
+     "ref_trace_bits": 153.92747497558594,
+     "ref_answer_bits": 0.001075909473001957,
+     "own_answer_bits": 16.315204620361328
+    },
+    {
+     "i": 6,
+     "no_trace_bits": 8.27322006225586,
+     "ref_trace_bits": 56.4466438293457,
+     "ref_answer_bits": 0.0018465464236214757,
+     "own_answer_bits": 0.0013879799516871572
+    },
+    {
+     "i": 7,
+     "no_trace_bits": 5.258881568908691,
+     "ref_trace_bits": 177.2959442138672,
+     "ref_answer_bits": 0.0046792770735919476,
+     "own_answer_bits": 14.344329833984375
+    },
+    {
+     "i": 8,
+     "no_trace_bits": 7.944124698638916,
+     "ref_trace_bits": 183.28929138183594,
+     "ref_answer_bits": 0.004987583961337805,
+     "own_answer_bits": 15.330541610717773
+    },
+    {
+     "i": 9,
+     "no_trace_bits": 9.1273775100708,
+     "ref_trace_bits": 126.62664794921875,
+     "ref_answer_bits": 0.0810699462890625,
+     "own_answer_bits": 17.959014892578125
+    },
+    {
+     "i": 10,
+     "no_trace_bits": 12.187731742858887,
+     "ref_trace_bits": 118.53189086914062,
+     "ref_answer_bits": 0.0036688020918518305,
+     "own_answer_bits": 20.914207458496094
+    },
+    {
+     "i": 11,
+     "no_trace_bits": 12.13930892944336,
+     "ref_trace_bits": 56.98541259765625,
+     "ref_answer_bits": 0.06467565149068832,
+     "own_answer_bits": 23.609392166137695
+    },
+    {
+     "i": 12,
+     "no_trace_bits": 6.057229042053223,
+     "ref_trace_bits": 140.9998779296875,
+     "ref_answer_bits": 0.11383938789367676,
+     "own_answer_bits": 15.241925239562988
+    },
+    {
+     "i": 13,
+     "no_trace_bits": 4.701813220977783,
+     "ref_trace_bits": 208.830810546875,
+     "ref_answer_bits": 0.015103853307664394,
+     "own_answer_bits": 15.853095054626465
+    },
+    {
+     "i": 14,
+     "no_trace_bits": 5.884561061859131,
+     "ref_trace_bits": 71.51487731933594,
+     "ref_answer_bits": 0.00625639408826828,
+     "own_answer_bits": 14.237041473388672
+    },
+    {
+     "i": 15,
+     "no_trace_bits": 8.423765182495117,
+     "ref_trace_bits": 113.07952880859375,
+     "ref_answer_bits": 0.697797417640686,
+     "own_answer_bits": 16.61057472229004
+    },
+    {
+     "i": 16,
+     "no_trace_bits": 8.016206741333008,
+     "ref_trace_bits": 144.32447814941406,
+     "ref_answer_bits": 0.008438820019364357,
+     "own_answer_bits": 0.0024469036143273115
+    },
+    {
+     "i": 17,
+     "no_trace_bits": 15.136323928833008,
+     "ref_trace_bits": 62.46306228637695,
+     "ref_answer_bits": 0.21266505122184753,
+     "own_answer_bits": 27.630538940429688
+    },
+    {
+     "i": 18,
+     "no_trace_bits": 4.726167678833008,
+     "ref_trace_bits": 71.44674682617188,
+     "ref_answer_bits": 0.006095775868743658,
+     "own_answer_bits": 0.0023373516742140055
+    },
+    {
+     "i": 19,
+     "no_trace_bits": 2.908646583557129,
+     "ref_trace_bits": 168.98155212402344,
+     "ref_answer_bits": 0.009413438849151134,
+     "own_answer_bits": 13.269495010375977
+    },
+    {
+     "i": 20,
+     "no_trace_bits": 5.667476177215576,
+     "ref_trace_bits": 102.50572204589844,
+     "ref_answer_bits": 0.016180582344532013,
+     "own_answer_bits": 12.3631010055542
+    },
+    {
+     "i": 21,
+     "no_trace_bits": 4.529377460479736,
+     "ref_trace_bits": 57.126556396484375,
+     "ref_answer_bits": 0.0034183345269411802,
+     "own_answer_bits": 19.91179656982422
+    },
+    {
+     "i": 22,
+     "no_trace_bits": 5.2618584632873535,
+     "ref_trace_bits": 43.763648986816406,
+     "ref_answer_bits": 0.0024446190800517797,
+     "own_answer_bits": 15.307267189025879
+    },
+    {
+     "i": 23,
+     "no_trace_bits": 3.919980525970459,
+     "ref_trace_bits": 21.53089141845703,
+     "ref_answer_bits": 0.006357559468597174,
+     "own_answer_bits": 12.556140899658203
+    },
+    {
+     "i": 24,
+     "no_trace_bits": 6.161370754241943,
+     "ref_trace_bits": 64.98802947998047,
+     "ref_answer_bits": 0.07350393384695053,
+     "own_answer_bits": 0.015543016605079174
+    },
+    {
+     "i": 25,
+     "no_trace_bits": 2.4842722415924072,
+     "ref_trace_bits": 52.97618103027344,
+     "ref_answer_bits": 0.00269621261395514,
+     "own_answer_bits": 0.001202487270347774
+    },
+    {
+     "i": 26,
+     "no_trace_bits": 9.715848922729492,
+     "ref_trace_bits": 36.303062438964844,
+     "ref_answer_bits": 0.007750642020255327,
+     "own_answer_bits": 20.865257263183594
+    },
+    {
+     "i": 27,
+     "no_trace_bits": 7.419369220733643,
+     "ref_trace_bits": 84.2518081665039,
+     "ref_answer_bits": 0.12226129323244095,
+     "own_answer_bits": 0.01441570371389389
+    },
+    {
+     "i": 28,
+     "no_trace_bits": 1.6797211170196533,
+     "ref_trace_bits": 60.65873718261719,
+     "ref_answer_bits": 0.0024764016270637512,
+     "own_answer_bits": 14.685300827026367
+    },
+    {
+     "i": 29,
+     "no_trace_bits": 8.116592407226562,
+     "ref_trace_bits": 60.95362091064453,
+     "ref_answer_bits": 0.003312060609459877,
+     "own_answer_bits": 14.067042350769043
+    },
+    {
+     "i": 30,
+     "no_trace_bits": 9.51733112335205,
+     "ref_trace_bits": 84.25245666503906,
+     "ref_answer_bits": 0.0033616742584854364,
+     "own_answer_bits": 20.979402542114258
+    },
+    {
+     "i": 31,
+     "no_trace_bits": 7.560646057128906,
+     "ref_trace_bits": 102.3831787109375,
+     "ref_answer_bits": 0.010365213267505169,
+     "own_answer_bits": 13.851823806762695
+    },
+    {
+     "i": 32,
+     "no_trace_bits": 5.2201313972473145,
+     "ref_trace_bits": 37.128204345703125,
+     "ref_answer_bits": 0.004520127084106207,
+     "own_answer_bits": 16.561473846435547
+    },
+    {
+     "i": 33,
+     "no_trace_bits": 4.065222263336182,
+     "ref_trace_bits": 55.44881820678711,
+     "ref_answer_bits": 0.005809068214148283,
+     "own_answer_bits": 0.003888053121045232
+    },
+    {
+     "i": 34,
+     "no_trace_bits": 5.654869079589844,
+     "ref_trace_bits": 38.13814926147461,
+     "ref_answer_bits": 0.0008866370772011578,
+     "own_answer_bits": 16.71734619140625
+    },
+    {
+     "i": 35,
+     "no_trace_bits": 5.65838098526001,
+     "ref_trace_bits": 51.414737701416016,
+     "ref_answer_bits": 0.005406574811786413,
+     "own_answer_bits": 17.07538604736328
+    },
+    {
+     "i": 36,
+     "no_trace_bits": 4.845590591430664,
+     "ref_trace_bits": 122.91828155517578,
+     "ref_answer_bits": 0.08069934695959091,
+     "own_answer_bits": 17.67266273498535
+    },
+    {
+     "i": 37,
+     "no_trace_bits": 2.4680538177490234,
+     "ref_trace_bits": 102.58551025390625,
+     "ref_answer_bits": 0.005435853730887175,
+     "own_answer_bits": 0.0028687987942248583
+    },
+    {
+     "i": 38,
+     "no_trace_bits": 4.320008754730225,
+     "ref_trace_bits": 147.1211395263672,
+     "ref_answer_bits": 0.0031952227000147104,
+     "own_answer_bits": 0.0016650959150865674
+    },
+    {
+     "i": 39,
+     "no_trace_bits": 3.3262951374053955,
+     "ref_trace_bits": 163.7844696044922,
+     "ref_answer_bits": 0.0037193219177424908,
+     "own_answer_bits": 17.42128562927246
+    },
+    {
+     "i": 40,
+     "no_trace_bits": 2.4214868545532227,
+     "ref_trace_bits": 20.91609001159668,
+     "ref_answer_bits": 0.003975835628807545,
+     "own_answer_bits": 0.0014148377813398838
+    },
+    {
+     "i": 41,
+     "no_trace_bits": 3.4806199073791504,
+     "ref_trace_bits": 94.75362396240234,
+     "ref_answer_bits": 0.002707842504605651,
+     "own_answer_bits": 12.297374725341797
+    },
+    {
+     "i": 42,
+     "no_trace_bits": 6.451999187469482,
+     "ref_trace_bits": 112.27429962158203,
+     "ref_answer_bits": 0.0044906348921358585,
+     "own_answer_bits": 0.0004168619925621897
+    },
+    {
+     "i": 43,
+     "no_trace_bits": 7.778224945068359,
+     "ref_trace_bits": 226.71876525878906,
+     "ref_answer_bits": 0.005849171429872513,
+     "own_answer_bits": 18.672704696655273
+    },
+    {
+     "i": 44,
+     "no_trace_bits": 4.048516273498535,
+     "ref_trace_bits": 134.94932556152344,
+     "ref_answer_bits": 0.055354733020067215,
+     "own_answer_bits": 13.869573593139648
+    },
+    {
+     "i": 45,
+     "no_trace_bits": 8.87173080444336,
+     "ref_trace_bits": 135.38961791992188,
+     "ref_answer_bits": 0.002442545723170042,
+     "own_answer_bits": 18.260751724243164
+    },
+    {
+     "i": 46,
+     "no_trace_bits": 10.718606948852539,
+     "ref_trace_bits": 182.929931640625,
+     "ref_answer_bits": 0.01605968177318573
+    },
+    {
+     "i": 47,
+     "no_trace_bits": 5.491248607635498,
+     "ref_trace_bits": 68.36817932128906,
+     "ref_answer_bits": 0.004200827330350876,
+     "own_answer_bits": 17.807640075683594
+    },
+    {
+     "i": 48,
+     "no_trace_bits": 3.4450619220733643,
+     "ref_trace_bits": 75.16216278076172,
+     "ref_answer_bits": 0.002776192734017968,
+     "own_answer_bits": 13.93386459350586
+    },
+    {
+     "i": 49,
+     "no_trace_bits": 3.7600834369659424,
+     "ref_trace_bits": 47.75238800048828,
+     "ref_answer_bits": 0.0006049812072888017,
+     "own_answer_bits": 0.0012498138239607215
+    },
+    {
+     "i": 50,
+     "no_trace_bits": 10.350621223449707,
+     "ref_trace_bits": 62.810211181640625,
+     "ref_answer_bits": 0.2743395268917084,
+     "own_answer_bits": 17.660905838012695
+    },
+    {
+     "i": 51,
+     "no_trace_bits": 3.730215549468994,
+     "ref_trace_bits": 70.3128433227539,
+     "ref_answer_bits": 0.010633605532348156,
+     "own_answer_bits": 0.08533015847206116
+    },
+    {
+     "i": 52,
+     "no_trace_bits": 3.2431693077087402,
+     "ref_trace_bits": 56.97423553466797,
+     "ref_answer_bits": 0.008583532646298409,
+     "own_answer_bits": 0.004278860054910183
+    },
+    {
+     "i": 53,
+     "no_trace_bits": 5.4609222412109375,
+     "ref_trace_bits": 84.3717041015625,
+     "ref_answer_bits": 0.00353545811958611,
+     "own_answer_bits": 15.619231224060059
+    },
+    {
+     "i": 54,
+     "no_trace_bits": 6.055919647216797,
+     "ref_trace_bits": 124.13233184814453,
+     "ref_answer_bits": 0.0009956529829651117,
+     "own_answer_bits": 19.732648849487305
+    },
+    {
+     "i": 55,
+     "no_trace_bits": 3.276190757751465,
+     "ref_trace_bits": 39.58885955810547,
+     "ref_answer_bits": 0.002486122539266944,
+     "own_answer_bits": 0.0015625021187588573
+    },
+    {
+     "i": 56,
+     "no_trace_bits": 3.7892184257507324,
+     "ref_trace_bits": 42.19898986816406,
+     "ref_answer_bits": 0.0022623755503445864,
+     "own_answer_bits": 13.285919189453125
+    },
+    {
+     "i": 57,
+     "no_trace_bits": 8.266364097595215,
+     "ref_trace_bits": 61.89794921875,
+     "ref_answer_bits": 0.007343072444200516,
+     "own_answer_bits": 11.816557884216309
+    },
+    {
+     "i": 58,
+     "no_trace_bits": 11.035094261169434,
+     "ref_trace_bits": 164.51119995117188,
+     "ref_answer_bits": 0.035239070653915405,
+     "own_answer_bits": 22.636566162109375
+    },
+    {
+     "i": 59,
+     "no_trace_bits": 7.162304878234863,
+     "ref_trace_bits": 44.69815444946289,
+     "ref_answer_bits": 0.0027171403635293245,
+     "own_answer_bits": 0.0011043320409953594
+    },
+    {
+     "i": 60,
+     "no_trace_bits": 5.927299499511719,
+     "ref_trace_bits": 84.78246307373047,
+     "ref_answer_bits": 0.004079802427440882
+    },
+    {
+     "i": 61,
+     "no_trace_bits": 12.414939880371094,
+     "ref_trace_bits": 63.61697006225586,
+     "ref_answer_bits": 0.004946252331137657,
+     "own_answer_bits": 20.573280334472656
+    },
+    {
+     "i": 62,
+     "no_trace_bits": 9.927626609802246,
+     "ref_trace_bits": 128.4813995361328,
+     "ref_answer_bits": 0.47542551159858704,
+     "own_answer_bits": 16.051939010620117
+    },
+    {
+     "i": 63,
+     "no_trace_bits": 13.035118103027344,
+     "ref_trace_bits": 214.70069885253906,
+     "ref_answer_bits": 0.008974925614893436,
+     "own_answer_bits": 29.109037399291992
+    },
+    {
+     "i": 64,
+     "no_trace_bits": 4.588764190673828,
+     "ref_trace_bits": 99.30072021484375,
+     "ref_answer_bits": 0.004302061162889004,
+     "own_answer_bits": 14.997953414916992
+    },
+    {
+     "i": 65,
+     "no_trace_bits": 4.305859565734863,
+     "ref_trace_bits": 79.17583465576172,
+     "ref_answer_bits": 0.003522399580106139,
+     "own_answer_bits": 18.346057891845703
+    },
+    {
+     "i": 66,
+     "no_trace_bits": 6.855422496795654,
+     "ref_trace_bits": 104.45484161376953,
+     "ref_answer_bits": 0.0015050980728119612,
+     "own_answer_bits": 16.367284774780273
+    },
+    {
+     "i": 67,
+     "no_trace_bits": 11.53705883026123,
+     "ref_trace_bits": 24.37711524963379,
+     "ref_answer_bits": 0.0018655686872079968,
+     "own_answer_bits": 0.002601025626063347
+    },
+    {
+     "i": 68,
+     "no_trace_bits": 8.722891807556152,
+     "ref_trace_bits": 78.48285675048828,
+     "ref_answer_bits": 0.0030710266437381506,
+     "own_answer_bits": 0.004562112037092447
+    },
+    {
+     "i": 69,
+     "no_trace_bits": 7.029331207275391,
+     "ref_trace_bits": 38.862735748291016,
+     "ref_answer_bits": 0.03027227334678173,
+     "own_answer_bits": 12.48420524597168
+    },
+    {
+     "i": 70,
+     "no_trace_bits": 18.133813858032227,
+     "ref_trace_bits": 115.65312957763672,
+     "ref_answer_bits": 0.18940767645835876,
+     "own_answer_bits": 2.7131857872009277
+    },
+    {
+     "i": 71,
+     "no_trace_bits": 1.9752066135406494,
+     "ref_trace_bits": 38.374855041503906,
+     "ref_answer_bits": 0.001249561901204288,
+     "own_answer_bits": 0.0005784941022284329
+    },
+    {
+     "i": 72,
+     "no_trace_bits": 9.822830200195312,
+     "ref_trace_bits": 68.4091796875,
+     "ref_answer_bits": 0.014839736744761467,
+     "own_answer_bits": 0.04542570561170578
+    },
+    {
+     "i": 73,
+     "no_trace_bits": 8.970539093017578,
+     "ref_trace_bits": 81.87985229492188,
+     "ref_answer_bits": 0.10072815418243408,
+     "own_answer_bits": 0.22997163236141205
+    },
+    {
+     "i": 74,
+     "no_trace_bits": 8.83162784576416,
+     "ref_trace_bits": 142.00930786132812,
+     "ref_answer_bits": 0.1321311593055725,
+     "own_answer_bits": 18.71014976501465
+    },
+    {
+     "i": 75,
+     "no_trace_bits": 11.000819206237793,
+     "ref_trace_bits": 85.9973373413086,
+     "ref_answer_bits": 0.004448306281119585,
+     "own_answer_bits": 17.7481746673584
+    },
+    {
+     "i": 76,
+     "no_trace_bits": 3.8857834339141846,
+     "ref_trace_bits": 89.57791137695312,
+     "ref_answer_bits": 0.0020287507213652134,
+     "own_answer_bits": 11.798087120056152
+    },
+    {
+     "i": 77,
+     "no_trace_bits": 3.2121078968048096,
+     "ref_trace_bits": 67.03889465332031,
+     "ref_answer_bits": 0.0018191805575042963,
+     "own_answer_bits": 13.377046585083008
+    },
+    {
+     "i": 78,
+     "no_trace_bits": 3.3858585357666016,
+     "ref_trace_bits": 91.51476287841797,
+     "ref_answer_bits": 0.035531140863895416,
+     "own_answer_bits": 0.44327685236930847
+    },
+    {
+     "i": 79,
+     "no_trace_bits": 2.7234325408935547,
+     "ref_trace_bits": 46.332401275634766,
+     "ref_answer_bits": 0.002347140572965145,
+     "own_answer_bits": 0.1523294299840927
+    },
+    {
+     "i": 80,
+     "no_trace_bits": 5.323470592498779,
+     "ref_trace_bits": 65.92597961425781,
+     "ref_answer_bits": 0.001042254501953721,
+     "own_answer_bits": 0.0013076532632112503
+    },
+    {
+     "i": 81,
+     "no_trace_bits": 6.672696113586426,
+     "ref_trace_bits": 63.074073791503906,
+     "ref_answer_bits": 0.0014153519878163934,
+     "own_answer_bits": 0.0015860040439292789
+    },
+    {
+     "i": 82,
+     "no_trace_bits": 14.305750846862793,
+     "ref_trace_bits": 32.326663970947266,
+     "ref_answer_bits": 0.0019728143233805895,
+     "own_answer_bits": 16.506628036499023
+    },
+    {
+     "i": 83,
+     "no_trace_bits": 4.623219013214111,
+     "ref_trace_bits": 25.033029556274414,
+     "ref_answer_bits": 0.0014785975217819214,
+     "own_answer_bits": 0.00373081024736166
+    },
+    {
+     "i": 84,
+     "no_trace_bits": 6.1602463722229,
+     "ref_trace_bits": 95.3040771484375,
+     "ref_answer_bits": 0.003421525936573744,
+     "own_answer_bits": 0.007845394313335419
+    },
+    {
+     "i": 85,
+     "no_trace_bits": 7.1560492515563965,
+     "ref_trace_bits": 84.05123138427734,
+     "ref_answer_bits": 0.002174190478399396,
+     "own_answer_bits": 11.652251243591309
+    },
+    {
+     "i": 86,
+     "no_trace_bits": 6.423725128173828,
+     "ref_trace_bits": 60.59052276611328,
+     "ref_answer_bits": 0.0016460729530081153,
+     "own_answer_bits": 16.85190773010254
+    },
+    {
+     "i": 87,
+     "no_trace_bits": 9.184554100036621,
+     "ref_trace_bits": 179.75296020507812,
+     "ref_answer_bits": 0.40449702739715576,
+     "own_answer_bits": 21.021739959716797
+    },
+    {
+     "i": 88,
+     "no_trace_bits": 9.037484169006348,
+     "ref_trace_bits": 59.95535659790039,
+     "ref_answer_bits": 1.7527365684509277,
+     "own_answer_bits": 1.8996680974960327
+    },
+    {
+     "i": 89,
+     "no_trace_bits": 6.596105575561523,
+     "ref_trace_bits": 30.79264259338379,
+     "ref_answer_bits": 0.05289851874113083,
+     "own_answer_bits": 17.47439956665039
+    },
+    {
+     "i": 90,
+     "no_trace_bits": 7.085455894470215,
+     "ref_trace_bits": 80.01213073730469,
+     "ref_answer_bits": 0.0017798565095290542,
+     "own_answer_bits": 0.0018023791490122676
+    },
+    {
+     "i": 91,
+     "no_trace_bits": 8.597846984863281,
+     "ref_trace_bits": 24.332033157348633,
+     "ref_answer_bits": 0.0009872333612293005,
+     "own_answer_bits": 0.0014636190608143806
+    },
+    {
+     "i": 92,
+     "no_trace_bits": 5.3824357986450195,
+     "ref_trace_bits": 57.751502990722656,
+     "ref_answer_bits": 0.004601964261382818,
+     "own_answer_bits": 14.237796783447266
+    },
+    {
+     "i": 93,
+     "no_trace_bits": 4.381941795349121,
+     "ref_trace_bits": 142.5224151611328,
+     "ref_answer_bits": 0.0028310285415500402,
+     "own_answer_bits": 12.166936874389648
+    },
+    {
+     "i": 94,
+     "no_trace_bits": 12.224108695983887,
+     "ref_trace_bits": 67.30121612548828,
+     "ref_answer_bits": 0.0018579354509711266,
+     "own_answer_bits": 21.921340942382812
+    },
+    {
+     "i": 95,
+     "no_trace_bits": 3.1457085609436035,
+     "ref_trace_bits": 36.71312713623047,
+     "ref_answer_bits": 0.001246749423444271,
+     "own_answer_bits": 11.449063301086426
+    },
+    {
+     "i": 96,
+     "no_trace_bits": 3.0765700340270996,
+     "ref_trace_bits": 19.01177406311035,
+     "ref_answer_bits": 0.002055997960269451,
+     "own_answer_bits": 0.0029912199825048447
+    },
+    {
+     "i": 97,
+     "no_trace_bits": 3.8581912517547607,
+     "ref_trace_bits": 88.66297912597656,
+     "ref_answer_bits": 0.0012702405219897628,
+     "own_answer_bits": 15.109516143798828
+    },
+    {
+     "i": 98,
+     "no_trace_bits": 3.9702627658843994,
+     "ref_trace_bits": 167.2237091064453,
+     "ref_answer_bits": 0.0052086482755839825,
+     "own_answer_bits": 0.010313248261809349
+    },
+    {
+     "i": 99,
+     "no_trace_bits": 8.01158618927002,
+     "ref_trace_bits": 169.384521484375,
+     "ref_answer_bits": 0.001635588239878416,
+     "own_answer_bits": 0.0003203911182936281
+    },
+    {
+     "i": 100,
+     "no_trace_bits": 9.684797286987305,
+     "ref_trace_bits": 194.84796142578125,
+     "ref_answer_bits": 0.008016631007194519,
+     "own_answer_bits": 19.009796142578125
+    },
+    {
+     "i": 101,
+     "no_trace_bits": 4.162840843200684,
+     "ref_trace_bits": 70.52965545654297,
+     "ref_answer_bits": 0.0027473506052047014,
+     "own_answer_bits": 12.537080764770508
+    },
+    {
+     "i": 102,
+     "no_trace_bits": 6.622903823852539,
+     "ref_trace_bits": 123.80069732666016,
+     "ref_answer_bits": 0.002580708358436823,
+     "own_answer_bits": 22.732622146606445
+    },
+    {
+     "i": 103,
+     "no_trace_bits": 5.3370161056518555,
+     "ref_trace_bits": 40.57834243774414,
+     "ref_answer_bits": 0.0019498534966260195,
+     "own_answer_bits": 14.056397438049316
+    },
+    {
+     "i": 104,
+     "no_trace_bits": 4.291022300720215,
+     "ref_trace_bits": 68.7796630859375,
+     "ref_answer_bits": 0.0016240865224972367,
+     "own_answer_bits": 0.0025689268950372934
+    },
+    {
+     "i": 105,
+     "no_trace_bits": 3.0184524059295654,
+     "ref_trace_bits": 24.585763931274414,
+     "ref_answer_bits": 0.0014529748586937785,
+     "own_answer_bits": 0.0015318753430619836
+    },
+    {
+     "i": 106,
+     "no_trace_bits": 4.129993915557861,
+     "ref_trace_bits": 144.0846710205078,
+     "ref_answer_bits": 0.002901239087805152,
+     "own_answer_bits": 12.606054306030273
+    },
+    {
+     "i": 107,
+     "no_trace_bits": 2.758554697036743,
+     "ref_trace_bits": 114.49629211425781,
+     "ref_answer_bits": 0.0054554082453250885,
+     "own_answer_bits": 6.625505447387695
+    },
+    {
+     "i": 108,
+     "no_trace_bits": 4.174771785736084,
+     "ref_trace_bits": 147.81967163085938,
+     "ref_answer_bits": 0.002410352462902665,
+     "own_answer_bits": 15.017520904541016
+    },
+    {
+     "i": 109,
+     "no_trace_bits": 5.586549758911133,
+     "ref_trace_bits": 130.87722778320312,
+     "ref_answer_bits": 0.28205999732017517
+    },
+    {
+     "i": 110,
+     "no_trace_bits": 7.61741304397583,
+     "ref_trace_bits": 51.78951644897461,
+     "ref_answer_bits": 0.00788603350520134,
+     "own_answer_bits": 0.0016324343159794807
+    },
+    {
+     "i": 111,
+     "no_trace_bits": 4.017366409301758,
+     "ref_trace_bits": 127.486083984375,
+     "ref_answer_bits": 0.0028909537941217422,
+     "own_answer_bits": 14.546459197998047
+    },
+    {
+     "i": 112,
+     "no_trace_bits": 4.947179794311523,
+     "ref_trace_bits": 62.28241729736328,
+     "ref_answer_bits": 0.0020279253367334604,
+     "own_answer_bits": 15.512086868286133
+    },
+    {
+     "i": 113,
+     "no_trace_bits": 5.1953606605529785,
+     "ref_trace_bits": 54.61441421508789,
+     "ref_answer_bits": 0.001563369994983077,
+     "own_answer_bits": 0.00023732925183139741
+    },
+    {
+     "i": 114,
+     "no_trace_bits": 3.527270555496216,
+     "ref_trace_bits": 90.99890899658203,
+     "ref_answer_bits": 0.006991814821958542,
+     "own_answer_bits": 12.233575820922852
+    },
+    {
+     "i": 115,
+     "no_trace_bits": 7.7375006675720215,
+     "ref_trace_bits": 131.2034912109375,
+     "ref_answer_bits": 0.011129547841846943,
+     "own_answer_bits": 16.017480850219727
+    },
+    {
+     "i": 116,
+     "no_trace_bits": 8.244782447814941,
+     "ref_trace_bits": 76.59574127197266,
+     "ref_answer_bits": 0.003594696754589677,
+     "own_answer_bits": 16.387435913085938
+    },
+    {
+     "i": 117,
+     "no_trace_bits": 3.4552628993988037,
+     "ref_trace_bits": 37.772911071777344,
+     "ref_answer_bits": 0.007007591426372528,
+     "own_answer_bits": 1.2421373128890991
+    },
+    {
+     "i": 118,
+     "no_trace_bits": 3.540494203567505,
+     "ref_trace_bits": 113.91043090820312,
+     "ref_answer_bits": 0.006028528790920973,
+     "own_answer_bits": 11.721991539001465
+    },
+    {
+     "i": 119,
+     "no_trace_bits": 13.34035587310791,
+     "ref_trace_bits": 252.00595092773438,
+     "ref_answer_bits": 0.01615561544895172,
+     "own_answer_bits": 27.56858253479004
+    },
+    {
+     "i": 120,
+     "no_trace_bits": 6.248857498168945,
+     "ref_trace_bits": 19.902326583862305,
+     "ref_answer_bits": 0.003155970014631748,
+     "own_answer_bits": 0.0015030390350148082
+    },
+    {
+     "i": 121,
+     "no_trace_bits": 4.381137371063232,
+     "ref_trace_bits": 41.29121780395508,
+     "ref_answer_bits": 0.0020564189180731773,
+     "own_answer_bits": 0.00043801579158753157
+    },
+    {
+     "i": 122,
+     "no_trace_bits": 5.824545860290527,
+     "ref_trace_bits": 126.43262481689453,
+     "ref_answer_bits": 0.0012449610512703657,
+     "own_answer_bits": 19.726512908935547
+    },
+    {
+     "i": 123,
+     "no_trace_bits": 4.63392448425293,
+     "ref_trace_bits": 113.38172912597656,
+     "ref_answer_bits": 0.0011118542170152068,
+     "own_answer_bits": 0.0006445120088756084
+    },
+    {
+     "i": 124,
+     "no_trace_bits": 3.780172824859619,
+     "ref_trace_bits": 58.68458557128906,
+     "ref_answer_bits": 0.003950458485633135,
+     "own_answer_bits": 13.334670066833496
+    },
+    {
+     "i": 125,
+     "no_trace_bits": 4.322803497314453,
+     "ref_trace_bits": 89.7340316772461,
+     "ref_answer_bits": 0.0015124755445867777,
+     "own_answer_bits": 14.862798690795898
+    },
+    {
+     "i": 126,
+     "no_trace_bits": 6.86024808883667,
+     "ref_trace_bits": 18.46323013305664,
+     "ref_answer_bits": 0.0019515022868290544,
+     "own_answer_bits": 0.0014783772639930248
+    },
+    {
+     "i": 127,
+     "no_trace_bits": 8.717860221862793,
+     "ref_trace_bits": 49.785362243652344,
+     "ref_answer_bits": 0.002157716080546379,
+     "own_answer_bits": 0.0008123449515551329
+    },
+    {
+     "i": 128,
+     "no_trace_bits": 10.936779975891113,
+     "ref_trace_bits": 163.14859008789062,
+     "ref_answer_bits": 0.08401256054639816,
+     "own_answer_bits": 0.00881525594741106
+    },
+    {
+     "i": 129,
+     "no_trace_bits": 6.510868072509766,
+     "ref_trace_bits": 107.30905151367188,
+     "ref_answer_bits": 0.11481507867574692,
+     "own_answer_bits": 16.211624145507812
+    },
+    {
+     "i": 130,
+     "no_trace_bits": 3.20060396194458,
+     "ref_trace_bits": 119.85001373291016,
+     "ref_answer_bits": 0.002409322652965784,
+     "own_answer_bits": 0.00030009803595021367
+    },
+    {
+     "i": 131,
+     "no_trace_bits": 9.007098197937012,
+     "ref_trace_bits": 17.097347259521484,
+     "ref_answer_bits": 0.07565686851739883,
+     "own_answer_bits": 0.04769342765212059
+    },
+    {
+     "i": 132,
+     "no_trace_bits": 3.950741767883301,
+     "ref_trace_bits": 84.8763427734375,
+     "ref_answer_bits": 0.0011599778663367033,
+     "own_answer_bits": 18.93133544921875
+    },
+    {
+     "i": 133,
+     "no_trace_bits": 6.253940105438232,
+     "ref_trace_bits": 80.10979461669922,
+     "ref_answer_bits": 0.0010023682843893766,
+     "own_answer_bits": 13.549880981445312
+    },
+    {
+     "i": 134,
+     "no_trace_bits": 6.241689205169678,
+     "ref_trace_bits": 41.97416305541992,
+     "ref_answer_bits": 0.007688077632337809,
+     "own_answer_bits": 0.1619432270526886
+    },
+    {
+     "i": 135,
+     "no_trace_bits": 4.508484363555908,
+     "ref_trace_bits": 179.16383361816406,
+     "ref_answer_bits": 0.007115790154784918,
+     "own_answer_bits": 10.715649604797363
+    },
+    {
+     "i": 136,
+     "no_trace_bits": 3.540849208831787,
+     "ref_trace_bits": 66.84107208251953,
+     "ref_answer_bits": 0.010124379768967628,
+     "own_answer_bits": 0.0008755566086620092
+    },
+    {
+     "i": 137,
+     "no_trace_bits": 6.392262935638428,
+     "ref_trace_bits": 157.3223876953125,
+     "ref_answer_bits": 0.014026892371475697,
+     "own_answer_bits": 0.2497270405292511
+    },
+    {
+     "i": 138,
+     "no_trace_bits": 10.213350296020508,
+     "ref_trace_bits": 116.64566802978516,
+     "ref_answer_bits": 0.010300933383405209,
+     "own_answer_bits": 21.694908142089844
+    },
+    {
+     "i": 139,
+     "no_trace_bits": 7.9370574951171875,
+     "ref_trace_bits": 31.245615005493164,
+     "ref_answer_bits": 0.002396960277110338,
+     "own_answer_bits": 0.002659754827618599
+    },
+    {
+     "i": 140,
+     "no_trace_bits": 4.700911998748779,
+     "ref_trace_bits": 42.82296371459961,
+     "ref_answer_bits": 0.002842908026650548,
+     "own_answer_bits": 0.0038735142443329096
+    },
+    {
+     "i": 141,
+     "no_trace_bits": 3.476963520050049,
+     "ref_trace_bits": 67.24614715576172,
+     "ref_answer_bits": 0.011410086415708065
+    },
+    {
+     "i": 142,
+     "no_trace_bits": 5.4417643547058105,
+     "ref_trace_bits": 56.078243255615234,
+     "ref_answer_bits": 0.8716504573822021,
+     "own_answer_bits": 16.546777725219727
+    },
+    {
+     "i": 143,
+     "no_trace_bits": 4.93293571472168,
+     "ref_trace_bits": 101.41118621826172,
+     "ref_answer_bits": 0.004502562806010246,
+     "own_answer_bits": 14.001360893249512
+    },
+    {
+     "i": 144,
+     "no_trace_bits": 5.093278408050537,
+     "ref_trace_bits": 180.9759521484375,
+     "ref_answer_bits": 0.018136855214834213,
+     "own_answer_bits": 14.81817626953125
+    },
+    {
+     "i": 145,
+     "no_trace_bits": 8.744983673095703,
+     "ref_trace_bits": 100.7145767211914,
+     "ref_answer_bits": 0.010700603947043419,
+     "own_answer_bits": 17.856399536132812
+    },
+    {
+     "i": 146,
+     "no_trace_bits": 10.7019624710083,
+     "ref_trace_bits": 142.93588256835938,
+     "ref_answer_bits": 0.010911515913903713,
+     "own_answer_bits": 19.691082000732422
+    },
+    {
+     "i": 147,
+     "no_trace_bits": 8.26082706451416,
+     "ref_trace_bits": 253.9923858642578,
+     "ref_answer_bits": 0.009128060191869736,
+     "own_answer_bits": 13.343822479248047
+    },
+    {
+     "i": 148,
+     "no_trace_bits": 5.156734466552734,
+     "ref_trace_bits": 42.83697509765625,
+     "ref_answer_bits": 0.0011388224083930254,
+     "own_answer_bits": 15.842000961303711
+    },
+    {
+     "i": 149,
+     "no_trace_bits": 4.612557888031006,
+     "ref_trace_bits": 12.911388397216797,
+     "ref_answer_bits": 0.003143436973914504,
+     "own_answer_bits": 0.0020838400814682245
+    },
+    {
+     "i": 150,
+     "no_trace_bits": 3.4138236045837402,
+     "ref_trace_bits": 89.52542877197266,
+     "ref_answer_bits": 0.00944562442600727,
+     "own_answer_bits": 0.014048771932721138
+    },
+    {
+     "i": 151,
+     "no_trace_bits": 3.1145100593566895,
+     "ref_trace_bits": 123.61619567871094,
+     "ref_answer_bits": 0.023924672976136208,
+     "own_answer_bits": 13.123086929321289
+    },
+    {
+     "i": 152,
+     "no_trace_bits": 3.1275196075439453,
+     "ref_trace_bits": 57.6041259765625,
+     "ref_answer_bits": 0.009452443569898605,
+     "own_answer_bits": 0.019815662875771523
+    },
+    {
+     "i": 153,
+     "no_trace_bits": 6.5119948387146,
+     "ref_trace_bits": 241.45021057128906,
+     "ref_answer_bits": 0.0037923555355519056,
+     "own_answer_bits": 14.845525741577148
+    },
+    {
+     "i": 154,
+     "no_trace_bits": 11.435738563537598,
+     "ref_trace_bits": 110.79010009765625,
+     "ref_answer_bits": 0.001839680946432054,
+     "own_answer_bits": 21.767362594604492
+    },
+    {
+     "i": 155,
+     "no_trace_bits": 7.501290798187256,
+     "ref_trace_bits": 93.315673828125,
+     "ref_answer_bits": 0.003031856147572398,
+     "own_answer_bits": 20.970664978027344
+    },
+    {
+     "i": 156,
+     "no_trace_bits": 5.5523223876953125,
+     "ref_trace_bits": 78.92829895019531,
+     "ref_answer_bits": 0.006495758891105652,
+     "own_answer_bits": 16.459686279296875
+    },
+    {
+     "i": 157,
+     "no_trace_bits": 6.134400367736816,
+     "ref_trace_bits": 227.03135681152344,
+     "ref_answer_bits": 0.015683330595493317,
+     "own_answer_bits": 17.4891300201416
+    },
+    {
+     "i": 158,
+     "no_trace_bits": 6.19391393661499,
+     "ref_trace_bits": 32.601200103759766,
+     "ref_answer_bits": 0.1340126246213913,
+     "own_answer_bits": 0.30765169858932495
+    },
+    {
+     "i": 159,
+     "no_trace_bits": 5.01863431930542,
+     "ref_trace_bits": 75.82913970947266,
+     "ref_answer_bits": 0.003735977690666914,
+     "own_answer_bits": 11.86787223815918
+    },
+    {
+     "i": 160,
+     "no_trace_bits": 4.826296329498291,
+     "ref_trace_bits": 59.84843063354492,
+     "ref_answer_bits": 0.006476435344666243,
+     "own_answer_bits": 0.005251132883131504
+    },
+    {
+     "i": 161,
+     "no_trace_bits": 5.729276657104492,
+     "ref_trace_bits": 107.71214294433594,
+     "ref_answer_bits": 0.002151228953152895,
+     "own_answer_bits": 19.19017219543457
+    },
+    {
+     "i": 162,
+     "no_trace_bits": 10.259608268737793,
+     "ref_trace_bits": 190.95751953125,
+     "ref_answer_bits": 0.16209925711154938
+    },
+    {
+     "i": 163,
+     "no_trace_bits": 6.120870590209961,
+     "ref_trace_bits": 87.81945037841797,
+     "ref_answer_bits": 0.00865852553397417,
+     "own_answer_bits": 16.457447052001953
+    },
+    {
+     "i": 164,
+     "no_trace_bits": 6.561120986938477,
+     "ref_trace_bits": 92.99177551269531,
+     "ref_answer_bits": 0.01595316268503666,
+     "own_answer_bits": 15.504796981811523
+    },
+    {
+     "i": 165,
+     "no_trace_bits": 8.109566688537598,
+     "ref_trace_bits": 99.10486602783203,
+     "ref_answer_bits": 0.005376155953854322,
+     "own_answer_bits": 0.043990280479192734
+    },
+    {
+     "i": 166,
+     "no_trace_bits": 1.8697458505630493,
+     "ref_trace_bits": 24.703691482543945,
+     "ref_answer_bits": 0.003359348513185978,
+     "own_answer_bits": 0.004793812986463308
+    },
+    {
+     "i": 167,
+     "no_trace_bits": 3.5711216926574707,
+     "ref_trace_bits": 282.1788635253906,
+     "ref_answer_bits": 0.010375217534601688,
+     "own_answer_bits": 0.004612160846590996
+    },
+    {
+     "i": 168,
+     "no_trace_bits": 4.917313575744629,
+     "ref_trace_bits": 98.04423522949219,
+     "ref_answer_bits": 0.09741465002298355,
+     "own_answer_bits": 0.8595026135444641
+    },
+    {
+     "i": 169,
+     "no_trace_bits": 4.804995059967041,
+     "ref_trace_bits": 48.51879119873047,
+     "ref_answer_bits": 0.005438363645225763,
+     "own_answer_bits": 14.651264190673828
+    },
+    {
+     "i": 170,
+     "no_trace_bits": 6.95588493347168,
+     "ref_trace_bits": 85.89933776855469,
+     "ref_answer_bits": 0.006012780126184225,
+     "own_answer_bits": 15.66718864440918
+    },
+    {
+     "i": 171,
+     "no_trace_bits": 10.536584854125977,
+     "ref_trace_bits": 81.21148681640625,
+     "ref_answer_bits": 0.0050478908233344555,
+     "own_answer_bits": 20.578224182128906
+    },
+    {
+     "i": 172,
+     "no_trace_bits": 8.064021110534668,
+     "ref_trace_bits": 182.8038787841797,
+     "ref_answer_bits": 0.004377508070319891,
+     "own_answer_bits": 18.09526252746582
+    },
+    {
+     "i": 173,
+     "no_trace_bits": 8.849054336547852,
+     "ref_trace_bits": 103.59265899658203,
+     "ref_answer_bits": 0.16781985759735107,
+     "own_answer_bits": 18.116275787353516
+    },
+    {
+     "i": 174,
+     "no_trace_bits": 13.139225006103516,
+     "ref_trace_bits": 154.58323669433594,
+     "ref_answer_bits": 0.0028965112287551165,
+     "own_answer_bits": 21.232454299926758
+    },
+    {
+     "i": 175,
+     "no_trace_bits": 4.545993804931641,
+     "ref_trace_bits": 109.97525787353516,
+     "ref_answer_bits": 0.005955860018730164,
+     "own_answer_bits": 10.81742000579834
+    },
+    {
+     "i": 176,
+     "no_trace_bits": 5.065814971923828,
+     "ref_trace_bits": 51.179718017578125,
+     "ref_answer_bits": 0.0017002149252220988,
+     "own_answer_bits": 17.483922958374023
+    },
+    {
+     "i": 177,
+     "no_trace_bits": 6.2515549659729,
+     "ref_trace_bits": 224.29209899902344,
+     "ref_answer_bits": 0.12708576023578644,
+     "own_answer_bits": 15.245360374450684
+    },
+    {
+     "i": 178,
+     "no_trace_bits": 9.251882553100586,
+     "ref_trace_bits": 92.07232666015625,
+     "ref_answer_bits": 0.0014506441075354815,
+     "own_answer_bits": 0.0009392156498506665
+    },
+    {
+     "i": 179,
+     "no_trace_bits": 5.087525844573975,
+     "ref_trace_bits": 25.798263549804688,
+     "ref_answer_bits": 0.07944100350141525,
+     "own_answer_bits": 0.029365163296461105
+    },
+    {
+     "i": 180,
+     "no_trace_bits": 2.671133279800415,
+     "ref_trace_bits": 15.195764541625977,
+     "ref_answer_bits": 0.0007485655369237065,
+     "own_answer_bits": 0.0005993127706460655
+    },
+    {
+     "i": 181,
+     "no_trace_bits": 5.886119842529297,
+     "ref_trace_bits": 51.60205841064453,
+     "ref_answer_bits": 0.008317667059600353,
+     "own_answer_bits": 17.068082809448242
+    },
+    {
+     "i": 182,
+     "no_trace_bits": 6.767745494842529,
+     "ref_trace_bits": 82.20255279541016,
+     "ref_answer_bits": 0.0030193061102181673,
+     "own_answer_bits": 19.037633895874023
+    },
+    {
+     "i": 183,
+     "no_trace_bits": 2.521733522415161,
+     "ref_trace_bits": 165.77288818359375,
+     "ref_answer_bits": 0.004703383427113295,
+     "own_answer_bits": 9.715864181518555
+    },
+    {
+     "i": 184,
+     "no_trace_bits": 4.111695289611816,
+     "ref_trace_bits": 104.79552459716797,
+     "ref_answer_bits": 0.008806738071143627,
+     "own_answer_bits": 15.81103515625
+    },
+    {
+     "i": 185,
+     "no_trace_bits": 2.614769220352173,
+     "ref_trace_bits": 46.625694274902344,
+     "ref_answer_bits": 0.0017638674471527338,
+     "own_answer_bits": 0.001443793997168541
+    },
+    {
+     "i": 186,
+     "no_trace_bits": 4.49528169631958,
+     "ref_trace_bits": 192.02127075195312,
+     "ref_answer_bits": 0.00529975350946188
+    },
+    {
+     "i": 187,
+     "no_trace_bits": 11.618197441101074,
+     "ref_trace_bits": 53.49254608154297,
+     "ref_answer_bits": 0.2615286111831665,
+     "own_answer_bits": 21.44096565246582
+    },
+    {
+     "i": 188,
+     "no_trace_bits": 3.547588348388672,
+     "ref_trace_bits": 135.66282653808594,
+     "ref_answer_bits": 0.001942284987308085,
+     "own_answer_bits": 18.703678131103516
+    },
+    {
+     "i": 189,
+     "no_trace_bits": 8.079161643981934,
+     "ref_trace_bits": 40.85904312133789,
+     "ref_answer_bits": 0.006349659990519285,
+     "own_answer_bits": 19.863014221191406
+    },
+    {
+     "i": 190,
+     "no_trace_bits": 7.757628440856934,
+     "ref_trace_bits": 50.132320404052734,
+     "ref_answer_bits": 0.00441516749560833,
+     "own_answer_bits": 0.001524865860119462
+    },
+    {
+     "i": 191,
+     "no_trace_bits": 4.662141799926758,
+     "ref_trace_bits": 41.67164611816406,
+     "ref_answer_bits": 0.002942664548754692,
+     "own_answer_bits": 14.272564888000488
+    },
+    {
+     "i": 192,
+     "no_trace_bits": 8.698860168457031,
+     "ref_trace_bits": 88.34789276123047,
+     "ref_answer_bits": 0.002652111230418086,
+     "own_answer_bits": 26.84500503540039
+    },
+    {
+     "i": 193,
+     "no_trace_bits": 3.453465223312378,
+     "ref_trace_bits": 195.53985595703125,
+     "ref_answer_bits": 0.004602984059602022,
+     "own_answer_bits": 12.085734367370605
+    },
+    {
+     "i": 194,
+     "no_trace_bits": 3.746055841445923,
+     "ref_trace_bits": 65.72858428955078,
+     "ref_answer_bits": 0.0035899123176932335,
+     "own_answer_bits": 0.20778004825115204
+    },
+    {
+     "i": 195,
+     "no_trace_bits": 7.164982795715332,
+     "ref_trace_bits": 15.01961898803711,
+     "ref_answer_bits": 0.3454805612564087,
+     "own_answer_bits": 14.514650344848633
+    },
+    {
+     "i": 196,
+     "no_trace_bits": 6.002164363861084,
+     "ref_trace_bits": 44.39795684814453,
+     "ref_answer_bits": 0.0032355182338505983,
+     "own_answer_bits": 8.898054122924805
+    },
+    {
+     "i": 197,
+     "no_trace_bits": 14.245912551879883,
+     "ref_trace_bits": 27.322031021118164,
+     "ref_answer_bits": 0.007111187092959881,
+     "own_answer_bits": 24.645551681518555
+    },
+    {
+     "i": 198,
+     "no_trace_bits": 7.098092555999756,
+     "ref_trace_bits": 200.194580078125,
+     "ref_answer_bits": 0.004812775645405054,
+     "own_answer_bits": 17.191177368164062
+    },
+    {
+     "i": 199,
+     "no_trace_bits": 7.024085521697998,
+     "ref_trace_bits": 118.17216491699219,
+     "ref_answer_bits": 0.006306538358330727,
+     "own_answer_bits": 15.49080753326416
+    }
+   ]
+  },
+  "qwen2.5-0.5b-instruct": {
+   "no_trace_bits": 1329.511290550232,
+   "ref_trace_bits": 19220.623079299927,
+   "ref_answer_bits": 0.8868628633445041,
+   "ref_bytes": 51446,
+   "own_items": 86,
+   "own_answer_bits": 1209.5402789908694,
+   "own_trace_tokens": 8647,
+   "own_items_no_trace_bits": 588.5662457942963,
+   "own_items_ref_answer_bits": 0.6618342755427875,
+   "ref_bits_per_byte": 0.37362496485952784,
+   "items": [
+    {
+     "i": 0,
+     "no_trace_bits": 5.183406352996826,
+     "ref_trace_bits": 54.15129470825195,
+     "ref_answer_bits": 0.0003657840716186911,
+     "own_answer_bits": 21.512351989746094
+    },
+    {
+     "i": 1,
+     "no_trace_bits": 4.000980377197266,
+     "ref_trace_bits": 57.7672004699707,
+     "ref_answer_bits": 0.0006814143271185458
+    },
+    {
+     "i": 2,
+     "no_trace_bits": 10.846858024597168,
+     "ref_trace_bits": 88.4593505859375,
+     "ref_answer_bits": 0.018489643931388855,
+     "own_answer_bits": 27.338150024414062
+    },
+    {
+     "i": 3,
+     "no_trace_bits": 6.9301838874816895,
+     "ref_trace_bits": 42.94892120361328,
+     "ref_answer_bits": 0.00011178689601365477,
+     "own_answer_bits": 9.71688496065326e-05
+    },
+    {
+     "i": 4,
+     "no_trace_bits": 4.200597763061523,
+     "ref_trace_bits": 102.8938217163086,
+     "ref_answer_bits": 0.00020619678252842277
+    },
+    {
+     "i": 5,
+     "no_trace_bits": 5.508358001708984,
+     "ref_trace_bits": 161.50796508789062,
+     "ref_answer_bits": 7.653131615370512e-05
+    },
+    {
+     "i": 6,
+     "no_trace_bits": 9.418435096740723,
+     "ref_trace_bits": 57.93138885498047,
+     "ref_answer_bits": 0.00016492590657435358
+    },
+    {
+     "i": 7,
+     "no_trace_bits": 5.6867899894714355,
+     "ref_trace_bits": 188.5719757080078,
+     "ref_answer_bits": 0.0007514770259149373,
+     "own_answer_bits": 18.62909507751465
+    },
+    {
+     "i": 8,
+     "no_trace_bits": 8.171247482299805,
+     "ref_trace_bits": 189.76353454589844,
+     "ref_answer_bits": 0.00045279471669346094
+    },
+    {
+     "i": 9,
+     "no_trace_bits": 12.417341232299805,
+     "ref_trace_bits": 141.99169921875,
+     "ref_answer_bits": 0.001959581160917878
+    },
+    {
+     "i": 10,
+     "no_trace_bits": 14.130268096923828,
+     "ref_trace_bits": 121.0920639038086,
+     "ref_answer_bits": 0.0008351830183528364
+    },
+    {
+     "i": 11,
+     "no_trace_bits": 12.226114273071289,
+     "ref_trace_bits": 60.9467658996582,
+     "ref_answer_bits": 0.003045261837542057
+    },
+    {
+     "i": 12,
+     "no_trace_bits": 7.088910102844238,
+     "ref_trace_bits": 128.10385131835938,
+     "ref_answer_bits": 0.005848308093845844
+    },
+    {
+     "i": 13,
+     "no_trace_bits": 4.58169412612915,
+     "ref_trace_bits": 207.20872497558594,
+     "ref_answer_bits": 0.0017352288123220205
+    },
+    {
+     "i": 14,
+     "no_trace_bits": 6.461719512939453,
+     "ref_trace_bits": 75.87139129638672,
+     "ref_answer_bits": 0.0007404231582768261,
+     "own_answer_bits": 17.919710159301758
+    },
+    {
+     "i": 15,
+     "no_trace_bits": 7.628474712371826,
+     "ref_trace_bits": 118.36398315429688,
+     "ref_answer_bits": 0.03476731479167938
+    },
+    {
+     "i": 16,
+     "no_trace_bits": 5.3024163246154785,
+     "ref_trace_bits": 153.5879364013672,
+     "ref_answer_bits": 0.0005734958685934544
+    },
+    {
+     "i": 17,
+     "no_trace_bits": 16.733243942260742,
+     "ref_trace_bits": 70.35758972167969,
+     "ref_answer_bits": 0.04157678782939911
+    },
+    {
+     "i": 18,
+     "no_trace_bits": 5.02071475982666,
+     "ref_trace_bits": 70.24754333496094,
+     "ref_answer_bits": 0.0011094128713011742,
+     "own_answer_bits": 17.496047973632812
+    },
+    {
+     "i": 19,
+     "no_trace_bits": 2.9275248050689697,
+     "ref_trace_bits": 177.52207946777344,
+     "ref_answer_bits": 0.0018040324794128537,
+     "own_answer_bits": 13.05104923248291
+    },
+    {
+     "i": 20,
+     "no_trace_bits": 6.690605163574219,
+     "ref_trace_bits": 102.21424865722656,
+     "ref_answer_bits": 0.0014669076772406697
+    },
+    {
+     "i": 21,
+     "no_trace_bits": 3.601985216140747,
+     "ref_trace_bits": 55.6734733581543,
+     "ref_answer_bits": 0.00035374975414015353,
+     "own_answer_bits": 18.62676429748535
+    },
+    {
+     "i": 22,
+     "no_trace_bits": 5.522464275360107,
+     "ref_trace_bits": 44.18241500854492,
+     "ref_answer_bits": 0.0009583888459019363,
+     "own_answer_bits": 12.518559455871582
+    },
+    {
+     "i": 23,
+     "no_trace_bits": 3.5999507904052734,
+     "ref_trace_bits": 24.217960357666016,
+     "ref_answer_bits": 0.0005879002274014056
+    },
+    {
+     "i": 24,
+     "no_trace_bits": 6.436784267425537,
+     "ref_trace_bits": 64.41947937011719,
+     "ref_answer_bits": 0.004321531392633915,
+     "own_answer_bits": 19.67055892944336
+    },
+    {
+     "i": 25,
+     "no_trace_bits": 2.1363685131073,
+     "ref_trace_bits": 55.10116195678711,
+     "ref_answer_bits": 0.0006117926095612347,
+     "own_answer_bits": 0.00044313547550700605
+    },
+    {
+     "i": 26,
+     "no_trace_bits": 8.395392417907715,
+     "ref_trace_bits": 36.31673812866211,
+     "ref_answer_bits": 0.0003515115531627089
+    },
+    {
+     "i": 27,
+     "no_trace_bits": 8.008000373840332,
+     "ref_trace_bits": 90.87389373779297,
+     "ref_answer_bits": 0.0007253283401951194
+    },
+    {
+     "i": 28,
+     "no_trace_bits": 2.718398332595825,
+     "ref_trace_bits": 73.709228515625,
+     "ref_answer_bits": 0.0003492714313324541
+    },
+    {
+     "i": 29,
+     "no_trace_bits": 8.257475852966309,
+     "ref_trace_bits": 68.14344024658203,
+     "ref_answer_bits": 0.0018357372609898448,
+     "own_answer_bits": 18.504638671875
+    },
+    {
+     "i": 30,
+     "no_trace_bits": 10.750838279724121,
+     "ref_trace_bits": 81.80345916748047,
+     "ref_answer_bits": 0.0006020524888299406
+    },
+    {
+     "i": 31,
+     "no_trace_bits": 11.87152099609375,
+     "ref_trace_bits": 95.81988525390625,
+     "ref_answer_bits": 0.0010401660110801458
+    },
+    {
+     "i": 32,
+     "no_trace_bits": 3.912885904312134,
+     "ref_trace_bits": 34.107662200927734,
+     "ref_answer_bits": 0.0004692856455221772
+    },
+    {
+     "i": 33,
+     "no_trace_bits": 4.725576400756836,
+     "ref_trace_bits": 54.89052200317383,
+     "ref_answer_bits": 0.0011185331968590617,
+     "own_answer_bits": 0.0010755750117823482
+    },
+    {
+     "i": 34,
+     "no_trace_bits": 5.071444511413574,
+     "ref_trace_bits": 37.65528869628906,
+     "ref_answer_bits": 5.675381180481054e-05,
+     "own_answer_bits": 19.6330623626709
+    },
+    {
+     "i": 35,
+     "no_trace_bits": 7.692970275878906,
+     "ref_trace_bits": 51.4854621887207,
+     "ref_answer_bits": 0.0007407331140711904,
+     "own_answer_bits": 17.92120361328125
+    },
+    {
+     "i": 36,
+     "no_trace_bits": 3.8577024936676025,
+     "ref_trace_bits": 133.61378479003906,
+     "ref_answer_bits": 0.0017615040997043252
+    },
+    {
+     "i": 37,
+     "no_trace_bits": 2.8979873657226562,
+     "ref_trace_bits": 133.5947723388672,
+     "ref_answer_bits": 0.0005505901644937694,
+     "own_answer_bits": 13.51175594329834
+    },
+    {
+     "i": 38,
+     "no_trace_bits": 4.749894618988037,
+     "ref_trace_bits": 158.48963928222656,
+     "ref_answer_bits": 0.0005036782240495086,
+     "own_answer_bits": 15.343928337097168
+    },
+    {
+     "i": 39,
+     "no_trace_bits": 3.5561983585357666,
+     "ref_trace_bits": 181.51473999023438,
+     "ref_answer_bits": 0.00029235941474325955,
+     "own_answer_bits": 11.534043312072754
+    },
+    {
+     "i": 40,
+     "no_trace_bits": 3.046945095062256,
+     "ref_trace_bits": 27.560340881347656,
+     "ref_answer_bits": 0.00020017607312183827
+    },
+    {
+     "i": 41,
+     "no_trace_bits": 3.285451650619507,
+     "ref_trace_bits": 98.07960510253906,
+     "ref_answer_bits": 0.00037902669282630086
+    },
+    {
+     "i": 42,
+     "no_trace_bits": 7.640487194061279,
+     "ref_trace_bits": 107.9025650024414,
+     "ref_answer_bits": 0.0005499430699273944
+    },
+    {
+     "i": 43,
+     "no_trace_bits": 8.506993293762207,
+     "ref_trace_bits": 236.91510009765625,
+     "ref_answer_bits": 0.0007717459229752421,
+     "own_answer_bits": 20.76068115234375
+    },
+    {
+     "i": 44,
+     "no_trace_bits": 2.957650899887085,
+     "ref_trace_bits": 146.08518981933594,
+     "ref_answer_bits": 0.002457482973113656,
+     "own_answer_bits": 11.752944946289062
+    },
+    {
+     "i": 45,
+     "no_trace_bits": 9.615941047668457,
+     "ref_trace_bits": 135.2123260498047,
+     "ref_answer_bits": 0.00012502845493145287,
+     "own_answer_bits": 26.526142120361328
+    },
+    {
+     "i": 46,
+     "no_trace_bits": 9.566569328308105,
+     "ref_trace_bits": 166.7976837158203,
+     "ref_answer_bits": 0.002207357669249177,
+     "own_answer_bits": 27.066370010375977
+    },
+    {
+     "i": 47,
+     "no_trace_bits": 5.314913749694824,
+     "ref_trace_bits": 77.65656280517578,
+     "ref_answer_bits": 0.0002357769844820723,
+     "own_answer_bits": 24.590242385864258
+    },
+    {
+     "i": 48,
+     "no_trace_bits": 1.3613145351409912,
+     "ref_trace_bits": 78.08547973632812,
+     "ref_answer_bits": 0.0003950053360313177
+    },
+    {
+     "i": 49,
+     "no_trace_bits": 3.1529221534729004,
+     "ref_trace_bits": 52.79743957519531,
+     "ref_answer_bits": 0.00011281688057351857
+    },
+    {
+     "i": 50,
+     "no_trace_bits": 10.682024002075195,
+     "ref_trace_bits": 61.95022964477539,
+     "ref_answer_bits": 0.003103513503447175,
+     "own_answer_bits": 26.381114959716797
+    },
+    {
+     "i": 51,
+     "no_trace_bits": 3.4672024250030518,
+     "ref_trace_bits": 72.59270477294922,
+     "ref_answer_bits": 0.001788577763363719
+    },
+    {
+     "i": 52,
+     "no_trace_bits": 2.7718586921691895,
+     "ref_trace_bits": 54.7386589050293,
+     "ref_answer_bits": 0.0007157049258239567,
+     "own_answer_bits": 19.46615219116211
+    },
+    {
+     "i": 53,
+     "no_trace_bits": 5.7486114501953125,
+     "ref_trace_bits": 87.1870346069336,
+     "ref_answer_bits": 0.0004608684976119548,
+     "own_answer_bits": 12.153687477111816
+    },
+    {
+     "i": 54,
+     "no_trace_bits": 6.27545690536499,
+     "ref_trace_bits": 117.07245635986328,
+     "ref_answer_bits": 0.00022958387853577733
+    },
+    {
+     "i": 55,
+     "no_trace_bits": 2.3454275131225586,
+     "ref_trace_bits": 45.91088104248047,
+     "ref_answer_bits": 0.00019794749096035957
+    },
+    {
+     "i": 56,
+     "no_trace_bits": 3.506608486175537,
+     "ref_trace_bits": 32.05556106567383,
+     "ref_answer_bits": 0.0002024115965468809
+    },
+    {
+     "i": 57,
+     "no_trace_bits": 7.499710559844971,
+     "ref_trace_bits": 64.20044708251953,
+     "ref_answer_bits": 0.001191976247355342
+    },
+    {
+     "i": 58,
+     "no_trace_bits": 9.067697525024414,
+     "ref_trace_bits": 173.266845703125,
+     "ref_answer_bits": 0.000570044678170234,
+     "own_answer_bits": 22.531661987304688
+    },
+    {
+     "i": 59,
+     "no_trace_bits": 8.146562576293945,
+     "ref_trace_bits": 50.62716293334961,
+     "ref_answer_bits": 0.00025418162113055587
+    },
+    {
+     "i": 60,
+     "no_trace_bits": 5.270451545715332,
+     "ref_trace_bits": 80.1272201538086,
+     "ref_answer_bits": 0.0008191745146177709
+    },
+    {
+     "i": 61,
+     "no_trace_bits": 16.10097885131836,
+     "ref_trace_bits": 57.806434631347656,
+     "ref_answer_bits": 0.00019124129903502762,
+     "own_answer_bits": 35.23945236206055
+    },
+    {
+     "i": 62,
+     "no_trace_bits": 9.011295318603516,
+     "ref_trace_bits": 125.21587371826172,
+     "ref_answer_bits": 0.04586588591337204
+    },
+    {
+     "i": 63,
+     "no_trace_bits": 16.337839126586914,
+     "ref_trace_bits": 220.59030151367188,
+     "ref_answer_bits": 0.0008053036872297525
+    },
+    {
+     "i": 64,
+     "no_trace_bits": 4.866297245025635,
+     "ref_trace_bits": 98.80182647705078,
+     "ref_answer_bits": 0.0003451491938903928
+    },
+    {
+     "i": 65,
+     "no_trace_bits": 3.633409023284912,
+     "ref_trace_bits": 80.65363311767578,
+     "ref_answer_bits": 0.0003552878915797919
+    },
+    {
+     "i": 66,
+     "no_trace_bits": 5.871230125427246,
+     "ref_trace_bits": 110.88619995117188,
+     "ref_answer_bits": 0.00018693783204071224
+    },
+    {
+     "i": 67,
+     "no_trace_bits": 10.54109001159668,
+     "ref_trace_bits": 28.994783401489258,
+     "ref_answer_bits": 0.00031556058092974126,
+     "own_answer_bits": 0.0002969929773826152
+    },
+    {
+     "i": 68,
+     "no_trace_bits": 10.107834815979004,
+     "ref_trace_bits": 71.56029510498047,
+     "ref_answer_bits": 0.00034376303665339947
+    },
+    {
+     "i": 69,
+     "no_trace_bits": 9.373888969421387,
+     "ref_trace_bits": 41.086639404296875,
+     "ref_answer_bits": 0.00037128798430785537,
+     "own_answer_bits": 0.0005753999575972557
+    },
+    {
+     "i": 70,
+     "no_trace_bits": 16.73038673400879,
+     "ref_trace_bits": 122.57877349853516,
+     "ref_answer_bits": 0.005364273674786091,
+     "own_answer_bits": 0.02027691714465618
+    },
+    {
+     "i": 71,
+     "no_trace_bits": 1.5080615282058716,
+     "ref_trace_bits": 40.4749870300293,
+     "ref_answer_bits": 0.0001585615536896512
+    },
+    {
+     "i": 72,
+     "no_trace_bits": 10.283035278320312,
+     "ref_trace_bits": 83.1383056640625,
+     "ref_answer_bits": 0.0005473686032928526
+    },
+    {
+     "i": 73,
+     "no_trace_bits": 8.129761695861816,
+     "ref_trace_bits": 77.20349884033203,
+     "ref_answer_bits": 0.0010467112297192216
+    },
+    {
+     "i": 74,
+     "no_trace_bits": 11.714988708496094,
+     "ref_trace_bits": 146.24520874023438,
+     "ref_answer_bits": 0.002199642127379775
+    },
+    {
+     "i": 75,
+     "no_trace_bits": 14.889869689941406,
+     "ref_trace_bits": 96.95320892333984,
+     "ref_answer_bits": 0.0004436689196154475,
+     "own_answer_bits": 23.335693359375
+    },
+    {
+     "i": 76,
+     "no_trace_bits": 3.7575583457946777,
+     "ref_trace_bits": 96.82743835449219,
+     "ref_answer_bits": 0.00028238058439455926
+    },
+    {
+     "i": 77,
+     "no_trace_bits": 3.1103546619415283,
+     "ref_trace_bits": 74.4228744506836,
+     "ref_answer_bits": 0.00013207847950980067
+    },
+    {
+     "i": 78,
+     "no_trace_bits": 2.8496761322021484,
+     "ref_trace_bits": 88.83792114257812,
+     "ref_answer_bits": 0.0006983231287449598
+    },
+    {
+     "i": 79,
+     "no_trace_bits": 3.437422275543213,
+     "ref_trace_bits": 40.338462829589844,
+     "ref_answer_bits": 6.879201828269288e-05
+    },
+    {
+     "i": 80,
+     "no_trace_bits": 4.624175071716309,
+     "ref_trace_bits": 65.12393188476562,
+     "ref_answer_bits": 3.9727656258037314e-05
+    },
+    {
+     "i": 81,
+     "no_trace_bits": 6.521815299987793,
+     "ref_trace_bits": 66.34666442871094,
+     "ref_answer_bits": 0.00014188140630722046
+    },
+    {
+     "i": 82,
+     "no_trace_bits": 14.540359497070312,
+     "ref_trace_bits": 34.409481048583984,
+     "ref_answer_bits": 0.00016320598660968244,
+     "own_answer_bits": 0.0002416216884739697
+    },
+    {
+     "i": 83,
+     "no_trace_bits": 4.35268497467041,
+     "ref_trace_bits": 30.846158981323242,
+     "ref_answer_bits": 5.417405554908328e-05
+    },
+    {
+     "i": 84,
+     "no_trace_bits": 8.127347946166992,
+     "ref_trace_bits": 101.39153289794922,
+     "ref_answer_bits": 0.0007699999841861427,
+     "own_answer_bits": 0.0002827273274306208
+    },
+    {
+     "i": 85,
+     "no_trace_bits": 6.70508337020874,
+     "ref_trace_bits": 96.7618179321289,
+     "ref_answer_bits": 0.0001484157401137054,
+     "own_answer_bits": 18.63043785095215
+    },
+    {
+     "i": 86,
+     "no_trace_bits": 9.44504451751709,
+     "ref_trace_bits": 69.51828002929688,
+     "ref_answer_bits": 0.00018178093887399882,
+     "own_answer_bits": 0.00011333481961628422
+    },
+    {
+     "i": 87,
+     "no_trace_bits": 8.288039207458496,
+     "ref_trace_bits": 187.2699432373047,
+     "ref_answer_bits": 0.006539568770676851,
+     "own_answer_bits": 27.97207260131836
+    },
+    {
+     "i": 88,
+     "no_trace_bits": 7.045262336730957,
+     "ref_trace_bits": 65.53340148925781,
+     "ref_answer_bits": 0.5458100438117981,
+     "own_answer_bits": 0.4221299886703491
+    },
+    {
+     "i": 89,
+     "no_trace_bits": 6.007239818572998,
+     "ref_trace_bits": 28.564571380615234,
+     "ref_answer_bits": 0.0016714442754164338,
+     "own_answer_bits": 19.460323333740234
+    },
+    {
+     "i": 90,
+     "no_trace_bits": 8.37850284576416,
+     "ref_trace_bits": 82.55946350097656,
+     "ref_answer_bits": 0.00020516826771199703,
+     "own_answer_bits": 0.0002528044569771737
+    },
+    {
+     "i": 91,
+     "no_trace_bits": 13.626570701599121,
+     "ref_trace_bits": 35.32468032836914,
+     "ref_answer_bits": 0.00010215549991698936
+    },
+    {
+     "i": 92,
+     "no_trace_bits": 5.910200119018555,
+     "ref_trace_bits": 56.85176086425781,
+     "ref_answer_bits": 0.000589799543377012
+    },
+    {
+     "i": 93,
+     "no_trace_bits": 7.03305721282959,
+     "ref_trace_bits": 148.8392791748047,
+     "ref_answer_bits": 0.00014360305794980377,
+     "own_answer_bits": 17.571557998657227
+    },
+    {
+     "i": 94,
+     "no_trace_bits": 12.159178733825684,
+     "ref_trace_bits": 67.25013732910156,
+     "ref_answer_bits": 0.000245751318288967,
+     "own_answer_bits": 20.91667366027832
+    },
+    {
+     "i": 95,
+     "no_trace_bits": 2.4539363384246826,
+     "ref_trace_bits": 36.880184173583984,
+     "ref_answer_bits": 0.0002261419576825574
+    },
+    {
+     "i": 96,
+     "no_trace_bits": 2.3450076580047607,
+     "ref_trace_bits": 26.68996238708496,
+     "ref_answer_bits": 0.00011212898971280083
+    },
+    {
+     "i": 97,
+     "no_trace_bits": 2.98734450340271,
+     "ref_trace_bits": 89.2912368774414,
+     "ref_answer_bits": 0.00015581106708850712
+    },
+    {
+     "i": 98,
+     "no_trace_bits": 4.337248802185059,
+     "ref_trace_bits": 164.7748565673828,
+     "ref_answer_bits": 0.0012878577690571547
+    },
+    {
+     "i": 99,
+     "no_trace_bits": 8.300799369812012,
+     "ref_trace_bits": 170.1083984375,
+     "ref_answer_bits": 0.0001578765659360215,
+     "own_answer_bits": 19.721250534057617
+    },
+    {
+     "i": 100,
+     "no_trace_bits": 10.54157829284668,
+     "ref_trace_bits": 207.7755126953125,
+     "ref_answer_bits": 0.0010073138400912285,
+     "own_answer_bits": 19.20901107788086
+    },
+    {
+     "i": 101,
+     "no_trace_bits": 3.283823013305664,
+     "ref_trace_bits": 67.7877197265625,
+     "ref_answer_bits": 0.0003134957223664969,
+     "own_answer_bits": 14.620132446289062
+    },
+    {
+     "i": 102,
+     "no_trace_bits": 5.846858501434326,
+     "ref_trace_bits": 127.93292236328125,
+     "ref_answer_bits": 0.0003668074496090412,
+     "own_answer_bits": 23.015390396118164
+    },
+    {
+     "i": 103,
+     "no_trace_bits": 5.3601789474487305,
+     "ref_trace_bits": 39.36830139160156,
+     "ref_answer_bits": 0.00026966031873598695
+    },
+    {
+     "i": 104,
+     "no_trace_bits": 4.120890140533447,
+     "ref_trace_bits": 76.7221450805664,
+     "ref_answer_bits": 0.00022614940826315433
+    },
+    {
+     "i": 105,
+     "no_trace_bits": 3.0179193019866943,
+     "ref_trace_bits": 30.81637954711914,
+     "ref_answer_bits": 3.6632074625231326e-05,
+     "own_answer_bits": 7.928274135338143e-05
+    },
+    {
+     "i": 106,
+     "no_trace_bits": 3.572392702102661,
+     "ref_trace_bits": 140.35198974609375,
+     "ref_answer_bits": 0.00024351388856302947
+    },
+    {
+     "i": 107,
+     "no_trace_bits": 3.526278257369995,
+     "ref_trace_bits": 117.91251373291016,
+     "ref_answer_bits": 0.0008424812112934887,
+     "own_answer_bits": 10.008232116699219
+    },
+    {
+     "i": 108,
+     "no_trace_bits": 4.274735450744629,
+     "ref_trace_bits": 153.93234252929688,
+     "ref_answer_bits": 0.00019450545369181782
+    },
+    {
+     "i": 109,
+     "no_trace_bits": 8.903474807739258,
+     "ref_trace_bits": 145.574462890625,
+     "ref_answer_bits": 0.0013859508326277137,
+     "own_answer_bits": 0.0016814280534163117
+    },
+    {
+     "i": 110,
+     "no_trace_bits": 7.7571234703063965,
+     "ref_trace_bits": 50.5018424987793,
+     "ref_answer_bits": 0.0006491256062872708,
+     "own_answer_bits": 0.0006070483941584826
+    },
+    {
+     "i": 111,
+     "no_trace_bits": 3.9417102336883545,
+     "ref_trace_bits": 150.10487365722656,
+     "ref_answer_bits": 0.0004144367703702301
+    },
+    {
+     "i": 112,
+     "no_trace_bits": 5.595967769622803,
+     "ref_trace_bits": 64.14823150634766,
+     "ref_answer_bits": 0.00015701513621024787,
+     "own_answer_bits": 13.842018127441406
+    },
+    {
+     "i": 113,
+     "no_trace_bits": 4.863816261291504,
+     "ref_trace_bits": 52.856727600097656,
+     "ref_answer_bits": 0.00013397217844612896,
+     "own_answer_bits": 0.00016079969645943493
+    },
+    {
+     "i": 114,
+     "no_trace_bits": 3.8456740379333496,
+     "ref_trace_bits": 94.4085464477539,
+     "ref_answer_bits": 0.0021782226394861937
+    },
+    {
+     "i": 115,
+     "no_trace_bits": 8.833196640014648,
+     "ref_trace_bits": 133.89529418945312,
+     "ref_answer_bits": 0.0015424435259774327
+    },
+    {
+     "i": 116,
+     "no_trace_bits": 8.808065414428711,
+     "ref_trace_bits": 79.24608612060547,
+     "ref_answer_bits": 0.0003250232548452914
+    },
+    {
+     "i": 117,
+     "no_trace_bits": 1.403207540512085,
+     "ref_trace_bits": 46.407772064208984,
+     "ref_answer_bits": 0.00014738303434569389,
+     "own_answer_bits": 9.837214020080864e-05
+    },
+    {
+     "i": 118,
+     "no_trace_bits": 4.004698753356934,
+     "ref_trace_bits": 122.25445556640625,
+     "ref_answer_bits": 0.001373862731270492
+    },
+    {
+     "i": 119,
+     "no_trace_bits": 14.52294921875,
+     "ref_trace_bits": 262.4738464355469,
+     "ref_answer_bits": 0.0027314999606460333
+    },
+    {
+     "i": 120,
+     "no_trace_bits": 6.572854042053223,
+     "ref_trace_bits": 23.050552368164062,
+     "ref_answer_bits": 0.0032165558077394962,
+     "own_answer_bits": 15.420777320861816
+    },
+    {
+     "i": 121,
+     "no_trace_bits": 3.6609740257263184,
+     "ref_trace_bits": 51.521236419677734,
+     "ref_answer_bits": 0.00040895139682106674,
+     "own_answer_bits": 0.0004899501800537109
+    },
+    {
+     "i": 122,
+     "no_trace_bits": 6.330997943878174,
+     "ref_trace_bits": 129.6027374267578,
+     "ref_answer_bits": 0.00023938760568853468,
+     "own_answer_bits": 19.564170837402344
+    },
+    {
+     "i": 123,
+     "no_trace_bits": 5.848221302032471,
+     "ref_trace_bits": 113.3707504272461,
+     "ref_answer_bits": 0.00022872709087096155
+    },
+    {
+     "i": 124,
+     "no_trace_bits": 5.004524230957031,
+     "ref_trace_bits": 63.539703369140625,
+     "ref_answer_bits": 0.0008536864188499749
+    },
+    {
+     "i": 125,
+     "no_trace_bits": 3.640469551086426,
+     "ref_trace_bits": 88.88807678222656,
+     "ref_answer_bits": 0.0002316517202416435
+    },
+    {
+     "i": 126,
+     "no_trace_bits": 5.822330951690674,
+     "ref_trace_bits": 34.76858901977539,
+     "ref_answer_bits": 0.0001828122913138941,
+     "own_answer_bits": 0.00027688161935657263
+    },
+    {
+     "i": 127,
+     "no_trace_bits": 10.121100425720215,
+     "ref_trace_bits": 50.76329040527344,
+     "ref_answer_bits": 0.00011230281961616129
+    },
+    {
+     "i": 128,
+     "no_trace_bits": 10.047184944152832,
+     "ref_trace_bits": 163.46681213378906,
+     "ref_answer_bits": 0.005124259740114212
+    },
+    {
+     "i": 129,
+     "no_trace_bits": 6.791655540466309,
+     "ref_trace_bits": 100.05948638916016,
+     "ref_answer_bits": 0.007135466672480106,
+     "own_answer_bits": 19.5030574798584
+    },
+    {
+     "i": 130,
+     "no_trace_bits": 2.5464446544647217,
+     "ref_trace_bits": 117.6891860961914,
+     "ref_answer_bits": 0.00038813380524516106,
+     "own_answer_bits": 19.35533332824707
+    },
+    {
+     "i": 131,
+     "no_trace_bits": 10.300537109375,
+     "ref_trace_bits": 19.526485443115234,
+     "ref_answer_bits": 0.0005238071898929775
+    },
+    {
+     "i": 132,
+     "no_trace_bits": 3.427854537963867,
+     "ref_trace_bits": 87.30768585205078,
+     "ref_answer_bits": 4.523109964793548e-05,
+     "own_answer_bits": 19.101600646972656
+    },
+    {
+     "i": 133,
+     "no_trace_bits": 9.877141952514648,
+     "ref_trace_bits": 84.59264373779297,
+     "ref_answer_bits": 8.323811198351905e-05
+    },
+    {
+     "i": 134,
+     "no_trace_bits": 7.032747268676758,
+     "ref_trace_bits": 60.35499572753906,
+     "ref_answer_bits": 0.00020843633683398366
+    },
+    {
+     "i": 135,
+     "no_trace_bits": 3.287949800491333,
+     "ref_trace_bits": 174.23822021484375,
+     "ref_answer_bits": 0.003442183369770646,
+     "own_answer_bits": 21.60333251953125
+    },
+    {
+     "i": 136,
+     "no_trace_bits": 3.0214099884033203,
+     "ref_trace_bits": 56.48441696166992,
+     "ref_answer_bits": 0.0009301521931774914,
+     "own_answer_bits": 16.514381408691406
+    },
+    {
+     "i": 137,
+     "no_trace_bits": 5.526804447174072,
+     "ref_trace_bits": 163.54197692871094,
+     "ref_answer_bits": 0.0032476340420544147
+    },
+    {
+     "i": 138,
+     "no_trace_bits": 10.147211074829102,
+     "ref_trace_bits": 127.04029846191406,
+     "ref_answer_bits": 0.0013469414552673697
+    },
+    {
+     "i": 139,
+     "no_trace_bits": 7.728823184967041,
+     "ref_trace_bits": 24.345563888549805,
+     "ref_answer_bits": 0.00020172308722976595,
+     "own_answer_bits": 19.627582550048828
+    },
+    {
+     "i": 140,
+     "no_trace_bits": 4.559391975402832,
+     "ref_trace_bits": 45.76885223388672,
+     "ref_answer_bits": 0.00018504589388612658
+    },
+    {
+     "i": 141,
+     "no_trace_bits": 2.5510199069976807,
+     "ref_trace_bits": 61.130680084228516,
+     "ref_answer_bits": 0.002095061121508479,
+     "own_answer_bits": 21.911861419677734
+    },
+    {
+     "i": 142,
+     "no_trace_bits": 4.695369243621826,
+     "ref_trace_bits": 53.66070556640625,
+     "ref_answer_bits": 0.014237106777727604
+    },
+    {
+     "i": 143,
+     "no_trace_bits": 4.620880126953125,
+     "ref_trace_bits": 100.92131042480469,
+     "ref_answer_bits": 0.00035906958510167897
+    },
+    {
+     "i": 144,
+     "no_trace_bits": 4.936511039733887,
+     "ref_trace_bits": 171.97634887695312,
+     "ref_answer_bits": 0.0005253447452560067
+    },
+    {
+     "i": 145,
+     "no_trace_bits": 8.139843940734863,
+     "ref_trace_bits": 101.40287017822266,
+     "ref_answer_bits": 0.0005968790501356125
+    },
+    {
+     "i": 146,
+     "no_trace_bits": 11.821157455444336,
+     "ref_trace_bits": 140.6044464111328,
+     "ref_answer_bits": 0.0016082413494586945,
+     "own_answer_bits": 18.009071350097656
+    },
+    {
+     "i": 147,
+     "no_trace_bits": 8.688217163085938,
+     "ref_trace_bits": 258.50115966796875,
+     "ref_answer_bits": 0.001959476387128234
+    },
+    {
+     "i": 148,
+     "no_trace_bits": 5.972931861877441,
+     "ref_trace_bits": 44.714412689208984,
+     "ref_answer_bits": 3.800772537942976e-05
+    },
+    {
+     "i": 149,
+     "no_trace_bits": 3.1243464946746826,
+     "ref_trace_bits": 19.68048667907715,
+     "ref_answer_bits": 0.00032398960320279
+    },
+    {
+     "i": 150,
+     "no_trace_bits": 3.2879931926727295,
+     "ref_trace_bits": 106.01187896728516,
+     "ref_answer_bits": 0.000888400711119175,
+     "own_answer_bits": 0.0009064447949640453
+    },
+    {
+     "i": 151,
+     "no_trace_bits": 2.8689582347869873,
+     "ref_trace_bits": 126.35601043701172,
+     "ref_answer_bits": 0.0026329788379371166,
+     "own_answer_bits": 15.914461135864258
+    },
+    {
+     "i": 152,
+     "no_trace_bits": 2.337423086166382,
+     "ref_trace_bits": 54.625526428222656,
+     "ref_answer_bits": 0.00023595041420776397
+    },
+    {
+     "i": 153,
+     "no_trace_bits": 6.21589469909668,
+     "ref_trace_bits": 250.65765380859375,
+     "ref_answer_bits": 0.00027275271713733673
+    },
+    {
+     "i": 154,
+     "no_trace_bits": 13.37932300567627,
+     "ref_trace_bits": 123.4068374633789,
+     "ref_answer_bits": 0.00026277839788235724,
+     "own_answer_bits": 24.126188278198242
+    },
+    {
+     "i": 155,
+     "no_trace_bits": 7.266592979431152,
+     "ref_trace_bits": 97.13963317871094,
+     "ref_answer_bits": 0.0001730104413582012,
+     "own_answer_bits": 23.9459171295166
+    },
+    {
+     "i": 156,
+     "no_trace_bits": 5.012421607971191,
+     "ref_trace_bits": 81.46061706542969,
+     "ref_answer_bits": 0.0006532915285788476
+    },
+    {
+     "i": 157,
+     "no_trace_bits": 5.939284324645996,
+     "ref_trace_bits": 244.98388671875,
+     "ref_answer_bits": 0.0013536846963688731,
+     "own_answer_bits": 17.458267211914062
+    },
+    {
+     "i": 158,
+     "no_trace_bits": 5.788235664367676,
+     "ref_trace_bits": 40.472164154052734,
+     "ref_answer_bits": 0.00020929487072862685
+    },
+    {
+     "i": 159,
+     "no_trace_bits": 3.7457778453826904,
+     "ref_trace_bits": 77.81368255615234,
+     "ref_answer_bits": 0.0006017168052494526
+    },
+    {
+     "i": 160,
+     "no_trace_bits": 4.354366779327393,
+     "ref_trace_bits": 64.45478057861328,
+     "ref_answer_bits": 0.000593624368775636
+    },
+    {
+     "i": 161,
+     "no_trace_bits": 5.419811248779297,
+     "ref_trace_bits": 122.74592590332031,
+     "ref_answer_bits": 0.00011591296788537875
+    },
+    {
+     "i": 162,
+     "no_trace_bits": 11.38290023803711,
+     "ref_trace_bits": 187.1422882080078,
+     "ref_answer_bits": 0.004349535796791315
+    },
+    {
+     "i": 163,
+     "no_trace_bits": 6.0536322593688965,
+     "ref_trace_bits": 91.52978515625,
+     "ref_answer_bits": 0.002241305774077773
+    },
+    {
+     "i": 164,
+     "no_trace_bits": 6.95018196105957,
+     "ref_trace_bits": 91.25700378417969,
+     "ref_answer_bits": 0.0009296729695051908,
+     "own_answer_bits": 10.67236328125
+    },
+    {
+     "i": 165,
+     "no_trace_bits": 8.93721866607666,
+     "ref_trace_bits": 101.04853820800781,
+     "ref_answer_bits": 0.005636605899780989
+    },
+    {
+     "i": 166,
+     "no_trace_bits": 1.207387089729309,
+     "ref_trace_bits": 22.006441116333008,
+     "ref_answer_bits": 0.00034496778971515596
+    },
+    {
+     "i": 167,
+     "no_trace_bits": 3.4789228439331055,
+     "ref_trace_bits": 270.9669494628906,
+     "ref_answer_bits": 0.0030506739858537912,
+     "own_answer_bits": 16.802309036254883
+    },
+    {
+     "i": 168,
+     "no_trace_bits": 6.481629848480225,
+     "ref_trace_bits": 97.08940887451172,
+     "ref_answer_bits": 0.0008418866200372577
+    },
+    {
+     "i": 169,
+     "no_trace_bits": 5.367156028747559,
+     "ref_trace_bits": 43.05846405029297,
+     "ref_answer_bits": 0.0004883811343461275,
+     "own_answer_bits": 21.252229690551758
+    },
+    {
+     "i": 170,
+     "no_trace_bits": 8.07296085357666,
+     "ref_trace_bits": 85.60198974609375,
+     "ref_answer_bits": 0.0008477577357552946
+    },
+    {
+     "i": 171,
+     "no_trace_bits": 11.7924222946167,
+     "ref_trace_bits": 82.66693878173828,
+     "ref_answer_bits": 0.00013895893061999232,
+     "own_answer_bits": 13.514725685119629
+    },
+    {
+     "i": 172,
+     "no_trace_bits": 9.345772743225098,
+     "ref_trace_bits": 193.87449645996094,
+     "ref_answer_bits": 0.0005829422152601182
+    },
+    {
+     "i": 173,
+     "no_trace_bits": 6.228769302368164,
+     "ref_trace_bits": 98.30695343017578,
+     "ref_answer_bits": 0.009365445002913475,
+     "own_answer_bits": 23.51724624633789
+    },
+    {
+     "i": 174,
+     "no_trace_bits": 14.730386734008789,
+     "ref_trace_bits": 149.05918884277344,
+     "ref_answer_bits": 0.00011385075777070597
+    },
+    {
+     "i": 175,
+     "no_trace_bits": 5.195104122161865,
+     "ref_trace_bits": 102.72203826904297,
+     "ref_answer_bits": 0.0006020263535901904,
+     "own_answer_bits": 15.20113468170166
+    },
+    {
+     "i": 176,
+     "no_trace_bits": 6.162863254547119,
+     "ref_trace_bits": 49.025997161865234,
+     "ref_answer_bits": 0.00019192503532394767
+    },
+    {
+     "i": 177,
+     "no_trace_bits": 5.863369464874268,
+     "ref_trace_bits": 217.63951110839844,
+     "ref_answer_bits": 0.003933625295758247,
+     "own_answer_bits": 21.21357536315918
+    },
+    {
+     "i": 178,
+     "no_trace_bits": 10.54916000366211,
+     "ref_trace_bits": 92.10108184814453,
+     "ref_answer_bits": 0.00010765901970444247,
+     "own_answer_bits": 4.781087045557797e-05
+    },
+    {
+     "i": 179,
+     "no_trace_bits": 7.049655437469482,
+     "ref_trace_bits": 34.51696014404297,
+     "ref_answer_bits": 0.0002970032801385969,
+     "own_answer_bits": 0.035857971757650375
+    },
+    {
+     "i": 180,
+     "no_trace_bits": 2.1506688594818115,
+     "ref_trace_bits": 18.35898780822754,
+     "ref_answer_bits": 2.975273491756525e-05
+    },
+    {
+     "i": 181,
+     "no_trace_bits": 5.008921146392822,
+     "ref_trace_bits": 50.7275276184082,
+     "ref_answer_bits": 0.0012135383440181613
+    },
+    {
+     "i": 182,
+     "no_trace_bits": 6.742053985595703,
+     "ref_trace_bits": 91.56806945800781,
+     "ref_answer_bits": 0.00010645530710462481,
+     "own_answer_bits": 19.913057327270508
+    },
+    {
+     "i": 183,
+     "no_trace_bits": 2.573544502258301,
+     "ref_trace_bits": 165.94815063476562,
+     "ref_answer_bits": 0.0010120782535523176,
+     "own_answer_bits": 9.535024642944336
+    },
+    {
+     "i": 184,
+     "no_trace_bits": 2.7260005474090576,
+     "ref_trace_bits": 106.00977325439453,
+     "ref_answer_bits": 0.0005470168543979526
+    },
+    {
+     "i": 185,
+     "no_trace_bits": 2.0043137073516846,
+     "ref_trace_bits": 51.55290603637695,
+     "ref_answer_bits": 8.237848669523373e-05
+    },
+    {
+     "i": 186,
+     "no_trace_bits": 4.735684871673584,
+     "ref_trace_bits": 206.11773681640625,
+     "ref_answer_bits": 0.0007809504750184715
+    },
+    {
+     "i": 187,
+     "no_trace_bits": 15.719258308410645,
+     "ref_trace_bits": 55.93658447265625,
+     "ref_answer_bits": 0.00037591028376482427
+    },
+    {
+     "i": 188,
+     "no_trace_bits": 4.330971717834473,
+     "ref_trace_bits": 125.57080078125,
+     "ref_answer_bits": 0.00027807618607766926,
+     "own_answer_bits": 27.254934310913086
+    },
+    {
+     "i": 189,
+     "no_trace_bits": 8.184457778930664,
+     "ref_trace_bits": 46.35178756713867,
+     "ref_answer_bits": 0.00022941651695873588
+    },
+    {
+     "i": 190,
+     "no_trace_bits": 9.809686660766602,
+     "ref_trace_bits": 52.49688720703125,
+     "ref_answer_bits": 0.00013500281784217805,
+     "own_answer_bits": 9.114933345699683e-05
+    },
+    {
+     "i": 191,
+     "no_trace_bits": 4.4197540283203125,
+     "ref_trace_bits": 36.91001510620117,
+     "ref_answer_bits": 0.0001282938610529527
+    },
+    {
+     "i": 192,
+     "no_trace_bits": 9.871099472045898,
+     "ref_trace_bits": 82.37569427490234,
+     "ref_answer_bits": 0.00014996540267020464,
+     "own_answer_bits": 23.722204208374023
+    },
+    {
+     "i": 193,
+     "no_trace_bits": 2.7650818824768066,
+     "ref_trace_bits": 201.74864196777344,
+     "ref_answer_bits": 0.0006891987286508083
+    },
+    {
+     "i": 194,
+     "no_trace_bits": 7.451261043548584,
+     "ref_trace_bits": 76.74663543701172,
+     "ref_answer_bits": 0.00017266528448089957
+    },
+    {
+     "i": 195,
+     "no_trace_bits": 8.776185035705566,
+     "ref_trace_bits": 14.662727355957031,
+     "ref_answer_bits": 0.0017146167811006308,
+     "own_answer_bits": 16.416702270507812
+    },
+    {
+     "i": 196,
+     "no_trace_bits": 6.348577976226807,
+     "ref_trace_bits": 53.041343688964844,
+     "ref_answer_bits": 0.00032416864996775985
+    },
+    {
+     "i": 197,
+     "no_trace_bits": 15.199496269226074,
+     "ref_trace_bits": 26.141937255859375,
+     "ref_answer_bits": 0.0011086388258263469
+    },
+    {
+     "i": 198,
+     "no_trace_bits": 7.425295352935791,
+     "ref_trace_bits": 203.25148010253906,
+     "ref_answer_bits": 0.00048477848758921027
+    },
+    {
+     "i": 199,
+     "no_trace_bits": 7.337555885314941,
+     "ref_trace_bits": 117.486572265625,
+     "ref_answer_bits": 0.0011928818421438336,
+     "own_answer_bits": 0.0005243480554781854
+    }
+   ]
+  },
+  "smollm2-135m-base": {
+   "no_trace_bits": 1548.0020513534546,
+   "ref_trace_bits": 31751.83713912964,
+   "ref_answer_bits": 139.20258134789765,
+   "ref_bytes": 51446,
+   "own_items": 132,
+   "own_answer_bits": 1792.97700317204,
+   "own_trace_tokens": 7141,
+   "own_items_no_trace_bits": 1025.5972790718079,
+   "own_items_ref_answer_bits": 85.16495603322983,
+   "ref_bits_per_byte": 0.6198934751093872,
+   "items": [
+    {
+     "i": 0,
+     "no_trace_bits": 6.1152215003967285,
+     "ref_trace_bits": 78.72796630859375,
+     "ref_answer_bits": 0.9565990567207336,
+     "own_answer_bits": 10.882308959960938
+    },
+    {
+     "i": 1,
+     "no_trace_bits": 3.3632757663726807,
+     "ref_trace_bits": 79.8696517944336,
+     "ref_answer_bits": 0.14273573458194733,
+     "own_answer_bits": 7.686942100524902
+    },
+    {
+     "i": 2,
+     "no_trace_bits": 13.095785140991211,
+     "ref_trace_bits": 161.72337341308594,
+     "ref_answer_bits": 8.147829055786133
+    },
+    {
+     "i": 3,
+     "no_trace_bits": 9.605680465698242,
+     "ref_trace_bits": 66.13958740234375,
+     "ref_answer_bits": 0.10063919425010681,
+     "own_answer_bits": 24.269893646240234
+    },
+    {
+     "i": 4,
+     "no_trace_bits": 4.607894420623779,
+     "ref_trace_bits": 149.96742248535156,
+     "ref_answer_bits": 0.3110792338848114
+    },
+    {
+     "i": 5,
+     "no_trace_bits": 7.5643391609191895,
+     "ref_trace_bits": 269.5962829589844,
+     "ref_answer_bits": 0.2050008624792099,
+     "own_answer_bits": 12.805362701416016
+    },
+    {
+     "i": 6,
+     "no_trace_bits": 11.787140846252441,
+     "ref_trace_bits": 131.22242736816406,
+     "ref_answer_bits": 0.12525083124637604,
+     "own_answer_bits": 13.359719276428223
+    },
+    {
+     "i": 7,
+     "no_trace_bits": 8.739493370056152,
+     "ref_trace_bits": 281.22943115234375,
+     "ref_answer_bits": 0.14230622351169586
+    },
+    {
+     "i": 8,
+     "no_trace_bits": 7.09537410736084,
+     "ref_trace_bits": 287.186279296875,
+     "ref_answer_bits": 0.1475750356912613,
+     "own_answer_bits": 7.349246501922607
+    },
+    {
+     "i": 9,
+     "no_trace_bits": 11.30230712890625,
+     "ref_trace_bits": 221.8792266845703,
+     "ref_answer_bits": 2.3995771408081055,
+     "own_answer_bits": 29.128093719482422
+    },
+    {
+     "i": 10,
+     "no_trace_bits": 12.655457496643066,
+     "ref_trace_bits": 200.3797149658203,
+     "ref_answer_bits": 0.09111062437295914
+    },
+    {
+     "i": 11,
+     "no_trace_bits": 15.449779510498047,
+     "ref_trace_bits": 118.60083770751953,
+     "ref_answer_bits": 2.312173366546631,
+     "own_answer_bits": 31.72854995727539
+    },
+    {
+     "i": 12,
+     "no_trace_bits": 5.973341464996338,
+     "ref_trace_bits": 232.53392028808594,
+     "ref_answer_bits": 0.17235827445983887
+    },
+    {
+     "i": 13,
+     "no_trace_bits": 6.45953893661499,
+     "ref_trace_bits": 296.5677490234375,
+     "ref_answer_bits": 0.12816403806209564,
+     "own_answer_bits": 13.641657829284668
+    },
+    {
+     "i": 14,
+     "no_trace_bits": 5.428730010986328,
+     "ref_trace_bits": 152.10716247558594,
+     "ref_answer_bits": 0.0449305921792984
+    },
+    {
+     "i": 15,
+     "no_trace_bits": 8.746886253356934,
+     "ref_trace_bits": 169.9667205810547,
+     "ref_answer_bits": 2.7144463062286377
+    },
+    {
+     "i": 16,
+     "no_trace_bits": 7.933217525482178,
+     "ref_trace_bits": 200.17103576660156,
+     "ref_answer_bits": 0.14607451856136322,
+     "own_answer_bits": 0.5066808462142944
+    },
+    {
+     "i": 17,
+     "no_trace_bits": 17.302637100219727,
+     "ref_trace_bits": 208.5887908935547,
+     "ref_answer_bits": 6.041432857513428,
+     "own_answer_bits": 23.341567993164062
+    },
+    {
+     "i": 18,
+     "no_trace_bits": 4.420269966125488,
+     "ref_trace_bits": 174.21783447265625,
+     "ref_answer_bits": 0.09022367745637894,
+     "own_answer_bits": 8.418193817138672
+    },
+    {
+     "i": 19,
+     "no_trace_bits": 3.3716769218444824,
+     "ref_trace_bits": 305.7242736816406,
+     "ref_answer_bits": 0.06024603173136711
+    },
+    {
+     "i": 20,
+     "no_trace_bits": 5.230624198913574,
+     "ref_trace_bits": 195.77862548828125,
+     "ref_answer_bits": 0.15787778794765472
+    },
+    {
+     "i": 21,
+     "no_trace_bits": 5.771854400634766,
+     "ref_trace_bits": 84.76034545898438,
+     "ref_answer_bits": 0.3460710644721985
+    },
+    {
+     "i": 22,
+     "no_trace_bits": 4.2653727531433105,
+     "ref_trace_bits": 76.87158203125,
+     "ref_answer_bits": 0.045978374779224396,
+     "own_answer_bits": 10.732144355773926
+    },
+    {
+     "i": 23,
+     "no_trace_bits": 4.550178527832031,
+     "ref_trace_bits": 49.22587966918945,
+     "ref_answer_bits": 0.09444238990545273,
+     "own_answer_bits": 5.75449800491333
+    },
+    {
+     "i": 24,
+     "no_trace_bits": 8.893645286560059,
+     "ref_trace_bits": 135.5201416015625,
+     "ref_answer_bits": 2.2643136978149414,
+     "own_answer_bits": 12.473793983459473
+    },
+    {
+     "i": 25,
+     "no_trace_bits": 2.486961841583252,
+     "ref_trace_bits": 142.95828247070312,
+     "ref_answer_bits": 0.16013652086257935,
+     "own_answer_bits": 8.638444900512695
+    },
+    {
+     "i": 26,
+     "no_trace_bits": 12.788328170776367,
+     "ref_trace_bits": 48.08919906616211,
+     "ref_answer_bits": 1.561511754989624,
+     "own_answer_bits": 22.72149658203125
+    },
+    {
+     "i": 27,
+     "no_trace_bits": 6.014504432678223,
+     "ref_trace_bits": 172.8153839111328,
+     "ref_answer_bits": 0.816745936870575,
+     "own_answer_bits": 9.086087226867676
+    },
+    {
+     "i": 28,
+     "no_trace_bits": 5.52893590927124,
+     "ref_trace_bits": 80.77400970458984,
+     "ref_answer_bits": 0.5550190210342407,
+     "own_answer_bits": 7.721127986907959
+    },
+    {
+     "i": 29,
+     "no_trace_bits": 10.918797492980957,
+     "ref_trace_bits": 113.03148651123047,
+     "ref_answer_bits": 0.3326868712902069
+    },
+    {
+     "i": 30,
+     "no_trace_bits": 10.311134338378906,
+     "ref_trace_bits": 209.09034729003906,
+     "ref_answer_bits": 1.8071026802062988,
+     "own_answer_bits": 17.97957420349121
+    },
+    {
+     "i": 31,
+     "no_trace_bits": 5.636114120483398,
+     "ref_trace_bits": 194.47531127929688,
+     "ref_answer_bits": 0.4295312166213989
+    },
+    {
+     "i": 32,
+     "no_trace_bits": 7.268594741821289,
+     "ref_trace_bits": 70.80973815917969,
+     "ref_answer_bits": 0.13273900747299194
+    },
+    {
+     "i": 33,
+     "no_trace_bits": 6.919058799743652,
+     "ref_trace_bits": 110.35160827636719,
+     "ref_answer_bits": 0.08375575393438339,
+     "own_answer_bits": 9.47124195098877
+    },
+    {
+     "i": 34,
+     "no_trace_bits": 7.141506671905518,
+     "ref_trace_bits": 87.10769653320312,
+     "ref_answer_bits": 0.14003156125545502,
+     "own_answer_bits": 17.14295768737793
+    },
+    {
+     "i": 35,
+     "no_trace_bits": 4.629260540008545,
+     "ref_trace_bits": 115.6059799194336,
+     "ref_answer_bits": 0.1580801010131836,
+     "own_answer_bits": 11.697748184204102
+    },
+    {
+     "i": 36,
+     "no_trace_bits": 8.121389389038086,
+     "ref_trace_bits": 238.16282653808594,
+     "ref_answer_bits": 0.59298175573349,
+     "own_answer_bits": 12.674796104431152
+    },
+    {
+     "i": 37,
+     "no_trace_bits": 2.6409497261047363,
+     "ref_trace_bits": 189.63568115234375,
+     "ref_answer_bits": 0.20656996965408325,
+     "own_answer_bits": 8.875208854675293
+    },
+    {
+     "i": 38,
+     "no_trace_bits": 4.454431056976318,
+     "ref_trace_bits": 203.610107421875,
+     "ref_answer_bits": 0.08508093655109406,
+     "own_answer_bits": 7.792489051818848
+    },
+    {
+     "i": 39,
+     "no_trace_bits": 5.316617965698242,
+     "ref_trace_bits": 308.68133544921875,
+     "ref_answer_bits": 0.11512774229049683
+    },
+    {
+     "i": 40,
+     "no_trace_bits": 4.947819232940674,
+     "ref_trace_bits": 41.023597717285156,
+     "ref_answer_bits": 0.4791061282157898
+    },
+    {
+     "i": 41,
+     "no_trace_bits": 4.33817195892334,
+     "ref_trace_bits": 127.6043701171875,
+     "ref_answer_bits": 0.3096550703048706
+    },
+    {
+     "i": 42,
+     "no_trace_bits": 7.426194190979004,
+     "ref_trace_bits": 143.3719024658203,
+     "ref_answer_bits": 0.15270550549030304,
+     "own_answer_bits": 15.746076583862305
+    },
+    {
+     "i": 43,
+     "no_trace_bits": 7.524689197540283,
+     "ref_trace_bits": 307.4138488769531,
+     "ref_answer_bits": 0.39882171154022217,
+     "own_answer_bits": 10.772114753723145
+    },
+    {
+     "i": 44,
+     "no_trace_bits": 4.756141185760498,
+     "ref_trace_bits": 286.1371765136719,
+     "ref_answer_bits": 0.8193553686141968
+    },
+    {
+     "i": 45,
+     "no_trace_bits": 9.376965522766113,
+     "ref_trace_bits": 245.37513732910156,
+     "ref_answer_bits": 0.31413534283638,
+     "own_answer_bits": 20.445865631103516
+    },
+    {
+     "i": 46,
+     "no_trace_bits": 10.606305122375488,
+     "ref_trace_bits": 246.47068786621094,
+     "ref_answer_bits": 0.11369678378105164
+    },
+    {
+     "i": 47,
+     "no_trace_bits": 10.248964309692383,
+     "ref_trace_bits": 191.43850708007812,
+     "ref_answer_bits": 1.7561269998550415
+    },
+    {
+     "i": 48,
+     "no_trace_bits": 3.8262579441070557,
+     "ref_trace_bits": 111.99028015136719,
+     "ref_answer_bits": 0.05561850219964981,
+     "own_answer_bits": 7.141580104827881
+    },
+    {
+     "i": 49,
+     "no_trace_bits": 5.99698543548584,
+     "ref_trace_bits": 112.18460845947266,
+     "ref_answer_bits": 0.06067346781492233,
+     "own_answer_bits": 9.889453887939453
+    },
+    {
+     "i": 50,
+     "no_trace_bits": 14.113297462463379,
+     "ref_trace_bits": 132.2440948486328,
+     "ref_answer_bits": 0.7301201820373535,
+     "own_answer_bits": 23.94292640686035
+    },
+    {
+     "i": 51,
+     "no_trace_bits": 3.674468755722046,
+     "ref_trace_bits": 128.90028381347656,
+     "ref_answer_bits": 0.1318991780281067,
+     "own_answer_bits": 6.685687065124512
+    },
+    {
+     "i": 52,
+     "no_trace_bits": 4.778550624847412,
+     "ref_trace_bits": 156.59555053710938,
+     "ref_answer_bits": 0.7384779453277588,
+     "own_answer_bits": 0.18275104463100433
+    },
+    {
+     "i": 53,
+     "no_trace_bits": 6.672449111938477,
+     "ref_trace_bits": 116.04537963867188,
+     "ref_answer_bits": 1.3719301223754883
+    },
+    {
+     "i": 54,
+     "no_trace_bits": 7.33704137802124,
+     "ref_trace_bits": 164.37278747558594,
+     "ref_answer_bits": 0.08487822115421295,
+     "own_answer_bits": 15.164587020874023
+    },
+    {
+     "i": 55,
+     "no_trace_bits": 5.666257858276367,
+     "ref_trace_bits": 54.54252624511719,
+     "ref_answer_bits": 0.06271328777074814,
+     "own_answer_bits": 12.280848503112793
+    },
+    {
+     "i": 56,
+     "no_trace_bits": 3.1226418018341064,
+     "ref_trace_bits": 93.82681274414062,
+     "ref_answer_bits": 0.1397428810596466,
+     "own_answer_bits": 7.325315475463867
+    },
+    {
+     "i": 57,
+     "no_trace_bits": 9.30174446105957,
+     "ref_trace_bits": 106.84697723388672,
+     "ref_answer_bits": 0.24658295512199402
+    },
+    {
+     "i": 58,
+     "no_trace_bits": 9.960463523864746,
+     "ref_trace_bits": 281.4446105957031,
+     "ref_answer_bits": 2.4066126346588135
+    },
+    {
+     "i": 59,
+     "no_trace_bits": 10.06406307220459,
+     "ref_trace_bits": 103.3023452758789,
+     "ref_answer_bits": 0.09473266452550888,
+     "own_answer_bits": 17.45732307434082
+    },
+    {
+     "i": 60,
+     "no_trace_bits": 6.736690998077393,
+     "ref_trace_bits": 154.18978881835938,
+     "ref_answer_bits": 0.2995733618736267,
+     "own_answer_bits": 16.44766616821289
+    },
+    {
+     "i": 61,
+     "no_trace_bits": 16.42542266845703,
+     "ref_trace_bits": 130.4499053955078,
+     "ref_answer_bits": 1.9015302658081055,
+     "own_answer_bits": 20.6741886138916
+    },
+    {
+     "i": 62,
+     "no_trace_bits": 10.93702507019043,
+     "ref_trace_bits": 189.42822265625,
+     "ref_answer_bits": 6.554712295532227,
+     "own_answer_bits": 20.897533416748047
+    },
+    {
+     "i": 63,
+     "no_trace_bits": 17.35406494140625,
+     "ref_trace_bits": 361.9568176269531,
+     "ref_answer_bits": 1.560567855834961
+    },
+    {
+     "i": 64,
+     "no_trace_bits": 8.1204195022583,
+     "ref_trace_bits": 130.12576293945312,
+     "ref_answer_bits": 0.09257098287343979,
+     "own_answer_bits": 8.050711631774902
+    },
+    {
+     "i": 65,
+     "no_trace_bits": 6.243529319763184,
+     "ref_trace_bits": 148.51776123046875,
+     "ref_answer_bits": 0.10135340690612793
+    },
+    {
+     "i": 66,
+     "no_trace_bits": 6.362584590911865,
+     "ref_trace_bits": 204.3304443359375,
+     "ref_answer_bits": 0.055255670100450516,
+     "own_answer_bits": 14.048731803894043
+    },
+    {
+     "i": 67,
+     "no_trace_bits": 15.868508338928223,
+     "ref_trace_bits": 78.30044555664062,
+     "ref_answer_bits": 0.026736577972769737
+    },
+    {
+     "i": 68,
+     "no_trace_bits": 5.421379566192627,
+     "ref_trace_bits": 122.78285217285156,
+     "ref_answer_bits": 0.09228622168302536,
+     "own_answer_bits": 12.460343360900879
+    },
+    {
+     "i": 69,
+     "no_trace_bits": 6.646730422973633,
+     "ref_trace_bits": 66.7426986694336,
+     "ref_answer_bits": 1.525488018989563,
+     "own_answer_bits": 12.67874813079834
+    },
+    {
+     "i": 70,
+     "no_trace_bits": 21.131494522094727,
+     "ref_trace_bits": 231.6201934814453,
+     "ref_answer_bits": 6.084271430969238,
+     "own_answer_bits": 23.275197982788086
+    },
+    {
+     "i": 71,
+     "no_trace_bits": 6.4690351486206055,
+     "ref_trace_bits": 70.80367279052734,
+     "ref_answer_bits": 0.07984205335378647,
+     "own_answer_bits": 12.096674919128418
+    },
+    {
+     "i": 72,
+     "no_trace_bits": 12.276739120483398,
+     "ref_trace_bits": 108.06639099121094,
+     "ref_answer_bits": 1.7465792894363403,
+     "own_answer_bits": 18.059995651245117
+    },
+    {
+     "i": 73,
+     "no_trace_bits": 13.22518539428711,
+     "ref_trace_bits": 162.5577392578125,
+     "ref_answer_bits": 1.144728422164917,
+     "own_answer_bits": 17.895427703857422
+    },
+    {
+     "i": 74,
+     "no_trace_bits": 9.34127426147461,
+     "ref_trace_bits": 253.7500762939453,
+     "ref_answer_bits": 2.7963106632232666,
+     "own_answer_bits": 15.946969032287598
+    },
+    {
+     "i": 75,
+     "no_trace_bits": 7.391390323638916,
+     "ref_trace_bits": 157.91033935546875,
+     "ref_answer_bits": 0.17469827830791473,
+     "own_answer_bits": 14.391853332519531
+    },
+    {
+     "i": 76,
+     "no_trace_bits": 3.741428852081299,
+     "ref_trace_bits": 179.14886474609375,
+     "ref_answer_bits": 0.10483495891094208
+    },
+    {
+     "i": 77,
+     "no_trace_bits": 4.866340160369873,
+     "ref_trace_bits": 121.2744369506836,
+     "ref_answer_bits": 0.20553560554981232,
+     "own_answer_bits": 5.932486534118652
+    },
+    {
+     "i": 78,
+     "no_trace_bits": 4.163784027099609,
+     "ref_trace_bits": 167.43971252441406,
+     "ref_answer_bits": 0.18861646950244904,
+     "own_answer_bits": 9.889277458190918
+    },
+    {
+     "i": 79,
+     "no_trace_bits": 7.0312700271606445,
+     "ref_trace_bits": 101.43995666503906,
+     "ref_answer_bits": 0.8842512965202332
+    },
+    {
+     "i": 80,
+     "no_trace_bits": 4.722570419311523,
+     "ref_trace_bits": 149.06301879882812,
+     "ref_answer_bits": 0.06192784011363983
+    },
+    {
+     "i": 81,
+     "no_trace_bits": 5.91453218460083,
+     "ref_trace_bits": 89.94418334960938,
+     "ref_answer_bits": 0.1493484377861023,
+     "own_answer_bits": 13.641502380371094
+    },
+    {
+     "i": 82,
+     "no_trace_bits": 17.062355041503906,
+     "ref_trace_bits": 70.4573745727539,
+     "ref_answer_bits": 0.13749219477176666,
+     "own_answer_bits": 22.044944763183594
+    },
+    {
+     "i": 83,
+     "no_trace_bits": 11.220182418823242,
+     "ref_trace_bits": 97.67112731933594,
+     "ref_answer_bits": 0.17513804137706757,
+     "own_answer_bits": 21.59613037109375
+    },
+    {
+     "i": 84,
+     "no_trace_bits": 5.112071990966797,
+     "ref_trace_bits": 191.305419921875,
+     "ref_answer_bits": 0.0724213719367981,
+     "own_answer_bits": 7.991546154022217
+    },
+    {
+     "i": 85,
+     "no_trace_bits": 5.634072303771973,
+     "ref_trace_bits": 156.49578857421875,
+     "ref_answer_bits": 0.12485761940479279
+    },
+    {
+     "i": 86,
+     "no_trace_bits": 6.212123394012451,
+     "ref_trace_bits": 144.81288146972656,
+     "ref_answer_bits": 0.03418250381946564
+    },
+    {
+     "i": 87,
+     "no_trace_bits": 17.921945571899414,
+     "ref_trace_bits": 294.4966125488281,
+     "ref_answer_bits": 1.3552751541137695,
+     "own_answer_bits": 18.931217193603516
+    },
+    {
+     "i": 88,
+     "no_trace_bits": 12.56766414642334,
+     "ref_trace_bits": 172.14183044433594,
+     "ref_answer_bits": 4.118931770324707,
+     "own_answer_bits": 14.133149147033691
+    },
+    {
+     "i": 89,
+     "no_trace_bits": 5.770116806030273,
+     "ref_trace_bits": 80.05590057373047,
+     "ref_answer_bits": 2.0661489963531494,
+     "own_answer_bits": 11.505054473876953
+    },
+    {
+     "i": 90,
+     "no_trace_bits": 9.884954452514648,
+     "ref_trace_bits": 145.5804443359375,
+     "ref_answer_bits": 0.22499993443489075,
+     "own_answer_bits": 19.54547119140625
+    },
+    {
+     "i": 91,
+     "no_trace_bits": 5.871493339538574,
+     "ref_trace_bits": 61.600074768066406,
+     "ref_answer_bits": 0.05628292262554169,
+     "own_answer_bits": 11.858450889587402
+    },
+    {
+     "i": 92,
+     "no_trace_bits": 3.958899974822998,
+     "ref_trace_bits": 108.47996520996094,
+     "ref_answer_bits": 0.7777336835861206
+    },
+    {
+     "i": 93,
+     "no_trace_bits": 6.583414077758789,
+     "ref_trace_bits": 187.87600708007812,
+     "ref_answer_bits": 0.1908963918685913
+    },
+    {
+     "i": 94,
+     "no_trace_bits": 14.183457374572754,
+     "ref_trace_bits": 150.67266845703125,
+     "ref_answer_bits": 0.07802345603704453
+    },
+    {
+     "i": 95,
+     "no_trace_bits": 7.234713077545166,
+     "ref_trace_bits": 100.91948699951172,
+     "ref_answer_bits": 0.0796392410993576,
+     "own_answer_bits": 14.998282432556152
+    },
+    {
+     "i": 96,
+     "no_trace_bits": 2.978766679763794,
+     "ref_trace_bits": 51.11146926879883,
+     "ref_answer_bits": 0.4036758542060852,
+     "own_answer_bits": 8.43904972076416
+    },
+    {
+     "i": 97,
+     "no_trace_bits": 3.804997205734253,
+     "ref_trace_bits": 142.00045776367188,
+     "ref_answer_bits": 0.16839773952960968
+    },
+    {
+     "i": 98,
+     "no_trace_bits": 3.5854151248931885,
+     "ref_trace_bits": 224.77737426757812,
+     "ref_answer_bits": 0.36752936244010925,
+     "own_answer_bits": 5.846200466156006
+    },
+    {
+     "i": 99,
+     "no_trace_bits": 8.899151802062988,
+     "ref_trace_bits": 218.6352996826172,
+     "ref_answer_bits": 0.06746406108140945,
+     "own_answer_bits": 17.489843368530273
+    },
+    {
+     "i": 100,
+     "no_trace_bits": 11.52192211151123,
+     "ref_trace_bits": 295.2395935058594,
+     "ref_answer_bits": 0.16967156529426575
+    },
+    {
+     "i": 101,
+     "no_trace_bits": 3.933018207550049,
+     "ref_trace_bits": 123.61251831054688,
+     "ref_answer_bits": 0.08926478028297424
+    },
+    {
+     "i": 102,
+     "no_trace_bits": 6.924511909484863,
+     "ref_trace_bits": 153.31329345703125,
+     "ref_answer_bits": 0.1339145302772522
+    },
+    {
+     "i": 103,
+     "no_trace_bits": 8.633878707885742,
+     "ref_trace_bits": 73.08268737792969,
+     "ref_answer_bits": 0.15599587559700012,
+     "own_answer_bits": 18.51266098022461
+    },
+    {
+     "i": 104,
+     "no_trace_bits": 7.909846782684326,
+     "ref_trace_bits": 133.84046936035156,
+     "ref_answer_bits": 0.11400672048330307,
+     "own_answer_bits": 15.896339416503906
+    },
+    {
+     "i": 105,
+     "no_trace_bits": 4.248053073883057,
+     "ref_trace_bits": 35.302093505859375,
+     "ref_answer_bits": 0.11922851949930191,
+     "own_answer_bits": 10.209757804870605
+    },
+    {
+     "i": 106,
+     "no_trace_bits": 6.272849082946777,
+     "ref_trace_bits": 226.62350463867188,
+     "ref_answer_bits": 0.05868897587060928,
+     "own_answer_bits": 12.099793434143066
+    },
+    {
+     "i": 107,
+     "no_trace_bits": 2.992842435836792,
+     "ref_trace_bits": 197.76959228515625,
+     "ref_answer_bits": 0.11301054060459137
+    },
+    {
+     "i": 108,
+     "no_trace_bits": 6.308573246002197,
+     "ref_trace_bits": 198.84231567382812,
+     "ref_answer_bits": 0.08472044765949249,
+     "own_answer_bits": 9.851086616516113
+    },
+    {
+     "i": 109,
+     "no_trace_bits": 7.74357795715332,
+     "ref_trace_bits": 219.7392120361328,
+     "ref_answer_bits": 0.9844126105308533,
+     "own_answer_bits": 18.373464584350586
+    },
+    {
+     "i": 110,
+     "no_trace_bits": 7.534121036529541,
+     "ref_trace_bits": 126.04884338378906,
+     "ref_answer_bits": 0.21730145812034607,
+     "own_answer_bits": 10.5655517578125
+    },
+    {
+     "i": 111,
+     "no_trace_bits": 5.1424055099487305,
+     "ref_trace_bits": 207.1178436279297,
+     "ref_answer_bits": 0.09608541429042816,
+     "own_answer_bits": 10.225872993469238
+    },
+    {
+     "i": 112,
+     "no_trace_bits": 5.27096700668335,
+     "ref_trace_bits": 126.79248809814453,
+     "ref_answer_bits": 0.11667468398809433,
+     "own_answer_bits": 10.535698890686035
+    },
+    {
+     "i": 113,
+     "no_trace_bits": 6.603061676025391,
+     "ref_trace_bits": 80.40436553955078,
+     "ref_answer_bits": 0.14868611097335815,
+     "own_answer_bits": 12.799286842346191
+    },
+    {
+     "i": 114,
+     "no_trace_bits": 3.6708598136901855,
+     "ref_trace_bits": 125.87049865722656,
+     "ref_answer_bits": 0.3520788848400116,
+     "own_answer_bits": 8.524131774902344
+    },
+    {
+     "i": 115,
+     "no_trace_bits": 7.932480812072754,
+     "ref_trace_bits": 247.4161834716797,
+     "ref_answer_bits": 1.1965571641921997
+    },
+    {
+     "i": 116,
+     "no_trace_bits": 5.889094352722168,
+     "ref_trace_bits": 136.96678161621094,
+     "ref_answer_bits": 0.06901858001947403,
+     "own_answer_bits": 9.524175643920898
+    },
+    {
+     "i": 117,
+     "no_trace_bits": 10.552312850952148,
+     "ref_trace_bits": 70.07646942138672,
+     "ref_answer_bits": 0.6181362867355347,
+     "own_answer_bits": 16.914339065551758
+    },
+    {
+     "i": 118,
+     "no_trace_bits": 3.42214298248291,
+     "ref_trace_bits": 142.3489227294922,
+     "ref_answer_bits": 0.2803806662559509,
+     "own_answer_bits": 8.268282890319824
+    },
+    {
+     "i": 119,
+     "no_trace_bits": 16.92718505859375,
+     "ref_trace_bits": 435.06915283203125,
+     "ref_answer_bits": 1.5447460412979126
+    },
+    {
+     "i": 120,
+     "no_trace_bits": 9.611005783081055,
+     "ref_trace_bits": 38.36990737915039,
+     "ref_answer_bits": 0.07523757964372635,
+     "own_answer_bits": 11.214863777160645
+    },
+    {
+     "i": 121,
+     "no_trace_bits": 7.255519866943359,
+     "ref_trace_bits": 89.87149810791016,
+     "ref_answer_bits": 0.05753921717405319,
+     "own_answer_bits": 12.677260398864746
+    },
+    {
+     "i": 122,
+     "no_trace_bits": 5.794066429138184,
+     "ref_trace_bits": 207.61172485351562,
+     "ref_answer_bits": 0.08891455829143524,
+     "own_answer_bits": 15.690196990966797
+    },
+    {
+     "i": 123,
+     "no_trace_bits": 6.439509391784668,
+     "ref_trace_bits": 167.16131591796875,
+     "ref_answer_bits": 0.18757635354995728,
+     "own_answer_bits": 14.702691078186035
+    },
+    {
+     "i": 124,
+     "no_trace_bits": 4.503210067749023,
+     "ref_trace_bits": 92.06519317626953,
+     "ref_answer_bits": 0.2340863198041916,
+     "own_answer_bits": 0.2892239987850189
+    },
+    {
+     "i": 125,
+     "no_trace_bits": 4.597540855407715,
+     "ref_trace_bits": 104.70536041259766,
+     "ref_answer_bits": 0.1285250037908554,
+     "own_answer_bits": 11.134252548217773
+    },
+    {
+     "i": 126,
+     "no_trace_bits": 7.7026872634887695,
+     "ref_trace_bits": 38.95030975341797,
+     "ref_answer_bits": 0.05571414530277252,
+     "own_answer_bits": 15.779823303222656
+    },
+    {
+     "i": 127,
+     "no_trace_bits": 7.34017276763916,
+     "ref_trace_bits": 79.23308563232422,
+     "ref_answer_bits": 0.3168306350708008,
+     "own_answer_bits": 17.07553482055664
+    },
+    {
+     "i": 128,
+     "no_trace_bits": 13.363189697265625,
+     "ref_trace_bits": 259.2723083496094,
+     "ref_answer_bits": 1.343186616897583
+    },
+    {
+     "i": 129,
+     "no_trace_bits": 10.943077087402344,
+     "ref_trace_bits": 204.22364807128906,
+     "ref_answer_bits": 1.132544994354248,
+     "own_answer_bits": 16.072174072265625
+    },
+    {
+     "i": 130,
+     "no_trace_bits": 5.283445358276367,
+     "ref_trace_bits": 205.9732208251953,
+     "ref_answer_bits": 0.08628670126199722,
+     "own_answer_bits": 12.330272674560547
+    },
+    {
+     "i": 131,
+     "no_trace_bits": 13.118104934692383,
+     "ref_trace_bits": 45.347835540771484,
+     "ref_answer_bits": 2.2547080516815186
+    },
+    {
+     "i": 132,
+     "no_trace_bits": 6.794486999511719,
+     "ref_trace_bits": 117.40591430664062,
+     "ref_answer_bits": 0.32999271154403687,
+     "own_answer_bits": 14.03461742401123
+    },
+    {
+     "i": 133,
+     "no_trace_bits": 5.7369842529296875,
+     "ref_trace_bits": 115.4459457397461,
+     "ref_answer_bits": 0.14158935844898224,
+     "own_answer_bits": 13.487041473388672
+    },
+    {
+     "i": 134,
+     "no_trace_bits": 11.497325897216797,
+     "ref_trace_bits": 96.01974487304688,
+     "ref_answer_bits": 0.7662183046340942,
+     "own_answer_bits": 16.631711959838867
+    },
+    {
+     "i": 135,
+     "no_trace_bits": 7.230236053466797,
+     "ref_trace_bits": 237.92138671875,
+     "ref_answer_bits": 0.8118608593940735,
+     "own_answer_bits": 17.25403594970703
+    },
+    {
+     "i": 136,
+     "no_trace_bits": 3.6905741691589355,
+     "ref_trace_bits": 95.61515045166016,
+     "ref_answer_bits": 0.1855015754699707
+    },
+    {
+     "i": 137,
+     "no_trace_bits": 8.336407661437988,
+     "ref_trace_bits": 276.010986328125,
+     "ref_answer_bits": 1.5037727355957031,
+     "own_answer_bits": 15.148707389831543
+    },
+    {
+     "i": 138,
+     "no_trace_bits": 10.126729965209961,
+     "ref_trace_bits": 174.16293334960938,
+     "ref_answer_bits": 0.33992695808410645,
+     "own_answer_bits": 19.3555850982666
+    },
+    {
+     "i": 139,
+     "no_trace_bits": 8.82887077331543,
+     "ref_trace_bits": 68.5593032836914,
+     "ref_answer_bits": 0.14549915492534637,
+     "own_answer_bits": 13.21707820892334
+    },
+    {
+     "i": 140,
+     "no_trace_bits": 4.155665397644043,
+     "ref_trace_bits": 77.9533920288086,
+     "ref_answer_bits": 0.09523993730545044,
+     "own_answer_bits": 11.148580551147461
+    },
+    {
+     "i": 141,
+     "no_trace_bits": 5.705111026763916,
+     "ref_trace_bits": 171.49215698242188,
+     "ref_answer_bits": 0.3472095727920532
+    },
+    {
+     "i": 142,
+     "no_trace_bits": 8.935005187988281,
+     "ref_trace_bits": 93.9353256225586,
+     "ref_answer_bits": 1.110207200050354,
+     "own_answer_bits": 11.175551414489746
+    },
+    {
+     "i": 143,
+     "no_trace_bits": 6.353081226348877,
+     "ref_trace_bits": 176.62693786621094,
+     "ref_answer_bits": 0.7586930394172668
+    },
+    {
+     "i": 144,
+     "no_trace_bits": 6.267679691314697,
+     "ref_trace_bits": 323.4849853515625,
+     "ref_answer_bits": 2.1069443225860596
+    },
+    {
+     "i": 145,
+     "no_trace_bits": 9.595026016235352,
+     "ref_trace_bits": 112.5848617553711,
+     "ref_answer_bits": 0.11517394334077835,
+     "own_answer_bits": 20.543249130249023
+    },
+    {
+     "i": 146,
+     "no_trace_bits": 17.023792266845703,
+     "ref_trace_bits": 208.5229949951172,
+     "ref_answer_bits": 0.09278302639722824,
+     "own_answer_bits": 24.331340789794922
+    },
+    {
+     "i": 147,
+     "no_trace_bits": 9.094149589538574,
+     "ref_trace_bits": 349.43609619140625,
+     "ref_answer_bits": 0.11665789783000946
+    },
+    {
+     "i": 148,
+     "no_trace_bits": 6.671384334564209,
+     "ref_trace_bits": 66.42721557617188,
+     "ref_answer_bits": 0.6479819416999817
+    },
+    {
+     "i": 149,
+     "no_trace_bits": 4.794530391693115,
+     "ref_trace_bits": 36.18137741088867,
+     "ref_answer_bits": 0.14876486361026764,
+     "own_answer_bits": 12.55700397491455
+    },
+    {
+     "i": 150,
+     "no_trace_bits": 3.166348457336426,
+     "ref_trace_bits": 192.9235382080078,
+     "ref_answer_bits": 0.2995659112930298,
+     "own_answer_bits": 5.928681373596191
+    },
+    {
+     "i": 151,
+     "no_trace_bits": 3.7472152709960938,
+     "ref_trace_bits": 196.90444946289062,
+     "ref_answer_bits": 0.948677122592926
+    },
+    {
+     "i": 152,
+     "no_trace_bits": 5.5219950675964355,
+     "ref_trace_bits": 89.938232421875,
+     "ref_answer_bits": 1.4852412939071655,
+     "own_answer_bits": 11.195930480957031
+    },
+    {
+     "i": 153,
+     "no_trace_bits": 7.113612174987793,
+     "ref_trace_bits": 280.9859313964844,
+     "ref_answer_bits": 0.059696510434150696
+    },
+    {
+     "i": 154,
+     "no_trace_bits": 13.788325309753418,
+     "ref_trace_bits": 228.06600952148438,
+     "ref_answer_bits": 0.09699680656194687,
+     "own_answer_bits": 26.865230560302734
+    },
+    {
+     "i": 155,
+     "no_trace_bits": 8.458464622497559,
+     "ref_trace_bits": 239.0546417236328,
+     "ref_answer_bits": 0.09715352207422256,
+     "own_answer_bits": 11.481449127197266
+    },
+    {
+     "i": 156,
+     "no_trace_bits": 9.788300514221191,
+     "ref_trace_bits": 120.96028900146484,
+     "ref_answer_bits": 0.13940714299678802,
+     "own_answer_bits": 12.017536163330078
+    },
+    {
+     "i": 157,
+     "no_trace_bits": 6.625533103942871,
+     "ref_trace_bits": 359.7004089355469,
+     "ref_answer_bits": 0.6308876276016235
+    },
+    {
+     "i": 158,
+     "no_trace_bits": 7.773153305053711,
+     "ref_trace_bits": 75.19271087646484,
+     "ref_answer_bits": 1.1531676054000854,
+     "own_answer_bits": 16.6329402923584
+    },
+    {
+     "i": 159,
+     "no_trace_bits": 5.417593955993652,
+     "ref_trace_bits": 111.45301055908203,
+     "ref_answer_bits": 0.11121591180562973,
+     "own_answer_bits": 12.958047866821289
+    },
+    {
+     "i": 160,
+     "no_trace_bits": 5.224632740020752,
+     "ref_trace_bits": 78.83993530273438,
+     "ref_answer_bits": 0.2558683753013611,
+     "own_answer_bits": 5.692030429840088
+    },
+    {
+     "i": 161,
+     "no_trace_bits": 7.5423359870910645,
+     "ref_trace_bits": 194.79209899902344,
+     "ref_answer_bits": 0.04175213724374771
+    },
+    {
+     "i": 162,
+     "no_trace_bits": 8.580413818359375,
+     "ref_trace_bits": 303.7150573730469,
+     "ref_answer_bits": 1.5434343814849854
+    },
+    {
+     "i": 163,
+     "no_trace_bits": 5.526003837585449,
+     "ref_trace_bits": 121.49967956542969,
+     "ref_answer_bits": 0.9314136505126953,
+     "own_answer_bits": 7.13493013381958
+    },
+    {
+     "i": 164,
+     "no_trace_bits": 5.0336174964904785,
+     "ref_trace_bits": 163.07315063476562,
+     "ref_answer_bits": 1.27232825756073
+    },
+    {
+     "i": 165,
+     "no_trace_bits": 8.407772064208984,
+     "ref_trace_bits": 158.27610778808594,
+     "ref_answer_bits": 0.3211425244808197
+    },
+    {
+     "i": 166,
+     "no_trace_bits": 3.6677820682525635,
+     "ref_trace_bits": 44.519771575927734,
+     "ref_answer_bits": 0.1268967241048813,
+     "own_answer_bits": 7.262889862060547
+    },
+    {
+     "i": 167,
+     "no_trace_bits": 5.69041633605957,
+     "ref_trace_bits": 352.2239074707031,
+     "ref_answer_bits": 0.036698997020721436
+    },
+    {
+     "i": 168,
+     "no_trace_bits": 4.995301246643066,
+     "ref_trace_bits": 113.59587860107422,
+     "ref_answer_bits": 0.6430231928825378,
+     "own_answer_bits": 14.370253562927246
+    },
+    {
+     "i": 169,
+     "no_trace_bits": 7.12347936630249,
+     "ref_trace_bits": 112.25838470458984,
+     "ref_answer_bits": 0.15604336559772491,
+     "own_answer_bits": 11.432214736938477
+    },
+    {
+     "i": 170,
+     "no_trace_bits": 7.984623432159424,
+     "ref_trace_bits": 181.0869140625,
+     "ref_answer_bits": 2.613914966583252,
+     "own_answer_bits": 14.45626449584961
+    },
+    {
+     "i": 171,
+     "no_trace_bits": 16.980093002319336,
+     "ref_trace_bits": 175.08758544921875,
+     "ref_answer_bits": 0.08260803669691086,
+     "own_answer_bits": 26.287248611450195
+    },
+    {
+     "i": 172,
+     "no_trace_bits": 8.851591110229492,
+     "ref_trace_bits": 257.5251159667969,
+     "ref_answer_bits": 0.11208163946866989
+    },
+    {
+     "i": 173,
+     "no_trace_bits": 14.297080039978027,
+     "ref_trace_bits": 206.59043884277344,
+     "ref_answer_bits": 8.450538635253906
+    },
+    {
+     "i": 174,
+     "no_trace_bits": 10.066164016723633,
+     "ref_trace_bits": 230.4434356689453,
+     "ref_answer_bits": 0.11832618713378906,
+     "own_answer_bits": 16.90970802307129
+    },
+    {
+     "i": 175,
+     "no_trace_bits": 4.694569110870361,
+     "ref_trace_bits": 214.12188720703125,
+     "ref_answer_bits": 2.0868561267852783,
+     "own_answer_bits": 9.050580978393555
+    },
+    {
+     "i": 176,
+     "no_trace_bits": 7.787003993988037,
+     "ref_trace_bits": 80.30590057373047,
+     "ref_answer_bits": 0.22715334594249725,
+     "own_answer_bits": 7.556752681732178
+    },
+    {
+     "i": 177,
+     "no_trace_bits": 6.735604286193848,
+     "ref_trace_bits": 346.179443359375,
+     "ref_answer_bits": 2.341257333755493
+    },
+    {
+     "i": 178,
+     "no_trace_bits": 9.770849227905273,
+     "ref_trace_bits": 152.17247009277344,
+     "ref_answer_bits": 0.27474281191825867,
+     "own_answer_bits": 17.416723251342773
+    },
+    {
+     "i": 179,
+     "no_trace_bits": 11.274452209472656,
+     "ref_trace_bits": 46.69596862792969,
+     "ref_answer_bits": 1.090327501296997,
+     "own_answer_bits": 19.628013610839844
+    },
+    {
+     "i": 180,
+     "no_trace_bits": 5.149813175201416,
+     "ref_trace_bits": 39.64793395996094,
+     "ref_answer_bits": 0.19917890429496765,
+     "own_answer_bits": 4.918449878692627
+    },
+    {
+     "i": 181,
+     "no_trace_bits": 7.893881797790527,
+     "ref_trace_bits": 75.11722564697266,
+     "ref_answer_bits": 0.12702655792236328
+    },
+    {
+     "i": 182,
+     "no_trace_bits": 5.815145492553711,
+     "ref_trace_bits": 138.88975524902344,
+     "ref_answer_bits": 0.7510828971862793
+    },
+    {
+     "i": 183,
+     "no_trace_bits": 2.5493831634521484,
+     "ref_trace_bits": 255.7520751953125,
+     "ref_answer_bits": 0.11611076444387436
+    },
+    {
+     "i": 184,
+     "no_trace_bits": 5.55966329574585,
+     "ref_trace_bits": 143.70713806152344,
+     "ref_answer_bits": 0.41635459661483765
+    },
+    {
+     "i": 185,
+     "no_trace_bits": 5.016396999359131,
+     "ref_trace_bits": 76.5787582397461,
+     "ref_answer_bits": 0.048737626522779465,
+     "own_answer_bits": 15.526961326599121
+    },
+    {
+     "i": 186,
+     "no_trace_bits": 3.6688284873962402,
+     "ref_trace_bits": 348.8110046386719,
+     "ref_answer_bits": 0.2335258424282074
+    },
+    {
+     "i": 187,
+     "no_trace_bits": 11.660139083862305,
+     "ref_trace_bits": 111.51919555664062,
+     "ref_answer_bits": 0.9988180994987488,
+     "own_answer_bits": 20.893386840820312
+    },
+    {
+     "i": 188,
+     "no_trace_bits": 5.619025230407715,
+     "ref_trace_bits": 214.74388122558594,
+     "ref_answer_bits": 0.10687492787837982,
+     "own_answer_bits": 10.244508743286133
+    },
+    {
+     "i": 189,
+     "no_trace_bits": 7.974670886993408,
+     "ref_trace_bits": 112.6671142578125,
+     "ref_answer_bits": 1.4587528705596924,
+     "own_answer_bits": 15.867257118225098
+    },
+    {
+     "i": 190,
+     "no_trace_bits": 13.47738265991211,
+     "ref_trace_bits": 65.74330139160156,
+     "ref_answer_bits": 0.06244424358010292
+    },
+    {
+     "i": 191,
+     "no_trace_bits": 3.9701297283172607,
+     "ref_trace_bits": 94.18821716308594,
+     "ref_answer_bits": 0.4345703125,
+     "own_answer_bits": 7.422402381896973
+    },
+    {
+     "i": 192,
+     "no_trace_bits": 10.486388206481934,
+     "ref_trace_bits": 176.06080627441406,
+     "ref_answer_bits": 0.4743558466434479
+    },
+    {
+     "i": 193,
+     "no_trace_bits": 5.297187805175781,
+     "ref_trace_bits": 271.5465393066406,
+     "ref_answer_bits": 0.07719875127077103,
+     "own_answer_bits": 6.219773292541504
+    },
+    {
+     "i": 194,
+     "no_trace_bits": 4.429897308349609,
+     "ref_trace_bits": 85.760986328125,
+     "ref_answer_bits": 0.5581430792808533,
+     "own_answer_bits": 10.625445365905762
+    },
+    {
+     "i": 195,
+     "no_trace_bits": 4.857516288757324,
+     "ref_trace_bits": 34.82374954223633,
+     "ref_answer_bits": 1.1372815370559692,
+     "own_answer_bits": 10.368258476257324
+    },
+    {
+     "i": 196,
+     "no_trace_bits": 6.474330902099609,
+     "ref_trace_bits": 55.24293899536133,
+     "ref_answer_bits": 0.22265708446502686
+    },
+    {
+     "i": 197,
+     "no_trace_bits": 15.669715881347656,
+     "ref_trace_bits": 74.97124481201172,
+     "ref_answer_bits": 0.08544953912496567,
+     "own_answer_bits": 28.390840530395508
+    },
+    {
+     "i": 198,
+     "no_trace_bits": 10.427078247070312,
+     "ref_trace_bits": 306.2143249511719,
+     "ref_answer_bits": 0.05235524848103523
+    },
+    {
+     "i": 199,
+     "no_trace_bits": 11.625900268554688,
+     "ref_trace_bits": 211.7994384765625,
+     "ref_answer_bits": 0.14226607978343964,
+     "own_answer_bits": 16.39004898071289
+    }
+   ]
+  }
+ }
+}

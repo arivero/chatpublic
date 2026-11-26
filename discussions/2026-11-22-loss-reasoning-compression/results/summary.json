@@ -1,0 +1,94 @@
+{
+ "loss_pairs": {
+  "smollm2-135m-base -> qwen2.5-0.5b-base": {
+   "delta_bits_per_byte(b-a)": -0.2388196996438478,
+   "ci95": [
+    -0.26162530446867716,
+    -0.2135694656189445
+   ],
+   "delta_model_bits": 4581325544,
+   "saving_bits_per_byte": 0.2388196996438478,
+   "break_even_bytes": 19183197830.129333
+  },
+  "qwen2.5-0.5b-base -> qwen2.5-0.5b-instruct": {
+   "delta_bits_per_byte(b-a)": 0.017417695178705235,
+   "ci95": [
+    0.01458181069343012,
+    0.0203348491683948
+   ],
+   "delta_model_bits": 724024,
+   "saving_bits_per_byte": -0.017417695178705235,
+   "break_even_bytes": null
+  }
+ },
+ "task_pairs": {
+  "qwen2.5-0.5b-base|cot512 minus qwen2.5-0.5b-base|direct": {
+   "accuracy_diff": 0.29,
+   "se": 0.03515221745437688
+  },
+  "qwen2.5-0.5b-instruct|cot512 minus qwen2.5-0.5b-instruct|direct": {
+   "accuracy_diff": 0.205,
+   "se": 0.032714310792881854
+  },
+  "qwen2.5-0.5b-base|cot512 minus qwen2.5-0.5b-base|cot128": {
+   "accuracy_diff": 0.03,
+   "se": 0.015707758221392018
+  },
+  "qwen2.5-0.5b-instruct|cot512 minus qwen2.5-0.5b-base|cot512": {
+   "accuracy_diff": -0.075,
+   "se": 0.033950525635912825
+  },
+  "qwen2.5-0.5b-instruct|chat_cot512 minus qwen2.5-0.5b-base|cot512": {
+   "accuracy_diff": 0.085,
+   "se": 0.03868277115098656
+  }
+ },
+ "trace_code_lengths": {
+  "qwen2.5-0.5b-base": {
+   "answer_bits_no_trace_mean": 6.362196925282478,
+   "ref_trace_plus_answer_bits_mean": 93.3010087681809,
+   "ref_answer_bits_given_trace_mean": 0.04399426470190519,
+   "ref_text_bits_per_byte": 0.3627143364622358,
+   "own_trace_items": 194,
+   "own_answer_bits_mean": 10.761628657419351,
+   "own_items_no_trace_bits_mean": 6.3503869864129525,
+   "paired_saving_no_trace_minus_own_mean": -4.411241671006398,
+   "paired_saving_se": 0.5613247557825551,
+   "own_trace_tokens_mean": 99.74226804123711
+  },
+  "qwen2.5-0.5b-instruct": {
+   "answer_bits_no_trace_mean": 6.64755645275116,
+   "ref_trace_plus_answer_bits_mean": 96.10754971081634,
+   "ref_answer_bits_given_trace_mean": 0.004434314316722521,
+   "ref_text_bits_per_byte": 0.37362496485952784,
+   "own_trace_items": 86,
+   "own_answer_bits_mean": 14.06442184873104,
+   "own_items_no_trace_bits_mean": 6.843793555747631,
+   "paired_saving_no_trace_minus_own_mean": -7.220628292983409,
+   "paired_saving_se": 1.0560780358962656,
+   "own_trace_tokens_mean": 100.54651162790698
+  },
+  "smollm2-135m-base": {
+   "answer_bits_no_trace_mean": 7.740010256767273,
+   "ref_trace_plus_answer_bits_mean": 159.45519860238767,
+   "ref_answer_bits_given_trace_mean": 0.6960129067394882,
+   "ref_text_bits_per_byte": 0.6198934751093872,
+   "own_trace_items": 132,
+   "own_answer_bits_mean": 13.583159114939697,
+   "own_items_no_trace_bits_mean": 7.769676356604605,
+   "paired_saving_no_trace_minus_own_mean": -5.813482758335092,
+   "paired_saving_se": 0.32115822705746583,
+   "own_trace_tokens_mean": 54.09848484848485
+  }
+ },
+ "manifest": {
+  "files": {
+   "check_heat_flatness_3d.py": "b1c477659c8bc6c072191f9e0a9fd6f183d419a14d98d4dd87d5e58d6d3c3e9f",
+   "check_rooted_tree_coefficients.py": "1b54304f2a63f9a7eed8ae3ee6b1565826f96dfc3e39c712856226dabea52ab9",
+   "check_action_scale_zoom.py": "9042e4dd498682ac240d02ee4814177361f7a19a023070c241674b026404ef0e",
+   "three-dimensional-heat-flatness.md": "916c3ced9123bfbe731f7fd50fe1e119be4331734e1afa9dd4cf4ba769790bbf"
+  },
+  "concat_sha256": "93d53bcace1915065fd3e391c34037b033cb06459018cbe255f6e8f50c1ec64a",
+  "bytes": 52589
+ }
+}

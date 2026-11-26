@@ -1,0 +1,34 @@
+{
+ "qwen2.5-0.5b-base": {
+  "chunks": 15,
+  "bytes": 52589,
+  "stream_bits": 53349,
+  "ideal_quantized_bits": 52845.859641321906,
+  "bits_per_byte": 1.0144516914183574,
+  "roundtrip_ok": true,
+  "orig_sha256": "93d53bcace1915065fd3e391c34037b033cb06459018cbe255f6e8f50c1ec64a",
+  "seconds": 1031.902634382248
+ },
+ "qwen2.5-0.5b-instruct": {
+  "prefix_token_id": 151643,
+  "chunks": 15,
+  "bytes": 52589,
+  "stream_bits": 54263,
+  "ideal_quantized_bits": 53759.287226071574,
+  "bits_per_byte": 1.0318317518872768,
+  "roundtrip_ok": true,
+  "orig_sha256": "93d53bcace1915065fd3e391c34037b033cb06459018cbe255f6e8f50c1ec64a",
+  "seconds": 786.0396151542664
+ },
+ "smollm2-135m-base": {
+  "prefix_token_id": 0,
+  "chunks": 15,
+  "bytes": 52589,
+  "stream_bits": 65736,
+  "ideal_quantized_bits": 65232.06389208204,
+  "bits_per_byte": 1.2499952461541386,
+  "roundtrip_ok": true,
+  "orig_sha256": "93d53bcace1915065fd3e391c34037b033cb06459018cbe255f6e8f50c1ec64a",
+  "seconds": 691.9290547370911
+ }
+}

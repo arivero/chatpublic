@@ -1,0 +1,10 @@
+smollm2-135m-base -> qwen2.5-0.5b-base: d(bits/byte) = -0.2388 [-0.2616, -0.2136], dB = 4.581e+09 bits, break-even = 1.918e+10 bytes
+qwen2.5-0.5b-base -> qwen2.5-0.5b-instruct: d(bits/byte) = +0.0174 [+0.0146, +0.0203], dB = 7.240e+05 bits, break-even = none (no saving)
+qwen2.5-0.5b-base|cot512 minus qwen2.5-0.5b-base|direct: +0.290 +- 0.035
+qwen2.5-0.5b-instruct|cot512 minus qwen2.5-0.5b-instruct|direct: +0.205 +- 0.033
+qwen2.5-0.5b-base|cot512 minus qwen2.5-0.5b-base|cot128: +0.030 +- 0.016
+qwen2.5-0.5b-instruct|cot512 minus qwen2.5-0.5b-base|cot512: -0.075 +- 0.034
+qwen2.5-0.5b-instruct|chat_cot512 minus qwen2.5-0.5b-base|cot512: +0.085 +- 0.039
+qwen2.5-0.5b-base {'answer_bits_no_trace_mean': 6.362, 'ref_trace_plus_answer_bits_mean': 93.301, 'ref_answer_bits_given_trace_mean': 0.044, 'ref_text_bits_per_byte': 0.363, 'own_trace_items': 194, 'own_answer_bits_mean': 10.762, 'own_items_no_trace_bits_mean': 6.35, 'paired_saving_no_trace_minus_own_mean': -4.411, 'paired_saving_se': 0.561, 'own_trace_tokens_mean': 99.742}
+qwen2.5-0.5b-instruct {'answer_bits_no_trace_mean': 6.648, 'ref_trace_plus_answer_bits_mean': 96.108, 'ref_answer_bits_given_trace_mean': 0.004, 'ref_text_bits_per_byte': 0.374, 'own_trace_items': 86, 'own_answer_bits_mean': 14.064, 'own_items_no_trace_bits_mean': 6.844, 'paired_saving_no_trace_minus_own_mean': -7.221, 'paired_saving_se': 1.056, 'own_trace_tokens_mean': 100.547}
+smollm2-135m-base {'answer_bits_no_trace_mean': 7.74, 'ref_trace_plus_answer_bits_mean': 159.455, 'ref_answer_bits_given_trace_mean': 0.696, 'ref_text_bits_per_byte': 0.62, 'own_trace_items': 132, 'own_answer_bits_mean': 13.583, 'own_items_no_trace_bits_mean': 7.77, 'paired_saving_no_trace_minus_own_mean': -5.813, 'paired_saving_se': 0.321, 'own_trace_tokens_mean': 54.098}

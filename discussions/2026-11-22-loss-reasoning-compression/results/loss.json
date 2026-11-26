@@ -1,0 +1,360 @@
+{
+ "manifest": {
+  "files": {
+   "check_heat_flatness_3d.py": "b1c477659c8bc6c072191f9e0a9fd6f183d419a14d98d4dd87d5e58d6d3c3e9f",
+   "check_rooted_tree_coefficients.py": "1b54304f2a63f9a7eed8ae3ee6b1565826f96dfc3e39c712856226dabea52ab9",
+   "check_action_scale_zoom.py": "9042e4dd498682ac240d02ee4814177361f7a19a023070c241674b026404ef0e",
+   "three-dimensional-heat-flatness.md": "916c3ced9123bfbe731f7fd50fe1e119be4331734e1afa9dd4cf4ba769790bbf"
+  },
+  "concat_sha256": "93d53bcace1915065fd3e391c34037b033cb06459018cbe255f6e8f50c1ec64a",
+  "bytes": 52589
+ },
+ "chunk_bytes": 4096,
+ "models": {
+  "qwen2.5-0.5b-base": {
+   "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+   "prefix_token_id": 151643,
+   "tokens": 20010,
+   "bits": 52612.6015625,
+   "bytes": 52589,
+   "bits_per_byte": 1.0004487927608434,
+   "chunks": [
+    {
+     "doc": "check_heat_flatness_3d.py",
+     "start": 0,
+     "nbytes": 4060,
+     "ntokens": 1568,
+     "bits": 3678.344970703125
+    },
+    {
+     "doc": "check_heat_flatness_3d.py",
+     "start": 4060,
+     "nbytes": 3375,
+     "ntokens": 1386,
+     "bits": 3405.5654296875
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 0,
+     "nbytes": 4092,
+     "ntokens": 1080,
+     "bits": 3784.89599609375
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 4092,
+     "nbytes": 4060,
+     "ntokens": 1305,
+     "bits": 3382.95849609375
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 8152,
+     "nbytes": 4032,
+     "ntokens": 1422,
+     "bits": 3616.28564453125
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 12184,
+     "nbytes": 4035,
+     "ntokens": 1474,
+     "bits": 4551.78955078125
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 16219,
+     "nbytes": 4081,
+     "ntokens": 2212,
+     "bits": 3567.166259765625
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 20300,
+     "nbytes": 3189,
+     "ntokens": 1571,
+     "bits": 2391.1875
+    },
+    {
+     "doc": "check_action_scale_zoom.py",
+     "start": 0,
+     "nbytes": 4084,
+     "ntokens": 1544,
+     "bits": 4835.83837890625
+    },
+    {
+     "doc": "check_action_scale_zoom.py",
+     "start": 4084,
+     "nbytes": 4077,
+     "ntokens": 1561,
+     "bits": 4319.09130859375
+    },
+    {
+     "doc": "check_action_scale_zoom.py",
+     "start": 8161,
+     "nbytes": 98,
+     "ntokens": 32,
+     "bits": 233.954345703125
+    },
+    {
+     "doc": "three-dimensional-heat-flatness.md",
+     "start": 0,
+     "nbytes": 4045,
+     "ntokens": 1499,
+     "bits": 4287.28125
+    },
+    {
+     "doc": "three-dimensional-heat-flatness.md",
+     "start": 4045,
+     "nbytes": 4047,
+     "ntokens": 1509,
+     "bits": 4178.89453125
+    },
+    {
+     "doc": "three-dimensional-heat-flatness.md",
+     "start": 8092,
+     "nbytes": 4026,
+     "ntokens": 1372,
+     "bits": 4591.5576171875
+    },
+    {
+     "doc": "three-dimensional-heat-flatness.md",
+     "start": 12118,
+     "nbytes": 1288,
+     "ntokens": 475,
+     "bits": 1787.790283203125
+    }
+   ]
+  },
+  "qwen2.5-0.5b-instruct": {
+   "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+   "prefix_token_id": 151643,
+   "tokens": 20010,
+   "bits": 53528.58073425293,
+   "bytes": 52589,
+   "bits_per_byte": 1.0178664879395487,
+   "chunks": [
+    {
+     "doc": "check_heat_flatness_3d.py",
+     "start": 0,
+     "nbytes": 4060,
+     "ntokens": 1568,
+     "bits": 3725.2421875
+    },
+    {
+     "doc": "check_heat_flatness_3d.py",
+     "start": 4060,
+     "nbytes": 3375,
+     "ntokens": 1386,
+     "bits": 3485.597412109375
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 0,
+     "nbytes": 4092,
+     "ntokens": 1080,
+     "bits": 3835.0478515625
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 4092,
+     "nbytes": 4060,
+     "ntokens": 1305,
+     "bits": 3413.15869140625
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 8152,
+     "nbytes": 4032,
+     "ntokens": 1422,
+     "bits": 3700.883544921875
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 12184,
+     "nbytes": 4035,
+     "ntokens": 1474,
+     "bits": 4619.1865234375
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 16219,
+     "nbytes": 4081,
+     "ntokens": 2212,
+     "bits": 3613.544189453125
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 20300,
+     "nbytes": 3189,
+     "ntokens": 1571,
+     "bits": 2443.995361328125
+    },
+    {
+     "doc": "check_action_scale_zoom.py",
+     "start": 0,
+     "nbytes": 4084,
+     "ntokens": 1544,
+     "bits": 4922.13037109375
+    },
+    {
+     "doc": "check_action_scale_zoom.py",
+     "start": 4084,
+     "nbytes": 4077,
+     "ntokens": 1561,
+     "bits": 4411.84228515625
+    },
+    {
+     "doc": "check_action_scale_zoom.py",
+     "start": 8161,
+     "nbytes": 98,
+     "ntokens": 32,
+     "bits": 239.8767547607422
+    },
+    {
+     "doc": "three-dimensional-heat-flatness.md",
+     "start": 0,
+     "nbytes": 4045,
+     "ntokens": 1499,
+     "bits": 4350.9091796875
+    },
+    {
+     "doc": "three-dimensional-heat-flatness.md",
+     "start": 4045,
+     "nbytes": 4047,
+     "ntokens": 1509,
+     "bits": 4249.50634765625
+    },
+    {
+     "doc": "three-dimensional-heat-flatness.md",
+     "start": 8092,
+     "nbytes": 4026,
+     "ntokens": 1372,
+     "bits": 4692.39111328125
+    },
+    {
+     "doc": "three-dimensional-heat-flatness.md",
+     "start": 12118,
+     "nbytes": 1288,
+     "ntokens": 475,
+     "bits": 1825.2689208984375
+    }
+   ]
+  },
+  "smollm2-135m-base": {
+   "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+   "prefix_token_id": 0,
+   "tokens": 22471,
+   "bits": 65171.89074707031,
+   "bytes": 52589,
+   "bits_per_byte": 1.2392684924046913,
+   "chunks": [
+    {
+     "doc": "check_heat_flatness_3d.py",
+     "start": 0,
+     "nbytes": 4060,
+     "ntokens": 1777,
+     "bits": 4795.83154296875
+    },
+    {
+     "doc": "check_heat_flatness_3d.py",
+     "start": 4060,
+     "nbytes": 3375,
+     "ntokens": 1551,
+     "bits": 4327.001953125
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 0,
+     "nbytes": 4092,
+     "ntokens": 1213,
+     "bits": 4479.31298828125
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 4092,
+     "nbytes": 4060,
+     "ntokens": 1444,
+     "bits": 4189.71728515625
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 8152,
+     "nbytes": 4032,
+     "ntokens": 1682,
+     "bits": 4627.55419921875
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 12184,
+     "nbytes": 4035,
+     "ntokens": 1723,
+     "bits": 5621.8232421875
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 16219,
+     "nbytes": 4081,
+     "ntokens": 2330,
+     "bits": 4416.943359375
+    },
+    {
+     "doc": "check_rooted_tree_coefficients.py",
+     "start": 20300,
+     "nbytes": 3189,
+     "ntokens": 1730,
+     "bits": 2862.438232421875
+    },
+    {
+     "doc": "check_action_scale_zoom.py",
+     "start": 0,
+     "nbytes": 4084,
+     "ntokens": 1689,
+     "bits": 6094.33056640625
+    },
+    {
+     "doc": "check_action_scale_zoom.py",
+     "start": 4084,
+     "nbytes": 4077,
+     "ntokens": 1735,
+     "bits": 5245.01220703125
+    },
+    {
+     "doc": "check_action_scale_zoom.py",
+     "start": 8161,
+     "nbytes": 98,
+     "ntokens": 36,
+     "bits": 215.345703125
+    },
+    {
+     "doc": "three-dimensional-heat-flatness.md",
+     "start": 0,
+     "nbytes": 4045,
+     "ntokens": 1738,
+     "bits": 5425.36474609375
+    },
+    {
+     "doc": "three-dimensional-heat-flatness.md",
+     "start": 4045,
+     "nbytes": 4047,
+     "ntokens": 1755,
+     "bits": 5347.130859375
+    },
+    {
+     "doc": "three-dimensional-heat-flatness.md",
+     "start": 8092,
+     "nbytes": 4026,
+     "ntokens": 1546,
+     "bits": 5514.26708984375
+    },
+    {
+     "doc": "three-dimensional-heat-flatness.md",
+     "start": 12118,
+     "nbytes": 1288,
+     "ntokens": 522,
+     "bits": 2009.8167724609375
+    }
+   ]
+  }
+ }
+}
