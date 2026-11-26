@@ -1,0 +1,7 @@
+# The predicted nickel-62 and iron-58 compound
+
+Nicolas Chamel and Anthea F. Fantina, *Binary and ternary ionic compounds in the outer crust of a cold nonaccreting neutron star*, Physical Review C **94**, 065802 (2016). The author manuscript checked here is arXiv:2103.06073v1, posted in 2021 and retrieved 26 November 2026 under the arXiv nonexclusive distribution license. Its SHA-256 is `241d04302b92ad39cfbed1dff3ad2a578263deedc38aeb223e2d35610344f27a`. [Author PDF](https://arxiv.org/pdf/2103.06073) · [Journal article](https://doi.org/10.1103/PhysRevC.94.065802) · [Author version](https://arxiv.org/abs/2103.06073)
+
+Section IV uses AME2012 masses supplemented by HFB-24. Table III on PDF page 26 gives adjacent pure nickel-62 and iron-58 layers. Table IV on PDF page 27 gives a thin interval containing their binary crystal when CsCl-type compounds are allowed. Section V identifies electron exchange, screening and ionic zero-point motion as omitted corrections. This is a calculation of cold matter in a star. Its independent selection of the isotope pair supplies a precedent for the nuclear part of the present hypothesis.
+
+Selected sections, tables and the limitations paragraph were read in layout-preserving PDF text and compared with the article's tables. Table IV was checked on the rendered page. The present calculation tests the competition among pure phases and uses the authors' published result for the binary compound.

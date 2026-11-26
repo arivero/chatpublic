@@ -1,0 +1,7 @@
+# A crust model that skips iron-58
+
+Nicolas Chamel, *Analytical determination of the structure and nuclear abundances of the outer crust of a cold nonaccreted neutron star*, Physical Review C **101**, 032801(R) (2020). The author manuscript checked here is arXiv:2003.00983v1, retrieved 26 November 2026 under the arXiv nonexclusive distribution license. Its SHA-256 is `c4fb8848e9a22af1ba1897212454d61d9eb3b8b7e3b16c1ce2983157eeece67a`. [Author PDF](https://arxiv.org/pdf/2003.00983) · [Journal article](https://doi.org/10.1103/PhysRevC.101.032801) · [Author version](https://arxiv.org/abs/2003.00983)
+
+Section II, equations (5)–(8) on PDF page 4, specifies the effective ionic charge, exchange correction, pressure and Gibbs free energy per baryon. The lattice pressure contains one third of the lattice energy density. Section IV and Table I on PDF page 12 give the pure-phase sequence from iron-56 to nickel-62 to nickel-64. Iron-58 is absent in that calculation. The local test uses the equations at equal pressure with identical AME2020 inputs across the different electron models. Each ionic charge has its own electron density at that pressure.
+
+Equations (5)–(8) and the corresponding rows of Table I were checked in the PDF text, on the rendered pages and against the article HTML. Coverage was limited to the thermodynamic formulas, mass conventions and relevant layer sequence. The paper's analytic transition algorithm and its stellar mass fractions are separate from the three-species comparison here.

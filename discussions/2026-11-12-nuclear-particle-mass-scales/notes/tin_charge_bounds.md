@@ -4,6 +4,8 @@ Section 9.3 suggests that aligned central charges might explain why a mass sum i
 
 ## A comparison using only tin
 
+The subsequent work uses Fe-58 and Ni-62 to fix the charge coefficients, compares them with the free nucleon and helium masses, and develops two candidate mechanisms for matching the sectors. [Iron–nickel selection](iron_nickel_charm.md) · [Physical mass controls](light_mass_controls.md) · [Paired mechanisms](paired_mass_mechanisms.md)
+
 Write the nuclear charge vector as $q=(N,Z)$ and let $C(q)=N c_n+Z c_p$ with arbitrary complex coefficients in one vacuum. The proposed nuclear dictionary requires $M_i\geq |C(q_i)|$ for every nucleus in its domain. The factor $\sqrt{2}$ of the Seiberg–Witten normalization is absorbed into $C$. Saturation means that a mass equals this lower bound. The mass bound and the condition for equality in the triangle inequality are standard. Applying them to nuclear masses is the hypothesis tested here. **Literature status — checked.** [Seiberg and Witten, §4, eqs. (4.3)–(4.9)](https://arxiv.org/pdf/hep-th/9407087#page=18)
 
 Tin-100 and tin-132 together carry 132 neutrons and 100 protons. Two tin-116 nuclei carry exactly those same counts. Consequently,

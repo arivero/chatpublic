@@ -37,6 +37,8 @@ PDG 2025 meson masses used in audit section 14 (MeV, from `rpp2025-sum-mesons.pd
 
 The additive-charge calculation uses the 2,550 AME2020 mass entries without extrapolation flags, the PDG 2026 charm and boson masses above, and the Fermi-constant standard uncertainty of 6 × 10⁻¹² GeV⁻². [AME2020 unrounded table](https://www-nds.iaea.org/amdc/ame2020/mass_1.mas20.txt) · [PDG physical constants](https://pdg.lbl.gov/2025/reviews/rpp2024-rev-phys-constants.pdf) · [PDG 2026 neutral charm mass](https://pdg.lbl.gov/2026/listings/rpp2026-list-D-zero.pdf) · [PDG 2026 gauge and Higgs masses](https://pdg.lbl.gov/2026/tables/rpp2026-sum-gauge-higgs-bosons.pdf)
 
+The iron–nickel and light-mass calculations use the compressed unrounded AME2016 mass table, relevant AME2020 atomic covariances and NIST atomic and nuclear reference energies. The numerical output keys specify the mass conventions. [Inputs, source tables and provenance](iron-nickel/README.md)
+
 ## Fission yields
 
 `../calculations/fission_yields_check.py` reads the ENDF/B-VIII.0 neutron-induced (nfy) and spontaneous (sfy) fission-yield sublibraries, archives `ENDF-B-VIII.0_nfy.zip` (sha256 `92c5371fdb21eecf4989f48828671b904186abc6386b3d7510c8fcee2ee5ffcf`) and `ENDF-B-VIII.0_sfy.zip` (sha256 `7a13c998eb8aecf50399301eb70f33efb87b1f4bb22dc3fad81c35288f7972b4`) from https://www.nndc.bnl.gov/endf-b8.0/zips/ . The archives are left out of the repository; the output is `../calculations/fission_yields_output.txt`. The heavy-fragment charge positions of Boeckstiegel et al. (Nucl. Phys. A 802 (2008) 12, arXiv:0712.3808, Table 1) are typed into `../calculations/audit.py`.
