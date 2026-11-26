@@ -582,6 +582,21 @@ The dictionary carries a constraint of its own. Every state obeys the bound $M \
 
 What the real world lacks for this model is extended supersymmetry and the central charge itself. Baryon number is the natural charge on the nuclear side. The electroweak quantities carry zero baryon number, so their integers have to arise as commensurability conditions on the periods, which are conditions on $g$, $g'$, $\lambda$ and $v/\Lambda_\mathrm{QCD}$. The exact model thus shows how forms (a) and (c) meet: a vacuum selected at a locus where periods are commensurate.
 
+#### Response of a singlet-selected mass
+
+In the one-flavour holomorphic convention take $X$ to be the meson and $m=yS$ the mass from a singlet. For fixed nonzero $y,\mu,\Lambda$ consider
+$$
+ W=ySX+F(S)-X^2/(4\mu)+\mu^2\Lambda^3/(4X).
+$$
+The meson equation fixes $m/\Lambda=\zeta/2+1/(4\zeta^2)$ with $\zeta=X/(\mu\Lambda)$. At $X_0=\mu\Lambda$ the singlet equation must supply $F'(S_0)=-y\mu\Lambda$ and $S_0=3\Lambda/(4y)$. There $W_{XX}=0$ and the holomorphic Hessian in $(S,X)$ has determinant $-y^2$. A unique local stationary branch therefore persists when $F$ is changed to $F+\tau f$. Differentiating the two F-terms gives $S'(0)=0$ and $X'(0)=-f'(S_0)/y$. Expansion of the meson equation gives the leading sensitivity
+$$
+ \frac{m(\tau)}{\Lambda}-\frac34
+ =\frac34\left(\frac{\tau f'(S_0)}{y\mu\Lambda}\right)^2+O(\tau^3).
+$$
+A general deformation $\tau H(S,X)$ gives $m'(0)=-H_X(S_0,X_0)$. These derivatives specify which changes of the microscopic action preserve the quadratic response.
+
+There is also a check independent of the tadpole parameter. On this stationary branch the gauge condensate is $U/\Lambda^2=\zeta^2/4+1/(2\zeta)$. For $a=m/\Lambda-3/4\ne0$ and $b=U/\Lambda^2-m/\Lambda$, direct factorization gives $b^2/a^3=4\zeta^2(\zeta+1)^2/(2\zeta+1)^3\to16/27$. The construction leaves the origin of $F'(S_0)$ and the relation between holomorphic condensates and nuclear masses open. [Holomorphic mass convention, checked, Gorsky–Vainshtein–Yung](https://arxiv.org/abs/hep-th/0004087) · [Selector and sensitivity calculation](https://github.com/arivero/chatpublic/issues/5#issuecomment-7192995153)
+
 ### 9.4 Geometry, complementarity and bridges to QCD
 
 * In brane constructions the Higgs vacuum values and the quark masses are distances between branes in one space, and Seiberg duality is an exchange of branes (Elitzur, Giveon and Kutasov 1997). Linear mass relations then express collinear or commensurate positions.
