@@ -27,6 +27,7 @@ The relations under discussion:
 | `calculations/sw_selector.py`, `sw_selector_output.txt` | 38 exact SymPy checks and the branch-resolved 75-digit cusp limit for `notes/sw_selector.md`, including the wrong-fixed-variable control |
 | `calculations/make_ame_csv.py` | converts the AME2020 table to `data/ame2020_mass_table.csv` |
 | `data/README.md` | provenance of every input, PDG values by edition |
+| [Tin charge bounds](notes/tin_charge_bounds.md) | Sharp mass bounds for additive proton and neutron charges on AME2020 and a conditional Higgs-mass test. [Calculation](calculations/tin_charge_bounds.py) · [Output](calculations/tin_charge_bounds_output.txt) |
 
 ## Findings after the second pass
 
@@ -45,6 +46,7 @@ The relations under discussion:
 13. Weighting (13 November): precisions are recorded and carry little weight, following the cases of the Koide relation (exact to 1e-5, no host) and the Gell-Mann-Okubo relations (percent level, explained by SU(3)). The weight rests on the integers and landmarks, a hosting structure, and a second consequence. The bottom thresholds (Upsilon states and 2 m(B), 10.2 to 11.5 mass units) fall among the alpha-cluster nuclei between 10B and 12C and are left open; the top has no landmark.
 14. Aside on time scales (unified document, 11.5): W, Z and top decay in 0.08 to 0.14 fm/c, a few hundred times faster than the rupture of the neck; the Higgs lifetime (48 to 66 fm/c) matches the nucleon crossing time and the neck rupture, and its width of 3 to 4 MeV, set mostly by the bottom Yukawa coupling, is a nuclear energy.
 15. Singlet selector (26 November, `notes/sw_selector.md`): promoting the one-flavour mass to a singlet with a tadpole gives a unique vacuum with m/Lambda = zeta/2 + 1/(4 zeta^2), zeta = t/(y mu Lambda); the Argyres-Douglas value 3/4 requires t = y mu Lambda, an input of the model. Near it m and U move quadratically and the gluino condensate linearly. A second confining sector with N' massive flavours produces the linear tadpole exactly and leaves zeta a free ratio of the two sectors' scales. Novelty of singlet deformations is not claimed; the dictionary to R1-R3 is open.
+16. The AME2020 masses place the maximum total proton–neutron central charge 104.26 MeV below the tin-pair mass. With one common factor relating particle scales to nuclear charge norms, the identity between tin-100 and 25 helium-4 charge vectors gives $M_Z+M_H\leq v/2+50m_{D^0}$. Positive alignment gives 125.164 GeV for the Higgs mass with the Breit–Wigner $Z$, or 125.198 GeV with the pole $Z$. [Derivation and assumptions](notes/tin_charge_bounds.md)
 
 ## Reproduce
 
@@ -52,6 +54,7 @@ The relations under discussion:
 python -I calculations/audit.py > calculations/audit_output.txt
 python -I calculations/fission_yields_check.py NFY_DIR SFY_DIR > calculations/fission_yields_output.txt
 python -I calculations/sw_selector.py > calculations/sw_selector_output.txt
+python3 -I calculations/tin_charge_bounds.py > calculations/tin_charge_bounds_output.txt
 ```
 
 The audit reads `data/ame2020_mass_table.csv` (built from `mass_1.mas20.txt` with `make_ame_csv.py`; the checksum is in `data/README.md`). The yield check needs the two unpacked ENDF/B-VIII.0 sublibraries named in `data/README.md`.

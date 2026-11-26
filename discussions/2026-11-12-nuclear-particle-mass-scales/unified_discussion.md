@@ -123,11 +123,13 @@ The approximate relations admit several exact completions. Each is a prediction 
 | --- | --- | --- | --- | --- |
 | B: $2M(^{232}\mathrm{Th}) - M(^{132}\mathrm{Sn}) - M(^{100}\mathrm{Zr}) - M_Z^\mathrm{pole}$, nuclear masses | 125.132 | -0.02 | -0.60 | -0.76 |
 | unit form: $116\,m_{D^0} - M_Z$ | 125.133 | -0.03 | -0.62 | -0.78 |
+| Aligned nuclear charges, $v/2+50m_{D^0}-M_Z$ (§9.3) | 125.164 | -0.31 | -1.06 | -1.12 |
 | $\tfrac{29}{33}v - M_Z$ | 125.187 | -0.52 | -1.38 | -1.39 |
+| Aligned nuclear charges with $M_Z^\mathrm{pole}$ | 125.198 | -0.62 | -1.54 | -1.51 |
 | $\tfrac{29}{33}v - M_Z^\mathrm{pole}$ | 125.221 | -0.83 | -1.87 | -1.77 |
 | A: $v - M_Z + M(^{100}\mathrm{Sn}) - M(^{132}\mathrm{Sn})$ | 125.243 | -1.03 | -2.19 | -2.03 |
 
-The pulls are (measured minus predicted) over the experimental uncertainty. A Higgs mass known to 0.02 or 0.03 GeV separates these predictions; the first two coincide within 1 MeV. Two remarks on precision. The quantity $v$ defined from $G_F$ is an observable, while the tree-level translation into $g$, $g'$ and $\lambda$ depends on the renormalization scheme at the $10^{-3}$ level, so a sharp relation has to be stated for observables. The Z-mass convention alone moves the prediction by 34 MeV.
+The pulls are (measured minus predicted) over the experimental uncertainty. The first two entries coincide within 1 MeV. For a fixed $Z$ convention the aligned-charge completion lies 30 and 23 MeV from the charm-unit and $29/33$ completions respectively. Measurements at that precision would begin to distinguish them. The quantity $v$ defined from $G_F$ is an observable, while the tree-level translation into $g$, $g'$ and $\lambda$ depends on the renormalization scheme at the $10^{-3}$ level, so a sharp relation has to be stated for observables. The Z-mass convention alone moves the prediction by 34 MeV.
 
 ### 2.2 Granularity
 
@@ -572,8 +574,8 @@ Z = n_e\,a + n_m\,a_D + \sum_i S_i\,\frac{m_i}{\sqrt2} ,
 
 where the $S_i$ are the quark-number charges. Three consequences matter here.
 
-1. Masses are linear in conserved charges, the quark numbers among them. A quark becomes massless on the locus $a = \pm m_i/\sqrt2$, where a vacuum value equals a bare mass exactly.
-2. When the central charges of two states are aligned their masses add exactly, $M(\gamma_1 + \gamma_2) = M(\gamma_1) + M(\gamma_2)$. Sum rules between sectors with different conserved charges hold with no mixing between the sectors.
+1. The central charge is linear in conserved charges, the quark numbers among them. A BPS mass is its absolute value times $\sqrt2$. A quark becomes massless on the locus $a = \pm m_i/\sqrt2$, where a vacuum value equals a bare mass exactly.
+2. When two central charges have the same phase, their absolute values add. If both states saturate the mass bound, their two-particle threshold equals the bound for the total charge. A one-particle mass at that threshold requires a saturated state in the combined sector.
 3. Special points sit at definite values of a mass parameter in units of $\Lambda$; a selection mechanism of form (b) is needed to place $m$ there. For one flavour the curve is $y^2 = x^2(x - u) + \tfrac14 m\Lambda^3 x - \tfrac{1}{64}\Lambda^6$, and its three branch points collide at $m = \tfrac34\Lambda$, $u = \tfrac34\Lambda^2$, an Argyres-Douglas point where mutually non-local states are massless together (Argyres, Plesser, Seiberg and Witten 1996).
 
 These are the three ingredients that the relations ask for: a vacuum value tied to the strong scale (R1), additivity of masses across sectors (R2), and a distinguished value of a quark mass in units of $\Lambda$ (R3).
@@ -581,6 +583,12 @@ These are the three ingredients that the relations ask for: a vacuum value tied 
 The dictionary carries a constraint of its own. Every state obeys the bound $M \ge \sqrt2\,|Z|$, so a state of charge $A$ under a central charge with unit $m_0$ has $M \ge A\,m_0$, with equality for aligned BPS states. The most bound nuclei, around iron, have $M/A = 930.4$ MeV, hence $m_0 \le 930.4$ MeV. Nuclei then lie between 0 and 0.9% above the bound ($^{132}\mathrm{Sn}$ by 0.05%), the $D^0$ lies 0.22% above $2m_0$, and the electroweak quantities lie 0.18% to 0.25% above $264\,m_0$ and $232\,m_0$. In this reading all of them are near-threshold states of one charge, and the particle-side unit $m_\ast$ of section 1.3 measures a common distance of about 0.2% from the bound. An exact reading with $m_\ast$ itself as the unit needs further charges that lower the central charge of tin and iron. In either reading the pair Z, H carries its 232 units in the sum while each member holds a second period that cancels.
 
 What the real world lacks for this model is extended supersymmetry and the central charge itself. Baryon number is the natural charge on the nuclear side. The electroweak quantities carry zero baryon number, so their integers have to arise as commensurability conditions on the periods, which are conditions on $g$, $g'$, $\lambda$ and $v/\Lambda_\mathrm{QCD}$. The exact model thus shows how forms (a) and (c) meet: a vacuum selected at a locus where periods are commensurate.
+
+#### Testing the nuclear charge assignment
+
+Allow independent complex coefficients for neutrons and protons, $C(N,Z)=Nc_n+Zc_p$, and require each nuclear mass to obey $M\geq |C|$. Tin-100 plus tin-132 has the same charge vector as two tin-116 nuclei, which weigh 49.36 MeV less. The sharp bound comes from nickel-64 and nickel-66. Thirteen of the first plus twelve of the second carry exactly the proton and neutron counts of seven tin pairs. Their masses put $|C(q_{100}+q_{132})|$ at least **104.26 MeV** below the tin-pair mass. A real choice of $c_n,c_p$ attains this limit and satisfies all 2,550 AME2020 entries without extrapolation flags.
+
+For a test on the particle side, suppose one common positive factor relates $v/2$, $M_Z+M_H$ and $2m_{D^0}$ to the charge norms of tin-132, the tin pair and helium-4, respectively. Tin-100 has 25 times the charge vector of helium-4. The triangle inequality then gives **$M_Z+M_H\leq v/2+50m_{D^0}$**. Positive alignment gives equality, or $M_H=125.164$ GeV for a Breit–Wigner $Z$ and 125.198 GeV for a pole $Z$. At central inputs a common factor of 1.002499 suffices on the aligned branch. Its value comes from the nuclear mass constraints. A dynamical reason for the same factor in all three assignments remains open. [Derivation, sharp bounds and Higgs test](notes/tin_charge_bounds.md) · [Reproducible output](calculations/tin_charge_bounds_output.txt)
 
 #### Response of a singlet-selected mass
 
@@ -749,7 +757,7 @@ Structure and calculation.
 
 Measurements and data.
 
-5. **Higgs mass to 0.02 or 0.03 GeV.** It separates the completions of section 2.1: 125.13 (unit form and reply B), 125.19 and 125.22 (the ratio 29/33 with the two Z-mass conventions), 125.24 (reply A).
+5. **Higgs mass to 0.02 or 0.03 GeV.** A measurement starts to distinguish the exact completions in section 2.1. The common-factor charge assignment of section 9.3 gives an upper bound for arbitrary phases and equality for positive alignment. Its two $Z$ conventions place the ceiling at 125.164 or 125.198 GeV, so a test must specify the convention in advance.
 6. **$D^0$ mass to 0.01 or 0.02 MeV.** It tests the completion $2m_{D^0} + M_d = M_\alpha + m_p + m_n$ (1864.802 MeV).
 7. **Mass- and charge-resolved Standard I yields along isotopic chains.** A fixed mass of 134.4 u against a fixed charge of 52.7.
 8. **The midpoint of the symmetric-to-asymmetric transition** as a function of excitation energy and proton number.

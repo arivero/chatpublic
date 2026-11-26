@@ -1,0 +1,17 @@
+AME2020 nuclear masses, 2550 entries without extrapolation flags
+100Sn + 132Sn - 2(116Sn) = 49.357258 MeV, sigma <= 0.242178 MeV
+sector           max |C|      mass gap    sigma cap           c_n           c_p  (MeV)
+100Sn         93027.670925    39.209111     0.240723    928.333491    932.219927
+132Sn        122841.545037    13.747869     0.006077    934.589584    924.103984
+tin pair     215817.914309   104.258633     0.245241    932.040473    927.885719
+4He            3721.106837     6.272566     0.000029    928.333491    932.219927
+64Ni and 86Kr alone give a tin-pair mass gap >= 103.337705 MeV
+Particle mass above maximum unscaled |C| (R1, R2 with BW Z, R3), MeV: 536.550  499.986  8.573
+v/2 + 50 m(D0) = 216351.820120 MeV. BW input uncertainty on M_H = 2.829 MeV
+Breit-Wigner M_H at alignment = 125.163920 GeV, PDG 2026 measured minus aligned = -33.920 MeV (exp. sigma 110)
+pole         M_H at alignment = 125.198048 GeV, PDG 2026 measured minus aligned = -68.048 MeV (exp. sigma 110)
+Separation from 116 m(D0) and (29/33)v, MeV: 30.380  23.015
+m(D0) MeV    scaled c_n    scaled c_p      kappa_min  limiting nucleus
+  1864.800    933.431879    931.368121    1.002486314  58Fe
+  1864.840    933.369379    931.470621    1.002498885  62Ni
+  1864.880    933.306879    931.573121    1.002511803  62Ni
