@@ -1,0 +1,46 @@
+[ 1] ok  double root: f(x0) = 0 on (m(r), U(r))
+[ 2] ok  double root: f'(x0) = 0 on (m(r), U(r))
+[ 3] ok  (m, U) solving the double-root equations is unique and equals eq. (2)
+[ 4] ok  r = 1: curve is (x - L^2/4)^3, m = 3L/4, U = 3L^2/4
+[ 5] ok  meson F-term dW0/dX = 0 at X = mu L / r on m = m(r)
+[ 6] ok  dU/dm = L/r = X/mu along the family
+[ 7] ok  W0 at the stationary point equals mu U
+[ 8] ok  F-terms have a unique finite solution
+[ 9] ok  X* = zeta mu L with zeta = t/(y mu L)
+[10] ok  m*/L = zeta/2 + 1/(4 zeta^2)  (eq. 6)
+[11] ok  holomorphic Hessian determinant = -y^2
+[12] ok  envelope: d W*/d mu at fixed (t, y) = partial_mu W at the vacuum
+[13] ok  U*/L^2 = zeta^2/4 + 1/(2 zeta)  (eq. 8)
+[14] ok  G* = mu L^2 / (4 zeta)  (eq. 8)
+[15] ok  regression: d/d mu at fixed zeta differs from eq. (8) by -zeta m*/L (it adds the derivative of the imposed tadpole)
+[16] ok  eq. (9a): m*/L - 3/4 = (zeta-1)^2 (2 zeta+1) / (4 zeta^2)
+[17] ok  eq. (9b): U*/L^2 - 3/4 = (zeta-1)^2 (zeta+2) / (4 zeta)
+[18] ok  eq. (10): U*/L^2 - m*/L = (zeta-1)^3 (zeta+1) / (4 zeta^2)
+[19] ok  expansions at zeta = 1 + eta: 3 eta^2/4, 3 eta^2/4, eta^3/2; G*/G*(1) = 1 - eta + O(eta^2)
+[20] ok  input-eliminated check: b^2/a^3 = 4 zeta^2 (zeta+1)^2/(2 zeta+1)^3 -> 16/27
+[21] ok  for real zeta > 0 both shifts in (9) are >= 0 with equality only at zeta = 1
+[22] ok  S'(0) = 0 and X'(0) = -f'(S0)/y
+[23] ok  m(tau)/L - 3/4 = (3/4) (tau f'(S0)/(y mu L))^2 + O(tau^3), independent of F''
+[24] ok  general tau H(S,X): m'(0) = y S'(0) = -H_X(S0, X0)
+[25] ok  q/Lambda_SQCD = 4^(1/5) (mu/Lambda)^(1/10) with q = sqrt(mu Lambda)
+[26] ok  K = 2 sqrt(X Xbar) gives K_{X Xbar} = 1/(2|X|)
+[27] ok  canonical fermion mass matrix at zeta = 1 is [[0, y sqrt(2 mu L)], [y sqrt(2 mu L), 0]] (W_XX = 0)
+[28] ok  both light multiplets have mass squared 2 |y|^2 mu Lambda at this order (positive mu, Lambda)
+[29] ok  m/L = 3/4 + 3s^2/4 - s^3/2 + ...,  U/L^2 = 3/4 + 3s^2/4 - s^3 + ...
+     eps        DeltaU/(L^2 eps^1.5)                     ratio (15)
+   1e-2   1.54301825723318894                      0.998527249134892749
+   1e-3   1.53994281332296775                      0.999851939594598074
+   1e-4   1.53963493080814497                      0.999985186063051367
+   1e-5   1.53960413917012909                      0.999998518527297619
+   1e-6   1.53960105997245688                      0.999999851851939643
+   1e-7   1.53960075205235094                      0.999999985185186063
+[30] ok  Delta U/(L^2 eps^1.5) -> 8/(3 sqrt 3) = 1.539600717839002 (|diff| < 1e-6 at eps = 1e-7)
+[31] ok  ratio (15) -> 1 (|diff| < 1e-7 at eps = 1e-7)
+[32] ok  r_+ = 1 + (2/sqrt3) sqrt(eps) + (4/9) eps + O(eps^1.5) solves m(r)/L = 3/4 + eps
+[33] ok  N' = 2, 3, 5: Lambda_L^3 = w lam S Lp^2 solves Lambda_L^{3N'} = (lam S)^{N'} Lp^{2N'} for all N' roots w
+[34] ok  the condensed sector is exactly a linear tadpole: t = -N' w lam Lp^2, no X dependence
+[35] ok  coupled F-terms: unique vacuum with zeta = -N' w lam Lp^2/(y mu L), m*/L = zeta/2 + 1/(4 zeta^2)
+[36] ok  second-sector condensate G' = (Lp/(2N')) dW/dLp = w lam S Lp^2 (= Lambda_L^3)
+[37] ok  lam -> lam0 (1+delta): zeta = 1 + delta, m*/L - 3/4 = 3 delta^2/4, U*/L^2 - 3/4 = 3 delta^2/4 + O(delta^3)
+[38] ok  first-order responses: G*/G*(0) = 1 - delta, G'/G'(0) = 1 + delta (+ O(delta^2))
+all 38 checks passed

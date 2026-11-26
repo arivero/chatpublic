@@ -20,9 +20,11 @@ The relations under discussion:
 | `notes/03_mechanisms.md` | requirements set by the audit and four mechanism classes |
 | `notes/04_error_check.md` | second pass: each alleged error re-checked against a primary source |
 | `notes/05_review.md` | review: inventory of the coincidences, the fusion side, the fission side, the 21 suggested explanations, tests in order |
+| `notes/sw_selector.md` | singlet selector for the one-flavour Argyres-Douglas point (section 9.3): exact vacuum, fixed-coupling condensates, quadratic sensitivity, 3/2 cusp of the fixed-mass family, a candidate tadpole sector; exact selection needs the input t = y mu Lambda |
 | `calculations/audit.py`, `audit_output.txt` | the reproducible audit (15 sections) |
 | `calculations/scale_links.py`, `scale_links_output.txt` | numbers of the unified document: common unit, running coupling, infrared fixed points, Casimir scaling, unification relations, duality bookkeeping, fermium half-lives |
 | `calculations/fission_yields_check.py`, `fission_yields_output.txt` | ENDF/B-VIII.0 post-neutron mass-yield centroids and maxima |
+| `calculations/sw_selector.py`, `sw_selector_output.txt` | 38 exact SymPy checks and the branch-resolved 75-digit cusp limit for `notes/sw_selector.md`, including the wrong-fixed-variable control |
 | `calculations/make_ame_csv.py` | converts the AME2020 table to `data/ame2020_mass_table.csv` |
 | `data/README.md` | provenance of every input, PDG values by edition |
 
@@ -42,12 +44,14 @@ The relations under discussion:
 12. Correction to the brief found on 13 November: the nuclear spin-orbit splitting has the sign of the Thomas term of the net potential and exceeds it 15 to 40 times; the opposite sign holds relative to the atomic formula.
 13. Weighting (13 November): precisions are recorded and carry little weight, following the cases of the Koide relation (exact to 1e-5, no host) and the Gell-Mann-Okubo relations (percent level, explained by SU(3)). The weight rests on the integers and landmarks, a hosting structure, and a second consequence. The bottom thresholds (Upsilon states and 2 m(B), 10.2 to 11.5 mass units) fall among the alpha-cluster nuclei between 10B and 12C and are left open; the top has no landmark.
 14. Aside on time scales (unified document, 11.5): W, Z and top decay in 0.08 to 0.14 fm/c, a few hundred times faster than the rupture of the neck; the Higgs lifetime (48 to 66 fm/c) matches the nucleon crossing time and the neck rupture, and its width of 3 to 4 MeV, set mostly by the bottom Yukawa coupling, is a nuclear energy.
+15. Singlet selector (26 November, `notes/sw_selector.md`): promoting the one-flavour mass to a singlet with a tadpole gives a unique vacuum with m/Lambda = zeta/2 + 1/(4 zeta^2), zeta = t/(y mu Lambda); the Argyres-Douglas value 3/4 requires t = y mu Lambda, an input of the model. Near it m and U move quadratically and the gluino condensate linearly. A second confining sector with N' massive flavours produces the linear tadpole exactly and leaves zeta a free ratio of the two sectors' scales. Novelty of singlet deformations is not claimed; the dictionary to R1-R3 is open.
 
 ## Reproduce
 
 ```
 python -I calculations/audit.py > calculations/audit_output.txt
 python -I calculations/fission_yields_check.py NFY_DIR SFY_DIR > calculations/fission_yields_output.txt
+python -I calculations/sw_selector.py > calculations/sw_selector_output.txt
 ```
 
 The audit reads `data/ame2020_mass_table.csv` (built from `mass_1.mas20.txt` with `make_ame_csv.py`; the checksum is in `data/README.md`). The yield check needs the two unpacked ENDF/B-VIII.0 sublibraries named in `data/README.md`.
