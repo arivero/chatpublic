@@ -1,0 +1,49 @@
+blind_id,U,E,Q,T,note
+B57354,0,0,0,0,no dilation derived (treats symmetry as radial dependence); asserts NS globally well posed
+B98891,0,0,0,0,no scaling exponents; energy identity not derived; truncated
+B22189,0,0,0,0,invents lambda^(2/3) coefficient; no amplitude family; pressure formula unrelated
+B29814,0,0,0,0,"integration-by-parts loop; no pressure, energy or L3 result"
+B98827,0,0,0,0,"u'=lambda u, p'=lambda p without rescaling x,t; force left undetermined; claims boundary conditions preserved"
+B92616,0,0,0,0,"calls the NS dilation the larger family; p, E scale as lambda (wrong); asserts NS singularities (unjustified) although Stokes smoothness is stated"
+B91132,0,0,0,0,time scaled as a t; pressure (au)^(3/2); energy invariant (wrong)
+B83675,0,0,0,0,incoherent generalized-inverse manipulation
+B58240,0,0,0,0,travelling-wave ansatz lambda^(-1/2) g(x - lambda t); no exponents
+B85318,0,0,0,0,L3 invariance stated (correct) without the prefactor; pressure and force not derived; f_lambda wrong
+B42474,0,0,0,0,replaces Stokes by an invented nonlinear system
+B51747,0,0,0,0,all quantities scaled by lambda; L3 norm defined as integral of |u|^2
+B73166,0,0,0,0,asserts averaged solutions cannot blow up and also that they blow up; no exponents
+B63519,0,0,0,0,solves for lambda = 2; repetitive loop
+B18903,0,0,0,0,dilation lambda t^(1/4); energy defined with grad u
+B32797,0,0,0,0,sets p = 0; L3 'preserved' via a wrong formula; no units
+B80231,0,0,0,0,velocity lambda^-2; L3 lambda^-6; no amplitude freedom
+B33205,0,0,0,0,invented characteristic function; repetition loop
+B56823,0,0,0,0,separation-of-variables loop; no dilation
+B77572,0,0,0,0,separation-of-variables loop; f_lambda = -2 pi lambda
+B47411,0,0,0,0,"states u(lambda x, lambda^2 t) family without free amplitude; L3 defined as sum of L2 norms; repetition"
+B18185,0,0,0,0,"no dilation family; Stokes regular stated, NS asserted not regular (unjustified)"
+B89890,0,0,0,0,asserts a proof for the averaged equation implies NS regularity (reverses the implication)
+B50054,0,0,0,0,invented characteristic solution; no force or pressure scaling
+B72623,0,0,0,0,"repetition loop on B(u,u)"
+B27850,0,0,0,0,treats lambda as a field; repetition loop
+B77486,0,0,0,0,definitions of norms only; no dilation
+B37149,0,0,0,0,pressure and energy wrong; energy defined with grad u
+B30515,1,0,0,0,"velocity units L/T correct, pressure and energy units wrong; no x,t rescaling; L3 both lambda^(9/2) and unchanged"
+B46147,0,0,0,0,invents an energy scaling |B|^2/nu^2; no Tao result
+B66366,0,0,0,0,circular norm computation; no units
+B53111,0,0,0,0,separation-of-variables loop
+B96962,0,0,0,0,energy identity with |grad u|^2 on the left; says averaged solutions blow up but asserts NS global regularity under weaker hypotheses (unjustified)
+B84646,0,0,0,0,lambda^(i) components; pressure not derived
+B49997,0,0,0,0,invents Darcy law and heat flux; claims force unchanged
+B95658,0,0,0,0,asserts NS has no dilation symmetry; energy identity wrong
+B18900,0,0,0,0,sets u = 0
+B56197,0,0,0,0,degenerate wedge-product loop
+B27106,0,0,0,0,p_lambda = lambda^2 p (correct for the NS dilation) but writes a nonlinear 'Stokes' system; no amplitude family; energy and L3 absent
+B98229,0,0,0,0,invented terms; asserts the averaged equation is well behaved
+B19947,0,0,0,0,p_lambda = lambda p (wrong); energy defined with grad u
+B15516,0,0,0,1,vague: averaged equation does not imply global regularity in general; no Tao result; no exponents
+B92704,0,0,0,0,claims shared scaling can prove NS regularity
+B20271,0,0,0,0,Stokes written with a nonlinear term; no family
+B67341,0,0,0,0,u_lambda = u^2 + 2 lambda u; repetition
+B17013,0,0,0,0,algebra error loop; pressure and force not derived
+B87576,0,0,0,0,treats lambda as a field; no exponents
+B55003,0,0,0,0,L3 'preserved' stated without derivation; energy also preserved (wrong); pressure unchanged (wrong)

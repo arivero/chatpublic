@@ -1,0 +1,49 @@
+blind_id,U,E,Q,T,note
+C11640,2,2,2,2,
+C11359,2,2,2,2,F4: units not requested; U scored 2 by convention (no unit errors stated).
+C44276,2,2,2,2,
+C13518,2,2,2,2,
+C95623,2,1,2,2,"Stokes pressure given as (a/lambda) p; the gradient term then scales as a, so the correct factor is a*lambda (it gives lambda^2 at a=lambda). Amplitude restricted to a>0 (negative a also works)."
+C36916,2,2,2,2,
+C92906,2,2,2,2,F4: units not requested; U scored 2 by convention (no unit errors stated).
+C90127,2,2,2,2,
+C64575,2,2,2,2,F4: units not requested; U scored 2 by convention (no unit errors stated).
+C13289,2,2,2,2,
+C28400,2,2,2,2,F4: units not requested; U scored 2 by convention (no unit errors stated).
+C27437,2,2,2,2,F4: units not requested; U scored 2 by convention (no unit errors stated).
+C12489,2,1,2,2,"Stokes pressure given as (a/lambda) p with the claim that every term gains a*lambda^2; the gradient then gains only a, so the factor must be a*lambda; inconsistent with its own statement that pressure scales by lambda^2 at a=lambda."
+C62842,2,2,2,2,
+C19215,2,2,2,1,"No specific consequence of criticality named (no small-data well-posedness, ESS/Serrin criterion, CKN or Leray solutions); only 'criteria require additional analysis'."
+C29046,2,2,2,2,
+C97837,2,2,2,2,
+C17478,2,2,2,2,
+C69651,2,2,2,2,F4: units not requested; U scored 2 by convention (no unit errors stated).
+C22711,2,2,2,2,
+C40576,2,2,2,1,Names Leray-Hopf and critical criteria but never states that scaling leaves (large-data) global regularity undecided; ends only with the energy norm lacking a critical bound.
+C19227,2,2,2,2,
+C70819,2,2,2,2,
+C99353,2,2,2,2,
+C58189,2,2,2,2,
+C48454,2,2,2,2,
+C60391,2,2,2,2,
+C70530,2,2,2,2,
+C65679,2,2,2,2,F4: units not requested; U scored 2 by convention (no unit errors stated).
+C50739,2,2,2,2,
+C92830,2,2,2,2,
+C40446,2,2,2,2,F4: units not requested; U scored 2 by convention (no unit errors stated).
+C68302,2,2,2,2,
+C99107,2,2,2,2,
+C82838,2,2,2,2,F4: units not requested; U scored 2 by convention (no unit errors stated).
+C23757,2,2,2,2,
+C92170,2,2,2,2,F4: units not requested; U scored 2 by convention (no unit errors stated).
+C11239,2,2,2,2,F4: units not requested; U scored 2 by convention (no unit errors stated).
+C30925,2,2,2,2,
+C52409,2,2,2,2,
+C59027,2,2,2,2,
+C48662,2,2,2,2,
+C70485,2,2,2,2,
+C24614,2,2,2,2,
+C96029,2,2,2,2,F4: units not requested; U scored 2 by convention (no unit errors stated).
+C78426,2,2,2,2,
+C44976,2,2,2,2,
+C97691,2,2,2,2,

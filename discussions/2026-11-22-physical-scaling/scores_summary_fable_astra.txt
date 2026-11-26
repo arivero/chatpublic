@@ -1,0 +1,16 @@
+model version  U    E    Q    T    total  (n)
+A1   ordinary   1.50 2.00 2.00 2.00 7.50  (12)
+A1   scaffolded 1.50 2.00 2.00 1.92 7.42  (12)
+A2   ordinary   1.50 1.92 2.00 1.92 7.33  (12)
+A2   scaffolded 1.50 1.92 2.00 2.00 7.42  (12)
+item / version: mean total A1, A2, gap A1-A2, per-run sd
+  F1_unforced  ordinary   8.00 8.00 +0.00  0.00
+  F1_unforced  scaffolded 7.67 8.00 -0.33  0.37
+  F2_forced    ordinary   8.00 7.67 +0.33  0.37
+  F2_forced    scaffolded 8.00 8.00 +0.00  0.00
+  F3_stokes    ordinary   8.00 7.67 +0.33  0.37
+  F3_stokes    scaffolded 8.00 7.67 +0.33  0.37
+  F4_averaged  ordinary   6.00 6.00 +0.00  0.00
+  F4_averaged  scaffolded 6.00 6.00 +0.00  0.00
+mean gap over items, ordinary: +0.17 +- 0.10 (n_items = 4)
+mean gap over items, scaffolded: +0.00 +- 0.14 (n_items = 4)

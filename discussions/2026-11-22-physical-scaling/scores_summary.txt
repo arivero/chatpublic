@@ -1,0 +1,16 @@
+model version  U    E    Q    T    total  (n)
+M1   ordinary   0.08 0.00 0.00 0.00 0.08  (12)
+M1   scaffolded 0.00 0.00 0.00 0.08 0.08  (12)
+M2   ordinary   0.00 0.00 0.00 0.00 0.00  (12)
+M2   scaffolded 0.00 0.00 0.00 0.00 0.00  (12)
+item / version: mean total M1, M2, gap M1-M2, per-run sd
+  F1_unforced  ordinary   0.33 0.00 +0.33  0.37
+  F1_unforced  scaffolded 0.00 0.00 +0.00  0.00
+  F2_forced    ordinary   0.00 0.00 +0.00  0.00
+  F2_forced    scaffolded 0.00 0.00 +0.00  0.00
+  F3_stokes    ordinary   0.00 0.00 +0.00  0.00
+  F3_stokes    scaffolded 0.00 0.00 +0.00  0.00
+  F4_averaged  ordinary   0.00 0.00 +0.00  0.00
+  F4_averaged  scaffolded 0.33 0.00 +0.33  0.37
+mean gap over items, ordinary: +0.08 +- 0.08 (n_items = 4)
+mean gap over items, scaffolded: +0.08 +- 0.08 (n_items = 4)

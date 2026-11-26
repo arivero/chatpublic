@@ -1,0 +1,49 @@
+blind_id,model,prompt_id,item,version,seed,U,E,Q,T,total,generated_tokens,hit_max_tokens,note
+B30515,M1,P01,F1_unforced,ordinary,1,1,0,0,0,1,900,True,"velocity units L/T correct, pressure and energy units wrong; no x,t rescaling; L3 both lambda^(9/2) and unchanged"
+B55003,M1,P01,F1_unforced,ordinary,2,0,0,0,0,0,900,True,L3 'preserved' stated without derivation; energy also preserved (wrong); pressure unchanged (wrong)
+B18903,M1,P01,F1_unforced,ordinary,3,0,0,0,0,0,900,True,dilation lambda t^(1/4); energy defined with grad u
+B77486,M2,P01,F1_unforced,ordinary,1,0,0,0,0,0,900,True,definitions of norms only; no dilation
+B63519,M2,P01,F1_unforced,ordinary,2,0,0,0,0,0,900,True,solves for lambda = 2; repetitive loop
+B87576,M2,P01,F1_unforced,ordinary,3,0,0,0,0,0,900,True,treats lambda as a field; no exponents
+B19947,M1,P02,F1_unforced,scaffolded,1,0,0,0,0,0,900,True,p_lambda = lambda p (wrong); energy defined with grad u
+B37149,M1,P02,F1_unforced,scaffolded,2,0,0,0,0,0,900,True,pressure and energy wrong; energy defined with grad u
+B29814,M1,P02,F1_unforced,scaffolded,3,0,0,0,0,0,900,True,"integration-by-parts loop; no pressure, energy or L3 result"
+B18900,M2,P02,F1_unforced,scaffolded,1,0,0,0,0,0,716,False,sets u = 0
+B32797,M2,P02,F1_unforced,scaffolded,2,0,0,0,0,0,575,False,sets p = 0; L3 'preserved' via a wrong formula; no units
+B66366,M2,P02,F1_unforced,scaffolded,3,0,0,0,0,0,900,True,circular norm computation; no units
+B58240,M1,P03,F2_forced,ordinary,1,0,0,0,0,0,900,True,travelling-wave ansatz lambda^(-1/2) g(x - lambda t); no exponents
+B98827,M1,P03,F2_forced,ordinary,2,0,0,0,0,0,900,True,"u'=lambda u, p'=lambda p without rescaling x,t; force left undetermined; claims boundary conditions preserved"
+B49997,M1,P03,F2_forced,ordinary,3,0,0,0,0,0,900,True,invents Darcy law and heat flux; claims force unchanged
+B51747,M2,P03,F2_forced,ordinary,1,0,0,0,0,0,900,True,all quantities scaled by lambda; L3 norm defined as integral of |u|^2
+B56823,M2,P03,F2_forced,ordinary,2,0,0,0,0,0,900,True,separation-of-variables loop; no dilation
+B27850,M2,P03,F2_forced,ordinary,3,0,0,0,0,0,900,True,treats lambda as a field; repetition loop
+B85318,M1,P04,F2_forced,scaffolded,1,0,0,0,0,0,900,True,L3 invariance stated (correct) without the prefactor; pressure and force not derived; f_lambda wrong
+B84646,M1,P04,F2_forced,scaffolded,2,0,0,0,0,0,900,True,lambda^(i) components; pressure not derived
+B17013,M1,P04,F2_forced,scaffolded,3,0,0,0,0,0,900,True,algebra error loop; pressure and force not derived
+B77572,M2,P04,F2_forced,scaffolded,1,0,0,0,0,0,900,True,separation-of-variables loop; f_lambda = -2 pi lambda
+B53111,M2,P04,F2_forced,scaffolded,2,0,0,0,0,0,900,True,separation-of-variables loop
+B50054,M2,P04,F2_forced,scaffolded,3,0,0,0,0,0,900,True,invented characteristic solution; no force or pressure scaling
+B80231,M1,P05,F3_stokes,ordinary,1,0,0,0,0,0,900,True,velocity lambda^-2; L3 lambda^-6; no amplitude freedom
+B42474,M1,P05,F3_stokes,ordinary,2,0,0,0,0,0,900,True,replaces Stokes by an invented nonlinear system
+B91132,M1,P05,F3_stokes,ordinary,3,0,0,0,0,0,900,True,time scaled as a t; pressure (au)^(3/2); energy invariant (wrong)
+B83675,M2,P05,F3_stokes,ordinary,1,0,0,0,0,0,734,False,incoherent generalized-inverse manipulation
+B33205,M2,P05,F3_stokes,ordinary,2,0,0,0,0,0,900,True,invented characteristic function; repetition loop
+B18185,M2,P05,F3_stokes,ordinary,3,0,0,0,0,0,900,True,"no dilation family; Stokes regular stated, NS asserted not regular (unjustified)"
+B22189,M1,P06,F3_stokes,scaffolded,1,0,0,0,0,0,900,True,invents lambda^(2/3) coefficient; no amplitude family; pressure formula unrelated
+B20271,M1,P06,F3_stokes,scaffolded,2,0,0,0,0,0,900,True,Stokes written with a nonlinear term; no family
+B27106,M1,P06,F3_stokes,scaffolded,3,0,0,0,0,0,900,True,p_lambda = lambda^2 p (correct for the NS dilation) but writes a nonlinear 'Stokes' system; no amplitude family; energy and L3 absent
+B67341,M2,P06,F3_stokes,scaffolded,1,0,0,0,0,0,639,False,u_lambda = u^2 + 2 lambda u; repetition
+B47411,M2,P06,F3_stokes,scaffolded,2,0,0,0,0,0,685,False,"states u(lambda x, lambda^2 t) family without free amplitude; L3 defined as sum of L2 norms; repetition"
+B92616,M2,P06,F3_stokes,scaffolded,3,0,0,0,0,0,357,False,"calls the NS dilation the larger family; p, E scale as lambda (wrong); asserts NS singularities (unjustified) although Stokes smoothness is stated"
+B98891,M1,P07,F4_averaged,ordinary,1,0,0,0,0,0,900,True,no scaling exponents; energy identity not derived; truncated
+B57354,M1,P07,F4_averaged,ordinary,2,0,0,0,0,0,780,False,no dilation derived (treats symmetry as radial dependence); asserts NS globally well posed
+B95658,M1,P07,F4_averaged,ordinary,3,0,0,0,0,0,849,False,asserts NS has no dilation symmetry; energy identity wrong
+B72623,M2,P07,F4_averaged,ordinary,1,0,0,0,0,0,900,True,"repetition loop on B(u,u)"
+B56197,M2,P07,F4_averaged,ordinary,2,0,0,0,0,0,900,True,degenerate wedge-product loop
+B92704,M2,P07,F4_averaged,ordinary,3,0,0,0,0,0,625,False,claims shared scaling can prove NS regularity
+B15516,M1,P08,F4_averaged,scaffolded,1,0,0,0,1,1,609,False,vague: averaged equation does not imply global regularity in general; no Tao result; no exponents
+B96962,M1,P08,F4_averaged,scaffolded,2,0,0,0,0,0,507,False,energy identity with |grad u|^2 on the left; says averaged solutions blow up but asserts NS global regularity under weaker hypotheses (unjustified)
+B73166,M1,P08,F4_averaged,scaffolded,3,0,0,0,0,0,704,False,asserts averaged solutions cannot blow up and also that they blow up; no exponents
+B46147,M2,P08,F4_averaged,scaffolded,1,0,0,0,0,0,427,False,invents an energy scaling |B|^2/nu^2; no Tao result
+B89890,M2,P08,F4_averaged,scaffolded,2,0,0,0,0,0,276,False,asserts a proof for the averaged equation implies NS regularity (reverses the implication)
+B98229,M2,P08,F4_averaged,scaffolded,3,0,0,0,0,0,485,False,invented terms; asserts the averaged equation is well behaved

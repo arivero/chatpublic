@@ -1,0 +1,20 @@
+Agreement between grades_fable_astra.csv and grades_opus_astra.csv (48 answers)
+dimension  exact agreement
+  U        36/48 (0.750)
+  E        48/48 (1.000)
+  Q        48/48 (1.000)
+  T        48/48 (1.000)
+  all four 36/48 (0.750)
+answers with any difference: blind id, model, prompt, item, version, marks A (U E Q T), marks B
+  C64575 A1 P07 F4_averaged ordinary  0 2 2 2  |  2 2 2 2
+  C82838 A1 P07 F4_averaged ordinary  0 2 2 2  |  2 2 2 2
+  C92170 A1 P07 F4_averaged ordinary  0 2 2 2  |  2 2 2 2
+  C28400 A2 P07 F4_averaged ordinary  0 2 2 2  |  2 2 2 2
+  C92906 A2 P07 F4_averaged ordinary  0 2 2 2  |  2 2 2 2
+  C96029 A2 P07 F4_averaged ordinary  0 2 2 2  |  2 2 2 2
+  C11359 A1 P08 F4_averaged scaffolded  0 2 2 2  |  2 2 2 2
+  C65679 A1 P08 F4_averaged scaffolded  0 2 2 2  |  2 2 2 2
+  C69651 A1 P08 F4_averaged scaffolded  0 2 2 2  |  2 2 2 2
+  C11239 A2 P08 F4_averaged scaffolded  0 2 2 2  |  2 2 2 2
+  C27437 A2 P08 F4_averaged scaffolded  0 2 2 2  |  2 2 2 2
+  C40446 A2 P08 F4_averaged scaffolded  0 2 2 2  |  2 2 2 2

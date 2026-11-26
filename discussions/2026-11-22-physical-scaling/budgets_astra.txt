@@ -1,0 +1,6 @@
+model version     n  wall s (sum)  wall s (mean)  answer chars (mean)  tokens_used_total (mean)  tokens_used_total (sum)
+A1   ordinary    12        391.3           32.6                 3229            6136         73636
+A1   scaffolded  12        417.1           34.8                 3099            5286         63432
+A2   ordinary    12        265.7           22.1                 2828           12433        149193
+A2   scaffolded  12        279.1           23.3                 2885           14339        172071
+totals: exit_code nonzero in 0, web_searches nonzero in 0, shell_commands nonzero in 0; empty answers 0

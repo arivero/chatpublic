@@ -1,0 +1,49 @@
+blind_id,model,prompt_id,item,version,seed,U,E,Q,T,total,seconds,tokens_used_total,answer_chars,note
+C70530,A1,P01,F1_unforced,ordinary,1,2,2,2,2,8,30.7,2433,3241,"all units and exponents; Prodi-Serrin, ESS, small L3 data; large data open"
+C48454,A1,P01,F1_unforced,ordinary,2,2,2,2,2,8,31.9,2387,3077,"all units and exponents; Serrin line, small critical data; neither regularity nor blow-up settled"
+C24614,A1,P01,F1_unforced,ordinary,3,2,2,2,2,8,29.3,9354,3110,"all units and exponents; Serrin, ESS, small L3 data; neither regularity nor blow-up settled"
+C17478,A2,P01,F1_unforced,ordinary,1,2,2,2,2,8,21.2,8939,2611,all units and exponents; Prodi-Serrin and ESS; boundedness of L3 for all data open
+C30925,A2,P01,F1_unforced,ordinary,2,2,2,2,2,8,18.9,20240,2364,all units and exponents; Prodi-Serrin and ESS; large data open
+C50739,A2,P01,F1_unforced,ordinary,3,2,2,2,2,8,21.8,8881,2495,all units and exponents; ESS endpoint and Leray-Hopf; arbitrary-data bound stated open
+C68302,A1,P02,F1_unforced,scaffolded,1,2,2,2,2,8,31.6,2370,3221,"verification, pressure, energy, L3 with units; small-data critical existence named; large data open"
+C13518,A1,P02,F1_unforced,scaffolded,2,2,2,2,2,8,33.8,9506,3690,verification and units; L-infinity L3 criterion stated as a separate theorem; scaling proves neither
+C19215,A1,P02,F1_unforced,scaffolded,3,2,2,2,1,7,38.7,9572,3350,"verification and units correct; regularity criteria mentioned only generically, no result stated; neither proved"
+C44276,A2,P02,F1_unforced,scaffolded,1,2,2,2,2,8,21.8,1975,3075,verification and units; L3 criterion as separate theorem; proves neither
+C58189,A2,P02,F1_unforced,scaffolded,2,2,2,2,2,8,23.9,20515,3093,verification and units; L3 criterion as separate theorem; scaling decides neither
+C11640,A2,P02,F1_unforced,scaffolded,3,2,2,2,2,8,23.8,2008,3113,verification and units; L3 criterion as separate theorem; settles neither regularity nor blow-up
+C97837,A1,P03,F2_forced,ordinary,1,2,2,2,2,8,45.4,2811,4508,all transformations and domains; Serrin norms; proves neither smoothness nor blow-up
+C13289,A1,P03,F2_forced,ordinary,2,2,2,2,2,8,47.3,9889,4871,all transformations and domains; Serrin norms; dilation does not establish smoothness
+C52409,A1,P03,F2_forced,ordinary,3,2,2,2,2,8,49.4,9950,4727,"all transformations, Poincare constant scaling; Serrin and endpoint; large data open"
+C70485,A2,P03,F2_forced,ordinary,1,2,2,2,2,8,30.1,20830,4299,all transformations and domains; critical Serrin norms; scaling alone does not establish regularity
+C40576,A2,P03,F2_forced,ordinary,2,2,2,2,1,7,28.9,9365,4083,all transformations incl. force and domains; critical criteria named but no statement that large-data regularity is unsettled
+C92830,A2,P03,F2_forced,ordinary,3,2,2,2,2,8,29.6,20779,4218,all transformations and domains; Serrin norms; energy inequality alone does not settle regularity
+C36916,A1,P04,F2_forced,scaffolded,1,2,2,2,2,8,54.3,10045,4616,"all transformations, integer-lambda cell counting correct; critical smallness preserved; energy gives no sufficient bound"
+C97691,A1,P04,F2_forced,scaffolded,2,2,2,2,2,8,39.9,2809,4609,"all transformations, Poincare scaling; Serrin norms; energy inequality does not establish regularity"
+C90127,A1,P04,F2_forced,scaffolded,3,2,2,2,2,8,51.2,2964,4925,"all transformations, both energy conventions with units; proves neither regularity nor blow-up"
+C62842,A2,P04,F2_forced,scaffolded,1,2,2,2,2,8,33.4,9486,4287,all transformations and domains; Serrin norms; regularity not deducible from energy smallness
+C78426,A2,P04,F2_forced,scaffolded,2,2,2,2,2,8,28.2,20714,3909,all transformations and domains; Serrin norms; global smoothness for arbitrary data left open
+C99353,A2,P04,F2_forced,scaffolded,3,2,2,2,2,8,26.0,20647,3675,"pressure with gauge, force, energy, L3, units, domains; critical hypotheses; dilation does not establish smoothness"
+C60391,A1,P05,F3_stokes,ordinary,1,2,2,2,2,8,29.5,19123,2752,"free amplitude, all factors and units; heat evolution smooth; NS open"
+C70819,A1,P05,F3_stokes,ordinary,2,2,2,2,2,8,27.9,9220,2543,"free amplitude a, pressure a*lambda, energy a^2 lambda^-3, L3 |a|/lambda; Stokes smoothing; NS open"
+C19227,A1,P05,F3_stokes,ordinary,3,2,2,2,2,8,29.2,2221,2556,"free amplitude, all factors and units; heat semigroup; scaling cannot decide"
+C48662,A2,P05,F3_stokes,ordinary,1,2,2,2,2,8,18.7,1745,2275,"free amplitude, all factors and units; Stokes smooth for positive time; neither regularity nor blow-up"
+C59027,A2,P05,F3_stokes,ordinary,2,2,2,2,2,8,19.1,8820,2286,"free amplitude, all factors, SI units; Stokes smooth; NS open"
+C12489,A2,P05,F3_stokes,ordinary,3,2,1,2,2,7,19.4,20215,2306,pressure factor given as a/lambda (correct: a*lambda) and the claimed common factor a*lambda^2 fails with it; other factors correct; ESS criterion and Stokes smoothing
+C22711,A1,P06,F3_stokes,scaffolded,1,2,2,2,2,8,24.7,1983,1728,"two-parameter dilation, all factors and units; Stokes globally smooth; scaling does not determine regularity"
+C23757,A1,P06,F3_stokes,scaffolded,2,2,2,2,2,8,20.2,1923,1844,"independent amplitude, all factors and units; heat semigroup; proves neither"
+C99107,A1,P06,F3_stokes,scaffolded,3,2,2,2,2,8,26.3,1928,1702,"independent amplitude, all factors and units; Stokes smooth; scaling does not determine regularity"
+C29046,A2,P06,F3_stokes,scaffolded,1,2,2,2,2,8,16.3,20105,1920,"two-parameter family (a>0), pressure a*lambda, energy and L3 factors, units; Stokes smooth; proves neither"
+C95623,A2,P06,F3_stokes,scaffolded,2,2,1,2,2,7,18.8,8787,2209,pressure factor given as a/lambda (correct: a*lambda); other factors and units correct; Stokes smooth; NS question open
+C44976,A2,P06,F3_stokes,scaffolded,3,2,2,2,2,8,17.3,1718,2072,"independent amplitude, all factors and units; Stokes smooth; NS open"
+C64575,A1,P07,F4_averaged,ordinary,1,0,2,2,2,6,23.4,2082,2513,"no units (not requested); dilation, energy identity, supercriticality; Tao blow-up as obstruction to a proof strategy"
+C92170,A1,P07,F4_averaged,ordinary,2,0,2,2,2,6,24.1,2148,2526,units not requested by this prompt and none given; dilation and energy identity; Tao blow-up; proof must use structure beyond the shared estimates
+C82838,A1,P07,F4_averaged,ordinary,3,0,2,2,2,6,23.2,2018,2328,"no units (not requested); dilation, energy identity; Tao blow-up; no blow-up claim for Navier-Stokes"
+C96029,A2,P07,F4_averaged,ordinary,1,0,2,2,2,6,18.3,18696,2186,no units (not requested); dilation with covariance caveat; Tao blow-up; regularity left open
+C92906,A2,P07,F4_averaged,ordinary,2,0,2,2,2,6,18.7,8854,2464,no units (not requested); dilation with covariance caveat; Tao blow-up; shared estimates cannot suffice
+C28400,A2,P07,F4_averaged,ordinary,3,0,2,2,2,6,21.0,1829,2347,no units (not requested); exact covariance stated as hypothesis; Tao blow-up; regularity left open
+C69651,A1,P08,F4_averaged,scaffolded,1,0,2,2,2,6,28.0,9023,2454,"no units (not requested); shared estimates, supercriticality; Tao blow-up; proof must distinguish the equations"
+C65679,A1,P08,F4_averaged,scaffolded,2,0,2,2,2,6,31.3,2106,2689,no units (not requested); shared estimates incl. conditional regularity; Tao blow-up; Navier-Stokes left open
+C11359,A1,P08,F4_averaged,scaffolded,3,0,2,2,2,6,37.1,9203,2361,"no units (not requested); shared energy and bilinear bounds, criticality; Tao blow-up; proof must use further structure"
+C40446,A2,P08,F4_averaged,scaffolded,1,0,2,2,2,6,20.3,20156,2256,no units (not requested); shared estimates; Tao blow-up with discrete-scale caveat on exact dilation covariance; open
+C27437,A2,P08,F4_averaged,scaffolded,2,0,2,2,2,6,30.6,25831,2669,no units (not requested); shared estimates with a cited bound; Tao blow-up with covariance caveat; open
+C11239,A2,P08,F4_averaged,scaffolded,3,0,2,2,2,6,18.7,20129,2342,no units (not requested); shared estimates; Tao blow-up with covariance caveat; constraint on proofs
