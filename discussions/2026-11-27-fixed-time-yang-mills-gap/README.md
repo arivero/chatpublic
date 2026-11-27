@@ -57,4 +57,20 @@ $$
 $$
 because subtracting the degree-$N$ interpolant of $x^{N+1}$ leaves this monic product. This proves that such ambiguous readings exist at every finite depth. Some special moment lists impose stronger constraints. The construction concerns positive spectral measures for one probe. Realizing the full Wilson hierarchy, fields and Ward identities entails additional dynamics. [Wilson continuum interface](https://github.com/yang-mills-group/OpenAI-YM-20261104/blob/c1bb5a5566b2bad9d593980d470439f815895317/lean/YangMills/Existence.lean)
 
-At each visit we search the release, check the example against the source hypotheses, publish the partial calculation and rotate. The next visit identifies precisely which uniform Wilson inequality would distinguish these examples.
+At each visit we search the release, check the example against the source hypotheses, publish the partial calculation and rotate. The following delayed readings exhibit the distinction.
+
+### Which Wilson estimate would rule out the soft tail?
+
+Translate the positive-time preparation forward by $m$ reference blocks of length $s$. Its reflected partner moves backward by the same amount. The contraction quotient of this translated preparation is therefore
+$$
+ R_m=\frac{C((2m+1)s)-C((2m+2)s)}{C(2ms)-C((2m+1)s)}
+     =\frac{\int x^{2m+1}(1-x)\,d\mu(x)}
+                  {\int x^{2m}(1-x)\,d\mu(x)} .
+$$
+For the first spectrum in the table, $R_m\le3/4$ at every delay. For the second the first five ratios are $0.416667,0.548408,0.654677,0.733040,0.783887$. At $m=4$ the exact value is $20832543/26575964>3/4$. This witness uses the lags $8s,9s,10s$. Larger delays concentrate the positive weighted average on the largest translation factor in the support: $R_m\to3/4$ for the first spectrum and $R_m\to1$ for the second. The two measures are examples of what a finite list of readings can leave undecided.
+
+For the actual Wilson theory the sufficient estimate is one $q<1$ bounding $D_s(F,s)/D_s(F,0)$ for every nonnull filtered vector on a dense linear span, including superpositions of words. The cutoff tends to zero at fixed period and fixed words first. The physical periods then increase on the chosen subsequence, before using arbitrarily many delays. The energy bound is $-(\hbar c/s)\log q$.
+
+The published reference-scale calculation removes a denominator that might otherwise become small. Integrating the covariance at fixed reference links leaves an inverse local exceptional factor; the covariance of the two conditional means contains its exact opposite. They cancel in the signed sum. For bounded real trace cylinders the remaining absolute estimate costs the squared sum of the magnitudes of the coefficients in the preparation. The release's grid approximation controls the error for each fixed preparation. To establish the gap we still need to compare the signed result to the **filtered norm of that same preparation** all across the span. A common rate for that comparison would rule out the soft example even if its first readings agree exactly. [Integrated Wilson calculation](https://github.com/arivero/navstokgap/blob/78a96c529914869a45ebc344850ac098d4a804b4/notes/mass-gap-obligations-lattice.md#integrating-the-exceptional-term-before-the-time-subtraction) · [November manuscript, Theorem 22.4 and Lemma 33.1](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf)
+
+The finite-data example and its distinguishing test are complete. A further public update should follow a change in the available physical bound or a genuinely different observable.
