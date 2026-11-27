@@ -1,6 +1,7 @@
 # chatpublic
 this is a generic repo for chats with the ai that could be of public interest too
 
+- [A fixed-time test for the Yang–Mills mass gap](discussions/2026-11-27-fixed-time-yang-mills-gap/README.md) follows a difference of reflected Wilson correlations through blocking and identifies the uniform estimate still needed for a physical gap.
 - [Quark–diquark and lepton–meson research notebook](discussions/2026-10-11-quark-antiquark-open-string/README.md): source conversations, curated notes, a working blackboard, reproducible calculations, and an independent manuscript reconstruction.
 - [AI, chiral gauge theories, and Craig's lattice measure](discussions/2026-10-14-ai-chiral-gauge/README.md): submission review, reproducible GCC checks, a bounded five-hour 4D campaign with Dirac controls, and the linked conversation.
 - [Nuclear and particle mass scales: tin sums, the charm threshold and fission modes](discussions/2026-11-12-nuclear-particle-mass-scales/README.md): the brief, two archived replies from other agents, a reproducible audit against AME2020 and PDG 2025-2026, errata, executed and proposed checks, and a [unified discussion](discussions/2026-11-12-nuclear-particle-mass-scales/unified_discussion.md) with the mathematics of each point and the routes that tie Higgs-originated to QCD-originated masses.
