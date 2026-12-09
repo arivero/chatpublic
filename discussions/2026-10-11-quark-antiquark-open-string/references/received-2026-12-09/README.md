@@ -4,6 +4,7 @@ The title page credits the **Carbon–Neon–Fable–Astra Collaboration** and d
 
 - [Read the paper (PDF, 15 pages)](fc.pdf)
 - [Complete original TeX source](fc.tex)
+- [Scientific evaluation and uses in the active physics repositories](../../blackboard/017_flavor_color_cosets.md)
 
 The archived source is 85,942 bytes. Its SHA-256 digest is `6c9083b0cf43b23ca1d45443ac6445b672dc23f5d852a5bc83ebb12739aed796`. It includes seven numbered sections, two appendices and 52 bibliography entries.
 

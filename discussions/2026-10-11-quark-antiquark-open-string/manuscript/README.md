@@ -1,5 +1,7 @@
 # Living research paper
 
+**9 December 2026, version 0.14.** The [SO(32) section](sbootstrap_so32.tex) now compares the proposed flag product with the pion scattering slope and gives the rotated charged-lepton component in Eq. (49). [Supplied paper](../references/received-2026-12-09/README.md) · [Evaluation and derivation](../blackboard/017_flavor_color_cosets.md)
+
 **11 November 2026, version 0.13:** the closing sentences of the paragraph added in version 0.12 are rewritten. A string that is a point in the noncompact directions has a spread set by its slope alone, negligible for the fundamental string of this setting; the open question is the origin of the hadronic length of the bosonic partners. The change follows an objection of the user.
 
 **10 November 2026, version 0.12:** one paragraph added to the [section on nine dimensions](nine_dimensions.tex), on strings that are points in the noncompact directions: stretched strings from a Wilson line proportional to charge, and single-label strings pinned to a winding label. See [blackboard 016](../blackboard/016_strings_as_points_pinned_and_stretched.md). It answers a question of the user; conditional and unreviewed.

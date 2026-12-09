@@ -179,6 +179,10 @@ Paper v0.12 adds one paragraph to the section on nine dimensions.
 
 **Two clarifications, 11 November.** The user asked what the "quantum spread" of the summary meant, and then how it differs from zitterbewegung. Blackboard 016 now derives the spread as zero-point motion of the vibration modes, ⟨q_n²⟩ = ħc/(πTn) independent of the length, and adds the comparison: zitterbewegung belongs to the spin part of a structureless particle and shows up only through loops, while the shape modes of a string are single-particle excitations exchanged at tree level. The criterion for a physical size is the tower of excited states at spacing 1/α′.
 
+## 9 December 2026 — flavour–colour manuscript
+
+The complete December manuscript credited to the Carbon–Neon–Fable–Astra Collaboration was supplied for public archiving and scientific evaluation. The 15-page PDF was built from the original TeX. The evaluation records both decay-constant fit objectives, the full two-state lepton curvature, the conditional Goldstino width bound, and the links to the four projects that use the results. The living paper incorporates the charged-current derivation in v0.14. [Source and PDF](../references/received-2026-12-09/README.md) · [Evaluation](../blackboard/017_flavor_color_cosets.md)
+
 ## Ongoing note-taking convention
 
 ### Deferred radius calculation — historical request, 12 October 2026
