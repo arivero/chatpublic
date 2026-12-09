@@ -1,0 +1,538 @@
+\documentclass[10pt, a4paper]{article}
+\usepackage[a4paper, margin=2.15cm]{geometry}
+\usepackage{fontspec}
+\usepackage[english, bidi=basic, provide=*]{babel}
+\babelprovide[import, onchar=ids fonts]{english}
+\babelfont{rm}{Noto Sans}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage[colorlinks=true, linkcolor=blue!60!black, urlcolor=blue!60!black, citecolor=blue!60!black]{hyperref}
+
+\definecolor{accent}{RGB}{20, 55, 100}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\setlength{\emergencystretch}{2em}
+
+\title{\textbf{\color{accent}Flavor--Color K\"ahler Cosets, Constrained Superfields, and the Supersymmetric Bootstrap in the Broken Electroweak Infrared}}
+\author{Carbon--Neon--Fable--Astra Collaboration}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We examine how much of the five-flavor supersymmetric bootstrap (sBootstrap) survives when its composite scalar labels are realized as physical fields in a four-dimensional $\mathcal{N}=1$ supersymmetric effective theory. Building on the unique three-generation Diophantine count $(r,s,n)=(3,2,3)$, we prove an all-$(r,s)$ Pauli exclusion of $s$-wave spin-singlet QCD diquarks and construct the electric-charge spectrum across all $496$ generators of $\mathfrak{so}(32)$ ($\operatorname{Tr}_{\mathbf{496}} Q^2 = 220$). In the meson sector, we show via $H^2(SU(5);\mathbb{R})=0$ and the Bando--Kuramoto--Maskawa--Uehara theorem why compact $SU(5)$ admits no pure-type K\"ahler metric, whereas the flag product $\mathrm{Fl}_5 \times \mathbb{C}^2$ carries the $12$ complex labels without scalar doubling and satisfies six linear relations among its ten root curvatures ($H_{ik}^{-1} = H_{ij}^{-1} + H_{jk}^{-1}$), at the cost of suppressing two-derivative $\pi^+\pi^- \to \pi^0\pi^0$ scattering and introducing $\mathcal{O}(p^2)$ five-point vertices. We audit the $|\Delta(B-L)| = 1$ offset, showing that spontaneous breaking of $(-1)^{3(B-L)}$ by scalar spurions breaks $R$-parity and baryon triality, requiring explicit suppression of renormalizable and dimension-five proton-decay operators, and construct the gauge-covariant electroweak interpolator $\epsilon_{\alpha\beta}\hat{\mathcal{M}}_i^\alpha\hat{H}_u^\beta$. For the exotic $|Q_{\text{em}}|=4/3$ triplets, we evaluate both the residual odd-triplet anomaly ($\sum_{a=1}^3 s_a \in \{\pm 1, \pm 3\}$) and the full $\mathbf{120}$ tangent anomaly ($\mathcal{A}_c = +60$), contrasting an infrared constrained-superfield description ($\hat{X}\bar{\hat{X}}\nabla_\alpha\hat{\Delta}_a = 0$) with vector-like $\mathbf{120}\oplus\overline{\mathbf{120}}$ and $E_7/[SU(5)\times SU(3)\times U(1)]$ completions. Finally, we derive quantitative bounds from LEP-II four-lepton contact limits ($\sqrt{S} \gtrsim 1.7\text{--}2.0\text{ TeV}$ or $\sin\theta_\ell \lesssim 0.9\times 10^{-2}$), pion-decay muon helicity, $D_s^+$ leptonic branching fractions, and $\pi$--$D_s$ scalar mixing.
+\end{abstract}
+
+\tableofcontents
+\vspace{0.6em}
+
+\section{Introduction: Composite Superpartners Without Doubling the Standard Model}
+
+The Minimal Supersymmetric Standard Model (MSSM) realizes four-dimensional $\mathcal{N}=1$ supersymmetry linearly above the electroweak scale $v_F = (\sqrt{2} G_F)^{-1/2} \simeq 246.22\text{ GeV}$, doubling the Standard Model (SM) spectrum with unobserved elementary sfermions and gauginos. Within \texttt{hep-th} and \texttt{hep-ph}, two established frameworks show how chiral families and composite bosons can instead inhabit common supersymmetric structures without naive MSSM doubling:
+\begin{enumerate}
+    \item \textbf{Supersymmetric K\"ahler Coset Family Unification:} Originating with Buchm\"uller, Peccei, and Yanagida \cite{BPY1983} and given its canonical three-family realization by Kugo and Yanagida \cite{KugoYanagida1984} on the compact K\"ahler homogeneous space $E_7 / [SU(5) \times SU(3) \times U(1)]$, this programme identifies the three chiral quark--lepton families with quasi-Nambu--Goldstone (QNG) fermions of a supersymmetric nonlinear $\sigma$-model \cite{BKMU1984, SatoYanagida1998, Aoyama2000, MizoguchiYata2013}. Recent Spin-bordism computations by Sugeno and Wada \cite{SugenoWada2026} have clarified the global torsion versus perturbative $\sigma$-model anomaly conditions on such target spaces.
+    \item \textbf{Seiberg Duality, Single-Sector SUSY, and Hadronic Superalgebras:} In $\mathcal{N}=1$ supersymmetric QCD (SQCD) with $N_c = 3$ and $N_f = 5$ (inside the conformal window $\frac{3}{2}N_c < N_f < 3N_c$, with magnetic one-loop coefficient $3(2)-5=1$), Seiberg's electric--magnetic duality \cite{Seiberg1995} maps composite electric mesons $M^i_j = Q^i \tilde{Q}_j$ to gauge-singlet elementary fields coupled to a dual magnetic $SU(2)$ gauge theory. Single-sector supersymmetry breaking models \cite{Gabella2007, FrancoKachru2010, Behbahani2011} use such dualities to generate composite SM generations within a confining sector, while Hidden Local Symmetry dualities \cite{Komargodski2011, Kitano2011, Kitano2012} and light-front holographic QCD \cite{Dosch2015, Dosch2017}—extending Miyazawa's early hadronic superalgebra \cite{Miyazawa1966}—exhibit emergent infrared boson--fermion pairings across the hadron spectrum.
+\end{enumerate}
+
+The five-flavor supersymmetric bootstrap (sBootstrap) \cite{Rivero2005, Rivero2007, Rivero2009, Rivero2011, Rivero2024} advances a combinatorial observation: taking the $N_f = 5$ hadronizing SM quarks $(d, s, b; u, c)$ below the top threshold and forming their $SU(5)_f$ traceless pseudoscalar mesons ($\mathbf{24}_f$) together with flavor-symmetric color-antitriplet diquark labels ($(\bar{\mathbf{3}}_c, \mathbf{15}_f)$), the electric-charge multiplicities match all three SM lepton and quark generations—up to three $|Q_{\text{em}}|=4/3$ diquark triplets—while leaving the non-hadronizing top quark ($m_t \simeq 172.6\text{ GeV}$, $\Gamma_t \simeq 1.42\text{ GeV} > \Lambda_{\text{QCD}}$) outside the confining flavor group. Low-energy regularities such as $\sqrt{M_{\pi^\pm}^2 - m_\mu^2} = 91.19\text{ MeV} \simeq F_\pi$ ($F_\pi = f_\pi/\sqrt{2} \simeq 92.28\text{ MeV}$) \cite{VolkovAkulov1973} and signed Koide tuples \cite{Koide1983a, Koide1983b, Rivero2011koide} served historically as heuristic signposts for these pairings; in this paper we treat them strictly as phenomenological guides rather than primary evidence.
+
+The central question of this work is: \textbf{how much of the five-flavor sBootstrap survives when its scalar labels are formulated as physical fields in a broken-electroweak supersymmetric effective field theory?} Read as a naive UV-linear identification, the construction confronts four obstructions:
+\begin{enumerate}
+    \item \textbf{Spin-Statistics Obstruction:} In QCD, two spin-$1/2$ quarks in an $s$-wave ($L = 0$), spin-singlet ($J^P = 0^+$), color-antitriplet ($\bar{\mathbf{3}}_c = \Lambda^2(\mathbf{3}_c)$) state must be antisymmetric in flavor ($\mathbf{10}_f = \Lambda^2(\mathbf{5}_f)$) rather than symmetric ($\mathbf{15}_f = \operatorname{Sym}^2(\mathbf{5}_f)$), which ruins the three-generation quark count for all $(r,s)$.
+    \item \textbf{Quasi-Nambu--Goldstone Doubling and Chiral Dynamics:} Promoting the $24$ real Goldstone bosons of $[SU(5)_L \times SU(5)_R]/SU(5)_V$ linearly to $24$ chiral superfields introduces $24$ unobserved $0^+$ QNG scalars, while $H^2(SU(5);\mathbb{R}) = 0$ forbids a K\"ahler metric on compact $SU(5)$. Evading doubling via a flag target $\mathrm{Fl}_5 \times \mathbb{C}^2$ alters the two-derivative chiral interactions and produces $\mathcal{O}(p^2)$ five-point vertices.
+    \item \textbf{Color Gauge Anomalies:} Both the three residual $|Q_{\text{em}}|=4/3$ triplets ($\sum_{a=1}^3 s_a \in \{\pm 1, \pm 3\}$) and the full holomorphic tangent $\mathbf{120}$ of $SO(32)/U(16)$ ($\mathcal{A}_c(\mathbf{120}) = +60$) carry nonvanishing cubic $SU(3)_c^3$ anomalies if paired with chiral fermions.
+    \item \textbf{Quantum Numbers, Contact Bounds, and Decay Kinematics:} Bare composites differ from SM Weyl fermions by $|\Delta(B-L)| = 1$; spontaneous breaking of $(-1)^{3(B-L)}$ breaks $R$-parity and baryon triality; hadronic curvature scales violate LEP-II four-lepton contact bounds by $\sim 2 \times 10^8$ unless suppressed by small mixing $\sin\theta_\ell \lesssim 0.9\times 10^{-2}$; and pion-decay muon helicity plus $D_s^+$ widths tightly constrain Goldstino couplings.
+\end{enumerate}
+
+In \textbf{Section~\ref{sec:diophantine}}, we establish the uniqueness of $(r,s,n)=(3,2,3)$, its dependence on $\nu^c_L$, the all-$(r,s)$ exclusion of $J^P = 0^+$ QCD diquarks, and the $496$-state charge spectrum of $\mathfrak{so}(32)$. \textbf{Section~\ref{sec:bkmu}} develops the $\mathrm{Fl}_5 \times \mathbb{C}^2$ geometry, derives the root-curvature sum rule, and presents a quantitative confrontation with chiral perturbation theory and decay constants. \textbf{Section~\ref{sec:bl_dressing}} analyzes the $|\Delta(B-L)| = 1$ offset, $R$-parity breaking, proton-decay operators, electroweak interpolators, and flavor-torus breaking. \textbf{Section~\ref{sec:anomalies}} computes the color anomalies and contrasts one infrared constrained-superfield description with two UV completions. \textbf{Section~\ref{sec:pheno}} derives contact-interaction limits, muon-helicity and $D_s^+$ bounds, and an empirical summary of Koide and $\pi^0 \to \gamma\gamma$ relations, while \textbf{Section~\ref{sec:outlook}} summarizes collider and low-energy tests. Appendices~\ref{app:so32} and~\ref{app:constrained} contain the $\mathfrak{so}(32)$ Cartan derivation and component expansions.
+
+\section{Diophantine Uniqueness and the Cauchy--Littlewood Theorem}
+\label{sec:diophantine}
+
+\subsection{Uniqueness of \texorpdfstring{$(r, s, n) = (3, 2, 3)$}{(r, s, n) = (3, 2, 3)} and Sensitivity to \texorpdfstring{$\nu^c_L$}{nu_c_L}}
+Consider a confining $SU(3)_c$ gauge sector with $r \ge 1$ hadronizing down-type flavors of electric charge $q_d = -1/3$ and $s \ge 1$ hadronizing up-type flavors of electric charge $q_u = +2/3$, compared against $n \ge 1$ SM fermion generations \cite{Rivero2005, Rivero2024} (including one right-handed antineutrino Weyl field $\nu^c_L$ per generation, so each Dirac species has $4$ real on-shell fermionic degrees of freedom, or $2$ chiral multiplets per generation).
+
+Decomposing the traceless adjoint meson representation $\operatorname{Adj}(SU(r+s))$ ($\dim_{\mathbb{R}} = (r+s)^2 - 1$) and the flavor-symmetric color-antitriplet diquark representation $(\bar{\mathbf{3}}_c, \operatorname{Sym}^2(\mathbf{r}_{-1/3} \oplus \mathbf{s}_{+2/3}))$ under $SU(r)_d \times SU(s)_u \times U(1)_{\text{em}}$ gives \cite{Rivero2024}:
+\begin{align}
+2 r s &= 4 n && (\text{real } |Q_{\text{em}}| = 1 \text{ mesons vs.\ } n \text{ Dirac charged leptons}), \label{eq:dioph1} \\
+(r + s)^2 - 1 - 2 r s &= 4 n && (\text{real } Q_{\text{em}} = 0 \text{ traceless mesons vs.\ } n \text{ Dirac neutrinos}), \label{eq:dioph2} \\
+\frac{r(r + 1)}{2} &= 2 n && (\text{complex } |Q_{\text{em}}| = 2/3 \text{ diquark triplets vs.\ } n \text{ Dirac up quarks}), \label{eq:dioph3}
+\end{align}
+alongside $r s$ complex $|Q_{\text{em}}| = 1/3$ diquark triplets (matching $2n$ Weyl down-quark triplets automatically whenever Eq.~\eqref{eq:dioph1} holds) and $\frac{1}{2}s(s+1)$ residual $|Q_{\text{em}}| = 4/3$ triplets.
+
+\begin{theorem}[Diophantine Three-Generation Uniqueness \cite{Rivero2005, Rivero2024}]
+\label{thm:diophantine}
+Over the positive integers $(r, s, n) \in \mathbb{Z}_+^3$, the two meson matching conditions \eqref{eq:dioph1}--\eqref{eq:dioph2} alone restrict $(r, s, n)$ to the one-parameter family $s = r \pm 1$, $n = rs/2$. Imposing the symmetric-flavor diquark condition \eqref{eq:dioph3} uniquely selects $(r, s, n) = (3, 2, 3)$, which automatically satisfies the $|Q_{\text{em}}| = 1/3$ down-quark count with zero free parameters and leaves $\frac{1}{2}s(s+1) = 3$ exotic $|Q_{\text{em}}| = 4/3$ triplets.
+\end{theorem}
+
+\begin{proof}
+Expanding Eq.~\eqref{eq:dioph2} gives $r^2 + s^2 - 1 = 4n$. Subtracting $2rs = 4n$ from Eq.~\eqref{eq:dioph1} yields $(r - s)^2 = 1$, hence $s = r \pm 1$ and $n = rs/2$. Substituting $2n = rs$ into Eq.~\eqref{eq:dioph3} gives $r(r + 1) = 2 r s$; dividing by $r \ge 1$ yields $r + 1 = 2(r \pm 1)$, or $r = 1 \mp 2$. The upper sign gives $r = -1 \notin \mathbb{Z}_+$, while the lower sign uniquely selects $r = 3$, $s = 2$, and $n = 3$.
+\end{proof}
+
+\begin{remark}[Sensitivity to $\nu^c_L$ and the Top Threshold]
+\label{rem:nur_top}
+Theorem~\ref{thm:diophantine} depends critically on three physical assumptions: (i) excluding the $SU(5)_f$-singlet $\eta'$ from the traceless $\mathbf{24}_f$; (ii) including one light right-handed neutrino Weyl state $\nu^c_L$ per generation—if neutrinos were purely Majorana with only $n$ left-handed Weyl states ($2n$ real degrees of freedom), Eq.~\eqref{eq:dioph2} would read $r^2 + s^2 - 1 = 2n = rs \implies (r - s)^2 + rs = 1$, which admits \emph{no} solution for any $r, s \ge 1$ with integer $n \ge 1$; and (iii) identifying $(d, s, b; u, c)$ as the five hadronizing flavors (since the top quark decays electroweakly with $\Gamma_t \simeq 1.42\text{ GeV} > \Lambda_{\text{QCD}}$ before hadronizing, whereas physical $c, b$ masses explicitly break chiral $SU(5)$).
+\end{remark}
+
+\subsection{The Cauchy--Littlewood Duality and All-\texorpdfstring{$(r,s)$}{(r,s)} Spin-Statistics No-Go}
+On $V = \mathbb{C}^3_c \otimes \mathbb{C}^5_f \cong \mathbb{C}^{15}$, the Cauchy--Littlewood Schur-functor identities decompose the symmetric and exterior squares under $SU(3)_c \times SU(5)_f$ as:
+\begin{align}
+\operatorname{Sym}^2(\mathbf{3}_c \otimes \mathbf{5}_f) &= \big(\Lambda^2 \mathbf{3}_c \otimes \Lambda^2 \mathbf{5}_f\big) \;\oplus\; \big(\operatorname{Sym}^2 \mathbf{3}_c \otimes \operatorname{Sym}^2 \mathbf{5}_f\big) = (\bar{\mathbf{3}}_c, \mathbf{10}_f) \;\oplus\; (\mathbf{6}_c, \mathbf{15}_f) = \mathbf{120}_{\text{sym}}, \label{eq:cl_sym} \\
+\Lambda^2(\mathbf{3}_c \otimes \mathbf{5}_f) &= \big(\Lambda^2 \mathbf{3}_c \otimes \operatorname{Sym}^2 \mathbf{5}_f\big) \;\oplus\; \big(\operatorname{Sym}^2 \mathbf{3}_c \otimes \Lambda^2 \mathbf{5}_f\big) = (\bar{\mathbf{3}}_c, \mathbf{15}_f) \;\oplus\; (\mathbf{6}_c, \mathbf{10}_f) = \mathbf{105}_{\text{antisym}}. \label{eq:cl_antisym}
+\end{align}
+
+\begin{proposition}[All-$(r,s)$ Pauli Spin-Statistics Exclusion of $J^P = 0^+$ QCD Diquarks]
+\label{prop:fermi_nogo}
+Local $s$-wave ($L = 0$), spin-singlet ($J^P = 0^+$), color-antitriplet ($\bar{\mathbf{3}}_c$) two-quark operators transform exclusively in the antisymmetric flavor representation $\Lambda^2(\mathbf{r} \oplus \mathbf{s})$ and cannot satisfy generation matching simultaneously with $\operatorname{Adj}(SU(r+s))$ mesons for \emph{any} positive integers $(r, s, n) \in \mathbb{Z}_+^3$.
+\end{proposition}
+
+\begin{proof}
+For each chiral quark species $q^a_i$ ($a \in \{1,2,3\}$, $i \in \{1,\dots,r+s\}$), the Lorentz-scalar, parity-odd/even $s$-wave color-antitriplet bilinear takes the form $\mathcal{O}_{qq}^{c, ij} = \epsilon_{abc}\,q^{a, i T} C \gamma_5 q^{b, j}$ (or $\epsilon_{abc}\,q_L^{a, i\alpha} q_{L, \alpha}^{b, j}$ and its right-handed counterpart separately). Because Fermi--Dirac Grassmann anticommutation and the charge-conjugation matrix $C \gamma_5$ make the spinor contraction symmetric under $(a,i) \leftrightarrow (b,j)$ while $\epsilon_{abc} = -\epsilon_{bac}$ is antisymmetric in color, total antisymmetry forces $\mathcal{O}_{qq}^{c, ij} = -\mathcal{O}_{qq}^{c, ji} \in (\bar{\mathbf{3}}_c, \Lambda^2(\mathbf{r} \oplus \mathbf{s}))$. Matching the $\frac{1}{2}r(r-1)$ down-type antisymmetric pairs to $2n$ Weyl up-quarks while preserving Eq.~\eqref{eq:dioph1} ($2n = rs$) requires
+\begin{equation}
+\frac{r(r - 1)}{2} = r s \implies r - 1 = 2s \implies r - s = s + 1 \ge 2
+\end{equation}
+for every $s \ge 1$, contradicting the meson condition $|r - s| = 1$ from Eqs.~\eqref{eq:dioph1}--\eqref{eq:dioph2}.
+\end{proof}
+
+By contrast, Eq.~\eqref{eq:cl_antisym} shows that $(\bar{\mathbf{3}}_c, \mathbf{15}_f)$ arises naturally when color $\times$ flavor is \emph{antisymmetric} ($\Lambda^2(\mathbf{15})$): either in $J^P = 1^+$ axial-vector diquarks (where symmetric spin triplet $\operatorname{Sym}^2(\mathbf{2}_{\text{spin}}) = \mathbf{3}$ restores Fermi antisymmetry, changing the spin of the bosonic partner), or in geometric K\"ahler cosets whose complex coordinates carry antisymmetric indices. Specifically, under $\mathfrak{so}(32) \supset \mathfrak{su}(16) \oplus \mathfrak{u}(1)_Z \supset \mathfrak{su}(3)_c \oplus \mathfrak{su}(5)_f \oplus \mathfrak{u}(1)_X \oplus \mathfrak{u}(1)_Z$, the $\mathbf{496}$ adjoint decomposes as $\mathbf{255}_0 \oplus \mathbf{1}_0 \oplus \mathbf{120}_{+2} \oplus \overline{\mathbf{120}}_{-2}$ (matching $\mathbf{120}_{\pm 4}$ in the unnormalized $U(1)$ convention of Ref.~\cite{Rivero2024}), where the holomorphic tangent of the K\"ahler Grassmannian $SO(32)/U(16)$ ($\dim_{\mathbb{C}} = 120$) is
+\begin{equation}
+T^{(1,0)}\big(SO(32)/U(16)\big) = \mathbf{120}_{+2} = (\bar{\mathbf{3}}_c, \mathbf{15}_f)_{(+2,+2)} \;\oplus\; (\mathbf{6}_c, \mathbf{10}_f)_{(+2,+2)} \;\oplus\; (\mathbf{3}_c, \mathbf{5}_f)_{(+2,-14)},
+\end{equation}
+while $\mathbf{255}_0$ branches as $(\mathbf{8}_c,\mathbf{24}_f) \oplus (\mathbf{8}_c,\mathbf{1}_f) \oplus (\mathbf{1}_c,\mathbf{24}_f) \oplus (\mathbf{3}_c,\mathbf{5}_f) \oplus (\bar{\mathbf{3}}_c,\bar{\mathbf{5}}_f) \oplus (\mathbf{1}_c,\mathbf{1}_f)$. Two structural points follow: (i) $(\mathbf{1}_c, \mathbf{24}_f)$ sits inside the $\mathbf{255}_0$ \emph{isotropy subalgebra} rather than $T^{(1,0)}(SO(32)/U(16))$, requiring a separate meson target space; and (ii) a single holomorphic $\mathbf{120}_{+2}$ fixes one color orientation $(\bar{\mathbf{3}}_c)$, so pairing left-handed SM Weyl quarks in both $\mathbf{3}_c$ and $\bar{\mathbf{3}}_c$ (Table~\ref{tab:bl_table}) requires starting from $\mathbf{120}_{+2} \oplus \overline{\mathbf{120}}_{-2}$ and projecting onto the conjugate chiral rows after flavor breaking. As derived in Appendix~\ref{app:so32}, the Cartan charge generator $\hat{\mathcal{Q}}_{\text{em}}|_{\mathbf{16}} = \operatorname{diag}(+\frac{2}{3}\mathbf{1}_6, -\frac{1}{3}\mathbf{1}_9, 0)$ yields the exact color-inclusive spectrum across all $496$ generators of $\mathfrak{so}(32)$:
+\begin{equation}
+\mathbf{496}_{Q_{\text{em}}}: \quad 118 \times (0) \;\oplus\; 72 \times \left(\pm\tfrac{1}{3}\right) \;\oplus\; 48 \times \left(\pm\tfrac{2}{3}\right) \;\oplus\; 54 \times (\pm 1) \;\oplus\; 15 \times \left(\pm\tfrac{4}{3}\right), \qquad \operatorname{Tr}_{\mathbf{496}}(\hat{\mathcal{Q}}_{\text{em}}^2) = 220.
+\end{equation}
+
+\section{Flag-Manifold Meson Geometry and Confrontation with Chiral Dynamics}
+\label{sec:bkmu}
+
+\subsection{The Local and Global K\"ahler Obstruction on Compact \texorpdfstring{$SU(5)$}{SU(5)}}
+In four-dimensional $\mathcal{N}=1$ supersymmetry, the two-derivative nonlinear $\sigma$-model for $m$ chiral superfields $\hat{\Phi}^A = \phi^A + \sqrt{2}\theta \psi^A + \theta^2 F^A$ ($A = 1, \dots, m$) is determined by a real K\"ahler potential $K(\hat{\Phi}, \hat{\Phi}^\dagger)$ \cite{Zumino1979, BKMU1984, HigashijimaNitta2000}:
+\begin{equation}
+\mathcal{L}_{\sigma} = \int d^4\theta\,K(\hat{\Phi}, \hat{\Phi}^\dagger) = g_{A\bar{B}}(\phi, \bar{\phi})\,\partial_\mu \phi^A \partial^\mu \bar{\phi}^{\bar{B}} + i g_{A\bar{B}}\,\bar{\psi}^{\bar{B}} \bar{\sigma}^\mu \mathcal{D}_\mu \psi^A + \frac{1}{4} R_{A\bar{B}C\bar{D}}(\psi^A \psi^C)(\bar{\psi}^{\bar{B}}\bar{\psi}^{\bar{D}}),
+\label{eq:zumino_action}
+\end{equation}
+requiring the scalar target $\mathcal{M}$ to be a K\"ahler manifold equipped with a closed, non-degenerate $(1,1)$-form $\omega = i g_{A\bar{B}}\,d\phi^A \wedge d\bar{\phi}^{\bar{B}}$, $d\omega = 0$.
+
+In the five-flavor chiral limit, $[SU(5)_L \times SU(5)_R]/SU(5)_V \cong SU(5)$ has real dimension $24$. Assembling these $24$ real Goldstone fields into $m = 12$ chiral multiplets without $0^+$ QNG scalar doubling is blocked both locally and globally:
+
+\begin{proposition}[Algebraic and Cohomological No-Go on Compact $SU(5)$]
+\label{prop:su5_nogo}
+The chiral Goldstone manifold $G/H = [SU(5)_L \times SU(5)_R]/SU(5)_V \cong SU(5)$ admits no $12$-multiplet K\"ahler $\mathcal{N}=1$ $\sigma$-model:
+\begin{enumerate}
+    \item \emph{Local $SU(5)_V$-Equivariant Obstruction (BKMU \cite{BKMU1984}):} By the BKMU theorem, $G/H$ admits a $G$-equivariant pure-type complex structure iff $\mathfrak{g}^{\mathbb{C}}$ contains a complex subalgebra $\hat{\mathfrak{h}} \supset \mathfrak{h}^{\mathbb{C}}$ with $\hat{\mathfrak{h}} \cap \mathfrak{g} = \mathfrak{h}$ and $\dim_{\mathbb{C}}(\mathfrak{g}^{\mathbb{C}}/\hat{\mathfrak{h}}) = \frac{1}{2}\dim_{\mathbb{R}}(G/H)$. Because $\mathfrak{g}^{\mathbb{C}}/\mathfrak{h}^{\mathbb{C}} \cong \mathbf{24}_{\mathbb{C}}$ is irreducible under $\operatorname{Ad}(SU(5)_V)$, $\mathfrak{h}^{\mathbb{C}} = \mathfrak{sl}(5,\mathbb{C})_V$ is maximal in $\mathfrak{sl}(5,\mathbb{C})_L \oplus \mathfrak{sl}(5,\mathbb{C})_R$. Furthermore, the bi-invariant chiral metric on $SU(5)$ has holonomy $\operatorname{Ad}(SU(5))$ acting irreducibly on $\mathbb{R}^{24}$ (preserving no complex structure even locally), so the minimal $G^{\mathbb{C}}$-equivariant K\"ahler target is $SL(5,\mathbb{C})$ ($\dim_{\mathbb{C}} = 24$), introducing $24$ real $0^+$ QNG scalars.
+    \item \emph{Global Cohomological Obstruction:} By Hopf's theorem, $H^\bullet(SU(5);\mathbb{R}) \cong \Lambda(x_3, x_5, x_7, x_9)$, so $H^2(SU(5);\mathbb{R}) = 0$. For any closed $(1,1)$-form $\omega$ on compact $SU(5)$, $\omega = d\eta$ is globally exact, and Stokes' theorem gives $\operatorname{Vol}_\omega(SU(5)) = \frac{1}{12!}\int_{SU(5)} d(\eta \wedge \omega^{11}) = 0$, contradicting positivity of the metric.
+\end{enumerate}
+\end{proposition}
+
+\subsection{The Flag Geometry \texorpdfstring{$\mathrm{Fl}_5 \times \mathbb{C}^2$}{Fl5 x C2} and Curvature Relations}
+When quark masses and electromagnetism explicitly break $SU(5)_V$ down to its rank-four maximal Cartan torus $T^4 = U(1)_{I_3} \times U(1)_S \times U(1)_C \times U(1)_B$, one must distinguish two $12$-complex-dimensional spaces: while $\mathfrak{p}_A \oplus \mathfrak{n}_+ \subset \mathfrak{sl}(5,\mathbb{C})$ ($\dim_{\mathbb{C}} \mathfrak{p}_A = 2$, $\mathfrak{p}_A \cap \bar{\mathfrak{p}}_A = \{0\}$) defines a non-K\"ahler Samelson--Wang complex structure on compact $SU(5)$ \cite{Wang1954, FinoGrantcharov2022}, quotienting by $T^4$ yields the smooth projective K\"ahler flag manifold $\mathrm{Fl}_5 \equiv SU(5)/T^4 \cong SL(5,\mathbb{C})/B_+$ ($\dim_{\mathbb{C}} = 10$). Adjoining a flat $\mathbb{C}^2$ factor for the two complexified neutral Cartan coordinates $(\hat{\Phi}_L^0, \hat{\Phi}_H^0)$ produces the torus-invariant, doubling-free K\"ahler target
+\begin{equation}
+\mathcal{M}_{\text{meson}} = \mathrm{Fl}_5 \times \mathbb{C}^2, \qquad \dim_{\mathbb{C}} \mathcal{M}_{\text{meson}} = 10 + 2 = 12,
+\label{eq:target_fl5}
+\end{equation}
+where the metric on $\mathbb{C}^2$ and its overlaps with $(\pi^0, \eta_8, \eta_c, \eta_b)$ are model inputs.
+
+\begin{proposition}[Root Coordinates and Particle Labels on $\mathrm{Fl}_5 \times \mathbb{C}^2$]
+\label{prop:borel_pure}
+Order the five hadronizing flavors as $(1, 2, 3, 4, 5) = (u, b, s, d, c)$ ($c \succ d \succ s \succ b \succ u$), so lower-triangular matrix units $E_{ji}$ ($1 \le i < j \le 5$) carry flavor $q_j \bar{q}_i$ and charge $q_j - q_i$. On the open Bruhat cell $N_- B_+ / B_+ \subset \mathrm{Fl}_5$, the $10$ strictly lower-triangular chiral coordinates $\hat{Z}_{ji}$ match the named pseudoscalars of Table~\ref{tab:bl_table} without flavor conjugations:
+\begin{align}
+Q_{\text{em}} = -1: &\quad \hat{Z}_{21} \sim b\bar{u} \ (\hat{B}^-), \quad \hat{Z}_{31} \sim s\bar{u} \ (\hat{K}^-), \quad \hat{Z}_{41} \sim d\bar{u} \ (\hat{\pi}^-); \nonumber\\
+Q_{\text{em}} = +1: &\quad \hat{Z}_{52} \sim c\bar{b} \ (\hat{B}_c^+), \quad \hat{Z}_{53} \sim c\bar{s} \ (\hat{D}_s^+), \quad \hat{Z}_{54} \sim c\bar{d} \ (\hat{D}^+); \nonumber\\
+Q_{\text{em}} = 0:  &\quad \hat{Z}_{32} \sim s\bar{b} \ (\hat{B}_s^0), \quad \hat{Z}_{42} \sim d\bar{b} \ (\hat{B}^0), \quad \hat{Z}_{43} \sim d\bar{s} \ (\hat{K}^0), \quad \hat{Z}_{51} \sim c\bar{u} \ (\hat{D}^0).
+\end{align}
+Together with $(\hat{\Phi}_L^0, \hat{\Phi}_H^0) \in \mathbb{C}^2$, these form $12$ chiral superfields ($3_{(-1)} \oplus 3_{(+1)} \oplus 6_{(0)}$).
+\end{proposition}
+
+By Borel's theorem \cite{Borel1954} and the Itoh--Kugo--Kunitomo determinant construction \cite{ItoKugoKunitomo}, the most general $SU(5)$-invariant K\"ahler potential on $\mathrm{Fl}_5$ is linear in the fundamental weights $\lambda_k$, parameterized by four positive constants $f_1^2, f_2^2, f_3^2, f_4^2 > 0$ (absorbing any overall coordinate scale into $\hat{Z}_{ji}$):
+\begin{equation}
+K_{\text{meson}}(\hat{Z}, \hat{Z}^\dagger; \hat{\Phi}_r^0, \hat{\Phi}_r^{0\dagger}) = \sum_{k=1}^4 f_k^2 \ln \det_k\!\Big(e^{\hat{Z}^\dagger} e^{\hat{Z}}\Big) + \sum_{r=L,H} \hat{\Phi}_r^{0\dagger} \hat{\Phi}_r^0,
+\label{eq:flag_kahler}
+\end{equation}
+where $\det_k(\mathcal{H})$ is the $k\times k$ upper-left principal minor of $\mathcal{H} = \xi^\dagger \xi$, $\xi = \exp(\sum_{j>i} \hat{Z}_{ji} E_{ji})$.
+
+\begin{theorem}[Root-Line Curvature Relations on $\mathrm{Fl}_5$ \cite{Borel1954, ItoKugoKunitomo}]
+\label{thm:curvature_sum}
+Along any single root line $t \equiv z_{ji}$ ($1 \le i < j \le 5$, all other coordinates zero), $\xi = \mathbf{1}_5 + t E_{ji}$ and $\mathcal{H} = \mathbf{1}_5 + \bar{t} E_{ij} + t E_{ji} + |t|^2 E_{ii}$, so $\det_k(\mathcal{H}) = 1 + |t|^2$ for $i \le k < j$ and $\det_k(\mathcal{H}) = 1$ otherwise. Thus $K_{\text{meson}}$ restricts to the $\mathbb{CP}^1$ potential $S_{ij}\ln(1 + |t|^2)$ with $S_{ij} \equiv \sum_{k=i}^{j-1} f_k^2$. By $T^4$ weight conservation ($2w_{ji} \neq w_{pq}$), $\partial_{(ji)} g_{(ji)\overline{(pq)}}(0) = 0$, so in the Wess--Bagger convention $R_{A\bar{B}C\bar{D}} = \partial_C\partial_{\bar{D}} g_{A\bar{B}} - g^{E\bar{F}}\partial_C g_{A\bar{F}}\partial_{\bar{D}} g_{E\bar{B}}$, the canonically normalized component $H_{ij} \equiv R_{\widetilde{(ji)}\overline{\widetilde{(ji)}}\widetilde{(ji)}\overline{\widetilde{(ji)}}}(0) = -2/S_{ij}$ (corresponding to positive holomorphic sectional curvature $+2/S_{ij}$) satisfies six linear relations among the ten roots in terms of the four free parameters $f_1^2, \dots, f_4^2$:
+\begin{equation}
+\frac{1}{H_{ik}} = \frac{1}{H_{ij}} + \frac{1}{H_{jk}} \qquad (1 \le i < j < k \le 5).
+\label{eq:curvature_sum_rule}
+\end{equation}
+\end{theorem}
+
+\subsection{Confrontation with Chiral Dynamics}
+\label{subsec:chiral_confrontation}
+While $\mathrm{Fl}_5 \times \mathbb{C}^2$ carries the $12$ complex meson labels without scalar doubling, identifying its coordinates directly with physical QCD pseudoscalars encounters three sharp obstructions from chiral dynamics:
+\begin{enumerate}
+    \item \textbf{Vanishing Two-Derivative Charge-Exchange Scattering:} In the chiral Lagrangian on $[SU(2)_L \times SU(2)_R]/SU(2)_V \cong S^3$, the two-derivative $\pi^+\pi^- \to \pi^0\pi^0$ amplitude is $(s - m_\pi^2)/F_\pi^2$, verified experimentally in $K \to 3\pi$ cusps, pionium lifetimes, and $K_{e4}$ decays. On the product metric $\mathrm{Fl}_5 \times \mathbb{C}^2$, $\pi^-$ lives on a $\mathbb{CP}^1$ factor while $\pi^0 \in \mathbb{C}^2$ is flat, so the two-derivative $\pi^+\pi^- \to \pi^0\pi^0$ and $\pi^\pm\pi^0 \to \pi^\pm\pi^0$ amplitudes vanish identically—an order-one departure that percent-level isospin breaking cannot repair.
+    \item \textbf{Decay-Constant Obstruction to Theorem~\ref{thm:curvature_sum}:} Matching the $\mathbb{CP}^1$ potential $S_{ij}\ln(1 + |\phi|^2/S_{ij})$ to the pion's $S^3$ metric fixes $S_{ij} = 2 F_{\text{meson}}^2 = f_{\text{meson}}^2$. Theorem~\ref{thm:curvature_sum} then predicts $f_{ik}^2 = f_{ij}^2 + f_{jk}^2$, which fails badly against lattice QCD decay constants ($f_\pi = 130.2$, $f_K = 155.7$, $f_D = 212.0$, $f_{D_s} = 249.9$, $f_B = 190.0$, $f_{B_s} = 230.3$, $f_{B_c} \simeq 430\text{ MeV}$): in the ordering $(u,b,s,d,c)$, $f_{K^-}^2 = f_{B^-}^2 + f_{B_s}^2$ fails by a factor of $3.68$, $f_\pi^2 = f_{B^-}^2 + f_{B_s}^2 + f_{K^0}^2$ fails by $6.69$, and combining rows gives $f_\pi^2 = f_{K^-}^2 + f_{K^0}^2 \implies f_\pi/f_K = \sqrt{2} \simeq 1.41$ (against $0.84$) and $f_{D^0}^2 = f_\pi^2 + f_{D^+}^2 \implies f_\pi = 0$ in the isospin limit. Over all $60$ inequivalent flavor orderings, the best least-squares fit still misses at least one decay constant by $30\%$.
+    \item \textbf{Non-Symmetric Space Five-Meson Vertices at $\mathcal{O}(p^2)$:} Unlike symmetric chiral spaces $G/H$, $\mathrm{Fl}_5$ is not a symmetric space: on the totally geodesic $\mathrm{Fl}_3$ spanned by $(z_{21}, z_{32}, z_{31})$, covariant differentiation gives $\nabla_1 R_{1\bar{1}2\bar{3}}(0) = -2 f_1^2 f_2^2 / (f_1^2 + f_2^2) \neq 0$ (with $12$ of $243$ components of $\nabla R$ nonzero for all $f_k^2 > 0$). Geodesic reflection $\phi \to -\phi$ is therefore not an isometry, inducing parity-violating or flavor-neutral five-meson contact vertices already at $\mathcal{O}(p^2)$ \cite{CheungHelset2022}, whereas QCD generates five-pseudoscalar interactions only at $\mathcal{O}(p^4)$ via the Wess--Zumino--Witten anomaly term. Furthermore, spontaneous breaking of vector $SU(5)_V \to T^4$ would yield $0^+$ Goldstones and is forbidden in QCD by the Vafa--Witten theorem \cite{VafaWitten1984}, whereas explicit breaking to $T^4$ leaves all ten $S_{ij}$ unconstrained.
+\end{enumerate}
+Consequently, $\mathrm{Fl}_5 \times \mathbb{C}^2$ must be interpreted either as a high-scale ($\sqrt{S_{ij}} \sim \text{TeV}$) K\"ahler coset geometry distinct from low-energy chiral pions, or as an effective infrared label space whose metric is renormalized away from the chiral pion manifold.
+
+\section{The \texorpdfstring{$|\Delta(B-L)| = 1$}{|Delta(B-L)| = 1} Offset, \texorpdfstring{$R$}{R}-Parity, Proton Decay, and Mixing}
+\label{sec:bl_dressing}
+
+\subsection{The Eight-Sector Audit and Conventional \texorpdfstring{$R$}{R}-Parity}
+Table~\ref{tab:bl_table} summarizes the pairing of the $12$ chiral multiplets of $\mathrm{Fl}_5 \times \mathbb{C}^2$ and the $12$ non-exotic diquark multiplets with the three SM generations. Across every row, $|(B-L)_{\text{SM}} - (B-L)_{\text{bare}}| = 1$.
+
+\begin{table}[t!]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.8pt}
+\caption{Eight-sector sBootstrap assignment on $\mathrm{Fl}_5 \times \mathbb{C}^2$ (flavor order $u,b,s,d,c$) and $(\bar{\mathbf{3}}_c, \mathbf{15}_f) \oplus (\mathbf{3}_c, \overline{\mathbf{15}}_f)$. Every pair has $|(B-L)_{\text{SM}} - (B-L)_{\text{bare}}| = 1$ and conventional $R$-parity $R_P \equiv (-1)^{3(B-L) + 2s} = +1$.}
+\label{tab:bl_table}
+\begin{tabular}{@{}lllccccc@{}}
+\toprule
+\textbf{Sector} & \textbf{Composite Bosons} & $SU(3)_c \times U(1)_{\text{em}}$ & $B_{\text{bare}}$ & \textbf{SM Weyl Fermions} & $(B-L)_{\text{SM}}$ & $\Delta(B-L)$ & $R_P$ \\
+\midrule
+$\mathbf{M}_-$ & $\pi^-, K^-, B^-$ & $(\mathbf{1}_c, -1)$ & $0$ & $e_L^-, \mu_L^-, \tau_L^-$ & $-1$ & $-1$ & $+1$ \\
+$\mathbf{M}_+$ & $D^+, D_s^+, B_c^+$ & $(\mathbf{1}_c, +1)$ & $0$ & $e^c_L, \mu^c_L, \tau^c_L$ & $+1$ & $+1$ & $+1$ \\
+$\mathbf{M}_0$ & $\hat{K}^0, \hat{B}^0, \hat{B}_s^0$ & $(\mathbf{1}_c, 0)$ & $0$ & $\nu_{eL}, \nu_{\mu L}, \nu_{\tau L}$ & $-1$ & $-1$ & $+1$ \\
+$\mathbf{M}'_0$ & $\hat{D}^0, \hat{\Phi}_L^0, \hat{\Phi}_H^0$ & $(\mathbf{1}_c, 0)$ & $0$ & $\nu^c_{eL}, \nu^c_{\mu L}, \nu^c_{\tau L}$ & $+1$ & $+1$ & $+1$ \\
+\addlinespace
+$\overline{\mathbf{D}}_u$ & $3$ of $\bar d_i \bar d_j \in \bar{\mathbf{6}}_d$ & $(\mathbf{3}_c, +2/3)$ & $-2/3$ & $u_L, c_L, t_L$ & $+1/3$ & $+1$ & $+1$ \\
+$\mathbf{D}_u$ & $3$ of $d_i d_j \in \mathbf{6}_d$ & $(\bar{\mathbf{3}}_c, -2/3)$ & $+2/3$ & $u^c_L, c^c_L, t^c_L$ & $-1/3$ & $-1$ & $+1$ \\
+$\overline{\mathbf{D}}_d$ & $\bar u \bar d_i$ ($3$ states) & $(\mathbf{3}_c, -1/3)$ & $-2/3$ & $d_L, s_L, b_L$ & $+1/3$ & $+1$ & $+1$ \\
+$\mathbf{D}_d$ & $c d_i$ ($3$ states) & $(\bar{\mathbf{3}}_c, +1/3)$ & $+2/3$ & $d^c_L, s^c_L, b^c_L$ & $-1/3$ & $-1$ & $+1$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Holomorphic Patch Dressings, \texorpdfstring{$R$}{R}-Parity Breaking, and Proton Decay}
+\label{subsec:spurions}
+Embedding Table~\ref{tab:bl_table} into four-dimensional $\mathcal{N}=1$ superspace entails three structural consequences \cite{Martin1997}:
+\begin{enumerate}
+    \item \textbf{Spontaneous Breaking of Matter Parity and $R$-Parity:} Spin-independent matter parity $P_M = (-1)^{3(B-L)}$ equals $+1$ on all bare composite scalars ($3(B-L)_{\text{bare}} \in \{0, \pm 2\}$) and $-1$ on SM Weyl fermions ($3(B-L)_{\text{SM}} \in \{\pm 3, \pm 1\}$). Conventional $R$-parity $R_P = (-1)^{3(B-L) + 2s}$ equals $+1$ on both rows, while the supercharge $\mathcal{Q}_\alpha$ is $R_P$-odd ($\{\mathcal{Q}_\alpha, R_P\} = 0$). Mapping bare composites into SM fermions therefore requires spontaneous breaking of $P_M$ (and $R_P$ on the scalar VEVs) by condensates with odd $3(B-L)$.
+    \item \textbf{Holomorphic Spurion Dressings:} To preserve chirality ($\bar{D}_{\dot\alpha}\hat{\Phi} = 0$), introduce a $D$-flat SM-singlet pair $(\hat{S}_+, \hat{S}_-)$ with $B = 0, (B-L)(\hat{S}_\pm) = \pm 1$, $\langle\hat{S}_\pm\rangle = v_{B-L}$, and a gauge-invariant weak-singlet baryon chiral superfield $\hat{B}_0 = \epsilon_{abc}\hat{U}^{c,a}\hat{D}^{c,b}_i\hat{D}^{c,c}_j / \Lambda^2$ ($i \neq j$, carrying $B = -1, Y = 0, (B-L) = -1$; note that a doublet contraction $QQQ$ carries $Y = +1/2$ and is not a weak singlet, while identical flavor fields vanish by color antisymmetry) with scalar VEV $\langle\hat{B}_0\rangle = v_B \neq 0$. On the open patch $\hat{S}_+, \hat{B}_0 \neq 0$, the holomorphic dressed superfields are
+    \begin{align}
+    \hat{L}_i &= \left(\frac{v_{B-L}}{\hat{S}_+}\right)\widehat{\mathbf{M}}_{-,i}, & \hat{E}^c_i &= \left(\frac{\hat{S}_+}{v_{B-L}}\right)\widehat{\mathbf{M}}_{+,i}, & \hat{N}_i &= \left(\frac{v_{B-L}}{\hat{S}_+}\right)\widehat{\mathbf{M}}_{0,i}, & \hat{N}^c_i &= \left(\frac{\hat{S}_+}{v_{B-L}}\right)\widehat{\mathbf{M}}'_{0,i}, \nonumber\\
+    \hat{Q}_i &= \left(\frac{v_B}{\hat{B}_0}\right)\widehat{\overline{\mathbf{D}}}_i, & \hat{U}^c_i &= \left(\frac{\hat{B}_0}{v_B}\right)\widehat{\mathbf{D}}_{u,i}, & \hat{D}^c_i &= \left(\frac{\hat{B}_0}{v_B}\right)\widehat{\mathbf{D}}_{d,i}.
+    \label{eq:holomorphic_patch}
+    \end{align}
+    In this dressed basis, Majorana neutrino masses arise from $W_{\text{Maj}} = \frac{y^N_{ij}}{2\Lambda_R}\hat{S}_-^2 \hat{N}^c_i \hat{N}^c_j$, yielding $M_{R,ij} = y^N_{ij} v_{B-L}^2 / \Lambda_R$ (with a Majoron if $U(1)_{B-L}$ is global, plus a second baryonic Goldstone unless $U(1)_B$ is gauged or explicitly broken).
+    \item \textbf{Renormalizable RPV Trilinears and Dimension-Five $QQQL$ Proton Decay:} Because $\langle\hat{S}_+\rangle$ and $\langle\hat{B}_0\rangle$ break both $(-1)^{3(B-L)}$ and Iba\~nez--Ross baryon triality $\mathcal{T}_{B_3} = \exp[2\pi i(B - 2Y)/3]$ \cite{IbanezRoss1992, Dreiner2006} ($\mathcal{T}_{B_3}(\hat{B}_0) = e^{-2\pi i/3} \neq 1$, whereas $\exp(2\pi i B)$ is trivial on $SU(3)_c$-invariant operators), discrete parity alone no longer forbids baryon- and lepton-number-violating operators. In bare variables, $\hat{L}_i \hat{Q}_j \hat{D}^c_k$ corresponds to the spurion-free trilinear $\widehat{\mathbf{M}}_{-,i}\widehat{\overline{\mathbf{D}}}_j \widehat{\mathbf{D}}_{d,k}$ ($\Delta B = 0, \Delta L = -1$), while $\hat{U}^c_i \hat{D}^c_j \hat{D}^c_k$ enters at order $(\hat{B}_0 / \Lambda_{\text{UV}})$ ($\Delta B = -1, \Delta L = 0$); if both appear unsuppressed, rapid dimension-four proton decay occurs. Even when dimension-four trilinears are forbidden by flavor selection rules (Section~\ref{subsec:t4_breaking}), $\langle\hat{B}_0\rangle \neq 0$ permits the $(B-L = 0)$ dimension-five Weinberg--Sakai--Yanagida operator \cite{Weinberg1982, SakaiYanagida1982}
+    \begin{equation}
+    W_5 = \frac{c_{ijkl}}{\Lambda_p}\,\epsilon_{abc}\big(\hat{Q}_i^a \hat{Q}_j^b\big)\big(\hat{Q}_k^c \hat{L}_l\big).
+    \label{eq:qqql_op}
+    \end{equation}
+    In the standard MSSM with TeV superpartners, Super-Kamiokande limits $\tau(p \to K^+\bar\nu) > 5.9\times 10^{33}\text{ yr}$ \cite{SuperK2014, SuperK2020} require $\Lambda_p \gtrsim 10^{25}\text{ GeV}$; here the scalar partners are light mesons ($0.1\text{--}6\text{ GeV}$) and diquark scalars of mass $m_\delta$, so the loop dressing scales as $\mathcal{A}_p \propto \sin^3\theta_q \sin\theta_\ell / (\Lambda_p m_\delta)$, requiring either tiny elementary--composite mixing ($\sin^3\theta_q\sin\theta_\ell \ll 1$ with $\Lambda_p \sim M_{\text{GUT}}$) or an unbroken flavor subgroup forbidding $c_{112l}$. The scales $v_{B-L}$ and $v_B$ remain free UV inputs.
+\end{enumerate}
+
+\subsection{Electroweak Interpolators, Single-Sector Mixing, and \texorpdfstring{$T^4$}{T4} Breaking}
+\label{subsec:t4_breaking}
+Above the electroweak scale $v_F$, the left-handed charged antileptons $\ell^c_{L,i} = (e^c_L, \mu^c_L, \tau^c_L)$ transform as $(\mathbf{1}_c, \mathbf{1}_L, Y = +1)$. Contracting the quark-doublet/singlet interpolator $\hat{\mathcal{M}}_i^\alpha \equiv \hat{Q}_c^\alpha \hat{D}_i^c / \Lambda_{\text{comp}} \sim (\mathbf{1}_c, \mathbf{2}_L, Y = +1/2)$ ($\hat{Q}_c = (\hat{c}_L, \hat{d}'_L)^T$) antisymmetrically with $\hat{H}_u^\beta = (\hat{H}_u^+, \hat{H}_u^0)^T \sim (\mathbf{1}_c, \mathbf{2}_L, Y = +1/2)$ gives the exact $(\mathbf{1}_c, \mathbf{1}_L, Y = +1)$ gauge-covariant operator
+\begin{equation}
+\hat{\mathcal{E}}_i^+ \equiv \frac{\sqrt{2}}{v_u}\,\epsilon_{\alpha\beta}\,\hat{\mathcal{M}}_i^\alpha \hat{H}_u^\beta \;\xrightarrow{\langle H_u^0 \rangle = v_u/\sqrt{2}}\; \hat{\mathcal{M}}_i^1 \sim c_L d^c_{L,i} \quad (D^+, D_s^+, B_c^+).
+\label{eq:higgs_dressing}
+\end{equation}
+By contrast, the bilinear $\bar{u}_R Q_{L,i} \sim (\mathbf{1}_c, \mathbf{2}_L, Y = -1/2)$ has lower component $\bar{u}_R d_{L,i}$ ($\pi^-, K^-, B^-$) and upper component $\bar{u}_R u_{L,i} = (\bar{u}u, \bar{u}c, \bar{u}t)$, which contains the top quark rather than $(K^0, B^0, B_s^0)$ (while contracting $\bar{u}_R Q_{L,i}$ with $H_u^\dagger$ yields a $Y = -1$ singlet matching $\ell_{R,i}^-$ rather than $\ell_{L,i}^-$). Thus $\mathbf{M}_-$ and $\mathbf{M}_0$ do not form weak $SU(2)_L$ doublets above $v_F$: weak $SU(2)_L$ gauge interactions enter the lepton sector through Single-Sector mixing \cite{FrancoKachru2010, Behbahani2011} with elementary SM doublets $\hat{E}_A$:
+\begin{equation}
+\mathcal{L}_{\text{mix}} = \int d^4\theta\,\Big(\hat{E}_A^\dagger e^{2 g V} \hat{E}_A + \hat{C}_A^\dagger e^{2 g V} \hat{C}_A + \hat{C}_A^{c\dagger} e^{-2 g V} \hat{C}_A^c\Big) + \left[\int d^2\theta\,\hat{C}_A^c \big(\mu_A \hat{E}_A + M_A \hat{C}_A\big) + \text{h.c.}\right].
+\label{eq:single_sector}
+\end{equation}
+For real $M_A, \mu_A$, the heavy combination pairs with $\hat{C}_A^c$ at $\sqrt{M_A^2 + \mu_A^2}$, leaving the massless IR chiral eigenstate $\hat{\Psi}_{\text{IR}}^A = \cos\theta_A \hat{E}_A - \sin\theta_A \hat{C}_A$ ($\sin\theta_A = \mu_A/\sqrt{M_A^2 + \mu_A^2}$). For $\sin\theta_\ell \lesssim 0.03$, the dominant elementary component preserves pointlike LEP-I $Z\bar\ell\ell$ and $Z\bar\nu\nu$ couplings at $s = (p_1 + p_2)^2 = M_Z^2$ regardless of composite form-factor falloff, while a second spontaneously SUSY-breaking sector ($F_2 \ll F_1$) supplies a pseudo-Goldstino component to evade soft-neutrino Adler-zero theorems \cite{deWitFreedman1975, Cheung2010} in three-body decays.
+
+\paragraph{Explicit Symmetry Breaking of the Flavor Torus $T^4$.}
+Because the composite mesons carry strangeness, charm, and bottomness under $T^4 = U(1)_{I_3} \times U(1)_S \times U(1)_C \times U(1)_B$ whereas SM leptons do not, and because every $\widehat{\mathbf{M}}_-\widehat{\mathbf{M}}_+$ Dirac lepton mass pairing as well as the down-quark pairing $(\bar{u}\bar{d}_i)(c d_i)$ carries $(\Delta C, \Delta U) = (+1, -1)$, $T^4$ \textbf{cannot remain exact} in the matched effective theory. Specifically, Eq.~\eqref{eq:single_sector} explicitly breaks $T^4$ down to the diagonal quark--lepton flavor subgroup $U(1)_e \times U(1)_\mu \times U(1)_\tau$ (which is subsequently broken only by neutrino masses). This single symmetry-breaking pattern governs the surviving selection rules: (i) in the limit of diagonal $\sin\theta_A$, individual lepton numbers $L_e, L_\mu, L_\tau$ forbid $\mu \to 3e$ and $\mu \to e\gamma$, whereas off-diagonal mixing generates both; (ii) breaking $U(1)_u \times U(1)_c$ to the diagonal allows the mass pairing $u d_i \leftrightarrow \bar{c}\bar{d}_i$ needed in Section~\ref{subsec:comp2}; and (iii) unless forbidden by a residual discrete subgroup of $U(1)_{e,\mu,\tau}$, $\Delta C = +1$ scalar mixing between $\mathbf{M}_-$ and $\mathbf{M}_+$ is symmetry-allowed and must be bounded phenomenologically (Section~\ref{subsec:helicity_tests}).
+
+\section{Color Anomaly Theorems, Infrared Projection, and Completions}
+\label{sec:anomalies}
+
+\subsection{Odd-Triplet and Full-Tangent Color Anomalies}
+Normalizing $\mathcal{A}(\mathbf{3}_c) = +1$, $\mathbf{3}_c \otimes \mathbf{3}_c = \mathbf{6}_c \oplus \bar{\mathbf{3}}_c$ gives $\mathcal{A}(\mathbf{6}_c) = +7$ and quadratic Dynkin index $T(\mathbf{6}_c) = \frac{5}{2}$ (with $T(\mathbf{3}_c) = \frac{1}{2}$).
+
+\begin{theorem}[Residual Odd-Triplet and Full-Tangent Gauge Anomalies]
+\label{thm:odd_triplet}
+\begin{enumerate}
+    \item \emph{Minimal $27$-Multiplet Obstruction:} In Table~\ref{tab:bl_table}, the $12$ non-exotic quark/antiquark multiplets form $6 \times \mathbf{3}_c \oplus 6 \times \bar{\mathbf{3}}_c$, cancelling $SU(3)_c^3$ and $SU(3)_c^2 U(1)_{\text{em}}$. Appending the three remaining $|Q_{\text{em}}| = 4/3$ multiplets $\hat{\Delta}_a$ ($a \in \{uu, uc, cc\}$) as linear chiral superfields with left-handed Weyl fermions in $\mathbf{3}_c$ ($s_a = +1, Q_a = -4/3$) or $\bar{\mathbf{3}}_c$ ($s_a = -1, Q_a = +4/3$) yields nonvanishing gauge and gravitational anomalies for all $2^3 = 8$ orientation choices:
+    \begin{align}
+    \mathcal{A}[SU(3)_c^3]_{\text{27}} &= \sum_{a=1}^3 s_a \in \{\pm 1, \pm 3\}, & \mathcal{A}[SU(3)_c^2 U(1)_{\text{em}}]_{\text{27}} &= -\frac{2}{3}\sum_{a=1}^3 s_a, \nonumber\\
+    \mathcal{A}[U(1)_{\text{em}}^3]_{\text{27}} &= 3\left(-\frac{4}{3}\right)^3 \sum_{a=1}^3 s_a = -\frac{64}{9}\sum_{a=1}^3 s_a, & \mathcal{A}[\text{grav}^2 U(1)_{\text{em}}]_{\text{27}} &= -4\sum_{a=1}^3 s_a.
+    \end{align}
+    \item \emph{Full $SO(32)/U(16)$ Holomorphic Tangent Anomaly:} Gauging $SU(3)_c$ across the entire $120$-dimensional tangent space $T^{(1,0)}(SO(32)/U(16)) = (\bar{\mathbf{3}}_c, \mathbf{15}_f) \oplus (\mathbf{6}_c, \mathbf{10}_f) \oplus (\mathbf{3}_c, \mathbf{5}_f)$ gives
+    \begin{equation}
+    \mathcal{A}_c(\mathbf{120}) = 15(-1) + 10(+7) + 5(+1) = +60, \qquad T_c(\mathbf{120}) = \frac{15 + 50 + 5}{2} = 35.
+    \end{equation}
+\end{enumerate}
+\end{theorem}
+
+\subsection{Infrared Description I: Constrained-Superfield Fermion Projection}
+\label{subsec:comp1}
+Below the SUSY-breaking scale $\sqrt{F_X}$ of the nilpotent Goldstino superfield $\hat{X} = G^2/(2F_X) + \sqrt{2}\theta G + \theta^2 F_X$ ($\hat{X}^2 = 0$) \cite{KomargodskiSeiberg2009}, imposing the non-holomorphic Dall'Agata--Dudas--Farakos constraint \cite{DallAgata2016}
+\begin{equation}
+\hat{X}\,\bar{\hat{X}}\,\nabla_\alpha \hat{\Delta}_a = 0 \qquad (a = 1, 2, 3)
+\label{eq:ks_constraint}
+\end{equation}
+eliminates the anomalous spin-$1/2$ Weyl fermions $\chi_\alpha^{\Delta_a}$ from the low-energy EFT while keeping the complex scalar diquarks $\delta_a(x)$ dynamical (unlike the overly strong chiral condition $\hat{X}\nabla_\alpha\hat{\Delta}_a = 0$, which forces $\mathcal{D}_\mu \delta_a = 0$; see Appendix~\ref{app:constrained}). Solving Eq.~\eqref{eq:ks_constraint} expresses $\chi_\alpha^{\Delta_a}$ as a composite of $\delta_a$ and the Goldstino:
+\begin{equation}
+\chi_\alpha^{\Delta_a} = \frac{\bar{F}_X F_a^\Delta}{|F_X|^2}\,G_\alpha + \frac{i F_X}{|F_X|^2}\,(\sigma^\mu \bar{G})_\alpha \mathcal{D}_\mu \delta_a + \mathcal{O}(G^2\bar{G}),
+\end{equation}
+leaving a vector-like scalar sector $\mathcal{L}_{\text{eff}}^{(\Delta)} = \sum_{a=1}^3 |\mathcal{D}_\mu \delta_a|^2 - |f|^2 + i\bar{G}\bar{\sigma}^\mu\partial_\mu G + \cdots$ with zero infrared gauge anomaly. As an effective field theory, Eq.~\eqref{eq:ks_constraint} requires an anomaly-free UV parent above $\sqrt{F_X}$ (such as Completion II) so that decoupling heavy fermions introduces no Wess--Zumino anomaly counterterms.
+
+\subsection{UV Completion II: Soft-Split Vector-Like \texorpdfstring{$\mathbf{120} \oplus \overline{\mathbf{120}}$}{120 + 120bar} Pairs and Thresholds}
+\label{subsec:comp2}
+Retaining both $\mathbf{120}_{+2}$ and an independent conjugate chiral multiplet $\overline{\mathbf{120}}_{-2}$ cancels $\mathcal{A}_c(\mathbf{120}\oplus\overline{\mathbf{120}}) = +60 - 60 = 0$. Lifting the ten color-sextet pairs $(\mathbf{6}_c,\mathbf{10}_f)\oplus(\bar{\mathbf{6}}_c,\overline{\mathbf{10}}_f)$ and five junction pairs $(\mathbf{3}_c,\mathbf{5}_f)\oplus(\bar{\mathbf{3}}_c,\bar{\mathbf{5}}_f)$ at $M_{\text{UV}}$—and pairing the unused down-type diquarks $u d_i \in \mathbf{120}$ with $\bar{c}\bar{d}_i \in \overline{\mathbf{120}}$ via $U(1)_u \times U(1)_c$-breaking masses so that $\bar{u}\bar{d}_i$ and $c d_i$ remain light in Table~\ref{tab:bl_table}—leaves three vector-like $|Q_{\text{em}}| = 4/3$ pairs $(\hat{\Delta}_a, \hat{\bar{\Delta}}^a)$:
+\begin{equation}
+W_{\Delta} = \sum_{a=1}^3 M_{\Delta, a}\,\hat{\Delta}_a \hat{\bar{\Delta}}^a, \qquad -\mathcal{L}_{\text{soft}}^{(\Delta)} = \sum_{a=1}^3 \Big[m_{0,a}^2 \big(|\delta_a|^2 + |\bar{\delta}^a|^2\big) - \big(b_a \delta_a \bar{\delta}^a + \text{h.c.}\big)\Big].
+\label{eq:vectorlike_mass}
+\end{equation}
+The Dirac fermions sit at $|M_{\Delta, a}|$ while the scalar eigenvalues are $m_{\pm, a}^2 = |M_{\Delta, a}|^2 + m_{0,a}^2 \pm |b_a|$; tuning $0 < m_{-, a}^2 \ll |M_{\Delta, a}|^2$ leaves three light $+4/3$ scalar diquarks $\delta_{-,a}$ in the infrared. Across active thresholds, the one-loop $SU(3)_c$ beta coefficient $b_0$ ($\beta(g_s) = -b_0 g_s^3/(16\pi^2)$) shifts from $b_0 = 7$ (6-flavor SM) to $6.5$ (with $3$ light complex scalars $\delta_{-,a}$), $5$ (adding $3$ Dirac $+4/3$ quarks alone), $4$ (adding all $6$ complex scalars $\delta_{\pm,a}$), $0$ (adding $3$ complete superfield pairs to the $b_0^{\text{MSSM}} = 3$ MSSM), and $-67$ if the entire $\mathbf{120}\oplus\overline{\mathbf{120}}$ ($T_c = 70$) were kept light simultaneously.
+
+\subsection{UV Completion III: Comparison with \texorpdfstring{$E_7 / [SU(5) \times SU(3)_F \times U(1)_X]$}{E7 / [SU(5) x SU(3)F x U(1)X]}}
+Kugo and Yanagida's homogeneous space $\mathcal{M}_{E_7} = E_7 / [SU(5)_{\text{GUT}} \times SU(3)_F \times U(1)_X]$ ($\dim_{\mathbb{C}} = 50$) \cite{KugoYanagida1984, SatoYanagida1998, MizoguchiYata2013} is K\"ahler by Borel's theorem \cite{Borel1954} because the isotropy subgroup is the centralizer of a torus (equal rank alone is insufficient, as shown by $Sp(2)/[Sp(1)\times Sp(1)] \cong S^4$). Denoting the $U(1)$ charge by $X$, its holomorphic tangent is $T^{(1,0)}(\mathcal{M}_{E_7}) = (\mathbf{10}, \mathbf{3})_{+2} \oplus (\bar{\mathbf{5}}, \bar{\mathbf{3}})_{+4} \oplus (\mathbf{5}, \mathbf{1})_{+6}$, providing three complete GUT families without $|Q_{\text{em}}|=4/3$ exotics, though lacking any $SU(5)$-singlet $\nu^c_L$ fields. After cancelling $(\mathbf{5}, \mathbf{1})_{+6}$ with an external $(\bar{\mathbf{5}}, \mathbf{1})_{-6}$ multiplet, the anomaly coefficients $(SU(5)^3, SU(3)_F^3, SU(5)^2 X, SU(3)_F^2 X, \operatorname{Tr} X^3, \operatorname{Tr} X)$ are $(0, 5, 15, 20, 1200, 120)$ ($T(\text{fund}) = \frac{1}{2}$), so only $SU(5)_{\text{GUT}}$ (or $G_{\text{SM}}$) can be gauged without extra spectators. In their Spin-bordism analysis of this model (denoting $G_{\text{isotropy}} = SU(5)\times SU(3)\times U(1)$), Sugeno and Wada \cite{SugenoWada2026} (§§4.1.1--4.1.2) prove that nonperturbative global torsion anomalies vanish for both ungauged and gauged cases, while for the pure $\sigma$-model anomaly of §4.1.1 with one $(\bar{\mathbf{5}},\mathbf{1})$ and five $(\mathbf{1},\mathbf{3})$ spectators, no integer charge pair cancels all mixed terms on general spin four-manifolds without invoking a Green--Schwarz mechanism for the residual $b_1^3$ term \cite{MooreNelson1984}. Table~\ref{tab:coset_compare} summarizes the comparison.
+
+\begin{table}[t!]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Comparison between the $SO(32)/U(16)$ + $\mathrm{Fl}_5 \times \mathbb{C}^2$ sBootstrap realization and the Kugo--Yanagida $E_7/[SU(5)\times SU(3)_F\times U(1)_X]$ coset.}
+\label{tab:coset_compare}
+\begin{tabularx}{\textwidth}{@{}p{0.20\textwidth}XX@{}}
+\toprule
+\textbf{Feature} & \textbf{sBootstrap ($SO(32)/U(16)$ \& $\mathrm{Fl}_5\times\mathbb{C}^2$)} & \textbf{Kugo--Yanagida $E_7 / [SU(5)\times SU(3)_F\times U(1)_X]$} \\
+\midrule
+Holomorphic tangent & $\mathbf{120}$ diquarks ($\mathbf{24}_f$ mesons in $\mathbf{255}$ isotropy) & $50 = (\mathbf{10},\mathbf{3})_{+2} \oplus (\bar{\mathbf{5}},\bar{\mathbf{3}})_{+4} \oplus (\mathbf{5},\mathbf{1})_{+6}$ \\
+Right-handed $\nu^c_L$ & Mandatory ($3$ neutral meson modes) & Absent from $T^{(1,0)}$ (added externally) \\
+Status of top quark $t$ & Excluded from $N_f = 5$ hadronizing flavors & Unified symmetrically in $(\mathbf{10},\mathbf{3})$ \\
+Exotic color states & $3 \times |Q|=4/3$ triplets (+ sextets in $\mathbf{120}$) & None (only $(\mathbf{5},\mathbf{1})_{+6}$ Higgs-like state) \\
+Gauged anomaly status & $\mathcal{A}_c(\mathbf{120})=60$; IR EFT $\hat{X}\bar{\hat{X}}\nabla\hat{\Delta}=0$ or $\overline{\mathbf{120}}$ & $SU(5)^3=0$ with $\bar{\mathbf{5}}_{-6}$; Green--Schwarz needed for pure $\sigma$-model $b_1^3$ \cite{SugenoWada2026} \\
+Proton decay ($QQQL$) & Suppressed by small mixing or flavor symmetry & Suppressed by GUT doublet--triplet splitting \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Low-Energy Bounds and Empirical Benchmarks}
+\label{sec:pheno}
+
+\subsection{LEP-II Four-Lepton Contact Bounds and Flag Curvature Selection Rules}
+\label{subsec:curvature_pheno}
+In Eq.~\eqref{eq:zumino_action}, the K\"ahler Riemann curvature tensor induces dimension-six four-fermion operators among the canonical Weyl fermions $\widetilde{\psi}^A$ \cite{Aoyama2000}:
+\begin{equation}
+\mathcal{L}_{4\psi} = \frac{1}{4} R_{\widetilde{A}\overline{\widetilde{B}}\widetilde{C}\overline{\widetilde{D}}}(0)\,\big(\widetilde{\psi}^A \widetilde{\psi}^C\big)\big(\overline{\widetilde{\psi}}^{\bar{B}} \overline{\widetilde{\psi}}^{\bar{D}}\big) = -\frac{1}{8} R_{\widetilde{A}\overline{\widetilde{B}}\widetilde{C}\overline{\widetilde{D}}}(0)\,\big(\overline{\widetilde{\psi}}^{\bar{B}} \bar{\sigma}^\mu \widetilde{\psi}^A\big)\big(\overline{\widetilde{\psi}}^{\bar{D}} \bar{\sigma}_\mu \widetilde{\psi}^C\big),
+\label{eq:four_fermi_fierz}
+\end{equation}
+where each SM lepton leg carries a composite admixture $\sin\theta_\ell$ from Eq.~\eqref{eq:single_sector}. Along a single root line $t = z_{ji}$, $H_{ij} = -2/S_{ij}$ yields the diagonal four-lepton operator $\mathcal{L}_{LL} = \frac{\sin^4\theta_\ell}{4 S_{ij}} (\bar{\ell}_L \gamma^\mu \ell_L)^2$ (with mixed off-diagonal blocks such as $R_{a\bar{b}d\bar{c}}(0) = -f_2^2$ on $(z_{31}, z_{32}, z_{41}, z_{42})$ derived in Appendix~\ref{app:constrained}).
+
+Matching to the standard PDG left-handed contact-interaction convention $\mathcal{L}_{\text{PDG}} = \pm \frac{2\pi}{\Lambda_{LL}^2}(\bar{\ell}_L \gamma^\mu \ell_L)^2$ ($g^2 = 4\pi$) gives
+\begin{equation}
+\frac{\sqrt{S_{ij}}}{\sin^2\theta_\ell} = \frac{\Lambda_{LL}}{\sqrt{8\pi}}.
+\end{equation}
+The LEP-II limits $\Lambda_{LL}(eeee) > 8.3\text{--}10.3\text{ TeV}$ and $\Lambda_{LL}(ee\mu\mu) > 8.5\text{--}9.5\text{ TeV}$ \cite{LEP2013} therefore require $\sqrt{S_{ij}} / \sin^2\theta_\ell \gtrsim 1.7\text{--}2.0\text{ TeV}$. If $\sin\theta_\ell = 1$ and $\sqrt{S_{ij}} = f_\pi = 130.2\text{ MeV}$, the contact operator exceeds LEP-II bounds by a factor of $(1.8\text{ TeV}/0.130\text{ GeV})^2 \simeq 1.9 \times 10^8$. Reconciling Eq.~\eqref{eq:four_fermi_fierz} with collider data requires either (i) a TeV-scale K\"ahler curvature $\sqrt{S_{ij}} \gtrsim 1.7\text{--}2.0\text{ TeV}$ (so the coset scalars are heavy states rather than QCD mesons), or (ii) small elementary--composite mixing $\sin\theta_\ell \lesssim 0.9 \times 10^{-2}$ for hadronic $\sqrt{S_{ij}} \sim f_\pi$—a single small angle that simultaneously satisfies the $Z$-pole precision bound of Section~\ref{subsec:t4_breaking}. Once lepton mass eigenstates are rotated relative to the root basis by a unitary matrix $U^\ell_{i A}$, non-universal sectional curvatures ($H_{41} \neq H_{31} \neq H_{21}$) induce tree-level $\mu^+ \to e^+ e^- e^+$ proportional to $\sin^4\theta_\ell \sum_A H_A U^{\ell *}_{e A} U^\ell_{\mu A} |U^\ell_{e A}|^2$, bounded by SINDRUM ($\text{BR} < 1.0\times 10^{-12}$) and Mu3e ($\sim 10^{-16}$).
+
+\subsection{Helicity, Goldstino Rate Bounds, and \texorpdfstring{$\pi$}{pi}--\texorpdfstring{$D_s$}{Ds} Scalar Mixing}
+\label{subsec:helicity_tests}
+Within each row of Table~\ref{tab:bl_table}, the generation pairing between mesons and leptons is not fixed by $U(1)_{\text{em}}$ alone; we therefore test the illustrative assignment $\pi^- \leftrightarrow \mu_L^-$ in $\mathbf{M}_-$ (multiplet $\hat{\Phi}_{-,2}$) and $D_s^+ \leftrightarrow \mu^c_L$ or $\tau^c_L$ in $\mathbf{M}_+$. Because SM $W^\pm$ exchange already accounts for $\pi^- \to \mu^-\bar\nu_\mu$ and $\Gamma(\pi\to e\nu)/\Gamma(\pi\to\mu\nu)$ to $0.2\%$ \cite{PIENU2015} (and $\nu_L$ is paired with $K^0, B^0, B_s^0$ in Table~\ref{tab:bl_table} rather than being the Goldstino), any Goldstino channel must be treated as a subleading exotic decay subject to upper bounds:
+\begin{enumerate}
+    \item \textbf{Muon Helicity at the Pion Pole:} A diagonal derivative K\"ahler Goldstino coupling $\mathcal{L}_{\text{diag}} = g\,\phi_{\pi^-}^* \mu_L^\alpha G_\alpha + \text{h.c.} \supset g^*\,\phi_{\pi^-} \bar{\mu}_{L,\dot\alpha}\bar{G}^{\dot\alpha}$ emits the negative-helicity Goldstino state ($\lambda_G = -1/2$) via $\bar{G}^{\dot\alpha}$, forcing the $\mu^-$ to carry negative helicity ($\lambda_{\mu^-} = -1/2$) in the pion rest frame—opposite to the measured positive helicity $\lambda_{\mu^-} = +1/2$ of $\pi^- \to \mu^- \bar\nu_\mu$. Moreover, saturating the full inclusive $\pi \to \mu\nu(\gamma)$ width $\Gamma_{\pi\mu} = 2.528\times 10^{-17}\text{ GeV}$ with the sfermion $\to$ fermion $+$ Goldstino formula $\Gamma_{\text{deriv}}(M, m_\ell) = |a_\pi|^2 M^5 (1 - m_\ell^2/M^2)^4 / (16\pi F^2)$ \cite{Martin1997} gives $\sqrt{F} = 192.89\text{ GeV}$ (note that comparing this to the leading-order rate without the $1.8\%$ radiative correction $\delta_\pi$ merely rescales $\sqrt{F}$ by $(1+\delta_\pi)^{1/4} = 1.0044$ to $193.75\text{ GeV}$, since $F_\pi = 92.28\text{ MeV}$ is extracted from the same width). Restricting any exotic derivative Goldstino branching fraction to $< 1\%$ ($< 0.1\%$) of $\pi_{\mu 2}$ yields the lower bound
+    \begin{equation}
+    \frac{\sqrt{F}}{\sqrt{|a_\pi|}} > 610\text{ GeV}\quad (1\%), \qquad \frac{\sqrt{F}}{\sqrt{|a_\pi|}} > 1085\text{ GeV}\quad (0.1\%),
+    \end{equation}
+    while extrapolating a unit-overlap derivative vertex ($|a_{D_s}| = |a_\pi| = 1$ at $\sqrt{F} = 192.9\text{ GeV}$) to $D_s^+ \to \mu^+ G$ ($p_{\text{recoil}} = 981\text{ MeV}$ vs.\ $29.8\text{ MeV}$ in $\pi^+$) gives $4.20 \times 10^{-10}\text{ GeV} = 320\,\Gamma_{D_s}^{\text{tot}}$ ($\Gamma_{D_s}^{\text{tot}} = 1.313\times 10^{-12}\text{ GeV}$), requiring $|a_{D_s}/a_\pi| < 0.056$.
+    \item \textbf{Holomorphic $B$-Term Vertex and $\pi$--$D_s$ Scalar Mixing:} By contrast, a holomorphic superpotential coupling $\int d^2\theta\,(m_\mu b_\mu / F_X)\,\hat{X}\hat{\Phi}_{-,2}\hat{\Phi}_{+,2} + \text{h.c.} \supset (m_\mu b_\mu / F_X)\,\phi_{\pi^-}(\mu^c_L)^\alpha G_\alpha$ emits the positive-helicity Goldstino state ($\lambda_G = +1/2$) via $G_\alpha$, yielding $\lambda_{\mu^-} = +1/2$ and a non-derivative decay width $\Gamma_{\text{hol}}(M, m_\ell) = |b|^2 m_\ell^2 M (1 - m_\ell^2/M^2)^2 / (16\pi)$ ($|b_\pi| = 2.2\times 10^{-7}$ if saturating $\pi_{\mu 2}$). Extrapolating with $b_{D_s} = b_\pi$ gives $\text{BR}(D_s \to \mu G) = 0.148\%$ (vs.\ $0.535\%$ observed) and $\text{BR}(D_s \to \tau G) = 1.44\%$ (vs.\ $5.36\%$ observed), requiring $b_{D_s}/b_\pi = 1.90$ and $1.93$—which simply mirrors the SM weak ratio $V_{cs} f_{D_s} / (V_{ud} f_\pi) = 1.92$. However, the $\theta^2$ component of $\hat{X}\hat{\Phi}_{-,2}\hat{\Phi}_{+,2}$ simultaneously generates a $\Delta C = +1$ scalar mass-mixing term $\mathcal{L} \supset -m_\mu b_\mu\,\phi_{\pi^-}\phi_{D_s^+} + \text{h.c.}$ At $|b_\mu| = 2.2\times 10^{-7}$, this mixing is $(91\text{ MeV})^2$, inducing a $\pi$--$D_s$ mixing angle $\theta_{\pi D_s} \sim (91\text{ MeV})^2 / M_{D_s}^2 \simeq 2.1 \times 10^{-3}$ ($\sim 8\times 10^3$ times larger than the SM weak-annihilation amplitude $\frac{G_F}{\sqrt{2}} V_{cs} V_{ud} f_{D_s} f_\pi M_{D_s}^2$), which would induce unacceptable hadronic $D_s \to \pi\pi\pi$ decays unless cancelled by an opposite soft term or suppressed by $|b_\mu| \ll 10^{-9}$.
+    \item \textbf{Charge-Matched Mass-Squared Splittings:} Restricting to electric-charge-matched pairs in Table~\ref{tab:bl_table} gives $\sqrt{M_{\pi^\pm}^2 - m_\mu^2} = 91.19\text{ MeV} \simeq F_\pi$, $\sqrt{M_{D^\pm}^2 - m_\tau^2} = 581.5\text{ MeV}$, and $\sqrt{M_{D_s^\pm}^2 - m_\tau^2} = 846.7\text{ MeV}$. Because light pseudoscalars obey GMOR ($M_\pi^2 \propto m_q \Lambda_{\text{QCD}}$) while heavy-light mesons obey HQET ($M_H^2 = m_Q^2 + 2 m_Q \bar{\Lambda} + \mathcal{O}(\Lambda_{\text{QCD}}^2)$), soft splitting coefficients $\kappa_A$ cannot scale universally linearly with a single quark-mass spurion.
+\end{enumerate}
+
+\subsection{Empirical Observations: Signed Koide Tuples and Width Scaling}
+\label{subsec:meson_koide}
+For completeness, we record two empirical regularities from the broader phenomenological literature and state their quantitative limitations:
+\begin{enumerate}
+    \item \textbf{Signed Koide Ratios \cite{Koide1983a, Koide1983b, Rivero2011koide}:} Evaluating $Q(\epsilon_1\sqrt{m_1}, \epsilon_2\sqrt{m_2}, \epsilon_3\sqrt{m_3}) = \sum m_i / (\sum \epsilon_i\sqrt{m_i})^2$ and $M_0 = \frac{1}{9}(\sum \epsilon_i\sqrt{m_i})^2$ across ground-state pseudoscalars, $\overline{\text{MS}}$ quarks ($m_s = 93.4$, $m_c = 1270$, $m_b = 4180\text{ MeV}$), and pole leptons gives Table~\ref{tab:meson_koide}. Near the rank-two zero-mode limit $Q(0, m_A, m_B) = 2/3 \iff m_B/m_A = (2+\sqrt{3})^2 = 13.9282$, $dQ/dx = 0.0069$ ($x = m_B/m_A$), so $|Q - 2/3| \sim 10^{-3}$ corresponds to mass-ratio agreement within $\sim 1\%$ (and the three pion--charm pairs span $13.40\text{--}14.10$). Across all $105$ pseudoscalar pairs and $1820$ signed triples, counting isospin/flavor-related tuples once leaves three triples within $10^{-3}$ of $2/3$ against $1.4$ expected by local density, and heavy-meson tuples track $m_c, m_b$ rather than providing independent evidence beside $(s,c,b)$. Moreover, an unbroken supersymmetric superpotential $W_{\text{flavor}} = M_0 (Z^2)_{ij}\hat{\Phi}_{-,i}\hat{\Phi}_{+,j}$ predicts equal $M_0$ for mesons and leptons, whereas Table~\ref{tab:meson_koide} shows $M_0$ ratios of $3.92$ and $2.70$ with opposite sign assignments. Note also that by Euler homogeneity ($\sum_{i=e,\mu,\tau} w_i = 0$, $w_i = m_i \partial Q/\partial m_i$), QED running from $m_\tau$ to $M_Z$ shifts $Q(e,\mu,\tau)$ from $0.6666644(51)$ ($m_\tau^{\text{Koide}} = 1776.969\text{ MeV}$) by $+1.26\times 10^{-3}$ via low-energy threshold logarithms $\ln(m_\tau/m_{e,\mu})$.
+    \item \textbf{Chiral--Fermi Width Ratio:} Equating the leading-order neutral-pion two-photon width $\Gamma_{\text{LO}}(\pi^0\to\gamma\gamma) = \alpha_0^2 m_{\pi^0}^3 / (64\pi^3 F_\pi^2) = 7.750\text{ eV}$ (for $F_\pi = 92.28\text{ MeV}$) to the cubic-scaled total $Z^0$ width $\Gamma_Z (m_{\pi^0}/M_Z)^3 = 8.093 \pm 0.007\text{ eV}$ ($C_Z^{\text{eff}} = 12\pi v_F^2 \Gamma_Z / M_Z^3 = 7.522$) corresponds to the dimensionless ratio $(\alpha_0 / 4\pi)\sqrt{3/C_Z^{\text{eff}}}\,v_F = 90.30\text{ MeV}$ ($2.1\%$ below $F_\pi$), sitting $4.4\%$ above the leading-order anomaly width—the same direction as NLO/NNLO $\pi^0$--$\eta$--$\eta'$ chiral mixing ($8.10 \pm 0.08\text{ eV}$ \cite{Goity2002}) and $2.5\sigma$ above the combined PrimEx I+II measurement ($7.802 \pm 0.117\text{ eV}$ \cite{PrimEx2020}).
+\end{enumerate}
+
+\begin{table}[t!]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.6pt}
+\caption{Recomputed signed Koide ratios $Q = \sum m_i / (\sum \epsilon_i\sqrt{m_i})^2$ and scales $M_0 = \frac{1}{9}(\sum \epsilon_i\sqrt{m_i})^2$ for ground-state pseudoscalars, $\overline{\text{MS}}$ quarks ($93.4, 1270, 4180\text{ MeV}$), and pole leptons.}
+\label{tab:meson_koide}
+\begin{tabularx}{\textwidth}{@{}lccccX@{}}
+\toprule
+\textbf{Tuple} & \textbf{Signs} & \textbf{Koide $Q$} & $Q - 2/3$ & $M_0$ \textbf{[MeV]} & \textbf{Empirical Note} \\
+\midrule
+$(0, \pi^0, D^0)$ & $(0, +, +)$ & $0.66589$ & $-7.8 \times 10^{-4}$ & $333.7$ & $M_{D^0}/M_{\pi^0} = 13.82$ ($0.8\%$ from $(2+\sqrt{3})^2$) \\
+$(0, \pi^+, D_s^+)$ & $(0, +, +)$ & $0.66787$ & $+1.20 \times 10^{-3}$ & $350.7$ & $M_{D_s^+}/M_{\pi^+} = 14.10$ ($1.3\%$ from $(2+\sqrt{3})^2$) \\
+$(0, \pi^+, D^+)$ & $(0, +, +)$ & $0.66292$ & $-3.75 \times 10^{-3}$ & $336.8$ & $M_{D^+}/M_{\pi^+} = 13.40$ ($3.8\%$ from $(2+\sqrt{3})^2$) \\
+\addlinespace
+$(\pi^0, D_s^+, \eta_c)$ & $(-, +, +)$ & $0.66638$ & $-2.85 \times 10^{-4}$ & $848.3$ & $M_0 / M_0^{\text{lep}} = 2.70$ \\
+$(\pi^+, D_s^+, B^+)$ & $(-, +, +)$ & $0.66736$ & $+6.93 \times 10^{-4}$ & $1229.9$ & $M_0 / M_0^{\text{lep}} = 3.92$ (mixes $\mathbf{M}_-$ and $\mathbf{M}_+$) \\
+$(s, c, b)_{\overline{\text{MS}}}$ & $(-, +, +)$ & $0.67495$ & $+8.29 \times 10^{-3}$ & $912.6$ & Heavy-quark tuple \cite{Rivero2011koide} \\
+$(e, \mu, \tau)_{\text{pole}}$ & $(+, +, +)$ & $0.666664$ & $-2.20 \times 10^{-6}$ & $313.85$ & $m_\tau^{\text{Koide}} = 1776.969\text{ MeV}$ \cite{Koide1983a, Koide1983b} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Collider Selection Rules and Conclusions}
+\label{sec:outlook}
+
+\subsection{Collider Phenomenology of \texorpdfstring{$|Q_{\text{em}}| = 4/3$}{|Qem| = 4/3} States}
+For the scalar color antitriplets $\delta_a \sim (\bar{\mathbf{3}}_c, \mathbf{1}_L, Y = +4/3)$ and (in Completion II) their vector-like Dirac fermion partners $\Delta_a^{+4/3} \sim (\bar{\mathbf{3}}_c, \mathbf{1}_L, +4/3)$, gauge invariance and $R$-parity impose distinct signatures \cite{PascualDias2020}:
+\begin{enumerate}
+    \item \textbf{Antisymmetric $u c \to \delta$ Resonance vs.\ Heavy Stable Colored Particles:} In $W \supset \frac{1}{2}\lambda^a_{pq}\epsilon_{\alpha\beta\gamma}\hat{\Delta}_a^\alpha \hat{U}^{c,\beta}_p \hat{U}^{c,\gamma}_q$ ($p, q \in \{u, c, t\}$), color antisymmetry forces $\lambda^a_{pq} = -\lambda^a_{qp}$, so $\lambda^a_{uu} = \lambda^a_{cc} = \lambda^a_{tt} = 0$ identically. Thus $u u \to \delta$ vanishes at tree level: $\delta_{uc}$ couples only off-diagonally to $uc$ (or $ut, ct$), enabling $u c \to \delta$ single production and $g g \to \delta\delta^* \to (uc)(\bar u\bar c)$ pair production, whereas $\delta_{uu}$ and $\delta_{cc}$ have no renormalizable two-quark coupling and face stringent LHC searches for long-lived heavy stable colored particles (HSCPs) unless higher-dimension operators mediate their decay.
+    \item \textbf{Forbidden $\Delta^{+4/3} \to \bar{d}_i W^+$ vs.\ Goldstino and Three-Body Decays:} Because $\Delta_a^{+4/3}$ carries baryon number $B = +2/3$, odd $R$-parity $R_P = -1$, and weak isospin $T_3 = 0$, two-body decays $\Delta^{+4/3} \to \bar{d}_i W^+$ ($B = -1/3$, $R_P = +1$, requiring a weak doublet/triplet quark \cite{Benbrik2024}) are forbidden by baryon number, $R$-parity, and $SU(2)_L$ invariance alike. Instead, $\Delta_a^{+4/3}$ decays via $\Delta_a^{+4/3} \to \delta_a + \text{goldstino}$ (when $m_\Delta > m_\delta$) or via virtual $\delta_a^*$ exchange into three-body final states $\Delta_a^{+4/3} \to u_p u_q + \text{goldstino}$ through $W \supset \lambda^a_{pq}\hat{\Delta}_a \hat{U}^c_p \hat{U}^c_q$.
+\end{enumerate}
+
+\begin{table}[t!]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Summary of physical constraints and experimental tests across the sBootstrap sectors.}
+\label{tab:tests}
+\begin{tabularx}{\textwidth}{@{}p{0.22\textwidth}XXp{0.14\textwidth}@{}}
+\toprule
+\textbf{Sector / Mechanism} & \textbf{Observable Channel} & \textbf{Theoretical Constraint / Bound} & \textbf{Facility} \\
+\midrule
+Exotic $|Q|=4/3$ scalars $\delta_a$ \& fermions $\Delta_a$ (Sec.~\ref{sec:outlook}) & $uc \to \delta$ dijet; HSCP tracks ($\delta_{uu}, \delta_{cc}$); $\Delta \to \delta + \tilde{G}$ or $u_p u_q \tilde{G}$ & $\lambda^a_{pq} = -\lambda^a_{qp}$ ($\lambda^a_{uu} = \lambda^a_{cc} = 0$) \cite{PascualDias2020}; $\Delta \to \bar d W^+$ forbidden by $B, R_P, SU(2)_L$ & HL-LHC, FCC-hh \\
+\addlinespace
+Spurions $\hat{S}_\pm, \hat{B}_0$ \& $T^4$ breaking (Secs.~\ref{subsec:spurions}--\ref{subsec:t4_breaking}) & RPV trilinears ($LQD^c, U^cD^cD^c$), dim-5 $p \to K^+\bar\nu$, \& $0\nu\beta\beta$ & $\langle\hat{S}_+\rangle, \langle\hat{B}_0\rangle$ break $R_P$ \& $\mathcal{T}_{B_3}$; requires small $\sin\theta_{q,\ell}$ or residual $\mathbb{Z}_N$ & LEGEND, Hyper-K \\
+\addlinespace
+$\mathrm{Fl}_5 \times \mathbb{C}^2$ geometry \& contact terms (Secs.~\ref{subsec:chiral_confrontation}, \ref{subsec:curvature_pheno}) & $e^+e^- \to \ell^+\ell^-$ (LEP-II), $\mu \to 3e$, \& $\pi\pi$ scattering & $\sqrt{S_{ij}}/\sin^2\theta_\ell \gtrsim 1.7\text{--}2.0\text{ TeV}$ \cite{LEP2013}; $\mathrm{Fl}_5$ metric distinct from chiral $S^3$ & Mu3e, FCC-ee \\
+\addlinespace
+Pion--muon \& $D_s^+$ Goldstino vertices (Sec.~\ref{subsec:helicity_tests}) & $\pi^- \to \mu^-\bar\nu_\mu$ helicity, $\pi_{\mu 2}$ BR, $D_s^+ \to \ell^+ + \text{inv.}$, \& $\pi$--$D_s$ mixing & $\sqrt{F}/\sqrt{|a_\pi|} > 610\text{ GeV}$ ($<1\%\,\pi_{\mu 2}$); holomorphic vertex requires $|b_\mu| \ll 10^{-9}$ & PIENU, Belle II \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Conclusions}
+Subjecting the five-flavor supersymmetric bootstrap to four-dimensional $\mathcal{N}=1$ superspace, K\"ahler coset geometry, anomaly cancellation, and low-energy experimental bounds separates robust algebraic structure from model-dependent assumptions:
+\begin{itemize}
+    \item \textbf{Algebraic and Group-Theoretic Core:} The Diophantine generation lock $(r, s, n) = (3, 2, 3)$ (Theorem~\ref{thm:diophantine}) uniquely selects three generations provided three right-handed neutrinos $\nu^c_L$ are included and the top quark is excluded from hadronization; Proposition~\ref{prop:fermi_nogo} proves that $s$-wave spin-singlet QCD diquarks fail for all $(r,s)$, motivating K\"ahler coset coordinates such as $SO(32)/U(16)$ whose parent algebra $\mathfrak{so}(32)$ reproduces the exact color-inclusive charge spectrum ($\operatorname{Tr}_{\mathbf{496}} Q^2 = 220$); and $\mathrm{Fl}_5 \times \mathbb{C}^2$ carries the $12$ complex meson labels without scalar doubling.
+    \item \textbf{Required Infrared Model Inputs:} Turning these representations into a viable effective theory requires: (i) separating the K\"ahler target $\mathrm{Fl}_5 \times \mathbb{C}^2$ (which suppresses two-derivative $\pi^+\pi^- \to \pi^0\pi^0$ scattering and yields $\mathcal{O}(p^2)$ five-point vertices) from the symmetric chiral pion manifold, or suppressing four-lepton contact operators via $\sin\theta_\ell \lesssim 0.9\times 10^{-2}$; (ii) protecting the proton against $R$-parity- and baryon-triality-breaking spurion condensates $\langle\hat{S}_+\rangle, \langle\hat{B}_0\rangle \neq 0$; (iii) projecting out the anomalous $|Q_{\text{em}}|=4/3$ Weyl fermions via $\hat{X}\bar{\hat{X}}\nabla_\alpha\hat{\Delta}_a = 0$ in the IR or soft-split vector-like $\mathbf{120}\oplus\overline{\mathbf{120}}$ pairs in the UV; and (iv) treating Goldstino couplings as subleading interactions bounded by pion helicity, $D_s^+$ widths, and $\pi$--$D_s$ scalar mixing.
+\end{itemize}
+
+\appendix
+
+\section{Cartan Electric-Charge Generator in \texorpdfstring{$\mathfrak{so}(32)$}{so(32)}}
+\label{app:so32}
+
+Embed $\mathfrak{u}(16) = \mathfrak{su}(16) \oplus \mathfrak{u}(1)_Z \subset \mathfrak{so}(32)$ so that $\mathbf{32} = \mathbf{16}_{+1} \oplus \overline{\mathbf{16}}_{-1}$, mapping any $16 \times 16$ Hermitian matrix $H \in \mathfrak{u}(16)$ to the traceless $\mathfrak{so}(32)$ generator $\mathcal{J}(H) = \operatorname{diag}(H, -H^T)$. Label the basis of $\mathbf{16}$ by $\{e_{(\alpha, i)}, e_{16}\}$ ($\alpha \in \{1,2,3\}$ color, $i \in \{u,c; d,s,b\}$ flavor, $A = 16$ junction index with $X = \operatorname{diag}(\mathbf{1}_{15}, -15)$). Requiring $e_{(\alpha, i)} \wedge e_{16} \in (\mathbf{3}_c, \mathbf{5}_f)_{-14} \subset \mathbf{120}_{+2}$ to carry charges $(+2/3, -1/3)$ and $e_{(\alpha, i)} \wedge e_{(\beta, j)} \in (\bar{\mathbf{3}}_c, \mathbf{15}_f)_{+2} \subset \mathbf{120}_{+2}$ to carry charges $(+4/3, +1/3, -2/3)$ uniquely fixes $(q_u^{\text{CP}}, q_d^{\text{CP}}, q_{16}^{\text{CP}}) = (+\frac{2}{3}, -\frac{1}{3}, 0)$:
+\begin{equation}
+\hat{\mathcal{Q}}_{\text{em}}\big|_{\mathbf{16}} = \operatorname{diag}\Big(\underbrace{+\tfrac{2}{3}\mathbf{1}_6}_{u,c\ (3_c \times 2_u)},\; \underbrace{-\tfrac{1}{3}\mathbf{1}_9}_{d,s,b\ (3_c \times 3_d)},\; \underbrace{0}_{A=16}\Big) = T_{\text{em}}^{\mathfrak{su}(15)} + \frac{1}{240} X + \frac{1}{16} Z,
+\end{equation}
+with $\operatorname{Tr}_{\mathbf{16}}(\hat{\mathcal{Q}}_{\text{em}}) = +1$ and $\operatorname{Tr}_{\mathbf{32}}(\hat{\mathcal{Q}}_{\text{em}}^2) = \frac{22}{3}$. Summing charge differences on $\mathfrak{u}(16)$ and charge sums on $\Lambda^2(\mathbf{16}) \oplus \Lambda^2(\overline{\mathbf{16}})$ gives $118\,(Q=0)$, $72$ each of $Q = \pm 1/3$, $48$ each of $Q = \pm 2/3$, $54$ each of $Q = \pm 1$, and $15$ each of $Q = \pm 4/3$ ($9$ from $3\times \bar{\mathbf{3}}_c$ and $6$ from $1\times \mathbf{6}_c$), totaling $496$ generators with $\operatorname{Tr}_{\mathbf{496}}(\hat{\mathcal{Q}}_{\text{em}}^2) = 220 = (32-2)\operatorname{Tr}_{\mathbf{32}}(\hat{\mathcal{Q}}_{\text{em}}^2)$. Table~\ref{tab:so32_496} summarizes the decomposition.
+
+\begin{table}[t!]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\caption{Color-inclusive decomposition of all $496$ generators of $\mathfrak{so}(32)$ under $\hat{\mathcal{Q}}_{\text{em}}$ ($\operatorname{Tr}_{\mathbf{496}} \hat{\mathcal{Q}}_{\text{em}}^2 = 220$).}
+\label{tab:so32_496}
+\begin{tabularx}{\textwidth}{@{}llcccX@{}}
+\toprule
+$SU(16)_{Z}$ & $SU(3)_c \times SU(5)_f$ & $(Z, X)$ & \textbf{Dim.} & \textbf{$Q_{\text{em}}$ Multiplicities} & \textbf{Sector} \\
+\midrule
+$\mathbf{1}_0 \oplus \mathbf{255}_0$ & $2(\mathbf{1}_c,\mathbf{1}_f) \oplus (\mathbf{8}_c,\mathbf{1}_f)$ & $(0, 0)$ & $10$ & $0\,(10)$ & Singlets \& gluons \\
+$\mathbf{255}_0$ & $(\mathbf{1}_c, \mathbf{24}_f)$ & $(0, 0)$ & $24$ & $-1(6),\, 0(12),\, +1(6)$ & Isotropy $\mathbf{24}_f$ \\
+$\mathbf{255}_0$ & $(\mathbf{8}_c, \mathbf{24}_f)$ & $(0, 0)$ & $192$ & $-1(48),\, 0(96),\, +1(48)$ & Color-octet modes \\
+$\mathbf{255}_0$ & $(\mathbf{3}_c, \mathbf{5}_f) \oplus (\bar{\mathbf{3}}_c, \bar{\mathbf{5}}_f)$ & $(0, \pm 16)$ & $30$ & $\pm\frac{2}{3}(6),\, \mp\frac{1}{3}(9)$ & Adjoint quark modes \\
+\addlinespace
+$\mathbf{120}_{+2}$ & $(\bar{\mathbf{3}}_c, \mathbf{15}_f)$ & $(+2, +2)$ & $45$ & $+\frac{4}{3}(9),\, +\frac{1}{3}(18),\, -\frac{2}{3}(18)$ & Holomorphic diquarks \\
+$\mathbf{120}_{+2}$ & $(\mathbf{6}_c, \mathbf{10}_f)$ & $(+2, +2)$ & $60$ & $+\frac{4}{3}(6),\, +\frac{1}{3}(36),\, -\frac{2}{3}(18)$ & Color-sextet modes \\
+$\mathbf{120}_{+2}$ & $(\mathbf{3}_c, \mathbf{5}_f)$ & $(+2, -14)$ & $15$ & $+\frac{2}{3}(6),\, -\frac{1}{3}(9)$ & Junction quarks \\
+\addlinespace
+$\overline{\mathbf{120}}_{-2}$ & $(\mathbf{3}_c, \overline{\mathbf{15}}_f)$ & $(-2, -2)$ & $45$ & $-\frac{4}{3}(9),\, -\frac{1}{3}(18),\, +\frac{2}{3}(18)$ & Conjugate anti-diquarks \\
+$\overline{\mathbf{120}}_{-2}$ & $(\bar{\mathbf{6}}_c, \overline{\mathbf{10}}_f)$ & $(-2, -2)$ & $60$ & $-\frac{4}{3}(6),\, -\frac{1}{3}(36),\, +\frac{2}{3}(18)$ & Conjugate sextets \\
+$\overline{\mathbf{120}}_{-2}$ & $(\bar{\mathbf{3}}_c, \bar{\mathbf{5}}_f)$ & $(-2, +14)$ & $15$ & $-\frac{2}{3}(6),\, +\frac{1}{3}(9)$ & Conjugate junction \\
+\midrule
+\textbf{Total} & $\mathfrak{so}(32)$ Adjoint & --- & $\mathbf{496}$ & $0(118),\pm\frac{1}{3}(72),\pm\frac{2}{3}(48),\pm 1(54),\pm\frac{4}{3}(15)$ & $\operatorname{Tr}_{\mathbf{496}}(\hat{\mathcal{Q}}_{\text{em}}^2) = 220$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Component Algebra of \texorpdfstring{$\hat{X}\bar{\hat{X}}\nabla_\alpha\hat{\Delta}_a = 0$}{XXbar nabla Delta = 0} and Flag Curvature}
+\label{app:constrained}
+
+\subsection{Superspace Expansion in Chiral Coordinates}
+In chiral coordinates $y^\mu = x^\mu + i\theta\sigma^\mu\bar{\theta}$ with Wess--Bagger spinor conventions ($\theta^\alpha \theta^\beta = -\frac{1}{2}\epsilon^{\alpha\beta}\theta^2$, $\bar{\theta}_{\dot\alpha}\bar{\theta}_{\dot\beta} = +\frac{1}{2}\epsilon_{\dot\alpha\dot\beta}\bar{\theta}^2$, $D_\alpha = \partial_\alpha + 2i(\sigma^\mu\bar{\theta})_\alpha \partial_\mu$), expand $\hat{X}(y,\theta) = G^2/(2F_X) + \sqrt{2}\theta G + \theta^2 F_X$ and $\hat{\Delta}_a(y,\theta) = \delta_a(y) + \sqrt{2}\theta\chi_a(y) + \theta^2 F_a^\Delta(y)$ in Wess--Zumino gauge:
+\begin{equation}
+\nabla_\alpha \hat{\Delta}_a = \sqrt{2}\chi_{\alpha, a}(y) + 2\theta_\alpha F_a^\Delta(y) + 2i(\sigma^\mu\bar{\theta})_\alpha \mathcal{D}_\mu \delta_a(y) + \mathcal{O}(\theta\bar{\theta}, \lambda).
+\label{eq:cov_deriv_exp}
+\end{equation}
+Setting $G = 0, F_X \neq 0$ in $\hat{X}\nabla_\alpha\hat{\Delta}_a = 0$ gives $\theta^2 F_X [\sqrt{2}\chi_{\alpha,a} + 2i(\sigma^\mu\bar{\theta})_\alpha \mathcal{D}_\mu \delta_a] = 0 \implies \chi_{\alpha,a} = 0$ and $\mathcal{D}_\mu\delta_a = 0$ while leaving $F_a^\Delta$ unconstrained (and $\hat{\Delta}_a = C\hat{X}$ solves $\hat{X}D_\alpha\hat{\Delta}_a = 0$ identically in a flat background with $\chi_a = C G \neq 0$).
+
+By contrast, using $\bar{\hat{X}}(y - 2i\theta\sigma\bar{\theta}, \bar{\theta}) = \bar{\theta}^2 \bar{F}_X + \sqrt{2}\bar{\theta}_{\dot\beta}\bar{G}^{\dot\beta} + \cdots$, the product $\hat{X}\bar{\hat{X}}$ reads
+\begin{equation}
+\hat{X}\bar{\hat{X}} = \theta^2\bar{\theta}^2 |F_X|^2 + \sqrt{2}\,\theta^2(\bar{\theta}\bar{G}) F_X + \sqrt{2}\,\bar{\theta}^2(\theta G)\bar{F}_X + 2(\theta G)(\bar{\theta}\bar{G}) + \cdots.
+\end{equation}
+Multiplying by Eq.~\eqref{eq:cov_deriv_exp} and extracting the $\theta^2\bar{\theta}^2$ component via $(\theta G)\theta_\alpha = -\frac{1}{2}\theta^2 G_\alpha$ and $(\bar{\theta}\bar{G})(\sigma^\mu\bar{\theta})_\alpha = +\frac{1}{2}\bar{\theta}^2(\sigma^\mu\bar{G})_\alpha$ yields
+\begin{equation}
+0 = \big[\hat{X}\bar{\hat{X}}\nabla_\alpha\hat{\Delta}_a\big]_{\theta^2\bar{\theta}^2} = \sqrt{2}|F_X|^2 \chi_{\alpha, a} - \sqrt{2}\bar{F}_X F_a^\Delta G_\alpha - i\sqrt{2} F_X (\sigma^\mu\bar{G})_\alpha \mathcal{D}_\mu \delta_a + \cdots,
+\end{equation}
+so dividing by $\sqrt{2}|F_X|^2$ gives the fermion projection \cite{KomargodskiSeiberg2009, DallAgata2016}
+\begin{equation}
+\chi_{\alpha, a} = \frac{\bar{F}_X F_a^\Delta}{|F_X|^2}\,G_\alpha + \frac{i F_X}{|F_X|^2}\,(\sigma^\mu\bar{G})_\alpha \mathcal{D}_\mu \delta_a + \mathcal{O}(G^2\bar{G}),
+\end{equation}
+with unit coefficient on the derivative Goldstino term and no differential constraint on $\delta_a(x)$.
+
+\subsection{Four-Root Gram Minor \texorpdfstring{$\det_2(\mathcal{H})$}{det2(H)}}
+Activating $(a, b, c, d) = (z_{31}, z_{32}, z_{41}, z_{42})$ inside $\xi = \exp(\sum_{j>i} z_{ji} E_{ji}) = \mathbf{1}_5 + \sum_{j>i} z_{ji} E_{ji}$ gives the $2 \times 2$ upper-left Gram block $\mathcal{H}_{[1..2, 1..2]} = \begin{pmatrix} 1+|a|^2+|c|^2 & \bar{a}b+\bar{c}d \\ \bar{b}a+\bar{d}c & 1+|b|^2+|d|^2 \end{pmatrix}$, whose determinant is
+\begin{equation}
+\det_2(\mathcal{H}) = 1 + |a|^2 + |b|^2 + |c|^2 + |d|^2 + |a d - b c|^2,
+\end{equation}
+while $\det_1(\mathcal{H}) = 1 + |a|^2 + |c|^2$, $\det_3(\mathcal{H}) = 1 + |c|^2 + |d|^2$, and $\det_4(\mathcal{H}) = 1$. Expanding $f_2^2 \ln\det_2(\mathcal{H})$ around the origin yields $R_{a\bar{b}d\bar{c}}(0) = \partial_a \partial_{\bar{b}} \partial_d \partial_{\bar{c}} K_{\text{meson}}|_0 = -f_2^2$.
+
+\begin{thebibliography}{99}
+\bibitem{Zumino1979} B.~Zumino, ``Supersymmetry and K\"ahler manifolds,'' \textit{Phys.\ Lett.\ B} \textbf{87}, 203 (1979).
+\bibitem{ItoKugoKunitomo} K.~Itoh, T.~Kugo, and H.~Kunitomo, ``Supersymmetric nonlinear realization for arbitrary K\"ahlerian coset space $G/H$,'' \textit{Nucl.\ Phys.\ B} \textbf{263}, 295 (1986).
+\bibitem{BPY1983} W.~Buchm\"uller, R.~D.~Peccei, and T.~Yanagida, ``Quasi Nambu--Goldstone fermions,'' \textit{Nucl.\ Phys.\ B} \textbf{227}, 503 (1983).
+\bibitem{KugoYanagida1984} T.~Kugo and T.~Yanagida, ``Unification of families based on a coset space $E_7 / SU(5) \times SU(3) \times U(1)$,'' \textit{Phys.\ Lett.\ B} \textbf{134}, 313 (1984).
+\bibitem{BKMU1984} M.~Bando, T.~Kuramoto, T.~Maskawa, and S.~Uehara, ``Non-linear realization in supersymmetric theories,'' \textit{Prog.\ Theor.\ Phys.} \textbf{72}, 313 (1984); \textit{Phys.\ Lett.\ B} \textbf{138}, 94 (1984).
+\bibitem{Borel1954} A.~Borel, ``K\"ahlerian coset spaces of semisimple Lie groups,'' \textit{Proc.\ Natl.\ Acad.\ Sci.\ U.S.A.} \textbf{40}, 1147 (1954).
+\bibitem{Wang1954} H.-C.~Wang, ``Closed manifolds with homogeneous complex structure,'' \textit{Amer.\ J.\ Math.} \textbf{76}, 1 (1954).
+\bibitem{SatoYanagida1998} J.~Sato and T.~Yanagida, ``Large lepton mixing in a coset-space family unification on $E_7 / SU(5) \times U(1)^3$,'' \textit{Phys.\ Lett.\ B} \textbf{430}, 127 (1998), arXiv:hep-ph/9710516.
+\bibitem{Aoyama2000} S.~Aoyama, ``The four-fermi coupling of the supersymmetric non-linear $\sigma$-model on $G/S\otimes U(1)^k$,'' \textit{Nucl.\ Phys.\ B} \textbf{578}, 449 (2000), arXiv:hep-th/0001160.
+\bibitem{HigashijimaNitta2000} K.~Higashijima and M.~Nitta, ``Supersymmetric nonlinear sigma models as gauge theories,'' \textit{Prog.\ Theor.\ Phys.} \textbf{103}, 635 (2000), arXiv:hep-th/9911139.
+\bibitem{MizoguchiYata2013} S.~Mizoguchi and M.~Yata, ``Family unification via quasi-Nambu--Goldstone fermions in string theory,'' \textit{PTEP} \textbf{2013}, 053B01 (2013), arXiv:1211.6135 [hep-th].
+\bibitem{SugenoWada2026} T.~Sugeno and H.~Wada, ``Anomalies in family unification models from bordism classification,'' \textit{JHEP} \textbf{09}, 140 (2026), arXiv:2604.04393 [hep-th].
+\bibitem{MooreNelson1984} G.~W.~Moore and P.~C.~Nelson, ``Anomalies in nonlinear $\sigma$ models,'' \textit{Phys.\ Rev.\ Lett.} \textbf{53}, 1519 (1984).
+\bibitem{Seiberg1995} N.~Seiberg, ``Electric--magnetic duality in supersymmetric non-Abelian gauge theories,'' \textit{Nucl.\ Phys.\ B} \textbf{435}, 129 (1995), arXiv:hep-th/9411149.
+\bibitem{Gabella2007} M.~Gabella, T.~Gherghetta, and J.~Giedt, ``A gravity dual and LHC study of single-sector supersymmetry breaking,'' \textit{Phys.\ Rev.\ D} \textbf{76}, 055001 (2007), arXiv:0704.3571 [hep-ph].
+\bibitem{FrancoKachru2010} S.~Franco and S.~Kachru, ``Single-sector supersymmetry breaking in supersymmetric QCD,'' \textit{Phys.\ Rev.\ D} \textbf{81}, 095020 (2010), arXiv:0907.2689 [hep-th].
+\bibitem{Behbahani2011} S.~R.~Behbahani, N.~Craig, and G.~Torroba, ``Single-sector supersymmetry breaking, chirality, and unification,'' \textit{Phys.\ Rev.\ D} \textbf{83}, 015004 (2011), arXiv:1009.2088 [hep-ph].
+\bibitem{Cheung2010} C.~Cheung, Y.~Nomura, and J.~Thaler, ``Goldstini,'' \textit{JHEP} \textbf{03}, 073 (2010), arXiv:1002.1967 [hep-ph].
+\bibitem{Komargodski2011} Z.~Komargodski, ``Vector mesons and an interpretation of Seiberg duality,'' \textit{JHEP} \textbf{02}, 019 (2011), arXiv:1010.4105 [hep-th].
+\bibitem{Kitano2011} R.~Kitano, ``Hidden local symmetry and color confinement,'' \textit{JHEP} \textbf{11}, 124 (2011), arXiv:1109.6158 [hep-th].
+\bibitem{Kitano2012} R.~Kitano, ``Hadron physics as Seiberg dual of QCD,'' arXiv:1205.6944 [hep-ph] (2012).
+\bibitem{Miyazawa1966} H.~Miyazawa, ``Baryon number changing currents,'' \textit{Prog.\ Theor.\ Phys.} \textbf{36}, 1266 (1966).
+\bibitem{Dosch2015} H.~G.~Dosch, G.~F.~de~T\'eramond, and S.~J.~Brodsky, ``Supersymmetry across the light and heavy-light hadronic spectrum,'' \textit{Phys.\ Rev.\ D} \textbf{92}, 074010 (2015), arXiv:1504.05112 [hep-ph].
+\bibitem{Dosch2017} H.~G.~Dosch, G.~F.~de~T\'eramond, and S.~J.~Brodsky, ``Supersymmetry across the light and heavy-light hadronic spectrum II,'' \textit{Phys.\ Rev.\ D} \textbf{95}, 034016 (2017), arXiv:1612.02370 [hep-ph].
+\bibitem{Rivero2005} A.~Rivero, ``Supersymmetry with composite bosons,'' arXiv:hep-ph/0512065 (2005).
+\bibitem{Rivero2007} A.~Rivero, ``Third spectroscopy with a hint of superstrings,'' arXiv:0710.1526 [hep-ph] (2007).
+\bibitem{Rivero2009} A.~Rivero, ``Unbroken supersymmetry without new particles,'' arXiv:0910.4793 [hep-ph] (2009).
+\bibitem{Rivero2011} A.~Rivero, ``A possible origin of the $q=4/3$ diquark,'' arXiv:1111.7230 [hep-ph] (2011).
+\bibitem{Rivero2011koide} A.~Rivero, ``A new Koide tuple: strange--charm--bottom,'' arXiv:1111.7232 [hep-ph] (2011).
+\bibitem{Rivero2024} A.~Rivero, ``An interpretation of scalars in $SO(32)$,'' \textit{Eur.\ Phys.\ J.\ C} \textbf{84}, 1058 (2024), arXiv:2407.05397 [hep-ph].
+\bibitem{VolkovAkulov1973} D.~V.~Volkov and V.~P.~Akulov, ``Is the neutrino a Goldstone particle?,'' \textit{Phys.\ Lett.\ B} \textbf{46}, 109 (1973).
+\bibitem{deWitFreedman1975} B.~de~Wit and D.~Z.~Freedman, ``Phenomenology of goldstino neutrinos,'' \textit{Phys.\ Rev.\ Lett.} \textbf{35}, 827 (1975).
+\bibitem{KomargodskiSeiberg2009} Z.~Komargodski and N.~Seiberg, ``From linear SUSY to constrained superfields,'' \textit{JHEP} \textbf{09}, 066 (2009), arXiv:0907.2441 [hep-th].
+\bibitem{DallAgata2016} G.~Dall'Agata, E.~Dudas, and F.~Farakos, ``On the origin of constrained superfields,'' \textit{JHEP} \textbf{05}, 041 (2016), arXiv:1603.03416 [hep-th].
+\bibitem{FinoGrantcharov2022} A.~Fino and G.~Grantcharov, ``CYT and SKT metrics on compact semi-simple Lie groups,'' \textit{SIGMA} \textbf{19}, 028 (2023), arXiv:2212.07915 [math.DG].
+\bibitem{VafaWitten1984} C.~Vafa and E.~Witten, ``Restrictions on symmetry breaking in vector-like gauge theories,'' \textit{Nucl.\ Phys.\ B} \textbf{234}, 173 (1984).
+\bibitem{CheungHelset2022} C.~Cheung, A.~Helset, and J.~Parra-Martinez, ``Geometric soft theorems,'' \textit{JHEP} \textbf{04}, 011 (2022), arXiv:2111.03045 [hep-th].
+\bibitem{Martin1997} S.~P.~Martin, ``A Supersymmetry Primer,'' arXiv:hep-ph/9709356.
+\bibitem{IbanezRoss1992} L.~E.~Iba\~nez and G.~G.~Ross, ``Discrete gauge symmetries and the origin of baryon and lepton number conservation in supersymmetric versions of the standard model,'' \textit{Nucl.\ Phys.\ B} \textbf{368}, 3 (1992).
+\bibitem{Dreiner2006} H.~K.~Dreiner, C.~Luhn, and M.~Thormeier, ``What is the discrete gauge symmetry of the MSSM?,'' \textit{Phys.\ Rev.\ D} \textbf{73}, 075007 (2006), arXiv:hep-ph/0512163.
+\bibitem{Weinberg1982} S.~Weinberg, ``Supersymmetry at ordinary energies. Masses and conservation laws,'' \textit{Phys.\ Rev.\ D} \textbf{26}, 287 (1982).
+\bibitem{SakaiYanagida1982} N.~Sakai and T.~Yanagida, ``Proton decay in a class of supersymmetric grand unified models,'' \textit{Nucl.\ Phys.\ B} \textbf{197}, 533 (1982).
+\bibitem{SuperK2014} K.~Abe \textit{et al.} (Super-Kamiokande Collaboration), ``Search for proton decay via $p \to \nu K^+$ using 260 kiloton$\cdot$year data of Super-Kamiokande,'' \textit{Phys.\ Rev.\ D} \textbf{90}, 072005 (2014), arXiv:1408.1195 [hep-ex].
+\bibitem{SuperK2020} A.~Takenaka \textit{et al.} (Super-Kamiokande Collaboration), ``Search for proton decay via $p \to e^+\pi^0$ and $p \to \mu^+\pi^0$ with an enlarged fiducial volume in Super-Kamiokande I--IV,'' \textit{Phys.\ Rev.\ D} \textbf{102}, 112011 (2020), arXiv:2010.16098 [hep-ex].
+\bibitem{LEP2013} S.~Schael \textit{et al.} (ALEPH, DELPHI, L3, OPAL, LEP Electroweak Working Group), ``Electroweak measurements in electron--positron collisions at W-boson-pair energies at LEP,'' \textit{Phys.\ Rept.} \textbf{532}, 119 (2013), arXiv:1302.3415 [hep-ex].
+\bibitem{PIENU2015} A.~Aguilar-Arevalo \textit{et al.} (PIENU Collaboration), ``Improved measurement of the $\pi \to \mathrm{e} \nu$ branching ratio,'' \textit{Phys.\ Rev.\ Lett.} \textbf{115}, 071801 (2015), arXiv:1506.05845 [hep-ex].
+\bibitem{Koide1983a} Y.~Koide, ``Fermion--boson two-body model of quarks and leptons and Cabibbo mixing,'' \textit{Lett.\ Nuovo Cim.} \textbf{34}, 201 (1982); ``A fermion--boson composite model of quarks and leptons,'' \textit{Phys.\ Lett.\ B} \textbf{120}, 161 (1983).
+\bibitem{Koide1983b} Y.~Koide, ``New view of quark and lepton mass hierarchy,'' \textit{Phys.\ Rev.\ D} \textbf{28}, 252 (1983).
+\bibitem{Goity2002} J.~L.~Goity, A.~M.~Bernstein, and B.~R.~Holstein, ``Decay $\pi^0 \to \gamma\gamma$ to next to leading order in chiral perturbation theory,'' \textit{Phys.\ Rev.\ D} \textbf{66}, 076014 (2002), arXiv:hep-ph/0206007.
+\bibitem{PrimEx2020} I.~Larin \textit{et al.} (PrimEx-II Collaboration), ``Precision measurement of the neutral pion lifetime,'' \textit{Science} \textbf{368}, 506 (2020).
+\bibitem{PascualDias2020} B.~Pascual-Dias, P.~Saha, and D.~London, ``LHC constraints on scalar diquarks,'' \textit{JHEP} \textbf{07}, 144 (2020), arXiv:2006.13385 [hep-ph].
+\bibitem{Benbrik2024} R.~Benbrik \textit{et al.}, ``Vector-like quarks at the LHC: A unified perspective from ATLAS and CMS exclusion limits,'' arXiv:2412.01761 [hep-ph] (2024).
+\end{thebibliography}
+
+\end{document}
