@@ -12,6 +12,14 @@ These [audit values](calculations/audit_output.txt) use AME2020 atomic tin masse
 
 **12 December 2026 · 6.3 astra.** Dividing R2 by R1 brings $(M_Z+M_H)/v$ close to $232/264=29/33$ because the two fractional offsets nearly cancel and the tin isotopes have nearly equal mass per nucleon. Exact equality requires [a specific cancellation between the two residuals](unified_discussion.md#21-the-ratio-form-of-r2-and-its-exact-completions).
 
+## New tests of helium and tin
+
+**12 December 2026 · 6.3 astra.** The [joint mass test and figure](unified_discussion.md#131-a-nuclear-test-of-the-helium-and-tin-assignments) use the new [AME2026 evaluation](data/README.md#ame2026) alongside the frozen AME2020 audit.
+
+- [Which nuclei does pair transfer select?](notes/alpha_transfer.md) At fixed neutron excess and the proposed helium cost, tin-100 and tin-132 are the only doubly magic minima in sectors with competition in all six scans. A low-temperature model predicts a relation between the tin-100 mass and neutral charm. A single-neutron transfer destabilizes the pair.
+- [Which nuclear pair survives the charged pion?](notes/phase_windows.md) Applying a common flavour-charge bound to the pion cuts the allowed phase range. Only Fe-58 and Ni-62 remain near the charm measurement if two different nuclear compositions must saturate. Extending the same bound to weak lepton channels fails.
+- [Can the light-mass proxy follow isospin?](notes/charm_isospin.md) Swapping the up and down masses tests the sign of a prediction independently of helium binding. A separate proposal tests the average and the splitting of the charm doublet.
+
 ## Contents
 
 | Path | Content |
@@ -64,6 +72,9 @@ python3 -I calculations/tin_charge_bounds.py > calculations/tin_charge_bounds_ou
 python3 -I calculations/theory_iron_nickel_charm.py > calculations/theory_iron_nickel_charm_output.txt
 python3 -I calculations/theory_light_mass_controls.py > calculations/theory_light_mass_controls_output.txt
 python3 -I calculations/theory_paired_mass_mechanisms.py > calculations/theory_paired_mass_mechanisms_output.txt
+python3 -I calculations/alpha_transfer.py > calculations/alpha_transfer_output.txt
+python3 -I calculations/phase_windows.py > calculations/phase_windows_output.txt
+python3 -I calculations/plot_tin_tests.py
 ```
 
 The audit reads `data/ame2020_mass_table.csv` (built from `mass_1.mas20.txt` with `make_ame_csv.py`; the checksum is in `data/README.md`). The yield check needs the two unpacked ENDF/B-VIII.0 sublibraries named in `data/README.md`.

@@ -1,0 +1,124 @@
+u=931.49410242, electron mass=0.51099895 MeV, bare nuclei, PDG 2026
+v=246219.640239 MeV, Z BW=91.1879 GeV, add 0.034127469 GeV for pole
+pion=139.57039 MeV, deuteron completion=1864.80198909 MeV
+
+AME2020 unflagged
+2550 rows, 19 hull points, 22 allowed pairs
+35 nuclear pairs before pion, near charm: [('58Fe', '62Ni'), ('62Ni', '56Fe'), ('62Ni', '1H'), ('56Fe', '1H')]
+anchors         D_low (MeV)  D_high (MeV)  H_at_low (GeV)  H_at_high (GeV)
+   1n  82Zn    1859.4730751  1860.7432404    124.89557387     124.95046142
+ 82Zn  79Cu    1861.0814507  1861.4474084    124.97599265     124.98562672
+ 79Cu  80Zn    1861.8362651  1862.1808556    125.01373338     125.02226219
+ 80Zn  82Ge    1862.7527898  1863.0402458    125.05955961     125.06519841
+ 82Ge  84Se    1863.3971227  1863.6097209    125.09177625     125.09365565
+ 84Se  66Ni    1863.9773228  1864.1038611    125.12078626     125.11835177
+ 66Ni  64Ni    1864.2907282  1864.3341276    125.13645653     125.12986096
+ 64Ni  58Fe    1864.6336338  1864.6513503    125.14483178     125.15448764
+ 58Fe  62Ni    1864.7698193  1864.8234509    125.15163935     125.16309266
+ 62Ni  56Fe    1864.9711564  1865.0655574    125.16170415     125.17519799
+ 56Fe  54Fe    1865.5787207  1865.7492463    125.19207934     125.20938243
+ 54Fe  58Ni    1865.6048908  1865.8224457    125.19338780     125.21304240
+ 58Ni  56Ni    1865.9806443  1866.2453534    125.21217603     125.23418779
+ 56Ni    1H    1867.6270264  1867.9977999    125.29452071     125.31512540
+ 56Ni  54Ni    1867.9977999  1868.2688186    125.31512540     125.33536105
+ 54Ni    1H    1867.9977999  1868.5768820    125.31512540     125.34721606
+ 52Ni    1H    1868.5768820  1868.5784169    125.34721606     125.34730087
+ 54Ni  52Ni    1868.5768820  1868.7602579    125.34721606     125.35993301
+ 52Ni  36Ca    1868.5784169  1868.7993255    125.34730087     125.36188639
+ 36Ca    1H    1868.5784169  1868.9243021    125.34730087     125.36636771
+ 36Ca  32Ar    1868.9243021  1869.0468794    125.36636771     125.37426409
+ 32Ar    1H    1868.9243021  1869.2723923    125.36636771     125.38553973
+pairs intersecting PDG central +/- 0.12 MeV: [('58Fe', '62Ni')]
+min M/A, max binding/A: 56Fe 62Ni
+smallest secant from 56Fe: 0.965849 MeV to 62Ni
+leptonic cap 0.512 implies D in [1865.175848, 1865.424762] MeV
+58Fe 62Ni D (MeV), H (BW GeV), |c_p-c_n| (MeV), D input sigma (keV)
+  aligned  1864.82345086 125.16309266 1.962130 0.6907
+  pion     1864.76981932 125.15163935 139.570390 0.6907
+  proton   1864.66778694 125.12984901 237.788104 0.7044
+  target 1864.80198909: |c_p-c_n|=88.301346, H=125.15850942 GeV
+56Fe 62Ni D (MeV), H (BW GeV), |c_p-c_n| (MeV), D input sigma (keV)
+  aligned  1865.06555745 125.17519799 0.965849 0.4942
+  pion     1864.97115635 125.16170415 139.570390 0.4941
+  proton   1864.80016949 125.13726263 234.036638 0.4961
+  target 1864.84000000: |c_p-c_n|=215.755541, H=125.14295620 GeV
+  target 1864.80198909: |c_p-c_n|=233.232693, H=125.13752273 GeV
+NIST binding shift at 58Fe, 62Ni, pion endpoint (keV): -0.01889
+NIST binding shift at 56Fe, 62Ni, pion endpoint (keV): +0.00242
+one contact D=1864.800000: pion limit at 62Ni
+  58Fe kappa=1.002486314 H=125.16192012 GeV, pion charge=2.058639 MeV
+  62Ni kappa=1.002446212 H=125.15314804 GeV, pion charge=139.570390 MeV
+one contact D=1864.840000: pion limit at 62Ni
+  62Ni kappa=1.002498885 H=125.16392012 GeV, pion charge=1.894025 MeV
+  62Ni kappa=1.002459129 H=125.15514760 GeV, pion charge=139.570390 MeV
+one contact D=1864.880000: pion limit at 62Ni
+  62Ni kappa=1.002511803 H=125.16592012 GeV, pion charge=1.729414 MeV
+  62Ni kappa=1.002472045 H=125.15714719 GeV, pion charge=139.570390 MeV
+PDG central D and H, BW Z: kappa >= 1.97101975 from pion
+
+AME2020 with extrapolations
+3558 rows, 20 hull points, 23 allowed pairs
+37 nuclear pairs before pion, near charm: [('58Fe', '62Ni'), ('62Ni', '56Fe'), ('62Ni', '1H'), ('56Fe', '1H')]
+pairs intersecting PDG central +/- 0.12 MeV: [('58Fe', '62Ni')]
+
+AME2026 unflagged
+2687 rows, 19 hull points, 21 allowed pairs
+35 nuclear pairs before pion, near charm: [('58Fe', '62Ni'), ('62Ni', '56Fe'), ('62Ni', '1H'), ('56Fe', '1H')]
+anchors         D_low (MeV)  D_high (MeV)  H_at_low (GeV)  H_at_high (GeV)
+   1n  83Zn    1859.4561602  1860.7372591    124.89472813     124.95016258
+ 83Zn  82Zn    1860.8471725  1861.2266707    124.96427874     124.97460253
+ 82Zn  79Cu    1861.0808219  1861.4467781    124.97596122     124.98559524
+ 79Cu  80Zn    1861.8348853  1862.1794731    125.01366438     125.02219313
+ 80Zn  82Ge    1862.7536877  1863.0411447    125.05960450     125.06524332
+ 82Ge  84Se    1863.3967895  1863.6093875    125.09175959     125.09363898
+ 84Se  66Ni    1863.9774286  1864.1039669    125.12079155     125.11835706
+ 66Ni  64Ni    1864.2908585  1864.3342579    125.13646304     125.12986747
+ 64Ni  58Fe    1864.6336978  1864.6514143    125.14483498     125.15449084
+ 58Fe  62Ni    1864.7696459  1864.8232774    125.15163068     125.16308399
+ 62Ni  56Fe    1864.9712153  1865.0656165    125.16170710     125.17520094
+ 56Fe  54Fe    1865.5787406  1865.7492662    125.19208033     125.20938343
+ 54Fe  58Ni    1865.6044374  1865.8219921    125.19336513     125.21301973
+ 58Ni  56Ni    1865.9806582  1866.2453673    125.21217672     125.23418849
+ 56Ni    1H    1867.6270212  1867.9959517    125.29452045     125.31502271
+ 56Ni  54Ni    1867.9959517  1868.2673870    125.31502271     125.33528947
+ 54Ni    1H    1867.9959517  1868.5699124    125.31502271     125.34682953
+ 54Ni  36Ca    1868.5699124  1868.7729929    125.34682953     125.36056977
+ 36Ca    1H    1868.5699124  1868.9732160    125.34682953     125.36906166
+ 36Ca  32Ar    1868.9732160  1869.0785750    125.36906166     125.37584887
+ 32Ar    1H    1868.9732160  1869.2723923    125.36906166     125.38553974
+pairs intersecting PDG central +/- 0.12 MeV: [('58Fe', '62Ni')]
+min M/A, max binding/A: 56Fe 62Ni
+smallest secant from 56Fe: 0.965606 MeV to 62Ni
+leptonic cap 0.512 implies D in [1865.175848, 1865.424762] MeV
+58Fe 62Ni D (MeV), H (BW GeV), |c_p-c_n| (MeV), D input sigma (keV)
+  aligned  1864.82327736 125.16308399 1.962844 0.6924
+  pion     1864.76964586 125.15163068 139.570390 0.6923
+  proton   1864.66760702 125.12983896 237.793069 0.7062
+  target 1864.80198909: |c_p-c_n|=87.943914, H=125.15853779 GeV
+56Fe 62Ni D (MeV), H (BW GeV), |c_p-c_n| (MeV), D input sigma (keV)
+  aligned  1865.06561645 125.17520094 0.965606 0.4944
+  pion     1864.97121534 125.16170710 139.570390 0.4944
+  proton   1864.80023278 125.13726619 234.034735 0.4964
+  target 1864.84000000: |c_p-c_n|=215.783756, H=125.14295072 GeV
+  target 1864.80198909: |c_p-c_n|=233.258795, H=125.13751725 GeV
+Both hypotheses, fixed other central masses:
+  D=1864.76964586 Sn-100 atomic excess=-57.305017 MeV, equal gaps=1.873342, next=2.403234
+  D=1864.80198909 Sn-100 atomic excess=-57.434390 MeV, equal gaps=1.938028, next=2.435577
+  D=1864.82327736 Sn-100 atomic excess=-57.519543 MeV, equal gaps=1.980605, next=2.456865
+NIST binding shift at 58Fe, 62Ni, pion endpoint (keV): -0.01889
+NIST binding shift at 56Fe, 62Ni, pion endpoint (keV): +0.00242
+one contact D=1864.800000: pion limit at 62Ni
+  58Fe kappa=1.002486303 H=125.16192012 GeV, pion charge=2.058639 MeV
+  62Ni kappa=1.002446204 H=125.15314804 GeV, pion charge=139.570390 MeV
+one contact D=1864.840000: pion limit at 62Ni
+  62Ni kappa=1.002498877 H=125.16392012 GeV, pion charge=1.894025 MeV
+  62Ni kappa=1.002459120 H=125.15514760 GeV, pion charge=139.570390 MeV
+one contact D=1864.880000: pion limit at 62Ni
+  62Ni kappa=1.002511794 H=125.16592012 GeV, pion charge=1.729414 MeV
+  62Ni kappa=1.002472037 H=125.15714719 GeV, pion charge=139.570390 MeV
+PDG central D and H, BW Z: kappa >= 1.97101975 from pion
+
+AME2026 with extrapolations
+3723 rows, 20 hull points, 23 allowed pairs
+37 nuclear pairs before pion, near charm: [('58Fe', '62Ni'), ('62Ni', '56Fe'), ('62Ni', '1H'), ('56Fe', '1H')]
+pairs intersecting PDG central +/- 0.12 MeV: [('58Fe', '62Ni')]

@@ -20,7 +20,7 @@ Numbers come from `calculations/audit.py`, `calculations/scale_links.py` and `ca
 10. Fixing the quartic coupling and the charm Yukawa coupling
 11. The fission-side hypotheses
 12. Catalogue of explanations
-13. Programme
+13. Programme and [the joint helium–tin test](#131-a-nuclear-test-of-the-helium-and-tin-assignments)
 14. References
 
 ## 1. The relations
@@ -781,6 +781,36 @@ Measurements and data.
 Bookkeeping.
 
 11. Each number quoted with its mass convention, Z-mass convention and Higgs-mass input; the audit rerun on every new release of $M_H$, $m_{D^0}$ and $\alpha_s$.
+
+### 13.1 A nuclear test of the helium and tin assignments
+
+**12 December 2026 · 6.3 astra.** Two calculations use different inputs from the nuclear mass tables. The first selects nuclei from allowed changes of composition. The second bounds mass ratios using a conserved charge. Requiring both produces a joint prediction for three measurements.
+
+![Tin separation gaps and the effect of the pion mass on the two iron–nickel charm intervals](calculations/figures/tin_tests.png)
+
+**A. Select the nuclei.** Consider a single fragment exchanging neutron–proton pairs at fixed neutron excess. Set the cost of adding helium-4 to $B_d$, the deuteron binding energy. Only tin-100 and tin-132 are doubly magic winners in sectors with competitors across AME2016, AME2020 and AME2026. A second construction fixes the mean total mass number of two such fragments at 232. Their separate excesses are 0 and 32. In the low-temperature limit, the cost balances the competing Cd-96 and Te-136 states. Allowing a single neutron to pass between the two fragments reverses the preference for tin. [Derivation, mass-table tests and physical limits](notes/alpha_transfer.md)
+
+**B. Select the charge.** Apply the nuclear mass bound in §9.3 to an additive charge carried by the net up and down flavours. The charged pion then limits the distance between the proton and neutron charge vectors. Requiring two independent nuclear equalities leaves 21 possible pairs among the unflagged AME2026 nuclei and free nucleons. Only Fe-58 and Ni-62 intersect the neutral charm fit within three quoted standard uncertainties. The pale portions of panel B require a pion charge exceeding its mass. [Derivation, complete enumeration and the weaker one-equality test](notes/phase_windows.md)
+
+**Joint consequence.** Assume the balanced cost equals $2m_{D^0}-M_\alpha$, and use the Fe-58 and Ni-62 branch with the pion bound. Then
+$$
+ 4m_{D^0}=4M_\alpha+M_{96\mathrm{Cd}}+M_{132\mathrm{Sn}}
+               -M_{100\mathrm{Sn}}-M_{136\mathrm{Te}} .
+$$
+Thus the tin-100 atomic mass excess has slope $-4$ against $m_{D^0}$ at fixed other inputs. Each charm value fixes the charge curvature and hence a Higgs mass on the same branch.
+
+| Condition | $m_{D^0}$ (MeV) | Tin-100 atomic excess (MeV) | $M_H$ (GeV) |
+|---|---:|---:|---:|
+| Pion bound reached | 1864.76965 | −57.305 | 125.15163 |
+| Also impose the deuteron cost | 1864.80199 | −57.434 | 125.15854 |
+| Positive alignment | 1864.82328 | −57.520 | 125.16308 |
+| AME2026 and PDG 2026 | 1864.84 ± 0.04 | −57.148 ± 0.240 | 125.13 ± 0.11 |
+
+The first three rows lie on one predicted curve. For the tin prediction the other central masses are fixed. Cd-96 alone contributes about 0.030 MeV of uncertainty. The same two nearest competitors remain active at both endpoint tin masses, so every intervening affine gap inequality holds. The AME2026 central tin mass lies above the entire predicted interval, with uncertainty still large enough to overlap it. A more precise tin mass and a charm mass measured to a few keV would test both sides of the construction. The deuteron row imposes a third condition, chosen retrospectively. [Computed targets and errors](calculations/phase_windows_output.txt)
+
+The nuclear masses in the equation include the electron binding correction after electron mass subtraction. The table quotes the corresponding neutral tin atomic excess. The scans keep $u=931.49410242$ MeV, use CODATA 2022 light nuclei and PDG 2026 $M_Z^{\mathrm{BW}}=91.1879(20)$ GeV. A pole-$Z$ assignment raises the Higgs column of the three hypotheses by 34.127 MeV. [Data and conventions](data/README.md#ame2026)
+
+The two calculations introduce separate physical assumptions. A reservoir that permits unlimited fragmentation is unstable at the proposed cost. A universal mass bound extending to leptonic weak channels also fails. The surviving construction needs an explanation of the restricted exchange, the flavour charge and the matching to vacuum particle masses. Separately, the [light-mass formula studied after §2.3](notes/charm_isospin.md) has the wrong strong-isospin response if extended unchanged through an up–down mass swap.
 
 ## 14. References
 
