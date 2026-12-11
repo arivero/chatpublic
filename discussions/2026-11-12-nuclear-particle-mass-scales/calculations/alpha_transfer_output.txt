@@ -1,0 +1,124 @@
+Bare masses with electron binding correction, MeV. CODATA 2022 light inputs.
+u 931.49410242, alpha 3727.3794118, B_d 2.22456637, mu4 3725.15484543, conditional D0 1864.80198909
+
+AME2016 unflagged
+2498 rows, 66 sectors, 65 contested
+double magic (N-Z, winner, entries): [(0, '100Sn', 39), (32, '132Sn', 44)]
+magic Z by sector: 0:100Sn 1:101Sn 13:113Sn 14:114Sn 15:115Sn 16:116Sn 17:117Sn 18:118Sn 19:119Sn 20:120Sn 32:132Sn 33:133Sn 50:214Pb
+ 0 (39) 100Sn [3724.659035 56Ni, inf none] next 76Sr gap 4.156625
+32 (44) 132Sn [3715.665563 128Cd, 3726.171379 156Sm] next 136Te gap 1.937596
+shared cost [1.208033, 2.720377], conditional D0 [1864.293722, 1865.049894]
+maximum minimum gap 2.209916 at cost 2.496886, 64Ge and 136Te, next gap 2.270969, conditional D0 1864.938149
+cost 0.000000: 100Sn 164Dy
+cost 2.300588: 100Sn 132Sn
+31 fixed-excess pairs, next ('76Sr', '156Sm') at 10.255826
+56Ni + 44Ti minus 100Sn: -34.276069
+101Sn + 131Sn: -3.740683
+116Sn + 116Sn: -49.222426
+
+AME2016 all
+3436 rows, 70 sectors, 69 contested
+double magic (N-Z, winner, entries): [(-8, '48Ni', 1), (0, '100Sn', 50), (32, '132Sn', 53)]
+magic Z by sector: -8:48Ni -7:49Ni -1:99Sn 0:100Sn 13:113Sn 14:114Sn 15:115Sn 16:116Sn 17:117Sn 18:118Sn 19:119Sn 20:120Sn 32:132Sn 33:133Sn
+ 0 (50) 100Sn [3724.659035 56Ni, inf none] next 96Cd gap 1.894602
+32 (53) 132Sn [3716.421091 112Zr, 3726.171379 156Sm] next 136Te gap 1.937596
+shared cost [1.208033, 2.720377], conditional D0 [1864.293722, 1865.049894]
+maximum minimum gap 1.916099 at cost 2.203069, 96Cd and 136Te, next gap 2.423292, conditional D0 1864.791241
+cost 0.000000: 100Sn 164Dy
+cost 2.300588: 100Sn 132Sn
+43 fixed-excess pairs, next ('96Cd', '136Te') at 3.832198
+56Ni + 44Ti minus 100Sn: -34.276069
+alpha separation energies: 100Sn 4.119169, 136Te 0.286970
+101Sn + 131Sn: -3.740683
+116Sn + 116Sn: -49.222426
+
+AME2020 unflagged
+2550 rows, 65 sectors, 65 contested
+double magic (N-Z, winner, entries): [(0, '100Sn', 42), (32, '132Sn', 44)]
+magic Z by sector: -4:52Ni 0:100Sn 13:113Sn 14:114Sn 15:115Sn 16:116Sn 17:117Sn 18:118Sn 19:119Sn 20:120Sn 32:132Sn 33:133Sn 50:214Pb
+ 0 (42) 100Sn [3724.671302 56Ni, 3732.229552 108Xe] next 92Pd gap 2.739242
+32 (44) 132Sn [3715.661906 128Cd, 3726.171330 156Sm] next 136Te gap 1.937598
+shared cost [1.208082, 2.708110], conditional D0 [1864.293747, 1865.043761]
+maximum minimum gap 2.196434 at cost 2.483402, 64Ge and 136Te, next gap 2.221570, conditional D0 1864.931407
+cost 0.000000: 100Sn 164Dy
+cost 2.300588: 100Sn 132Sn
+33 fixed-excess pairs, next ('92Pd', '140Xe') at 5.932958
+56Ni + 44Ti minus 100Sn: -34.411022
+101Sn + 131Sn: -3.875503
+116Sn + 116Sn: -49.357258
+
+AME2020 all
+3558 rows, 73 sectors, 72 contested
+double magic (N-Z, winner, entries): [(-8, '48Ni', 1), (0, '100Sn', 54), (32, '132Sn', 53)]
+magic Z by sector: -8:48Ni -7:49Ni -1:99Sn 0:100Sn 13:113Sn 14:114Sn 15:115Sn 16:116Sn 17:117Sn 18:118Sn 19:119Sn 20:120Sn 32:132Sn 33:133Sn
+ 0 (54) 100Sn [3724.671302 56Ni, 3732.229552 108Xe] next 96Cd gap 1.760776
+32 (53) 132Sn [3716.143088 112Zr, 3726.171330 156Sm] next 136Te gap 1.937598
+shared cost [1.208082, 2.708110], conditional D0 [1864.293747, 1865.043761]
+maximum minimum gap 1.849187 at cost 2.136155, 96Cd and 136Te, next gap 2.391385, conditional D0 1864.757784
+cost 0.000000: 100Sn 164Dy
+cost 2.300588: 100Sn 132Sn
+47 fixed-excess pairs, next ('96Cd', '136Te') at 3.698374
+56Ni + 44Ti minus 100Sn: -34.411022
+alpha separation energies: 100Sn 3.985343, 136Te 0.286968
+101Sn + 131Sn: -3.875503
+116Sn + 116Sn: -49.357258
+
+AME2026 unflagged
+2687 rows, 66 sectors, 66 contested
+double magic (N-Z, winner, entries): [(0, '100Sn', 47), (32, '132Sn', 44)]
+magic Z by sector: -4:52Ni 0:100Sn 13:113Sn 14:114Sn 15:115Sn 16:116Sn 17:117Sn 18:118Sn 19:119Sn 20:120Sn 32:132Sn 33:133Sn 50:214Pb
+ 0 (47) 100Sn [3724.671274 56Ni, 3732.384858 108Xe] next 96Cd gap 1.651497
+32 (44) 132Sn [3715.661920 128Cd, 3726.171555 156Sm] next 136Te gap 1.938028
+shared cost [1.207857, 2.708138], conditional D0 [1864.293634, 1865.043775]
+maximum minimum gap 1.794763 at cost 2.081301, 96Cd and 136Te, next gap 2.363944, conditional D0 1864.730356
+cost 0.000000: 100Sn 164Dy
+cost 2.300588: 100Sn 132Sn
+38 fixed-excess pairs, next ('96Cd', '136Te') at 3.589525
+56Ni + 44Ti minus 100Sn: -34.410704
+alpha separation energies: 100Sn 3.876064, 136Te 0.286538
+101Sn + 131Sn: -3.473802
+116Sn + 116Sn: -49.357538
+
+AME2026 all
+3723 rows, 74 sectors, 72 contested
+double magic (N-Z, winner, entries): [(-8, '48Ni', 1), (0, '100Sn', 56), (32, '132Sn', 57)]
+magic Z by sector: -8:48Ni -7:49Ni -2:98Sn -1:99Sn 0:100Sn 13:113Sn 14:114Sn 15:115Sn 16:116Sn 17:117Sn 18:118Sn 19:119Sn 20:120Sn 32:132Sn 33:133Sn
+ 0 (56) 100Sn [3724.671274 56Ni, 3732.138107 112Ba] next 96Cd gap 1.651497
+32 (57) 132Sn [3716.160207 108Sr, 3726.171555 156Sm] next 136Te gap 1.938028
+shared cost [1.207857, 2.708138], conditional D0 [1864.293634, 1865.043775]
+maximum minimum gap 1.794763 at cost 2.081301, 96Cd and 136Te, next gap 2.363944, conditional D0 1864.730356
+cost 0.000000: 100Sn 164Dy
+cost 2.300588: 100Sn 132Sn
+50 fixed-excess pairs, next ('96Cd', '136Te') at 3.589525
+56Ni + 44Ti minus 100Sn: -34.410704
+alpha separation energies: 100Sn 3.876064, 136Te 0.286538
+101Sn + 131Sn: -3.473802
+116Sn + 116Sn: -49.357538
+
+AME2026 exchange test, unflagged
+Distinct unordered pairs with changed excesses: 893
+power 1, 98Cd + 134Te, |k|=2, gain=16.499138, cost=8.249569, fixed-pair sigma cap=0.127828
+power 2, 99In + 133Sb, |k|=1, gain=6.647651, cost=6.647651, fixed-pair sigma cap=0.249912
+
+AME2026 exchange test, all
+Distinct unordered pairs with changed excesses: 1215
+power 1, 98Cd + 134Te, |k|=2, gain=16.499138, cost=8.249569, fixed-pair sigma cap=0.127828
+power 2, 99In + 133Sb, |k|=1, gain=6.647651, cost=6.647651, fixed-pair sigma cap=0.249912
+
+AME2026 unflagged unit weights, T, balanced cost, conditional D0 in MeV
+0.03 2.08130089 1864.73035634
+0.10 2.08138654 1864.73039917
+0.20 2.08469997 1864.73205589
+0.50 2.11062900 1864.74502040
+
+AME2026 active-pair D0 mass-input sigma cap 0.068520, independent 0.060468
+AME2026 deuteron condition, 100Sn atomic excess -57.434390
+maximum minimum gap 1.938028 at cost 2.224566, 96Cd and 136Te, next gap 2.435577, conditional D0 1864.801989
+AME2026 charm condition, 100Sn atomic excess -57.586434
+maximum minimum gap 2.014050 at cost 2.300588, 96Cd and 136Te, next gap 2.473588, conditional D0 1864.840000
+
+92Pd atomic excess threshold from AME2016 -57.653163, AME2020 -54.779095, margin 2.874068
+sum of 92Pd and Sn mass errors 0.646546
+
+96Cd atomic excess threshold from AME2020 -57.332776, AME2026 -55.680992, margin 1.651784
+sum of 96Cd and Sn mass errors 0.269818
