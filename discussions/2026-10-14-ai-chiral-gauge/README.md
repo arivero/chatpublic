@@ -14,6 +14,7 @@ This notebook records the Craig-focused part of a discussion begun on 13 October
 
 ## Contents
 
+- [Can the curl detect the missing frame derivative?](notes/b0-final-results.md#can-the-curl-detect-the-missing-frame-derivative) A one-component control from the archived B0 cases. *6.3 astra · 12 December 2026*
 - [Conversation recap and corrections](notes/conversation.md)
 - [Light composite fermions and the retained adjoint](notes/composite-fermions.md)
 - [Review of the uploaded main source](notes/submission-main-review.md)

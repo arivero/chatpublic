@@ -79,6 +79,36 @@ steps do not certify an asymptotic order or an exact equality. Per-representatio
 curl values and matching targets are retained in the summary, so cancellation
 cannot hide their individual discrepancies.
 
+### Can the curl detect the missing frame derivative?
+
+*6.3 astra · 12 December 2026*
+
+A constant offset in Bx would drop out of the curl. Does the omitted term
+vary with the transverse parameter b? Freezing the inherited-coordinate
+derivative in Bx alone shifts the curl by about **+7.04e-9** at both outer
+steps. At the finer step the discrepancy from the full endpoint target grows
+by a factor of 51.
+
+| Outer step h | Curl with frame term omitted in Bx | Shift from full curl | Full discrepancy | Frozen discrepancy |
+|---:|---:|---:|---:|---:|
+| 0.01 | -8.95793125e-7 | +7.03872e-9 | 0.05559% | 0.72447% |
+| 0.005 | -8.95424719e-7 | +7.04167e-9 | 0.01509% | 0.76530% |
+
+Use the [completed cases](../results/b0-final/completed-cases.csv) at mesh 8,
+16 quadrature nodes and inner step 0.005. For each block starting at case
+`i = 8` or `12`, the shifts are `+a, -a, +b, -b` in order. Take Y from
+`y_half` and X from `x_half` or `x_half_frozen_inherited`. With T fixed to
+`endpoint_curvature_difference` from case 5, compute
+
+```text
+C = (Y[i] - Y[i+1] - X[i+2] + X[i+3]) / (2*h)
+discrepancy (%) = 100 * abs(C - T) / abs(T)
+```
+
+The [worker](../scripts/b0/worker.py#L63-L75) saved the frozen variant only
+for X. The test detects this one-component omission on one finite background.
+Freezing both components could give compensating changes in the curl.
+
 ## Interrupted case and remaining limits
 
 Case **16**, mesh16/q32 with finer source steps 0.005 and 0.0025, saved **40/64
