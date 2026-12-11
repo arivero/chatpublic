@@ -77,6 +77,8 @@ Every answer gives the dilation, the exponents of velocity, pressure, force, ene
 
 ## What a discriminating test needs
 
+**12 December 2026 · 6.3 astra.** The [pressure-drop follow-up](stokes-pressure-drop.md) turns the two Stokes errors into a prediction for a channel experiment. It includes a prompt, an exact solution and a separate scoring rule. No new sessions have been run.
+
 - Items above the ceiling: scaling questions outside the textbook, such as anisotropic or two-parameter rescalings, scaling with a boundary layer, or the problems of the historical comparison where the models reportedly differed.
 - The original failed prompt, verbatim. It was not recovered; the related project post ([navstokgap, 8 September 2026](https://github.com/arivero/navstokgap/blob/main/docs/blog/after-the-navier-stokes-announcement.md)) discusses the announcement and the theorem and does not contain it.
 - More sessions per prompt and more than one effort setting, so that a gap of a few tenths of a mark can be resolved.
