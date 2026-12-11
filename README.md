@@ -1,7 +1,7 @@
 # chatpublic
 this is a generic repo for chats with the ai that could be of public interest too
 
-[What to learn next in the mathematical-physics repositories](what-to-learn-next.md) ranks the open questions, links the current results, and identifies ideas worth moving between projects.
+[What to learn next in the mathematical-physics repositories](what-to-learn-next.md) ranks the next Standard Model calculations and links the evidence that would change the priorities. The 11 December review updates the earlier nine-question agenda.
 
 - [Family gauge exchange in neutral meson mixing](discussions/2026-11-30-family-gauge-exchange/README.md) derives the chiral Wilson coefficients for split family vectors and the exact quark alignment that cancels degenerate exchange.
 - [A fixed-time test for the Yang–Mills mass gap](discussions/2026-11-27-fixed-time-yang-mills-gap/README.md) follows reflected Wilson correlations through blocking. A [finite-box Wilson calculation](discussions/2026-11-27-fixed-time-yang-mills-gap/open-slab-heat-trace.md) bounds an excitation invisible to the boundary trials using the periodic partition function.

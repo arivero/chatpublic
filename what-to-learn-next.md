@@ -1,8 +1,57 @@
 # What to learn next in the mathematical-physics repositories
 
-**3 December 2026.** This is a shared research agenda for the mathematical-physics projects linked below. The priorities reflect 59 independent GPT-6.2 Sol readings of repositories, source releases and older working collections, followed by a cross-project scientific judgment. Each reader examined one project. The ranking weighs the importance of an answer, the evidence already in hand and whether there is a specific calculation that could decide the question.
-
 ## Ranked questions
+
+**Standard Model priorities, 11 December 2026.**
+
+**First calculation.** Can a five-flavour parent predict a ratio of visible
+fermion masses after the messenger fields are eliminated? The Higgs test
+that set the [9 December priority](https://github.com/arivero/dualsm/issues/6)
+has already been made. The specific aligned chiral assignment failed its
+stated effective-coupling comparison. The weak-singlet alternative has
+a different test. It leaves the origin of the observed weak current open.
+
+The order below gives priority to a calculation that fixes an input or
+makes a second observable calculable. Each row says what evidence would
+change the order. The earlier agenda below preserves the arguments and
+sources for the wider programme.
+
+| Priority | Physical question | Decision to make next |
+|---|---|---|
+| 1 | **Flavour dynamics.** Can the strong theory select the singlet and octet contractions and transmit them to a measured spectrum? | In [DualSM #8](https://github.com/arivero/dualsm/issues/8), match one electric operator through heavy-flavour decoupling, the kinetic metric and the visible messenger. Check whether projection occurs before squaring. Calculate a second mass ratio or Higgs vertex with no new fit. If an independent singlet exchange is still allowed, identify what forbids it or report the extra coefficient. |
+| 2 | **QCD and heavy flavour.** Can the same static channels describe radial motion? | [QCDString #4](https://github.com/arivero/qcdstring/issues/4#issuecomment-7634027845) now gives a finite displacement test on three ensembles. A normalized displacement matrix element can check the channel frame. Fix the radial continuation, heavy-mass subtraction and outgoing boundary condition before comparing any bottomonium poles. Move this to first place when the kinetic input is fixed independently. |
+| 3 | **A chiral spectrum with the observed charges.** What else survives in the energy window? | On the [round interval](https://github.com/arivero/conneskk/issues/33#issuecomment-7634018171) four colourless spinor sectors carry charge magnitude one half. Test the proposed extra mass operator with the measured weak mass, canonically normalized weak coupling and source normalization fixed. Separately [compute the stress-tensor pole residue](https://github.com/arivero/conneskk/issues/32#issuecomment-7588310326) before interpreting a kinetic coefficient as Newton's constant. |
+| 4 | **Light-quark confinement.** Which neutral states can a short source create? | In [PionGap #1](https://github.com/arivero/piongap/issues/1#issuecomment-7536153430) enclose the neutral and baryon gaps together in expanding boxes. Test $2\sin(\pi/10)$ and the exponent $3/5$ in one spatial dimension. Only the first two neutral breathers are below $2M_1$. Resolve the second against its nearby threshold before claiming coverage. A four-dimensional argument needs its own volume and cutoff estimates. |
+| 5 | **Independent electroweak and flavour tests.** Which observation could separate the mechanisms? | In [Physres5 #5](https://github.com/arivero/physres5/issues/5#issuecomment-7536327453), derive the correlated leptonic effective angle and W pole in the same radiative input scheme. In [Physres2 #4](https://github.com/arivero/physres2/issues/4#issuecomment-7536520675), keep the imposition scale fixed for an independent lattice comparison. [PDGhist #4](https://github.com/arivero/pdghist/issues/4#issuecomment-7536539490) still needs edition-specific mass conventions before 2019. A new independent determination or a predicted matching scale raises this priority. |
+
+### What the completed calculations change
+
+- **Flavour.** The [rank-two baryonic solution](https://github.com/arivero/physres2/blob/0aba33ebe5ef5236d71206c0219c6845abd0add0/results/nonet_baryon_branch.md) retains its signed norm on a shifted soft stationary ray. With the specified product metric the pure cubic determinant gives a saddle. A quadratic term admits a local minimum for small breaking. The outstanding work is to derive the interaction and metric. The [single-messenger portal](https://github.com/arivero/dualsm/blob/6b12af7537d1a5f4eb7f22d58bec48e706da5cc2/papers/WEAK-SINGLET-WIDTHS.md) predicts equal ratios of phase-space-corrected partial widths across eligible states. An exact spectator zero requires an extra symmetry in this construction.
+- **Counting.** In [Particles](https://github.com/arivero/particles/blob/2818e1e63d0a1089d3ec69c3b61089e69b31a99c/mass-bands.md) three sterile Majorana masses alone leave 90 states. With a separated full-rank seesaw and a top mass between its thresholds there is a 78-state window. The two proposed 84-state sectors fail the integral electric-charge trace test for the full three-forms of a nine-dimensional vector. A new embedding should give the charge character and the mass operators together.
+- **QCD.** The [one-loop relation](https://github.com/arivero/piongap/blob/59411ccb9de4cb1ce7581a50f859e7c6597dfc8a/models/su3_nf3_4d_chiral/dashen_boundary.md) eliminates the order-four local couplings on a tuned negative-up-mass boundary. The [finite-time residue bound](https://github.com/arivero/piongap/blob/09f834cae8b4d9cf5af769437b10aea8012d2311/papers/fixed-box-continuum/real-time-density.md) gives a sufficient coverage test at a known isolated level. A sign-changing quark mass and a fixed box each change the original positive-mass, infinite-volume question.
+
+### Where supporting work enters
+
+The [singlet anomaly and sector question](https://github.com/arivero/chatpublic/issues/8)
+is a priority for interpreting the continuum releases. A normalized
+topological observable, an index or a saturated fermionic insertion
+would decide more than another list of theorem names. The off-diagonal
+QCD identities alone cannot supply the singlet normalization.
+
+Use the proposed [Kaluza–Klein evolution bound](https://github.com/arivero/conneskk/issues/35),
+[boundary correlators](https://github.com/arivero/physres5/issues/6)
+and [string transfer](https://github.com/arivero/qcdstring/issues/5) for
+their own observables. A compact-time bound only controls tunnelling
+at a diverging time if the generator error is small compared with the
+splitting. For the [contact problem](https://github.com/arivero/navstokgap/issues/17)
+the domain retains a scale already supplied by the pole condition.
+Keep the [ordering correction](https://github.com/arivero/physres1/issues/11)
+and [quadratic trajectory benchmark](https://github.com/arivero/newtonlean/issues/7)
+separate from any claim of selecting a universal action.
+
+## Earlier ranking, 9 December 2026
+
+**3 December 2026.** The first shared research agenda for the mathematical-physics projects linked below drew on 59 independent GPT-6.2 Sol readings of repositories, source releases and older working collections, followed by a cross-project scientific judgment. Each reader examined one project. The ranking weighs the importance of an answer, the evidence already in hand and whether there is a specific calculation that could decide the question.
 
 **9 December 2026.** The nine questions from 3 December are ordered here by how directly an existing independent measurement or exact comparator can decide the next calculation. Readiness breaks ties. The chiral weak embedding moves from third to first because its summed Higgs response can already be tested. The wrapped tube retains its internal holonomy test. The experimentally comparable bottomonium calculation uses a different system.
 
