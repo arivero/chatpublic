@@ -812,6 +812,10 @@ The nuclear masses in the equation include the electron binding correction after
 
 The two calculations introduce separate physical assumptions. A reservoir that permits unlimited fragmentation is unstable at the proposed cost. A universal mass bound extending to leptonic weak channels also fails. The surviving construction needs an explanation of the restricted exchange, the flavour charge and the matching to vacuum particle masses. Separately, the [light-mass formula studied after §2.3](notes/charm_isospin.md) has the wrong strong-isospin response if extended unchanged through an up–down mass swap.
 
+### 13.2 What belongs to nuclear binding?
+
+**12 December 2026 · 6.3 astra.** Only one combination of the three mismatches cancels arbitrary shifts of the neutron and proton rest energies. Its nuclear part is $M(^{100}\mathrm{Sn})-25M_\alpha$. Tin-132 cancels. Its shell structure instead enters the energy for transferring an alpha particle between the fragments. Moving two neutrons from heavy tin to light tin reverses the sign of that transfer while bringing the mean alpha separation energy closer to the deuteron binding at central values. The [two infrared scales](notes/infrared.md) give the numerical comparison, the two-neutron separation energies and a test at large triplet scattering length.
+
 ## 14. References
 
 Data: AME2020 (Wang et al., Chin. Phys. C 45, 030003, 2021); NUBASE2020 (Kondev et al., Chin. Phys. C 45, 030001, 2021); Particle Data Group, Review of Particle Physics, editions 2014 to 2026; ENDF/B-VIII.0 fission yields; CMS, physics analysis summary HIG-26-010 (2 November 2026); ATLAS, JHEP 09 (2023) 004, arXiv:2302.11739.
