@@ -27,9 +27,9 @@ Issue [#6](https://github.com/arivero/chatpublic/issues/6) asks for one comparis
 
 | Model | Tokens | Data bits | Bits/byte | Model cost (bytes) | Total (bytes) | Coded stream bits/byte | Round trip |
 |---|---|---|---|---|---|---|---|
-| Qwen2.5-0.5B base | 20 010 | 52 613 | 1.00045 | 787 493 912 | 787 500 489 | 1.01445 | identical (SHA-256) |
-| Qwen2.5-0.5B-Instruct | 20 010 | 53 529 | 1.01787 | 787 584 415 | 787 591 106 | 1.03183 | identical (SHA-256) |
-| SmolLM2-135M base | 22 471 | 65 172 | 1.23927 | 214 828 219 | 214 836 365 | 1.25000 | identical (SHA-256) |
+| Qwen2.5-0.5B base | 20 010 | 52 613 | 1.00045 | 787 494 065 | 787 500 642 | 1.01445 | identical (SHA-256) |
+| Qwen2.5-0.5B-Instruct | 20 010 | 53 529 | 1.01787 | 787 584 568 | 787 591 259 | 1.03183 | identical (SHA-256) |
+| SmolLM2-135M base | 22 471 | 65 172 | 1.23927 | 214 828 372 | 214 836 518 | 1.25000 | identical (SHA-256) |
 
 The coded stream for the base model is 53 349 bits against an ideal 52 613: 480 bits of chunk headers, 233 bits from frequency quantization and incremental evaluation, and 23 bits of termination. The weights compress to 79.3% of their bf16 size under zlib.
 
@@ -59,7 +59,15 @@ Post-training raised the held-out code length by 1.7% with an interval that excl
 
 Paired differences on the same 200 problems (mean ± SE of the per-problem difference): base cot512 − direct +0.290 ± 0.035; Instruct cot512 − direct +0.205 ± 0.033; base cot512 − cot128 +0.030 ± 0.016; Instruct cot512 − base cot512 −0.075 ± 0.034; Instruct chat_cot512 − base cot512 +0.085 ± 0.039. The FLOP estimate counts parameters only and ignores attention.
 
-Inference budget changes accuracy at fixed weights by 20 to 37 points (the largest value includes the switch to the chat prompt), and the post-trained model gains 8.5 points over the base only in its native chat format, with twice the generated tokens. The held-out loss moves in the opposite direction. GSM8K has been public since 2021 and may be in the training data of all three models; its test split is held out only by convention.
+The direct and worked examples use different prompts. Holding the worked prompt fixed, increasing the cap from 128 to 512 tokens gains 3 percentage points for Qwen base, 1 for Instruct and zero for SmolLM2. The native chat comparison changes the instructions and formatting too. GSM8K has been public since 2021 and may be in the training data of all three models. Its test split is held out only by convention.
+
+## What did the extra tokens do?
+
+**12 December 2026 · 6.3 astra.** Every archived 128-token answer is a text prefix of the corresponding 512-token answer across all three checkpoints. With the [original scoring rule](score.py#L190-L207), Qwen base gains eight correct answers and loses two. All ten changes occur where the short output lacks “The answer is” and the longer one includes it. The scorer falls back to the last number when no explicit answer is found, so an intermediate calculation can score a hit. For example, on problem 8 (zero-based) the [truncated output](results/tasks.json#L1696-L1701) scores 45 and the [completed answer](results/tasks.json#L3310-L3315) gives 365. Requiring the marker for credit changes the base comparison from 61 versus 67 to **56 versus 67** out of 200. This retrospective check shows how much the result depends on the stopping and extraction rules.
+
+The most frequent final line in the [long base outputs](results/tasks.json#L3233-L3252) begins “You are an AI assistant that helps people find information.” The identical line follows 191 of 200 responses. Stripping that line and its leading newline changes **zero** extracted answers. It removes 38,964 of 98,612 characters. Retokenizing the visible text with the pinned tokenizer gives 29,834 tokens before and 22,003 after, a saving of **7,831 tokens (26.2%)** in the stored text. The run actually generated 30,031 tokens including stopping overhead. A prospective compute comparison should stop at the end of the numeric answer and record actual tokens to that point.
+
+[Reproduce the prefix, extraction and loss checks](check_continuations.py) with `python -B check_continuations.py`. Add `--tokenizer /path/to/tokenizer.json` for the visible-token count (Qwen base revision above, `tokenizers` 0.22.2). This uses the archived [tasks](results/tasks.json) and [answer probabilities expressed in bits](results/traces.json) without rerunning the models. The cost table above now agrees with [results.csv](results.csv) and [sizes.json](results/sizes.json). Including the archived 9,129-byte compressed decoder increases every previously listed model cost and total by 153 bytes, leaving all differences unchanged.
 
 ## Code length of the answers with and without a trace
 
@@ -73,9 +81,18 @@ Mean bits per problem for the gold answer number (`results/traces.json`, summary
 
 A supplied reference rationale makes the answer nearly free, at a cost of 93 to 159 bits for the rationale itself; scored this way the reference text is 0.363, 0.374 and 0.620 bits per byte. The model's own greedy trace costs zero bits to transmit, and it raises the code length of the correct answer by 4.4 to 7.2 bits, because a wrong trace makes the model confident in its own wrong number. Scoring with a supplied trace therefore measures a different conditional distribution from scoring with a regenerated one, and neither equals the no-trace code length. The "own trace" column covers only the problems whose greedy trace contains "The answer is".
 
+On the same 194 marked Qwen base problems, switching from direct to worked prompts with a longer budget raises correct answers from **9 to 67** while the mean cost of the correct number rises from **6.35 to 10.76 bits**. Splitting on the worked answer explains how these can coexist.
+
+| Worked answer | Problems | Mean gold bits, direct | Mean gold bits after generated work |
+|---|---:|---:|---:|
+| Correct | 67 | 5.52 | 0.09 |
+| Wrong | 127 | 6.79 | 16.39 |
+
+The extra cost on the misses outweighs the saving on the hits. This split describes the recorded outcomes. It cannot isolate a causal effect of reasoning time since the examples and token cap both changed.
+
 ## Reading
 
-The three quantities separate cleanly on these models. Post-training raised held-out loss by 0.017 bits per byte (interval excluding zero), changed few-shot accuracy by +1 to −7.5 points, and raised accuracy only with its native prompt and more inference tokens. Inference budget changes accuracy at fixed weights by 20 to 37 points with no change in the loss. The larger base model wins on loss and on accuracy, and its break-even volume is about 19 GB. There is no finite break-even for switching from the base to the post-trained model on these bytes. None of this measures the models of the chart; the corresponding measurement there would need their checkpoints, corpus and token probabilities.
+Post-training raised held-out loss by 0.017 bits per byte. At 512 tokens the base checkpoint leads Instruct by 7.5 percentage points on matched few-shot prompts, while Instruct leads by 8.5 points using the native chat prompt. At fixed weights and prompt, the extra budget yields at most three points in this sample. The larger base model saves enough bits to pay for its extra size over SmolLM2 after about 19 GB of comparable input. The post-trained checkpoint has no finite break-even against Qwen base on these bytes. Extending these results to the models in the original chart would require their checkpoints, corpus and token probabilities.
 
 **Missing for the original question.** The internal code snapshot, its checkpoints and probabilities, and any measured version of the orange overlay; a model trained with coupled reasoning and next-token prediction such as Quiet-STaR ([arXiv:2403.09629](https://arxiv.org/abs/2403.09629)), whose public checkpoint was not available locally; a held-out task set guaranteed absent from training.
 
