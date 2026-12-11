@@ -71,7 +71,8 @@ def display(label, bounds):
     print(f"{label:36} [{endpoint(lo, False)}, {endpoint(hi, True)}]")
 
 
-def main():
+def wilson_data():
+    """Return the benchmark ratio enclosures and the periodic trace function."""
     b = {d: bessel(d) for d in range(1, LAST + 1)}
     qlo = {d: floor_grid((v[0] / b[1][1])**4) for d, v in b.items()}
     qhi = {d: ceil_grid((v[1] / b[1][0])**4) for d, v in b.items()}
@@ -84,6 +85,11 @@ def main():
         tail = qhi[LAST]**k * step**k / (1 - step**k)
         return sum(x**k for x in qlo.values()), sum(x**k for x in qhi.values()) + tail
 
+    return qlo, qhi, trace
+
+
+def main():
+    qlo, qhi, trace = wilson_data()
     zlo, zhi = trace(1)
     u = ritz(qlo[3], qlo[5], 1)[0], ritz(qhi[3], qhi[5], 1)[1]
     v = ritz(qlo[3], qlo[5], -1)[0], ritz(qhi[3], qhi[5], -1)[1]

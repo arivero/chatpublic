@@ -88,3 +88,62 @@ The next physical input has a simpler formulation for the bounded coarse approxi
 ### A positive finite-box test using the periodic partition function
 
 A two-link $SU(2)$ Wilson circle admits a first excitation that neither of two center-even boundary preparations can see. The mixed open-slab matrix and a periodic integral at twice the slab width certify $a_t\Delta>0.0321141$. Propagating one boundary function in step with the periodic time improves this to $a_t\Delta>0.2067478$, against the exact value $0.2067498<a_t\Delta<0.2067499$. The calculation includes the full physical trace, an exact check against the center-even sector, and a proof that the propagated test converges at fixed cutoff and box under a simple-vacuum hypothesis. [Derivation](open-slab-heat-trace.md) · [PDF](open-slab-heat-trace.pdf) · [Rational interval calculation](check_wilson_trace.py)
+
+### Six periodic integrals bound the gap from both sides
+
+**12 December 2026 · 6.3 astra.** On the same two-link Wilson circle, periodic time lengths of 22, 24, 26, 28, 30 and 32 lattice steps give
+$$
+0.2067498 \le a_t\Delta \le 0.2067499 .
+$$
+The inputs here are six partition functions, each enclosed to absolute error $10^{-15}$ in the units below. The method uses no boundary preparation. It works because a periodic trace counts every state with its multiplicity. A one-probe correlator can assign a state arbitrarily little weight, as in the two spectra above.
+
+#### Turning thermal moments into trial vectors
+
+Keep the spatial lattice, action and normalization per time step fixed. Write $B=T^n$ as in the [open-slab calculation](open-slab-heat-trace.md#what-to-integrate), with $n\ge2$ and $s=n a_t$. Let $b_0\ge b_1\ge\cdots\ge0$ be its eigenvalues with multiplicity. For $k\ge6$ measure $z_j=\operatorname{Tr}B^j$ for $j=k-5,\ldots,k$. The following three trial vectors live in the space of square-summable sequences indexed by physical eigenstates. With $m=k-5$, take
+$$
+ V_{ri}= b_r^{m/2+i},\qquad
+ G_{ij}=z_{m+i+j},\qquad A_{ij}=z_{m+i+j+1},\qquad 0\le i,j\le2 .
+$$
+Indeed $G=V^*V$ and $A=V^*\operatorname{diag}(b_r)V$. The positive power $m$ makes the columns square summable even in infinite dimension. Only $G,A$ need to be formed. Repeated eigenvalues give identical rows of $V$ and still contribute separately to the trace.
+
+After discarding null directions, min–max bounds the ordered generalized eigenvalues of $(A,G)$ from above by $b_0,b_1,b_2$ respectively. Let $u,v,w$ be certified nonnegative lower bounds on those three trial values, in decreasing order, padding with zeros if necessary. Let $Z$ be an upper bound on $z_k$. For $v>0$ the two-sided test is
+$$
+ \frac{v}{(Z-v^k-w^k)^{1/k}}
+ \ \le\ \frac{b_1}{b_0}\ \le\
+ \frac{(Z-u^k-w^k)^{1/k}}{u}.
+$$
+For the left inequality reserve $v^k+w^k$ in the trace and bound the vacuum contribution by the remainder. For the right inequality reserve $u^k+w^k$ and bound the first excitation by what remains. A right endpoint below one certifies a simple vacuum. Apply $-\log(\cdot)/s$ in reverse order to obtain the energy interval in units $\hbar=c=1$. The last trace helps form both the matrix and the remainder. The proof uses simultaneous inequalities and needs no statistical independence.
+
+A common rescaling $B\mapsto c B$ for $c>0$ multiplies the trial values by $c$ and $z_j$ by $c^j$, leaving the exact ratio bounds unchanged. Separate normalization at each period would destroy the moment identities.
+
+#### What precision buys
+
+The [rational check](check_periodic_gap.py) uses the [character sums](open-slab-heat-trace.md#the-wilson-cylinder-with-a-center-odd-first-level) with $n=2$, $\beta=15$. As in that calculation the trace units are $b_0^j$. The bounds use only the six rounded numbers and their error bars. For $k=16$ the centres, in increasing order of period and multiplied by $10^{15}$, are
+
+~~~text
+1010588648695018  1007000788111555  1004629237310990
+1003061259896460  1002024441235124  1001338804924008
+~~~
+
+| Last power $k$ | Temporal steps, stride 2 | Absolute error per input | Certified interval for $a_t\Delta$ |
+|---:|---:|---:|---:|
+| 8 | 6–16 | $10^{-15}$ | [0.2020780, 0.2125396] |
+| 12 | 14–24 | $10^{-15}$ | [0.2067412, 0.2067604] |
+| 16 | 22–32 | $10^{-15}$ | [0.2067498, 0.2067499] |
+| 16 | 22–32 | $10^{-10}$ | [0.2067416, 0.2067573] |
+| 16 | 22–32 | $10^{-8}$ | [0.2063308, 0.2070131] |
+| 16 | 22–32 | $10^{-6}$ | [0.1999924, 0.2091628] |
+
+To reproduce, run `python3 -B check_periodic_gap.py` in this directory. Each rounded input has error at most $\delta$, so the errors of the two three-by-three matrices have operator norm at most $3\delta$ apiece. At any test value $t\ge0$ the exact matrix $A-tG$ dominates
+$$
+ \widehat A-t\widehat G-3\delta(1+t)I.
+$$
+Every positive direction of the latter certifies a positive direction of the former. The count is nonincreasing in $t$ because $\widehat G+3\delta I\succeq G\succeq0$. The script counts positive eigenvalues by sign changes of the real-rooted characteristic polynomial, skipping zero coefficients. Integer bisection thus supplies lower bounds without inverting a nearly singular Gram matrix. At the highest precision and $k=16$ these exceed $0.999999999969$, $0.6613317293$ and $0.33276003$. The final comparison with the known spin-half energy is a separate check.
+
+#### Why later periods help at fixed volume
+
+For exact traces, four consecutive powers of the same block already suffice for convergence. Use just the two columns $1,x$ with weight $x^m$ on the eigenvalues and $k=m+3$ in the same inequalities, setting $w=0$. In the proof scale $b_0=1$, assume a simple vacuum and let $q=b_1\in(0,1)$ have multiplicity $h$. Write $r<q$ for the next distinct positive eigenvalue, taking $r=0$ if none exists. Trace class gives a tail of order $r^m$ since $\sum_{b_j\le r} b_j^m\le r^{m-1}\operatorname{Tr}B$ for $m>1$.
+
+The linear polynomial $x-q$ removes the entire first excited level. Its vacuum contribution stays fixed and its Rayleigh quotient is $1-O(r^m)$. Hence the largest trial value $u$ is at least this close to one. For the smaller trial value $v$, normalize a linear polynomial $p$ by $|p(1)|^2+h q^m|p(q)|^2=1$. Interpolation at these two distinct points bounds $|p(x)|^2$ on $[0,r]$ by a constant times $q^{-m}$. The omitted squared norm is then $O((r/q)^m)$, and the two retained levels contribute at least $q$ to the numerator. Thus $q\ge v\ge q/[1+O((r/q)^m)]$.
+
+Now $z_k-u^k=h q^k+O(r^k+k r^m)$, so the upper ratio bound tends to $q$. The lower one does too because $v\to q$ and $z_k-v^k\to1$. The proof uses exact data and fixed spectral separations. At long times the excited signal is exponentially small. The table quantifies the resulting sensitivity in this example. Removing the cutoff and increasing the spatial volume still require independent uniform estimates.
