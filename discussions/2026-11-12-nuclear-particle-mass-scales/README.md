@@ -4,9 +4,13 @@ Started on 12 November 2026. The standing question comes from the brief: what co
 
 The relations under discussion:
 
-* **R1** v = 2 M(132Sn), +0.19% with atomic masses.
-* **R2** M_Z + M_H = M(100Sn) + M(132Sn), +0.13% to +0.19% depending on the Higgs-mass value; equivalently (M_Z + M_H)/v = 232/264 = 29/33.
-* **R3** 2 m(D0) = M(alpha), a remainder of 2.30 MeV (0.06%).
+* **R1** $v \approx 2M(^{132}\mathrm{Sn})$, +0.19%.
+* **R2** $M_Z + M_H \approx M(^{100}\mathrm{Sn}) + M(^{132}\mathrm{Sn})$, +0.13% to +0.19%.
+* **R3** $2m_{D^0} \approx M_\alpha$, a remainder of 2.30 MeV (0.06%).
+
+These [audit values](calculations/audit_output.txt) use AME2020 atomic tin masses, the CODATA 2018 bare helium-4 nucleus, $u = 931.49410242$ MeV and the Breit–Wigner $Z$ at 91.1880 GeV. The R2 range runs from the November 2026 CMS Higgs mass to PDG 2025.
+
+**12 December 2026 · 6.3 astra.** Dividing R2 by R1 brings $(M_Z+M_H)/v$ close to $232/264=29/33$ because the two fractional offsets nearly cancel and the tin isotopes have nearly equal mass per nucleon. Exact equality requires [a specific cancellation between the two residuals](unified_discussion.md#21-the-ratio-form-of-r2-and-its-exact-completions).
 
 ## Contents
 

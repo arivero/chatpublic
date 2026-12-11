@@ -55,7 +55,7 @@ Two heavier flavours complete the picture. The top quark, at 185.3 mass units, l
 
 ### 1.3 One unit for the three relations
 
-The three relations can be written with one mass unit $m_\ast$:
+The common-unit hypothesis assigns one mass unit $m_\ast$ to the three particle scales.
 
 ```math
 v = 264\,m_\ast, \qquad M_Z + M_H = 232\,m_\ast, \qquad m_{D^0} = 2\,m_\ast .
@@ -76,7 +76,7 @@ v = 264\,m_\ast, \qquad M_Z + M_H = 232\,m_\ast, \qquad m_{D^0} = 2\,m_\ast .
 
 The three particle-side quantities agree on a unit between 932.1 and 932.7 MeV, a spread of $6\times10^{-4}$. That unit lies 0.07% to 0.13% above $u$ and 6.2 to 6.8 MeV below the free nucleon mass, close to the binding per nucleon of $^{9}\mathrm{Be}$ and $^{10}\mathrm{B}$ (6.5 MeV). Nuclei themselves follow $M \simeq A\,u$ within about 0.1% from boron upward, which is the reason $u$ works as a unit. In this language the electroweak quantities sit on the nuclear mass surface with the integers 264 and 232.
 
-The same content without any nuclear mass:
+Eliminating $m_\ast$ from this hypothesis gives
 
 ```math
 v : (M_Z + M_H) : m_{D^0} = 132 : 116 : 1 .
@@ -95,13 +95,19 @@ The measured ratios are $v/m_{D^0} = 132.033$ and $(M_Z+M_H)/m_{D^0} = 116.036 \
 
 ### 2.1 The ratio form of R2 and its exact completions
 
-Dividing R2 by R1 removes the nuclear mass scale:
+**12 December 2026 · 6.3 astra.** Write $S=M(^{100}\mathrm{Sn})+M(^{132}\mathrm{Sn})$ and $T=S/[2M(^{132}\mathrm{Sn})]$. Dividing R2 by R1 gives an exact decomposition of the measured residual.
 
 ```math
-\frac{M_Z + M_H}{v} = \frac{M(^{100}\mathrm{Sn}) + M(^{132}\mathrm{Sn})}{2\,M(^{132}\mathrm{Sn})}\;\frac{1+\delta_2}{1+\delta_1}.
+\begin{aligned}
+\frac{M_Z + M_H}{v} &= T\,\frac{1+\delta_2}{1+\delta_1},\\
+M_Z+M_H-\frac{29}{33}v
+&= S(\delta_2-\delta_1)+v\left(T-\frac{29}{33}\right).
+\end{aligned}
 ```
 
-The tin ratio equals 0.878791, within 3.9 ppm of $232/264 = 29/33 = 0.878788$, because the two tins have nearly the same mass excess per nucleon (-0.580 and -0.571 MeV) and the same number of electrons. Since $\delta_1 \simeq \delta_2$, the pair of relations contains the purely electroweak statement
+The first term measures the difference between the fractional offsets. The second measures the effect of replacing the tin mass ratio by the mass-number ratio $232/264=29/33$. For AME2020 atomic masses, $T=0.8787913$, only 3.9 ppm above $29/33$. With the PDG 2025 Breit–Wigner $Z$ and Higgs masses the two terms are $+12.32$ and $+0.84$ MeV. Using bare nuclei with the electron binding correction of §1.1 changes the second term to $-5.32$ MeV. The first shifts by the opposite amount, leaving the same electroweak residual of $+13.16$ MeV. [Audit inputs and conventions](calculations/audit_output.txt)
+
+Equal fractional offsets would give the ratio $T$. The separate hypothesis that the two terms cancel exactly gives
 
 ```math
 \frac{M_Z + M_H}{v} = \frac{29}{33}
