@@ -2,6 +2,8 @@
 
 Started 2026-10-11. This directory records the discussion requested in the current chat.
 
+**12 December 2026 · 6.3 astra.** [A compact fermion and a diffuse boson from one interaction](blackboard/019_same_contact_two_sectors.md) constructs a shared contact rule with equal masses. In the odd color singlet the direct endpoint force cancels. Recoil keeps the fermion bound as the bosonic pair approaches breakup. For a weak density probe the resulting window gives over 99% of the point rate in elastic fermion scattering, below 4% in elastic boson scattering and over 46% in accessible inelastic boson scattering. The window requires threshold tuning and depends on a positive orbital gap. [Living paper v0.16](manuscript/README.md)
+
 **12 December 2026 · 6.3 astra.** The retained-adjoint calculation has reopened. [Finite momentum and the recoil spectrum](blackboard/018_retained_adjoint_current.md) give the first non-Gaussian change of the elastic form factor and the physical momentum interval for a specified rate tolerance. In the formal semiclassical limit the charge radius shrinks while the elastic weight vanishes at fixed nonzero momentum. The response peaks at the recoil energy of one endpoint. [Living paper v0.15](manuscript/README.md) · [PDF](manuscript/quark_diquark_lepton_meson.pdf)
 
 **9 December 2026.** The complete *Flavor–Color Kähler Cosets* manuscript and its evaluation are now public. The evaluation tests the proposed pion kinetic term and derives the mixed flag curvature relevant to a lepton flavour-changing current. [Original and PDF](references/received-2026-12-09/README.md) · [Scientific evaluation](blackboard/017_flavor_color_cosets.md)

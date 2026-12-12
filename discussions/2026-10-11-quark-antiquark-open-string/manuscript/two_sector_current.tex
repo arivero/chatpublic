@@ -1,0 +1,209 @@
+\section{One interaction, two resolution scales}
+\label{sec:two-sector-current}
+
+Can the same charged endpoints scatter coherently in a fermion and
+separately in a boson? We construct a nonrelativistic example with
+equal masses and a single Gaussian contact. Its price is tuning the
+even state close to breakup. The odd state remains bound at that point.
+The separation is visible in an energy-conserving Born experiment.
+
+\subsection{Color removes the direct force in just one sector}
+
+Take the global-color model of Sec.~\ref{sec:model} at $M=m$.
+Use the same distinguishable endpoint species with and without
+the adjoint. The endpoint spins form a singlet and the density
+preserves spin. Two flavors permit charges in the ratio $1:2$,
+as for $d,\bar u$. The probe couples to these charges with no
+dynamical electromagnetic force between constituents.
+
+Choose the trace form on $\mathfrak u(3)$ in a universal pair rule,
+\begin{equation}
+ V_{ij}=G f_R(r_{ij})\sum_{a=0}^8 T_i^a T_j^a,\qquad
+ [G]={\rm energy}\,{\rm length}^3.
+ \label{eq:trace-pair}
+\end{equation}
+The extra generator is $\mathbf1/\sqrt6$ in the fundamental,
+$-\mathbf1/\sqrt6$ in the conjugate, and zero on the adjoint.
+This internal charge is independent of the electric probe.
+For the endpoints, subtract $1/6$ from both $SU(3)$ eigenvalues
+$-4/3,1/6$. The pair operator becomes $-3P_{\mathbf1}/2$.
+The two total singlets therefore have the following interactions.
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+State & Endpoint color & Endpoint factor & Each carrier contact\\
+\midrule
+$q\bar q$ & $\mathbf1$ & $-3/2$ & absent\\
+$q\bar q\lambda$ & $\mathbf8$ & $0$ & $-3/2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last entry follows from the required fundamental color of $q\lambda$.
+The direct endpoint force vanishes as an operator in the odd singlet.
+A color-singlet dimer with a spectator adjoint could never be this state.
+
+The equal weighting in Eq.~\eqref{eq:trace-pair} is a physical premise.
+Global $U(3)$ permits an independent coefficient $\xi$ on the $a=0$
+term. Then the odd endpoint factor is $(1-\xi)/6$ and the even one
+is $-(8+\xi)/6$. Exact cancellation selects $\xi=1$.
+
+\subsection{At the dimer threshold the trimer is still bound}
+Measure length in $R$ and energy in $E_R=\hbar^2/(mR^2)$. Return here
+to $\mathbf X=\mathbf x/R,\ \mathbf Y=\mathbf y/R$. With
+$\gamma=3mG/(2\pi^{3/2}\hbar^2 R)$ the two operators are
+\begin{equation}
+ h_\gamma=-\nabla^2-\gamma e^{-r^2},\qquad
+ H_\gamma=h_\gamma(\mathbf X)+h_\gamma(\mathbf Y)+W,\qquad
+ W=-\nabla_X\cdot\nabla_Y.
+ \label{eq:pair-operators}
+\end{equation}
+Here $r$ in $h_\gamma$ is dimensionless. The deep-well expansion of
+Sec.~\ref{sec:finitecurrent} is unnecessary in this regime.
+
+Let $\gamma_c$ be the first dimer threshold. The zero-energy radial
+Birman--Schwinger kernel at unit strength is
+$K_0(r,t)=e^{-r^2/2}\min(r,t)e^{-t^2/2}$.
+Indeed the half-line inverse at negative energy $-k^2$ has kernel
+$\sinh(kr_<)e^{-kr_>}/k$ before multiplication by the square roots
+of the well. Taking $k\downarrow0$ gives $K_0$ in Hilbert--Schmidt norm.
+Its largest eigenvalue is simple by positivity, and centrifugal energy
+raises the other partial waves. Thus $\gamma_c=1/\|K_0\|$. Integrating
+$K_0^2$ pointwise gives $\|K_0\|_{\rm HS}^2=(\pi-2)/8$. Together with
+Eq.~\eqref{eq:dimer-sufficient} this gives
+\[
+ \sqrt{8/(\pi-2)}\le\gamma_c\le9\sqrt3/4<4 .
+\]
+The positive zero-energy radial solution $v$ with $v(0)=0$ approaches
+a constant, normalized to one. This follows by applying the zero-energy
+inverse to the source $\gamma_c e^{-r^2}v$. Thus $0<v\le1$ away from
+zero and $\phi(\mathbf X)=v(X)/X$ is regular but nonnormalizable.
+
+Put $\Phi=\phi(\mathbf X)\phi(\mathbf Y)$ and $s=(X^2+Y^2)^{1/2}$.
+Take $\chi=1$ up to $s=a$, then $\chi=\log(L/s)/\log(L/a)$ up to $L$,
+and zero beyond. With $H_{\rm sep}=H_{\gamma_c}-W$, integration by parts
+gives
+\[
+ \langle\chi\Phi,H_{\rm sep}\chi\Phi\rangle
+ =\int \Phi^2|\nabla\chi|^2\,d^3X\,d^3Y
+ \le\frac{8\pi^3}{\log(L/a)}.
+\]
+The two radial Jacobians cancel, leaving a quadrant integral.
+The mixed derivative has zero expectation by angular integration,
+yet $W\Phi=-\nabla\phi(\mathbf X)\cdot\nabla\phi(\mathbf Y)$ is
+nonzero. Take $g=bW\Phi$ with a nonnegative smooth cutoff $b$ supported
+inside $s<a$ and $D=\langle g,W\Phi\rangle>0$. Then
+\begin{equation}
+ \langle\chi\Phi-tg,H_{\gamma_c}(\chi\Phi-tg)\rangle
+ \le\frac{8\pi^3}{\log(L/a)}-2tD+t^2\langle g,H_{\gamma_c}g\rangle .
+ \label{eq:critical-trial}
+\end{equation}
+Choose $t>0$ small, then $L$ large and finite. The numerator is negative
+and the norm is finite. The continuum starts at zero because both
+dimer channels are at threshold. Thus there is an isolated ground state,
+which persists even slightly below $\gamma_c$. This is a direct
+variational application of the physics of two resonant
+pairs~\cite{HelfrichTwo,BraatenTwo}.
+
+The orbital ground state is simple by positivity of the scalar elliptic
+evolution. Denote by $\Delta_F$ its gap in physical energy to the rest of
+the orbital spectrum, including breakup. Bounded perturbations of the
+coupling preserve a positive lower bound on this gap near $\gamma_c$.
+Its magnitude remains to be determined. The argument allows shallow
+excited trimers.
+
+\subsection{A finite-range estimate for the even state}
+Approach from $\gamma>\gamma_c$. For dimer binding energy
+$E_B=\hbar^2\kappa^2/m$ put $k=\kappa R$. Normalize the radial solution
+$u=e^{-kr}f(r)$ to $f(\infty)=1$. Its equation gives
+\[
+ f'(r)=\gamma\int_r^\infty e^{-2k(t-r)}e^{-t^2}f(t)\,dt,\qquad
+ 0\le f\le1,\qquad
+ 1-f(r)\le\gamma\int_r^\infty(t-r)e^{-t^2}\,dt .
+\]
+With $p_0=2k e^{-2kr}$, the normalized radial density is $p=p_0 f^2/Z$
+for $Z=\int p_0f^2$. Integrating $2(1-f)$ against $p_0$ gives the bound
+$1-Z\le\gamma\sqrt\pi\, k/2$. Since $p_0=Zp+p_0(1-f^2)$,
+any function of modulus at most one changes in expectation by at most
+$2(1-Z)$. Apply this to $\operatorname{sinc}(QrR/(2\hbar))$ from
+the equal-mass density. The exponential gives the familiar shallow
+dimer form factor~\cite{KSWCharge}, now with a uniform range bound,
+\begin{equation}
+ \left|F_B(Q)-\frac{\arctan y}{y}\right|\le\gamma\sqrt\pi\,\kappa R,
+ \qquad y=\frac{Q}{4\hbar\kappa}.
+ \label{eq:halo-current}
+\end{equation}
+The charge radius obeys $r_{E,B}^2\sim1/(8\kappa^2)$.
+Subtracting the radial equations for $u,v$ and integrating their
+Wronskian gives
+\[
+ k^2\int_0^\infty vu\,dr
+    =(\gamma-\gamma_c)\int_0^\infty e^{-r^2}vu\,dr.
+\]
+The tail bound implies $k\int vu\to1$, while $u\to v$ locally.
+Thus $k/(\gamma-\gamma_c)\to\int e^{-r^2}v^2\,dr>0$.
+The hierarchy costs a tuning of the shared coupling at fixed $m,R$.
+
+\subsection{An interval with an observable inelastic distinction}
+
+Use a weak, distinguishable spinless probe of mass $m$ interacting
+through $g_p\sum_j w_j f_R(\mathbf r_p-\mathbf r_j)$ with
+$w_1=1/3,w_2=2/3$ and $[g_p]=[G]$. Take the weak-probe limit first
+at fixed binding. Divide $d\sigma/dQ^2$ by the point rate with the
+same external kernel. For Galilean target mass $M_T=2m$ or $3m$,
+reduced mass $\mu_p=m M_T/(m+M_T)$ and incident relative speed $U$,
+the ratio is precisely the spectral weight through
+\begin{equation}
+ E_{\max}(Q)=UQ-Q^2/(2\mu_p).
+\end{equation}
+Indeed, for incident and final relative momenta $p,p'$ at excitation
+$E$, the conditions $p'^2=p^2-2\mu_pE$ and $|p-p'|\le Q\le p+p'$
+give this endpoint. At fixed $E$ the angular Jacobian $\pi/(pp')$
+cancels the factor $p'/p$ up to a common factor. Sum final degeneracies
+for the isotropic ground state.
+
+Take the following sufficient conditions,
+\begin{equation}
+ \gamma_c<\gamma<4,\quad \kappa R\le0.002,\qquad
+ 32\hbar\kappa\le Q\le Q_*=\sqrt{0.03\,m\Delta_F},\qquad U=4Q_*/m .
+ \label{eq:two-sector-window}
+\end{equation}
+The interval exists for small enough detuning. Its upper limit stays
+positive as $\kappa\to0$.
+For the fermion the exact dipole sum for a Cartesian component gives
+\[
+ \Delta_F\langle a_{1i}^2\rangle
+ \le \tfrac12\langle[a_{1i},[H_{\rm rel},a_{1i}]]\rangle
+ =\frac{\hbar^2}{2}\left(\frac1m-\frac1{3m}\right).
+\]
+Thus $r_{E,F}^2\le\hbar^2/(m\Delta_F)$. The cosine inequality and
+isotropy imply $F_F\ge1-Q^2/(6m\Delta_F)\ge0.995$. The entire collision
+energy in the center of mass is $3mU^2/8=0.18\Delta_F$.
+Only the elastic line is open, with rate ratio at least $0.990025$.
+
+For the boson, Eq.~\eqref{eq:halo-current} at $y\ge8$ gives
+$|F_B|<0.20$. Closure and the energy-weighted sum give
+\begin{equation}
+ S_0=\int d\mathcal S_Q=\frac59+\frac49F_B(2Q),\qquad
+ S_1=\int E\,d\mathcal S_Q=\frac{Q^2}{4m}\left(\frac{10}{9}-S_0\right).
+\end{equation}
+The laboratory density double commutator gives $Q^2\sum w_j^2/(2m)$
+from which we subtract the center-of-mass recoil $Q^2 S_0/(4m)$.
+The uniform range estimate implies
+$S_0\ge5/9-(4/9)\gamma\sqrt\pi\,\kappa R>0.549$.
+As $E_{\max}\ge13Q^2/(4m)$, at most $S_1/E_{\max}$ of the weight is
+inaccessible. The accessible inelastic rate divided by the point rate
+therefore exceeds
+\[
+ 0.549-0.04-\frac{10/9-0.549}{13}>0.46 .
+\]
+
+A decade of this sufficient interval requires
+$E_B/\Delta_F\le0.03/320^2\simeq2.93\times10^{-7}$.
+Both kinetic energies in the ground states are bounded by $2\gamma E_R$
+by the depth of the wells, and $\Delta_F\le2\gamma E_R$ by breakup.
+Thus $Q_*<0.49\,\hbar/R$ and $U<1.96\,\hbar/(mR)$.
+The conditions $\hbar/(mR)\ll c_{\rm light}$ and
+$m|g_p|/(\hbar^2R)\ll1$ permit weak nonrelativistic scattering.
+The result explains a relative hierarchy in this model. It still needs
+a physical origin for the interaction and detuning. Long-range forces
+between charged endpoints could strongly affect the diffuse state.

@@ -9,6 +9,7 @@ This is the curated level of the active research notebook. “Durable” means a
 - [Retained-adjoint binding, recoil and explicit hbar](../blackboard/008_retained_adjoint_hbar.md)
 - [Leading anharmonic charge radius](../blackboard/009_anharmonic_radius.md)
 - [The finite-momentum electric form factor and recoil spectrum](../blackboard/018_retained_adjoint_current.md)
+- [Equal masses and a common color interaction in two sectors](../blackboard/019_same_contact_two_sectors.md)
 - [Endpoint, meson-mixing, Goldstino and B−L hypotheses](../blackboard/010_endpoints_goldstino_and_b_minus_l.md)
 - [Historical current comparison: finite-momentum hierarchy and UV boundary](../blackboard/007_pointlike_current_mechanism.md)
 - [Supporting binding construction and Seiberg dictionary](../blackboard/005_fermionic_binding_and_seiberg.md)

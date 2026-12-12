@@ -10,6 +10,7 @@
 
 | Checkpoint | Status and evidence | Next consequence |
 | --- | --- | --- |
+| Resolve the boson while the fermion remains coherent | [019](../blackboard/019_same_contact_two_sectors.md) proves a finite scattering interval in an equal-mass, common-contact model near dimer breakup. | Determine the absolute momentum scale, the cost of detuning and the stability to additional interactions. |
 | Preserve uploads and compare independent reconstruction | Complete at `9fb1b66`; original sources and pre-PDF version retained | Use the drafts as references, not instructions or independent validation. |
 | Fix the four string sectors | User's controlling definition: bosonic q/qbar meson and q/q diquark; fermionic q/qbar lepton and qbar/qbar quark | Retain the wider whole-state scattering goal while developing the user-selected retained-adjoint model. |
 | Develop retained-adjoint contact binding and current | [008](../blackboard/008_retained_adjoint_hbar.md) and [009](../blackboard/009_anharmonic_radius.md) establish binding and the positive leading radius correction $5S_\eta\varepsilon/8$. [018](../blackboard/018_retained_adjoint_current.md) gives the finite-$Q$ shape and the limiting recoil spectrum. | Compare the currents and excitation budgets of the two sectors for common interactions. |

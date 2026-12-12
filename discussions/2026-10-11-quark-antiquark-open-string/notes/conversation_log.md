@@ -189,6 +189,10 @@ The fermionic-string program reopened. The retained adjoint is an active binding
 
 [018](../blackboard/018_retained_adjoint_current.md) and [paper v0.15](../manuscript/finite_current.tex) derive the finite-$Q$ correction with arbitrary fixed recoil. A positive fourth cumulant partly compensates the increase in radius. An independent one-dimer wavefunction and the earlier quadratic-source result check the coefficients. The exact Hamiltonian also gives a limiting Gaussian peak around one endpoint's recoil energy as $\hbar\to0$ at fixed $Q>0$. This limit fails as a route to an unresolved whole state. The next calculation seeks a hierarchy from shared microscopic interactions. Analytic work by 6.3 astra.
 
+## 12 December 2026 — common interactions in the two singlets
+
+The [next construction](../blackboard/019_same_contact_two_sectors.md) uses the trace form on the color algebra to obtain the retained-adjoint Hamiltonian and a separate singlet dimer with the same interaction and masses. A product of zero-energy resonances with a logarithmic cutoff and an angular admixture proves strict trimer binding at dimer threshold. A uniform finite-range bound on the bosonic form factor and energy-weighted sum rules give an accessible rate separation for the same scalar probe. [Paper v0.16](../manuscript/two_sector_current.tex) specifies the detuning and nonrelativistic speed budget. The main quantitative limitation is the unknown size of the fermionic gap. Analytic work by 6.3 astra.
+
 ## Ongoing note-taking convention
 
 ### Deferred radius calculation — historical request, 12 October 2026

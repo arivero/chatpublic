@@ -4,17 +4,17 @@
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb,bm,booktabs,microtype}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
-\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.15, finite momentum and the recoil spectrum}}
+\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.16, a common interaction and two resolution scales}}
 \setlength{\parskip}{3pt}
 \setlength{\emergencystretch}{2em}
 \title{Retained adjoint-fermion binding with explicit $\hbar$:\\
 recoil, quantum corrections and the whole-state current}
-\author{Research-notebook draft, version 0.15}
+\author{Research-notebook draft, version 0.16}
 \date{12 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study two fermionic endpoints bound to a retained adjoint fermion by regulated contact interactions, with no direct quark--antiquark force. In a fixed-number, global-color model, dimer binding suffices to prove a trimer below breakup. For a deep Gaussian well we derive the energy and whole-state charge radius through order $\hbar^2$. The first non-Gaussian correction at finite momentum separates a positive fourth cumulant from the increase of the radius. The latter dominates across the first fall of the electric form factor. In the formal semiclassical limit the radius shrinks but the elastic line loses all its weight at fixed nonzero momentum. The response concentrates at the recoil energy of a single endpoint. We specify the domain of this result and discuss extensions involving flavor, supersymmetry and compactification. A common string realization remains open.
+We study two fermionic endpoints bound to a retained adjoint fermion by regulated contacts. In a global-color model one pair interaction binds the endpoints directly in the even singlet while its direct contribution vanishes in the odd singlet. For equal masses the odd ground state stays bound at the first dimer threshold. Just above threshold this gives a momentum interval where the fermion scatters with at least 99 percent of the point rate, all elastic. For the same weak probe the boson gives at most 4 percent elastic and over 46 percent in accessible inelastic scattering. The construction requires tuning. Separately, a deep-well expansion gives the finite-momentum electric form factor and resolves a recoil peak at the energy of one endpoint in the semiclassical limit. These are nonrelativistic results. A common string realization remains open.
 \end{abstract}
 
 \paragraph{Research scope and provenance.}
@@ -32,6 +32,11 @@ This focused revision develops that selection. It does not identify a contact tr
 \input{nine_dimensions}
 
 \section*{Reproducibility and review scope}
+Version 0.16 (6.3 astra) adds the equal-mass construction in
+Sec.~\ref{sec:two-sector-current}. It uses a threshold trial state
+and exact spectral sum rules. The rate bounds are analytic and depend
+on the stated gap and binding conditions.
+
 Version 0.15 (6.3 astra) derives the finite-momentum response in
 Sec.~\ref{sec:finitecurrent}. The calculation is analytic. Independent
 checks within the derivation use the previous quadratic-source radius
@@ -53,6 +58,17 @@ The living source and PDF are in
 The research notebook records the model assumptions, source exposure, prior results and next task. The historical motivations include Schwarz's dual quark--gluon model~\cite{Schwarz}, with Seiberg duality~\cite{Seiberg} retained as a possible later connection. Neither reference proves the contact interaction or its intended string interpretation.
 
 \begin{thebibliography}{99}
+\bibitem{HelfrichTwo} K. Helfrich, H.-W. Hammer and D. S. Petrov,
+\emph{Three-body problem in heteronuclear mixtures with resonant
+interspecies interaction}, \href{https://arxiv.org/pdf/1001.4371v2#page=2}{arXiv:1001.4371v2}, p.~2.
+\bibitem{BraatenTwo} E. Braaten and H.-W. Hammer,
+\emph{Universality in Few-body Systems with Large Scattering Length},
+\href{https://arxiv.org/pdf/cond-mat/0410417v3#page=171}{arXiv:cond-mat/0410417v3},
+two resonant pairs at equal masses.
+\bibitem{KSWCharge} D. B. Kaplan, M. J. Savage and M. B. Wise,
+\emph{A Perturbative Calculation of the Electromagnetic Form Factors
+of the Deuteron}, \href{https://arxiv.org/pdf/nucl-th/9804032v3#page=11}{arXiv:nucl-th/9804032v3},
+Eq.~(3.10).
 \bibitem{SimonWell} B. Simon,
 \emph{Semiclassical analysis of low lying eigenvalues. I. Non-degenerate
 minima: asymptotic expansions}, Ann. Inst. H. Poincar\'e A \textbf{38},
