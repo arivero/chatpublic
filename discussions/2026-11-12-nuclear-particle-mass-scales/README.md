@@ -48,6 +48,7 @@ Lowering the W mass at fixed Fermi constant pushes the quintic regime to the ori
 | `notes/04_error_check.md` | second pass: each alleged error re-checked against a primary source |
 | `notes/05_review.md` | review: inventory of the coincidences, the fusion side, the fission side, the 21 suggested explanations, tests in order |
 | `notes/sw_selector.md` | singlet selector for the one-flavour Argyres-Douglas point (section 9.3): exact vacuum, fixed-coupling condensates, quadratic sensitivity, 3/2 cusp of the fixed-mass family, a candidate tadpole sector; exact selection needs the input t = y mu Lambda |
+| [Fine-structure constant](alpha.md) | Nambu and Barut rules, the 27/2 factor, the electroweak comparison with 132 and the half-integer grid. [Calculation](calculations/alpha_note.py) · [Output](calculations/alpha_note_output.txt) |
 | `calculations/audit.py`, `audit_output.txt` | the reproducible audit (15 sections) |
 | `calculations/scale_links.py`, `scale_links_output.txt` | numbers of the unified document: common unit, running coupling, infrared fixed points, Casimir scaling, unification relations, duality bookkeeping, fermium half-lives |
 | `calculations/fission_yields_check.py`, `fission_yields_output.txt` | ENDF/B-VIII.0 post-neutron mass-yield centroids and maxima |
