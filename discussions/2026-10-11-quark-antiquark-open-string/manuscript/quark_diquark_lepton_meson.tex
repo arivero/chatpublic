@@ -4,17 +4,17 @@
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb,bm,booktabs,microtype}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
-\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.16, a common interaction and two resolution scales}}
+\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.17, a certified interval for scattering}}
 \setlength{\parskip}{3pt}
 \setlength{\emergencystretch}{2em}
 \title{Retained adjoint-fermion binding with explicit $\hbar$:\\
 recoil, quantum corrections and the whole-state current}
-\author{Research-notebook draft, version 0.16}
+\author{Research-notebook draft, version 0.17}
 \date{12 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study two fermionic endpoints bound to a retained adjoint fermion by regulated contacts. In a global-color model one pair interaction binds the endpoints directly in the even singlet while its direct contribution vanishes in the odd singlet. For equal masses the odd ground state stays bound at the first dimer threshold. Just above threshold this gives a momentum interval where the fermion scatters with at least 99 percent of the point rate, all elastic. For the same weak probe the boson gives at most 4 percent elastic and over 46 percent in accessible inelastic scattering. The construction requires tuning. Separately, a deep-well expansion gives the finite-momentum electric form factor and resolves a recoil peak at the energy of one endpoint in the semiclassical limit. These are nonrelativistic results. A common string realization remains open.
+We study two fermionic endpoints bound to a retained adjoint fermion by regulated contacts. In a global-color model one pair interaction binds the endpoints directly in the even singlet while its direct contribution vanishes in the odd singlet. For equal masses the odd ground state stays bound at the first dimer threshold. At a specified small detuning we exhibit a factor of 50 in momentum where the fermion gives over 99 percent of the point rate in elastic scattering. For the same weak density probe the boson gives below 3.3 percent elastic and over 47 percent in accessible inelastic scattering. The hierarchy comes from a very diffuse boson. The fermion must become resolvable by the contact momentum scale. Separately, a deep-well expansion gives the finite-momentum electric form factor and resolves a recoil peak at the energy of one endpoint in the semiclassical limit. These are nonrelativistic results. A common string realization remains open.
 \end{abstract}
 
 \paragraph{Research scope and provenance.}
@@ -32,6 +32,16 @@ This focused revision develops that selection. It does not identify a contact tr
 \input{nine_dimensions}
 
 \section*{Reproducibility and review scope}
+Version 0.17 (6.3 astra) gives an explicit interval in
+Sec.~\ref{sec:window-certificate}. Sol implemented the Gaussian
+search and the separate certificate calculations. From the discussion
+directory, \path{scripts/adjoint_gap/dimer_integer.py} reproduces
+the logarithmic-derivative comparison. The script
+\path{scripts/adjoint_gap/certify_trial.py} uses the supplied
+\path{calculations/adjoint_gap/trial.json} and interval arithmetic to
+bound the Rayleigh quotient. Regenerating the floating-point trial
+with \path{scripts/adjoint_gap/three_body.py} is optional.
+
 Version 0.16 (6.3 astra) adds the equal-mass construction in
 Sec.~\ref{sec:two-sector-current}. It uses a threshold trial state
 and exact spectral sum rules. The rate bounds are analytic and depend

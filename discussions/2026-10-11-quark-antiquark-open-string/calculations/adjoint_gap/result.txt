@@ -1,0 +1,22 @@
+Equal-mass retained-adjoint well, gamma = 2683/1000
+
+Run from the discussion directory:
+  python3 scripts/adjoint_gap/three_body.py
+  python3 scripts/adjoint_gap/certify_trial.py
+  python3 scripts/adjoint_gap/dimer_integer.py
+
+The saved trial.json is an unnormalized-basis 91-term exchange-symmetric
+Gaussian combination. Its coefficients are exact decimal rationals. It can
+be certified directly without rerunning the floating-point basis search.
+The directed interval calculation verifies positive norm and a Rayleigh
+quotient below -0.00035. This is a strict upper bound on the ground energy,
+not an estimate of saturation or of any excited energy.
+
+The exact-integer radial iteration keeps its lower derivative ratio positive
+through s=3: rho_30000 = 305129687692 with D=10^15. The exact tail-margin
+numerator in dimer_certificate.json is positive. Sturm comparison and the
+tail bound therefore give gamma_c > 2.683 for the corresponding dimer.
+
+Machine-readable results and interval endpoints are in trial_certificate.json
+and dimer_certificate.json. The floating-point search only selects the trial;
+the two certificates are independent of its reported eigenvalue.

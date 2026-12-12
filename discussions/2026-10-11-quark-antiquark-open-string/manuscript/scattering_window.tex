@@ -1,0 +1,200 @@
+\section{An absolute interval from the ground energy}
+\label{sec:window-certificate}
+
+We now determine an interval without using a numerical excited energy.
+The trade is that scalar excitations of the odd state can be open.
+Their accessible rate will be bounded. Keep the interaction and probe
+of Sec.~\ref{sec:two-sector-current} and set
+\begin{equation}
+ \gamma=\gamma_c+10^{-6},\qquad U=0.006\,\frac{\hbar}{mR},\qquad
+ 3\times10^{-5}\le p=\frac{QR}{\hbar}\le 1.5\times10^{-3}.
+ \label{eq:finite-window}
+\end{equation}
+The detuning is defined relative to the exact first dimer threshold.
+The following bounds hold at the same incident speed throughout
+this factor of 50 in physical momentum.
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+Target & Elastic / point & Accessible inelastic / point\\
+\midrule
+Odd, three fermions & $>0.990$ & $<2.2\times10^{-5}$\\
+Even, two fermions & $<0.033$ & $>0.47$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For example, $mc_{\rm light}^2=100$ GeV and $\hbar c_{\rm light}/R=1$ GeV
+give $Q c_{\rm light}$ between 30 keV and 1.5 MeV at
+$U=6\times10^{-5}c_{\rm light}$. Here $E_R=\hbar^2/(mR^2)=10$ MeV.
+The dimer binding is below $8$ microelectronvolts. These illustrative
+parameters emphasize how diffuse the even state must be.
+
+\subsection{Binding at a certified subcritical coupling}
+
+Work in $E_R$ units. At $\gamma_0=2683/1000$ consider
+$u''=-\gamma_0 e^{-x^2}u$ with $u(0)=0,\ u'(0)=1$. On a step of
+length $h=1/N$ starting at $x=i/N$, the potential magnitude is at most
+$q_i=\gamma_0/\sum_{j=0}^{24}x^{2j}/j!$. Put $A_i=1-q_i h^2/2$.
+For constant $q_i$ the logarithmic derivative $r=u'/u$ advances to
+$(r-q_i a)/(1+ra)$, $a=\tan(\sqrt{q_i}h)/\sqrt{q_i}\le h/A_i$.
+The larger potential and the upper bound on $a$ both lower the final
+logarithmic derivative on the positive branch. For $D=10^{15}$ use
+\[
+ \rho_1=\lfloor D A_0/h\rfloor,\qquad
+ \rho_{i+1}=\left\lfloor D\frac{\rho_i A_i-D q_i h}{D A_i+\rho_i h}\right\rfloor.
+\]
+At $N=10000$ the integer calculation gives positive lower bounds
+$\rho_i/D$ throughout, ending at $0.000305129687692$ at $x=3$.
+The comparison angle on each step is less than $\pi/2$.
+Beyond 3 a solution still increasing lies below its tangent.
+Writing $r_3=u'(3)/u(3)$, the remaining derivative loss in units of
+$u(3)$ is at most $q_{3N}(1/6+r_3/36)$ by $x^2\ge9+6(x-3)$.
+This is strictly below $r_3$ already at the lower bound. Thus $u$ is
+positive with positive limiting slope. There is neither a bound state
+nor a zero-energy resonance, and $\gamma_c>2.683$.
+
+For the odd ground energy $-b$ at $\gamma_0$ take the 91 trial functions
+\[
+ \exp[-(a X^2+d|\mathbf Y-\mathbf X/2|^2)/2]+(\mathbf X\leftrightarrow\mathbf Y),
+ \quad a=2^i,\quad d=2^j,\quad -20\le j\le i\le4
+\]
+with both indices even. For two unsymmetrized exponent matrices
+$A,B$ (excluding the factor $1/2$) let $C_0=A+B$ and
+$J=\left(\begin{smallmatrix}1&1/2\\1/2&1\end{smallmatrix}\right)$.
+Removing a common $(2\pi)^3$, direct integration gives
+\[
+ S=(\det C_0)^{-3/2},\quad T=3S\,\mathrm{tr}(AJBC_0^{-1}),\quad
+ V=-\gamma_0\sum_{j=1,2}[\det(C_0+2E_{jj})]^{-3/2}.
+\]
+Here $E_{jj}$ has a single unit diagonal entry. The interval evaluation
+of the saved decimal coefficients puts the Rayleigh quotient between
+$-0.000365390$ and $-0.000365389$. Hence $b>0.00035$ also at
+$\gamma_c+10^{-6}$ by monotonicity. Only the single trial vector and
+its positive norm are needed. An upper bound on an excited energy would
+not give a lower bound on an excitation gap.
+
+\paragraph{Finite detuning.}
+Put $k=\kappa R$. A bounded change of the potential first gives
+$k\le10^{-3}$. In the Wronskian formula of
+Sec.~\ref{sec:two-sector-current}, the tail estimates imply
+\[
+ k=10^{-6}\frac{\int e^{-r^2}v u\,dr}{k\int v u\,dr},\qquad
+ 1\ge k\int v u\,dr\ge1-k(\gamma+\gamma_c)\sqrt\pi/8.
+\]
+The numerator is at most $\sqrt\pi/2$. For a lower bound integrate on
+$[5/4,3/2]$, where $v,f\ge1-2e^{-25/16}>0.58$.
+Consequently
+\begin{equation}
+ 8\times10^{-9}<k<8.9\times10^{-7},\qquad
+ b-k^2>g,\qquad g=0.00034 .
+ \label{eq:binding-margin}
+\end{equation}
+Here $g$ bounds binding below breakup. The even-state estimates now
+follow from $p/(4k)>8$, $|F_B|<0.181$ by Eq.~\eqref{eq:halo-current},
+$S_0>0.5555$, and inaccessible weight at most $(10/9-S_0)/13$.
+
+\subsection{Localizing the odd state and bounding its excited response}
+
+Completing the kinetic square in Eq.~\eqref{eq:pair-operators} gives
+\[
+ H_\gamma\ge-k^2-\gamma e^{-X^2},\qquad
+ H_\gamma\ge-k^2-\gamma e^{-Y^2}.
+\]
+In fact before adding $-\gamma e^{-X^2}$, Fourier transformation in
+$\mathbf X$ leaves a dimer with the momentum shift
+$-i\nabla_Y\mapsto-i\nabla_Y+\mathbf p_X/2$ and the nonnegative
+term $3p_X^2/4$, in dimensionless units. A phase removes the shift.
+For an eigenstate of energy $-k^2-D$, $D>0$, use $X_i\psi$ and
+$X^2\psi$ as test functions, clipping the multipliers before passing
+to the limit. Integration by parts gives
+\begin{align}
+ D\langle X^2\rangle&\le3+\gamma\langle X^2e^{-X^2}\rangle
+       \le3+\gamma/e<C,\qquad C=4.5,\nonumber\\
+ D\langle X^4\rangle&\le4\langle X^2\rangle+4\gamma/e^2 .
+ \label{eq:local-moments}
+\end{align}
+The kinetic costs are the squared gradients of the multipliers.
+The same estimates hold in $\mathbf Y$. In the ground orbital
+$D>g$ and $\mathbf a_1/R=(2\mathbf X-\mathbf Y)/3$.
+Convexity bounds the second and fourth moments of $\mathbf a_1/R$
+by the same right sides after division by $D$. Hence
+$F_F\ge1-p^2 C/(6g)>0.995$.
+
+For an excited bound orbital $\psi$ of energy $\epsilon$ and orbital
+angular momentum squared $\hbar^2 L(L+1)$, divide by the positive
+ground orbital $\psi_0$. An integration by parts gives
+\[
+ \epsilon+b=\int\psi_0^2|\nabla(\psi/\psi_0)|_J^2
+ \ge \frac{L(L+1)}2\left\langle\frac1{X^2+Y^2}\right\rangle_\psi.
+\]
+Indeed $J\otimes\mathbf1_3$ has least eigenvalue $1/2$ and simultaneous
+rotations leave $\psi_0$ invariant. The squared rotation derivative is
+bounded by $(X^2+Y^2)|\nabla|^2$. Jensen's inequality and
+Eq.~\eqref{eq:local-moments} give
+\[
+ \epsilon+b\ge \frac{L(L+1)}{4C+L(L+1)}g .
+\]
+Thus all $L\ge1$ cost at least $g/10$ and breakup costs at least $g$.
+The collision budget is $3mU^2/(8E_R)=1.35\times10^{-5}$.
+Only $L=0$ excitations can contribute. Projection onto that sector
+averages the phases to $\operatorname{sinc}(Qa_j/\hbar)$. Subtract
+the identity before projecting off the elastic ground state.
+Using $|1-\operatorname{sinc}z|\le z^2/6$ and the positive weights,
+all accessible inelastic strength is bounded by
+\[
+ \frac{p^4}{36}\left(\frac{4C}{g^2}+\frac{4\gamma}{e^2g}\right)
+ <2.2\times10^{-5}.
+\]
+
+\paragraph{The distinction from the full gap.}
+A much weaker lower bound also holds for the first orbital excitation
+of any angular momentum. Put $s=1/128$ and $T_*=\sqrt{8C/3}$. Then
+\[
+ \frac{\Delta_F}{E_R}\ge
+ \min\left(\frac g2,\frac{s^3}{2T_*^4}\left(\frac g2\right)^4
+             e^{-2\sqrt{24C}}\right)>10^{-33}.
+\]
+For a gap $\delta_1<g/2$ in $E_R$ units let $-b_1$ be the first excited
+energy, $D=b_1-k^2>g/2$. Normalize the nonnegative positive and negative
+parts of a real first excitation separately. Each has Rayleigh quotient
+$-b_1$, and testing the eigenfunction equation on each part gives
+Eq.~\eqref{eq:local-moments}. At least half the squared norm of each
+lies in the ball of squared radius $4C/D$.
+
+Write $K=-\nabla\cdot(J\otimes\mathbf1_3)\nabla$. For each part $u$,
+$\langle K\rangle\le2\gamma<8$, so
+$\|u-e^{-sK}u\|_2\le\sqrt{8s}=1/4$. The scalar product of $e^{-sK}u$
+with $u$ restricted to the ball is at least $1/4$. The free Gaussian
+kernel gives $\|e^{-sK}u\|_\infty\le(8\pi s)^{-3/2}
+[\det(J\otimes\mathbf1_3)]^{-1/4}$, bounding the integral of each part
+on the ball from below. By positivity and the attractive potential,
+$e^{-tH_\gamma}$ dominates the free kernel pointwise. Test on the sum
+of the two parts divided by $\sqrt2$. Each diagonal term before
+averaging is at least $e^{b_1t}$ by spectral Jensen.
+For the cross term use the free kernel minimum bound on the ball,
+which gives
+\[
+ t\delta_1e^{bt}\ge e^{bt}-e^{b_1t}\ge
+ \frac{s^3}{2t^3}\exp[-8C/(Dt)].
+\]
+Taking $t=T_*/D$ and using $b\le3D$ proves the assertion.
+This bound alone would give an impractically small scattering window.
+
+\subsection{A necessary test at high momentum}
+The commutator of the physical endpoint momentum $p_{x\parallel}$
+along $\mathbf Q$ with $U_1$ is $(2Q/3)U_1$. Centering both operators
+and applying Cauchy--Schwarz gives
+\[
+ \frac{2Q}{3}|F_F|\le2\sigma(p_{x\parallel})\sqrt{1-|F_F|^2}.
+\]
+At 99 percent elastic rate isotropy requires
+$\sqrt{\langle p_x^2\rangle}\ge\sqrt{33}\,Q$.
+Even a speed budget $\sqrt{\langle p_x^2\rangle}\le0.1mc_{\rm light}$
+demands $3mc_{\rm light}\ge30\sqrt{33}\,Q$.
+By the virial identity from scaling both coordinates,
+$\langle K\rangle=\gamma\langle X^2e^{-X^2}+Y^2e^{-Y^2}\rangle
+\le2\gamma/e$. The endpoints have equal kinetic expectation, with
+nonnegative remaining carrier energy. Thus the same rate tolerance
+requires $QR/\hbar\le\sqrt{2\gamma/(33e)}<0.30$ for $\gamma<4$.
+The relative hierarchy comes from a very diffuse boson.
+It cannot keep the fermion unresolved up to $\hbar/R$.

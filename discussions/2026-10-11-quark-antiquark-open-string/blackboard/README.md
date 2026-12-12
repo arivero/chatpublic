@@ -21,6 +21,7 @@ This is the exploratory level of the notebook. It contains user motivations, exp
 - [017 — Flavour–colour cosets, the pion scattering test and the rotated lepton current](017_flavor_color_cosets.md)
 - [018 — What momentum resolves the whole fermionic state?](018_retained_adjoint_current.md)
 - [019 — A compact fermion and a diffuse boson from one interaction](019_same_contact_two_sectors.md)
+- [020 — A finite scattering window from a bound on the ground energy](020_scattering_window.md)
 - [Idea bank — hypotheses, objections, next tests and revival conditions](ideas.md)
 
 Earlier exploratory constructions remain in [dual_qcd_cp2_s1.md](../dual_qcd_cp2_s1.md); the distinction between checked ingredients and an unconstructed model is recorded in [notes/state.md](../notes/state.md).

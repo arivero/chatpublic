@@ -33,7 +33,7 @@ Stages 5A and 5B are alternative ultraviolet routes. Neither should be assumed t
 
 ## The next calculation to prioritize
 
-The [finite-$Q$ calculation](../blackboard/018_retained_adjoint_current.md) sets an elastic window and resolves the recoil carried by excited states. [019](../blackboard/019_same_contact_two_sectors.md) gives a common contact interaction and an energy-conserving comparison for a weak density probe. Bound its momentum reach at nonzero detuning, distinguishing a rigorous bound on the ground energy from one on the excitation gap. The scalar-endpoint hypothesis remains separate in [010](../blackboard/010_endpoints_goldstino_and_b_minus_l.md).
+The [finite-$Q$ calculation](../blackboard/018_retained_adjoint_current.md) resolves the recoil carried by excited states. [019](../blackboard/019_same_contact_two_sectors.md) gives a common contact interaction and an energy-conserving comparison for a weak density probe. [020](../blackboard/020_scattering_window.md) bounds its reach at nonzero detuning. Test the exact shape of the current in these sectors and the effect of replacing the external charge probe by physical electromagnetism. The scalar-endpoint hypothesis remains separate in [010](../blackboard/010_endpoints_goldstino_and_b_minus_l.md).
 
 After that, test the current over a declared momentum interval and pursue the common string or Seiberg-dual construction, including a physical boundary and endpoint/operator dictionary. One spacelike form factor is insufficient to establish pointlike experimental behavior. Preserve pion dynamics and flavor additions as staged questions, each with a stated purpose.
 

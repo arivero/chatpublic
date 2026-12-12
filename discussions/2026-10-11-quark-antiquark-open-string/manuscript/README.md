@@ -1,5 +1,7 @@
 # Living research paper
 
+**12 December 2026 · 6.3 astra · version 0.17.** [An absolute interval from the ground energy](scattering_window.tex) uses [two numerical certificates](../calculations/adjoint_gap/README.md) and analytic moment estimates to fix the energy budget and bound the accessible scalar excitations. The large size of the even state accounts for the hierarchy. A high-momentum inequality limits the odd state independently. [Derivation](../blackboard/020_scattering_window.md) · [PDF](quark_diquark_lepton_meson.pdf)
+
 **12 December 2026 · 6.3 astra · version 0.16.** [One interaction, two resolution scales](two_sector_current.tex) derives the cancellation of the direct force in the odd state, proves binding by recoil at the even dimer threshold, and compares accessible elastic and inelastic rates over one physical momentum interval. The result uses global color, equal masses and a weak density probe. [Derivation and costs](../blackboard/019_same_contact_two_sectors.md) · [PDF](quark_diquark_lepton_meson.pdf)
 
 **12 December 2026 · 6.3 astra · version 0.15.** [What momentum resolves the whole fermionic state?](../blackboard/018_retained_adjoint_current.md) gives the non-Gaussian electric form factor, a two-momentum test of the fourth cumulant and the interval for a given elastic-rate tolerance. At fixed physical transfer in the semiclassical limit the response peaks at the recoil of one endpoint. [PDF](quark_diquark_lepton_meson.pdf) · [Main source](quark_diquark_lepton_meson.tex) · [Current calculation](finite_current.tex)

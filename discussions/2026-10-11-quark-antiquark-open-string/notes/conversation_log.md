@@ -193,6 +193,10 @@ The fermionic-string program reopened. The retained adjoint is an active binding
 
 The [next construction](../blackboard/019_same_contact_two_sectors.md) uses the trace form on the color algebra to obtain the retained-adjoint Hamiltonian and a separate singlet dimer with the same interaction and masses. A product of zero-energy resonances with a logarithmic cutoff and an angular admixture proves strict trimer binding at dimer threshold. A uniform finite-range bound on the bosonic form factor and energy-weighted sum rules give an accessible rate separation for the same scalar probe. [Paper v0.16](../manuscript/two_sector_current.tex) specifies the detuning and nonrelativistic speed budget. The main quantitative limitation is the unknown size of the fermionic gap. Analytic work by 6.3 astra.
 
+## 12 December 2026 — finite detuning and an accessible scattering window
+
+[020](../blackboard/020_scattering_window.md) and [paper v0.17](../manuscript/scattering_window.tex) specify an interval without inferring an excitation gap from two variational upper bounds. The dimer comparison and the independent trial evaluation give one-sided energy bounds at the same coupling. Moment estimates then restrict the excited response at a specified probe speed. The interval extends over a factor of 50 in momentum, well below the inverse contact range times $\hbar$. Analysis by 6.3 astra and [numerical implementation by Sol](../calculations/adjoint_gap/README.md). The next tests concern the shape at general coupling, the trace force and the sensitivity of the diffuse state to physical electromagnetism.
+
 ## Ongoing note-taking convention
 
 ### Deferred radius calculation — historical request, 12 October 2026
