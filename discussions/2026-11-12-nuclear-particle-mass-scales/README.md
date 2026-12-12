@@ -21,6 +21,12 @@ These [audit values](calculations/audit_output.txt) use AME2020 atomic tin masse
 - [Which nuclear pair survives the charged pion?](notes/phase_windows.md) Applying a common flavour-charge bound to the pion cuts the allowed phase range. Only Fe-58 and Ni-62 remain near the charm measurement if two different nuclear compositions must saturate. Extending the same bound to weak lepton channels fails.
 - [Can the light-mass proxy follow isospin?](notes/charm_isospin.md) Swapping the up and down masses tests the sign of a prediction independently of helium binding. A separate proposal tests the average and the splitting of the charm doublet.
 
+## The Sargent line and the two cubic decay laws
+
+[Paper (PDF)](cubic-sargent/paper.pdf) · [Derivation, plots and calculation](cubic-sargent/README.md) · [LaTeX](cubic-sargent/paper.tex)
+
+Lowering the W mass at fixed Fermi constant pushes the quintic regime to the origin. Lowering the Higgs expectation value at fixed couplings keeps a chiral parent at fixed distance from the pole in mass-ratio units. The paper derives the threshold profiles and constructs a limiting spectrum where the charged and neutral cubic coefficients agree.
+
 ## Related alphaology discussion
 
 [The Z⁰ and neutral pion on the same width scale](notes/neutral_widths.md) traces the cubic rescaling to the June 2005 conversation and distinguishes two predictions for the measured two-photon channel. The [photon conversion calculation](notes/photon_conversion.md) tests the lepton mass dependence. The [anomaly amplitude](notes/pion_amplitude.md) and [radiative charged-pion decay](notes/charged_pion_current.md) give two further tests.

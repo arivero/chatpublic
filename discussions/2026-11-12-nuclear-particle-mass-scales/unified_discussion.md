@@ -725,6 +725,8 @@ Three remarks follow.
 
 [The neutral-pion comparison](notes/neutral_widths.md) uses the total Z width divided by the cube of the Z mass. It gives separate predictions for a pion lifetime and a two-photon amplitude.
 
+The [Sargent and cubic lines](cubic-sargent/README.md) meet in a more restricted sense. A single charged-current width changes power as its W pole enters the phase space. To reach the normalization of a neutral current also requires a condition on the accessible fermion spectrum. The [derivation](cubic-sargent/paper.pdf) treats the QCD order parameter separately.
+
 ## 12. Catalogue of explanations
 
 Status is given under the working hypothesis. Sources: the 2003 text, the brief, replies A and B, the passes in this folder, and the literature of sections 7 to 10.

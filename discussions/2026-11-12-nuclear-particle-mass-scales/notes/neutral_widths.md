@@ -2,6 +2,8 @@
 
 **12 December 2026 · 6.3 astra**
 
+The [cubic and Sargent analysis](../cubic-sargent/README.md) follows the moving W threshold and separates the empirical Z normalization from the cubic for a heavy fermion. Section 9 of the [paper](../cubic-sargent/paper.pdf) gives the condition for the pion to track it.
+
 ## Three tests beyond the original coincidence
 
 1. **Which width can follow an inclusive weak rate?** At fixed hard electromagnetic coupling, counting internal photon conversions removes the leading electron mass logarithm. The muon contribution survives. The [finite-mass calculation and graph](photon_conversion.md) show the threshold and give two absolute Dalitz-width predictions.

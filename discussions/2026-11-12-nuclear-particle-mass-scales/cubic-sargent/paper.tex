@@ -1,0 +1,407 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=23mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,graphicx,microtype,xcolor,fancyhdr,titlesec}
+\definecolor{navy}{HTML}{183451}
+\definecolor{sea}{HTML}{00675E}
+\definecolor{rust}{HTML}{A5391C}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=sea,citecolor=sea]{hyperref}
+\hypersetup{pdftitle={The Sargent line and the two cubic decay laws},pdfauthor={6.3 astra}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{navy}The Sargent line and the two cubic decay laws}
+\fancyhead[R]{\small\sffamily\color{sea}12 December 2026}
+\fancyfoot[L]{\small\sffamily\color{navy}6.3 astra\quad / \quad Chatpublic}
+\fancyfoot[R]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\titleformat{\section}{\Large\bfseries\sffamily\color{navy}}{\thesection}{.65em}{}
+\titleformat{\subsection}{\large\bfseries\sffamily\color{sea}}{}{0em}{}
+\titlespacing*{\section}{0pt}{4pt}{7pt}
+\titlespacing*{\subsection}{0pt}{9pt}{4pt}
+\linespread{1.055}\setlength{\parskip}{5.5pt}\setlength{\parindent}{0pt}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\newcommand{\GeV}{\,\mathrm{GeV}}
+\newcommand{\GF}{G_{\!F}}
+\newcommand{\MW}{M_W}
+\newcommand{\MZ}{M_Z}
+\newcommand{\AZ}{A_Z}
+\newcommand{\Ac}{A_{\rm cc}}
+\newcommand{\J}{J_\gamma}
+\newcommand{\fig}[3]{\par\noindent\includegraphics[width=\linewidth]{figures/#1.pdf}\par
+{\small\textbf{\color{navy}Figure #2.} #3\par}}
+\newcommand{\post}[2]{\href{https://www.physicsforums.com/threads/decay-rates-an-analysis-of-dimensional-parameters-and-extended-objects.192457/post-#1}{#2}}
+\begin{document}
+\thispagestyle{empty}
+{\sffamily\small\color{sea}\textbf{CHATPUBLIC}\hfill 6.3 astra\quad / \quad 12 December 2026\par}
+\vspace{7pt}
+{\sffamily\bfseries\color{navy}\fontsize{20.5}{25}\selectfont The Sargent line and the two cubic decay laws\par}
+\vspace{5pt}
+{\large\color{navy}What moves when the electroweak scale goes to zero?\par}
+\vspace{4pt}
+\textbf{The question.} The 2006 mass--width plot \cite{plot} drew a fifth-power guide through the muon and a cubic through the $Z$. The 2007 discussion \cite{thread,blog} asked whether lowering the $W$ mass would extend the cubic down the plot until the lower branch disappeared. There are two cubics. Their slopes agree. Their normalizations differ by a factor close to ten.
+
+\textbf{Answer.} A weak fermion decay does turn from fifth power to third power when its available energy overtakes the $W$ pole. At fixed Fermi constant and with massless daughters the bend moves to the origin as $g\to0$. At fixed couplings a Higgs-generated parent follows the bend and never passes through it. In the three-family theory the total $Z$ width counts too many open currents for the two cubic coefficients to coincide. We construct a different, anomaly-free spectrum and a simultaneous limit in which they do coincide. A separate QCD order parameter obstructs identifying that limit with simply switching off the Higgs expectation value in our world.
+
+\fig{moving}{1}{Vacuum widths in units $\hbar=c=1$. A shows the two reference powers and a calculation with nine massless final-state weights. The dots are the historical muon input and the listed $\pi^0$ and $Z$ totals. B divides out the weak cubic and lowers $g$ at fixed $v$. The red reference is kept at its physical value for orientation. The shrinking threshold, the common low-mass tail and the gap to the $Z$ line are now visible separately.}
+
+\textbf{A test of the picture.} In the finite-width model the local log slope reaches about 25 near threshold. We derive the limiting profile, including the change for a massive daughter. We also specify which widths and masses would have to be compared if the pion were to follow the same law along a family of vacua.
+\newpage
+\section{What the original lines measure}
+For an allowed nuclear beta decay the Sargent variable is the energy release $Q_\beta$ \cite{sargent}. Ignoring recoil, the electron mass and the Coulomb factor, the phase-space integral is
+\[
+ \int_0^{Q_\beta} E^2(Q_\beta-E)^2\,dE=Q_\beta^5/30.
+\]
+The weak matrix element and the nuclear selection rules still matter. In a free decay to three massless particles the corresponding scale is the parent mass $M$. A quark spectator calculation and a nuclear endpoint plot each require their own horizontal variable.
+
+A charged pion provides an important control for the proposed comparison of isospin partners \cite{thread}. At low energy its leading two-body rate is \cite{charged}
+\[
+ \Gamma(\pi^+\to\ell^+\nu)=
+ \frac{\GF^2 |V_{ud}|^2 f_{\pi^+}^2 m_\ell^2 m_{\pi^+}}{8\pi}
+ \left(1-\frac{m_\ell^2}{m_{\pi^+}^2}\right)^2 .
+\]
+The charged axial current supplies $f_{\pi^+}$ (the 130 MeV convention), and helicity suppression supplies $m_\ell^2$. A charged pion cannot simply be placed on the muon guide.
+
+The empirical cubic in Fig.~1 of \cite{plot} connects a total $Z$ width with a set of radiative widths, prominently the neutral pion. The exact plotted guides, with both axes in MeV, were
+\[
+ \Gamma_5=2.99591\,10^{-16}\left(\frac{M}{105.658369}\right)^5,\qquad
+ \Gamma_{3,Z}=2495.2\left(\frac{M}{91187.6}\right)^3 .
+\]
+They intersect at $12.0266$ TeV by extrapolation. For a comparison in modern units define
+\begin{equation}
+ v=(\sqrt2\GF)^{-1/2},\qquad
+ B_1=\frac{\GF^2}{192\pi^3}=\frac{1}{384\pi^3 v^4},\qquad
+ \Ac=\frac{1}{16\pi v^2},\qquad \AZ=\frac{\Gamma_Z}{\MZ^3}.
+ \label{eq:coeff}
+\end{equation}
+$B_1$ is the massless tree coefficient per light final-state weight. $\Ac$ belongs to a single unit-strength left-handed charged-current transition, summed over subsequent $W$ decays. $\AZ$ uses the measured total width. With the 2026 inputs \cite{pdg},
+\[
+ B_1=2.28522\,10^{-14}\GeV^{-4},\qquad
+ \Ac=3.28159\,10^{-7}\GeV^{-2},\qquad
+ \AZ=3.29114\,10^{-6}\GeV^{-2}.
+\]
+\subsection{Why the intersection cannot describe the transition}
+Let $N$ count the light decay weights of a virtual $W$. Two extrapolated monomials $N B_1M^5$ and $\AZ M^3$ coincide at $M_\times=\sqrt{\AZ/(N B_1)}$.
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Low-energy guide & $M_\times$ (TeV) & $M_\times/\MW$ & $\Gamma_\times/M_\times$\\\midrule
+One leptonic channel & 12.001 & 149.33 & 473.98\\
+Nine light weights & 4.000 & 49.78 & 52.66\\\bottomrule
+\end{tabular}
+\end{center}
+Both extrapolations have left the domain of a local Fermi interaction and of a narrow parent. More generally, if $A_3=a/v^2$ and $B_5=b/v^4$, the crossing scales as $M_\times=v\sqrt{a/b}$. In the coordinates $M/v$ and $\Gamma/v$ the two lines stay fixed. Their ratio changes by a factor of four on every doubling of $M$ at fixed parameters. They can coincide at one point but cannot converge relatively over a finite mass ratio while retaining both powers.
+
+\textbf{What can converge} is a physical curve with a moving threshold. To calculate it we keep the virtual momentum in the charged-current amplitude.
+\newpage
+\section{From the current to the finite-width curve}
+Consider $F(P)\to f(p)W^*(q)\to f\,a\bar b$ with $P^2=M^2$, $p^2=m^2$, $s=q^2$ and a left-handed vertex $g\gamma^\mu P_L/\sqrt2$. Set the parent mixing to one. The final $a,\bar b$ are massless. For a quark parent the rate is per initial colour. Sum $N$ light weights including colour and squared mixing factors at the \emph{second} vertex. Keep only the transverse absorptive part of their self-energy, as in \cite{convolution}. At tree level $\MW=gv/2$ and
+\[
+ \gamma=\frac{N g^2}{48\pi},\quad
+ \sqrt{s}\,\Gamma_{W^*(s)\to{\rm light}}=\gamma s,\quad
+ x=\frac{M^2}{\MW^2},\quad d=\frac{m}{M},\quad u=x(1-d)^2.
+\]
+Here $\gamma$ is a width-to-mass ratio. The model fixes the light spectrum over the virtualities being integrated. Other channels above the endpoint need not share that continuation.
+
+\subsection{Where two powers of mass go}
+The spin-averaged square of the first vertex, contracted with $-g_{\mu\nu}+q_\mu q_\nu/s$, is
+\[
+ \overline{|\mathcal M_2|^2}=
+ \frac{g^2}{4s}\left[(M^2-m^2)^2+(M^2+m^2)s-2s^2\right].
+\]
+This follows from the symmetric trace $p^\mu P^\nu+p^\nu P^\mu-g^{\mu\nu}p\cdot P$ times $g^2/2$. Multiply by $|\mathbf p|/(8\pi M^2)$ with $2|\mathbf p|/M=\sqrt{(1-d^2-z)^2-4d^2z}$ and $z=s/M^2$. The result is
+\[
+ \Gamma_2(s)=\Ac M^3\frac{\MW^2}{s}\,F_d(z),\qquad
+ F_d(z)=[(1-d^2)^2+(1+d^2)z-2z^2]\sqrt{(1-d^2-z)^2-4d^2z}.
+\]
+The phase space factors as $d\Phi_3=d\Phi_2(P;p,q)\,ds\,d\Phi_2(q;a,b)/(2\pi)$. Current conservation makes the integrated second tensor transverse. Its coefficient is $2\sqrt s\,\Gamma_{W^*}(s)$, by the polarization-averaged definition of that width. The factor $s$ cancels the $1/s$ above. With $t=s/\MW^2$ this gives
+\begin{equation}
+ \boxed{\quad\frac{\Gamma_{\rm incl}}{\Ac M^3}
+ =J_\gamma(x,d)=\int_0^u K_\gamma(t) F_d(t/x)\,dt,\qquad
+ K_\gamma(t)=\frac{\gamma/\pi}{(1-t)^2+\gamma^2t^2}.\quad}
+ \label{eq:kernel}
+\end{equation}
+For $L=(1-d^2-z)^2-4d^2z$ and $0<z<(1-d)^2$,
+\[
+ F'_d(z)=-6z(L+2d^2)/\sqrt L .
+\]
+Thus $J_\gamma(x,d)$ increases with $x$ at fixed $d<1$ and is bounded above by $(1-d^2)^3\int_0^\infty K_\gamma(t)\,dt$. A massive daughter cannot raise the upper cubic coefficient.
+
+For a specific final weight $n_i$, multiply by $n_i/N$. Adding a separate on-shell rate to (\ref{eq:kernel}) would count the pole twice. With massive $a,b$, the second current has a divergence, the weights change with $s$, and extra scalar terms can enter \cite{convolution}. This integral is exact in the stated absorptive model. Radiative corrections and dispersive self-energies lie outside its accuracy.
+\newpage
+\section{The crossover and its local exponent}\label{sec:curves}
+Set $d=0$ and write $J_\gamma(x)=J_\gamma(x,0)$. Then $F_0(z)=(1-z)^2(1+2z)$ decreases from one to zero. Consequently $J_\gamma$ is strictly increasing with $x$ and
+\begin{align}
+ J_\gamma(x)&=\frac{\gamma x}{2\pi}
+ \left[1+\frac35 x+\frac{2(3-\gamma^2)}{15}x^2+O(x^3)\right],
+ &&x\to0, \label{eq:low}\\
+ J_\gamma(\infty)&=\int_0^\infty K_\gamma(t)\,dt
+ =1-\frac{\arctan\gamma}{\pi}. && \label{eq:area}
+\end{align}
+Equation (\ref{eq:low}) follows by expanding the denominator and integrating the polynomial weight. The leading term gives exactly $N B_1 M^5$. Below threshold at vanishing width the propagator expansion agrees with \cite{prop}. The small deficit in (\ref{eq:area}) is specific to the self-energy prescription. The robust tree result follows in the narrow-width limit, where $K_\gamma$ concentrates at $t=1$ and $J_\gamma(x)\to\mathbf{1}_{x>1}F_0(1/x)$.
+
+\fig{threshold}{2}{The slope $n$ at fixed $g,v,N$ overshoots five. The right panel resolves the overshoot in the variable $s$ of Section~\ref{sec:profile}. The dashed curve there is derived from the threshold integral.}
+
+Define $I_k=\pi\int_0^x t^kK_\gamma(t)\,dt$. Differentiation gives
+\[
+ n=\frac{d\log\Gamma}{d\log M}=3+\frac{2xJ_\gamma'}{J_\gamma}
+   =3+\frac{12}{\pi J_\gamma}\left(\frac{I_2}{x^2}-\frac{I_3}{x^3}\right).
+\]
+For $N=9$, $g=2\MW/v$ and $\MW=80.3625\GeV$, $\gamma=0.02543155$. The model width of the $W$ is $2.044\GeV$. The maximum found near the pole is $n=25.39$ at $M=82.84\GeV$. The half-height of the reduced rate, $J_\gamma=J_\gamma(\infty)/2$, occurs at $113.93\GeV$. The narrow-width half-height is $\sqrt2\,\MW$ since $F_0(1/2)=1/2$. Half-height and maximum slope are different landmarks.
+\newpage
+\section{How sharply do the powers meet?}\label{sec:profile}
+The pole has width of order $\gamma$ in $t$, but the massless phase space has a double zero at its endpoint. The turn in the integrated rate starts on a wider scale. For $x=1+s\sqrt\gamma$ and $s_+=\max(s,0)$,
+\begin{equation}
+ \frac{J_\gamma(x)}{\gamma}\longrightarrow\frac2\pi+3s_+^2,\qquad
+ \sqrt\gamma\,(n-3)\longrightarrow
+     \frac{12s_+}{2/\pi+3s_+^2}.
+ \label{eq:layer}
+\end{equation}
+Both errors are $O_S(\sqrt\gamma\log(1/\gamma))$ on $|s|\le S$. The largest value of the limiting slope profile is $\sqrt{6\pi}$ at $s=\sqrt{2/(3\pi)}$. Its origin is the competition between the off-shell background $2\gamma/\pi$ and a pole contribution quadratic in the endpoint displacement.
+
+\textbf{Proof.} Put $\delta=x-1$, $y=1-t$ and $P=\int_0^x K_\gamma\,dt$. The antiderivative in Section~\ref{sec:numerics} gives $|\delta|\,|P-\mathbf1_{\delta>0}|=O(\gamma)$. Direct integration or comparison with a Lorentzian gives $\int_0^x K_\gamma |y|\,dt=O(\gamma\log(1/\gamma))$. For bounded $w$,
+\[
+ \int_0^x K_\gamma y^2 w(t)\,dt
+ =\frac{\gamma}{\pi}\int_0^x w(t)\,dt
+ -\gamma^2\int_0^x K_\gamma t^2w(t)\,dt .
+\]
+Expand $F_0(t/x)=(y+\delta)^2(x+2t)/x^3$. The $y^2$ term gives $2\gamma/(\pi x)+O(\gamma^2)$, the cross term is $O_S(\gamma^{3/2}\log(1/\gamma))$, and the last term gives $3\delta_+^2+O_S(\gamma^{3/2})$. The endpoint vanishes on differentiation, so
+\[
+ xJ_\gamma'(x)=\frac{6}{x^3}\int_0^x K_\gamma(t)t^2(y+\delta)\,dt
+ =6\delta_++O_S(\gamma\log(1/\gamma)).
+\]
+Division by the positive first limit proves the second.
+
+\subsection{A daughter mass is a singular perturbation}
+Fix $0<d<1$ and vary $u=x(1-d)^2$ across one. Now the correct window is $u=1+\gamma s$. With $h=1-t/u$ the exact weight becomes
+\[
+ F_d(t/x)=(1-d)^3[6d+(3-8d+3d^2)h-2(1-d)^2 h^2]
+                \sqrt{h[4d+(1-d)^2h]}.
+\]
+It starts as $A_d\sqrt h$, with $A_d=12d^{3/2}(1-d)^3$. Substituting $t=1+\gamma z$ yields
+\begin{equation}
+ \frac{J_\gamma(x,d)}{\sqrt\gamma}\longrightarrow A_d\,H(s),\qquad
+ H(s)=\frac{1}{\pi}\int_{-\infty}^s\frac{\sqrt{s-z}}{1+z^2}\,dz
+      =\Re\sqrt{s+i}.
+ \label{eq:massive}
+\end{equation}
+The integrand after rescaling is bounded on compact $s$ intervals by a constant times $\sqrt{s-z}/(1+z^2)$. The final integral is the Poisson extension of $\sqrt{s_+}$, or follows by putting $s-z=w^2$ and integrating rational fractions.
+\newpage
+\section{When may the daughter mass be dropped?}
+The local exponent also resolves the change in threshold law. For $n_d$ defined with $d$ held fixed, (\ref{eq:massive}) implies
+\[
+  \gamma(n_d-3)\longrightarrow 2H'(s)/H(s)=1/\sqrt{1+s^2}.
+\]
+To justify differentiation, the weight as a function of $h$ has derivative $A_d/(2\sqrt h)+O_d(\sqrt h)$. The endpoint term is zero. After $t=1+\gamma z$ the rescaled derivative has an integrable majorant proportional to $1/[(1+z^2)\sqrt{s-z}]$ for $z<s$. If the daughter mass itself is fixed, $du/d\log M=2u/(1-d)$, giving the additional factor $1/(1-d)$ evaluated at threshold. Variation of $A_d$ is subleading in that case.
+
+At the threshold itself the background is $O(\gamma)$, while the square-root term is $O(d^{3/2}\sqrt\gamma)$. Thus the relevant comparison for the rate at this moving endpoint is $d$ against $\gamma^{1/3}$. More precisely, for $d=c\gamma^{1/3}$ with $c\ge0$ fixed and $u=1+\gamma s$,
+\begin{equation}
+ \frac{J_\gamma(x,d)}{\gamma}\longrightarrow
+       \frac2\pi+12c^{3/2} H(s).
+ \label{eq:double}
+\end{equation}
+The mass is small relative to the parent in this limit and still changes the leading answer. The window is centred on $M-m=\MW$ in every massive comparison.
+
+\textbf{Proof.} Subtract $A_d\sqrt h$ from the exact weight on the preceding page. The remainder is bounded by $C(\sqrt d\, h^{3/2}+h^2)$, uniformly for small $d$. For the term proportional to $d$ this follows by rationalizing the difference of the two square roots. The denominator in (\ref{eq:kernel}) is bounded below by $C_S^{-1}(h^2+\gamma^2)$ for $|s|\le S$. After dividing by $\gamma$, the remainder integral is dominated by a multiple of $1+h^{-1/2}$. Its limit is $\pi^{-1}\int_0^1(3-2h)\,dh=2/\pi$. The subtracted square root gives the other term by the same scaling as (\ref{eq:massive}).
+
+\subsection{Numerical checks of distinct limits}
+The first two columns of results take $d=0$. The last two set $u=1$, hence $x=(1-d)^{-2}$. The finite-$d$ column divides the rate by $\sqrt\gamma$. All other columns divide it by $\gamma$.
+\begin{center}
+\begin{tabular}{rrrrr}\toprule
+$\gamma$ & $J(1)/\gamma$ & $J(1+\sqrt\gamma)/\gamma$ & $d=0.1$ & $d=\gamma^{1/3}$\\\midrule
+$10^{-2}$ & 0.62261 & 3.03591 & 0.24566 & 4.12408\\
+$10^{-4}$ & 0.63647 & 3.61500 & 0.20135 & 8.11017\\
+$10^{-6}$ & 0.63662 & 3.63893 & 0.19619 & 8.96330\\
+$10^{-8}$ & 0.63662 & 3.63729 & 0.19567 & 9.10085\\
+$10^{-10}$ & 0.63662 & 3.63673 & 0.19562 & 9.12013\\\midrule
+Limit & 0.63662 & 3.63662 & 0.19561 & 9.12190\\\bottomrule
+\end{tabular}
+\end{center}
+At $x=1$, setting $d=0$ before narrowing the pole gives $2\gamma/\pi$ at leading order. Keeping a daughter mass also moves the endpoint by an amount of order $d$. Comparing two curves at the same $x$ without accounting for this shift tests a different question.
+
+The idealized mass scans assume a fixed set of massless products of $W^*$. A realistic low-mass plot must open the leptonic and hadronic channels separately, with the corresponding current spectral densities. For a muon only the electron mode contributes at tree level. Using $N=9$ all the way down to the muon multiplies the massless leading coefficient by nine.
+\newpage
+\section{Moving the limits}
+Two independent ratios decide the motion. One is $x=M^2/\MW^2$. The other is $\gamma=N g^2/(48\pi)$. Specifying only the decrease of $\MW$ leaves both undecided.
+
+\subsection{The historical limit at fixed Fermi constant}
+With $v$ and a positive $M$ fixed, take $g\to0$. Then $x\to\infty$ and $\gamma\to0$. For any fixed $t$ near the pole, $F_0(t/x)\to1$. The kernel concentrates at $t=1$ with total area tending to one. Hence
+\[
+ \frac{\Gamma}{M^3}\longrightarrow\Ac,\qquad
+ \lim_{g\to0}\lim_{M\to0}\frac{\Gamma}{M^3}=0,\qquad
+ \lim_{M\to0}\lim_{g\to0}\frac{\Gamma}{M^3}=\Ac .
+\]
+The convergence to the cubic is uniform on every compact positive mass interval away from zero, by monotonicity and the bound on the area. On the moving scale $M=\xi\MW$ the limit of $\Gamma/(\Ac M^3)$ is instead zero for $\xi\le1$ and $F_0(\xi^{-2})$ for $\xi>1$. This gives a precise meaning to a cubic extending downwards with the quintic retreating to the origin.
+
+The underlying interaction survives in the longitudinal mode. For $m=0$ the contraction of the current with $q^\mu/\MW$ gives $gM/(\sqrt2\MW)=\sqrt2 M/v=y$. The Goldstone Yukawa width $y^2 M/(32\pi)$ equals $\Ac M^3$. The transverse amplitude vanishes with $g$. Here the symmetry-breaking scale is fixed. The weak gauge coupling is going to zero.
+
+There is also a time limit. In the parent rest frame an on-shell $W$ has energy $E_W=(M^2+\MW^2)/(2M)$ for $m=0$. Given production, its probability to decay within time $T$ is $1-\exp[-T\gamma\MW^2/E_W]$ in the exponential approximation. At fixed $v,M,T$ the exponent goes as $g^4$. The parent width can follow the cubic while almost no secondary decays occur in a fixed observation time. The inclusive convolution counts arbitrarily late decays.
+
+\subsection{Decreasing the Higgs expectation value}
+In a Higgs-only weak sector with $M=yv/\sqrt2$ and $\MW=gv/2$,
+\[
+ x=2y^2/g^2,\qquad
+ \frac{\Gamma}{M}=\frac{y^2}{32\pi}\J(x),\qquad
+ \left.\frac{\partial\log\Gamma}{\partial\log v}\right|_{M,g}=1-n .
+\]
+The last formula follows from (\ref{eq:kernel}) at $d=0$. With $y,g$ fixed the motion of the parent adds $n$ to this derivative, leaving exactly one. A point moves parallel to $\Gamma\propto M$ in the log plot. It stays at the same place relative to the pole. Sending $v$ to zero while keeping a chiral mass fixed would force $y$ beyond perturbation theory. And $\GF$ as a low-energy Wilson coefficient loses its domain at fixed momentum when $\MW$ vanishes.
+\subsection{The slope of a moving point}
+Let $v\propto\epsilon^a$, $g\propto\epsilon^b$, $M\propto\epsilon^p$ with $p>0$, $b\ge0$, fixed $N$ and massless daughter. The chain rule gives
+\[
+ \frac{d\log\Gamma}{d\log\epsilon}
+ =3p-2a+(p-a-b)(n-3)+2b\,\partial_{\log\gamma}\log J_\gamma(x).
+\]
+When $p>a+b$ the point moves deep into the Fermi regime and the width scales as $\epsilon^{5p-4a}$. For $p<a+b$ it moves above the pole and scales as $\epsilon^{3p-2a}$. Divide these exponents by $p$ for the slope of a trajectory on the mass--width plot. At $p=a+b$ the point tracks a fixed $x$, where the kernel itself specifies the limit. These statements require $M/v$ to stay perturbative in the chiral theory.
+
+\newpage
+\section{Why the two cubics differ}
+For the listed 2026 inputs the ratio of cubic coefficients is
+\begin{equation}
+ \frac{\AZ}{\Ac}=16\pi v^2\,\frac{\Gamma_Z}{\MZ^3}
+            =10.0291\pm0.0093 .
+ \label{eq:ratio}
+\end{equation}
+The uncertainty uses independent experimental inputs. It does not estimate radiative corrections to $\Ac$. At this order the large-$x$ plateau of the nine-weight kernel reaches $0.098903$ of the observed cubic. In the narrow-pole limit the $N$ in the numerator cancels the $N$ in the width that regulates the pole. Nine secondary channels cannot turn one parent transition into nine independent primary transitions.
+
+\subsection{Count the neutral currents directly}
+Write $s=\sin^2\theta_W$, $g_V=T_3-2Qs$, $g_A=T_3$ and $K=\sum_f N_c(g_V^2+g_A^2)$ over accessible massless fermions. Then at tree level
+\begin{equation}
+ \frac{\Gamma_Z}{\MZ^3}=\frac{K}{12\pi v^2},\qquad
+ \frac{\AZ^{\rm tree}}{\Ac}=\frac43 K .
+\end{equation}
+These expressions count fermion pairs. They give the leading total when other tree-level two-body channels are closed. For example $Z\to W^+W^-$ can open if $s>3/4$, in which case it adds a positive contribution.
+
+One complete family gives $K=5/2+(32/3)(s-3/8)^2$ \cite{angle}. The up-type contribution is stationary at the same $s$. Thus the two three-family results are
+\[
+ \frac{\AZ^{\rm tree}}{\Ac}=
+ \begin{cases}
+ 9+\dfrac{320}{9}(s-3/8)^2 & \text{top closed, other fermions massless},\\[3pt]
+ 10+\dfrac{128}{3}(s-3/8)^2 & \text{all three families massless}.
+ \end{cases}
+\]
+The near-ten in (\ref{eq:ratio}) does not mean that all three families are open at the physical $Z$. Even the three active neutrinos alone supply $K=3/2$, twice the required cubic strength. A useful check is $\Gamma_Z^{\rm inv}=2\Ac \MZ^3=497.65$ MeV at tree level, compared with $499.3\pm1.5$ MeV in the listing \cite{pdg}. This tests the channel count. A precision comparison would require common electroweak and QCD corrections.
+
+\subsection{A necessary condition for actual convergence}
+Define $\mathcal R=(\Gamma_F/M^3)/(\Gamma_Z/\MZ^3)$. Along a sequence with $x\to\infty$, $\gamma\to0$, $d\to0$ and unit charged-current coupling, the two-body approximation gives $\mathcal R\to3/(4K)$ if the neutral spectrum has a positive finite limiting $K$ and only fermion pairs contribute at leading order. Thus equal coefficients require $K\to3/4$. A single open lepton family supplies
+\[
+ K_{\ell\nu}=\tfrac12+\tfrac14+(-\tfrac12+2s)^2 .
+\]
+Its minimum is exactly $3/4$ at $s=1/4$. This condition on open states suggests a constructive test of the limit.
+\newpage
+\section{A path that reaches the same cubic}\label{sec:example}
+Take one complete generation with standard hypercharges and three global quark colours. Turn off QCD. Three coloured doublets and one lepton doublet retain the anomaly cancellations of a full generation. Keep the lepton Yukawa zero. For $0<t\le1$ choose the renormalized parameters at common reference scale $v(t)$ to obey
+\begin{equation}
+ v=t v_0,\quad g=0.6t^5,\quad g'=g/\sqrt3,\quad
+ y_U=0.06t^2,\quad y_D=d_0t^4,\quad\lambda=t^4/8 .
+ \label{eq:path}
+\end{equation}
+The potential is $\lambda(H^\dagger H-v^2/2)^2$. Follow its broken minimum towards zero. The powers and weak angle are inputs. There is no proposed dynamics selecting them.
+
+Here $U\to D\ell^+\nu$ starts below the $W$ pole. Set $d_0=0.00233066411$ to put the initial point on $B_1 M_U^5$ in (\ref{eq:kernel}). This small tuning cancels the first finite-propagator increase against daughter phase-space suppression. Any fixed $d_0>0$ gives the same asymptote. The spin-zero Higgs has mass $v_0t^3/2>M_U$. Only the leptonic absorptive channel is open in the integration interval since $q^2\le(M_U-M_D)^2$.
+
+\fig{example}{3}{The horizontal coordinate decreases to the right. A uses the full massive-daughter kernel. B shows both coefficients in the same units. The first quark channel closes at $t=0.62569$, charged emission opens at $0.51918$, and the second neutral threshold is at $0.009515$. The coefficients then agree to plotting accuracy.}
+
+In the limit $\MW\sim t^6$, $M_D\sim t^5$ and $M_U\sim t^3$. The $Z$ loses both quark channels, has $\MZ/\MW=2/\sqrt3<2$, and keeps $K=3/4$. With $d=M_D/M_U$ and $z=\MW^2/M_U^2$ the pole term is $F_d(z)=(1-d^2)^3+O(z^2)$. Consequently
+\[
+ \mathcal R=1-3(d_0/0.06)^2t^4+o(t^4)
+ \quad\text{at the stated order}.
+\]
+Even the unscaled difference of cubic coefficients tends to zero as $t^2$. The ratio approaches one strictly from below by the bound in Section 2. The widths vanish as $t^7$ and $t^{16}$ for $U$ and $Z$ respectively. Loop terms of order $y_U^2$ can modify the subleading coefficient. All couplings vanish and the limiting potential is flat. This is a path to the free symmetric vacuum selected by continuity, with no claim of an interacting Standard Model phase transition.
+\newpage
+\section{Can the neutral pion follow the motion?}
+At $m_{\pi^0}=134.9768$ MeV, the listed $Z$ cubic gives $8.0933$ eV, whereas the heavy-fermion cubic extrapolates to $0.8070$ eV. The listed pion total is $7.81(12)$ eV \cite{pdg}. This comparison uses coefficients on the same mass axis. A physical pion has a different decay operator and the heavy-fermion approximation at that mass would require a much lighter $W$.
+
+The empirical relation calls for one more matching condition. Write the two-photon rate in the form
+\[
+ \frac{\Gamma_{\pi^0\to\gamma\gamma}}{m_{\pi^0}^3}
+ =\frac{\alpha(0)^2}{64\pi^3 F_\pi^2}|\mathcal A|^2,\qquad
+ C_Z=12\pi v_F^2\,\frac{\Gamma_Z}{\MZ^3},\quad
+ v_F=(\sqrt2\GF)^{-1/2}.
+\]
+Here $\mathcal A=1$ in the usual leading anomaly normalization. It includes the corrections to the physical amplitude in a specified decay-constant convention \cite{anomaly}. Let $\eta$ be the two-photon branching fraction for the original total-width comparison, or one for direct two-photon matching \cite{pion}. Equality requires
+\begin{equation}
+ \frac{F_\pi}{v_F}=\frac{\alpha(0)}{4\pi}
+                  \sqrt{\frac{3}{\eta C_Z}}\,|\mathcal A|.
+ \label{eq:pion}
+\end{equation}
+The pion mass cancels. Its motion on the horizontal axis cannot alone maintain the equality. With fixed couplings and a smooth, nonzero limiting $\mathcal A$, $\eta$ and $C_Z$, $F_\pi$ must follow $v_F$. If both weak gauge couplings go to zero at fixed angle, then $F_\pi/v_F$ must instead go to zero as $\alpha(0)$ under these same assumptions. The example in Section~\ref{sec:example} has no confining sector and supplies no pion. It isolates the separate question of matching the two weak normalizations.
+
+\subsection{The QCD order parameter}
+If massless QCD still confines and breaks chiral symmetry, the weak bosons feel the quark condensate. In the degenerate $n_g$-doublet model of \cite{higgsless} with no elementary Higgs contribution,
+\[
+ \MW^2=g^2 n_g\bar f_\pi^2/4,\qquad
+ \MZ^2=(g^2+g'^2)n_g\bar f_\pi^2/4 .
+\]
+With an aligned Higgs contribution the leading kinetic terms add, giving $v_F^2\simeq v_H^2+n_g\bar f_\pi^2$. The decay constant here belongs to the changed flavour theory. Quark condensates can also induce a Higgs expectation value \cite{induced}. Decreasing $v_H$ alone therefore need not restore the symmetry.
+
+There is a second problem with extrapolating the pion point. In the degenerate Higgsless model the neutral mode absorbed by the $Z$ is along the repeated generator $T_3$. For the quark charge matrix, $Q_{\rm em}^2=(5/18)\mathbf1+T_3/3$. Thus every remaining traceless neutral generator $T$ orthogonal to $T_3$ satisfies $\operatorname{tr}(T Q_{\rm em}^2)=0$. The entire leading nonsinglet two-photon anomaly lies in the absorbed direction. Flavour breaking, singlet admixture and higher orders require a fresh pole and residue calculation.
+
+Thermal restoration poses yet another problem. The physical thermal crossover \cite{thermal} concerns a medium with screening and damping scales. Continuing a zero-temperature pole width by inserting a temperature-dependent expectation value would miss those scales.
+\newpage
+\section{Normalization checks and a numerical prescription}\label{sec:numerics}
+To reproduce the massless curve without resolving a narrow peak by uniform sampling, set $a=1+\gamma^2$, $D(x)=(1-x)^2+\gamma^2 x^2$. The moments in Section~\ref{sec:curves} satisfy
+\begin{align*}
+ I_0&=\arctan[(ax-1)/\gamma]+\arctan(1/\gamma),\\
+ I_1&=[I_0+(\gamma/2)\log D(x)]/a,\\
+ I_k&=[\gamma x^{k-1}/(k-1)+2I_{k-1}-I_{k-2}]/a,\quad k=2,3,\\
+ \pi J_\gamma&=I_0-3I_2/x^2+2I_3/x^3 .
+\end{align*}
+The recurrence comes from polynomial division by $D$. It requires extra digits for small $x$. A second implementation integrates (\ref{eq:kernel}) using $t=1+\gamma\sinh z$.
+
+For a finite-mass neutral pair use $w_f=m_f^2/\MZ^2$ and replace its contribution to $K$ by
+\[
+ N_c\sqrt{1-4w_f}\,[g_V^2(1+2w_f)+g_A^2(1-4w_f)]\quad(w_f<1/4),
+\]
+and zero otherwise. This follows by contracting the vector and axial spin traces with the massive-vector polarization sum and integrating two-body phase space.
+
+For the example in Section~\ref{sec:example} the pole approximation has an absolute error in $J$ of at most order $\gamma\log(1/\gamma)$ along the final part of the path. On $1/2<q^2/\MW^2<3/2$ the kinematic factor is uniformly Lipschitz in $q^2/\MW^2$. Outside this interval the kernel has mass $O(\gamma)$. This justifies retaining the leading $t^4$ correction in the path parameter of (\ref{eq:path}).
+
+\subsection{The 60--130 GeV exercise}
+All rows use nine massless weights, a massless daughter and the same $W$ parameters. $M$ is varied inside the model. The entries are predictions of the specified kernel and carry no experimental error bars.
+\begin{center}
+\begin{tabular}{rrrr}\toprule
+$M$ (GeV)&$J_\gamma$& $\Gamma_{\rm incl}$ (MeV)& local slope $n$\\\midrule
+60 & 0.003486 & 0.2471 & 6.18\\
+75 & 0.008617 & 1.1930 & 8.81\\
+80.3625 & 0.015345 & 2.6135 & 17.43\\
+82.8422 & 0.027890 & 5.2034 & 25.39\\
+90 & 0.118345 & 28.311 & 15.18\\
+100 & 0.288583 & 94.701 & 8.83\\
+113.931 & 0.495953 & 240.69 & 5.91\\
+130 & 0.661542 & 476.95 & 4.61\\\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Recovering the older constant-width formula}
+The discussion \cite{thread} used a fixed denominator $(1-t)^2+\gamma^2$ and an independently supplied $W$ width. At small $x$ it multiplies $N B_1$ by $1/(1+\gamma^2)$. At large $x$ the cubic coefficient is
+\[
+ \frac{N\GF^2\MW^3}{96\pi^2\Gamma_W}
+ \left[1-\frac{\arctan(\Gamma_W/\MW)}{\pi}\right].
+\]
+The 2007 inputs $N=9$, $\GF=1.16637\,10^{-5}\GeV^{-2}$, $\MW=80.4\GeV$ and $\Gamma_W=2.14\GeV$ give $3.11175\,10^{-7}\GeV^{-2}$. Replacing $\Gamma_W$ by the consistent light-channel width and taking the narrow-pole area gives $\Ac$. The distinction is small compared with the tenfold separation from the $Z$.
+
+\newpage
+\section{What the comparison establishes}
+The three-body and two-body descriptions have a common charged-current origin. The exact mass integral in the absorptive model gives a moving transition between two asymptotes. Its reduced rate is monotone, its slope has a narrow peak, and the peak depends singularly on the daughter mass. A particular trajectory can realize equality with a neutral-current cubic only if the accessible neutral spectrum and couplings also cooperate. The one-generation construction supplies an example. The pion comparison requires the additional QCD relation (\ref{eq:pion}).
+
+\textbf{Scope of the contribution.} The empirical guides, the proposed moving threshold, the leading weak limits and the normalization puzzle are documented in the earlier work. The calculations here concern the sense of convergence, the threshold profiles including the joint small-mass limit, the channel bound and an explicit path achieving equal coefficients. No priority claim is made for a universal cubic law.
+
+\textbf{Inputs and reproducibility.} We use the PDG 2026 listings $\MZ=91.1879(20)\GeV$, $\Gamma_Z=2.4955(23)\GeV$, $\MW=80.3625(77)\GeV$ and $\GF=1.1663785(6)\,10^{-5}\GeV^{-2}$. The $Z$ parameters are in the running-width Breit--Wigner convention. These measured central inputs set the scales of a Born-level benchmark. The model $W$ width is computed. No measured Higgs or nuclear mass enters. The accompanying \texttt{crossover.py} produces the tables, checks and figures.
+\begingroup\small
+\renewcommand{\refname}{Sources and historical record}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+\bibitem{plot} A. Rivero, \href{https://arxiv.org/pdf/hep-ph/0603145#page=2}{Regularities in electromagnetic decay widths} (2006), Sec.~1 and Figs.~1--2. See also the \href{https://www.physicsforums.com/threads/where-can-i-find-detailed-decay-calculations-in-textbooks.111223/post-918126}{February 2006 plotting instructions}.
+\bibitem{thread} \emph{Decay rates, an analysis of dimensional parameters and extended objects} (2007), \post{1478024}{threshold}, \post{1483512}{inputs}, \post{1484081}{plots}, \post{1485976}{factor of ten}, \post{1487102}{integral}, \post{1487138}{pole limit}, \post{1487605}{Sargent comparison}.
+\bibitem{blog} \href{https://dorigo.wordpress.com/2006/09/14/a-mistery-behind-the-z-width/\#comment-78750}{October 2007 mass scan} and \href{https://dorigo.wordpress.com/2006/09/14/a-mistery-behind-the-z-width/\#comment-79266}{fixed-$G_F$ limit}, discussion following \emph{A mystery behind the Z width}.
+\bibitem{sargent} B. W. Sargent, Proc. R. Soc. A \textbf{139}, 659 (1933). Historical plot reproduced in \href{https://www.govinfo.gov/content/pkg/GOVPUB-C13-aa0ae7272e1eb0d89ef816df21d96fef/pdf/GOVPUB-C13-aa0ae7272e1eb0d89ef816df21d96fef.pdf#page=60}{NBS Circular 476, Fig.~62}.
+\bibitem{charged} J. L. Rosner, S. Stone and R. S. Van de Water, \href{https://arxiv.org/pdf/1509.02220#page=2}{Leptonic decays of charged pseudoscalar mesons}, Eq.~(1).
+\bibitem{convolution} G. Calder\'on and G. L\'opez Castro, \href{https://arxiv.org/pdf/hep-ph/0108088#page=5}{Convolution formula and finite $W$ boson width effects in top quark width}, Eqs.~(8)--(13).
+\bibitem{prop} A. Ferroglia, C. Greub, A. Sirlin and Z. Zhang, \href{https://arxiv.org/pdf/1307.6900#page=2}{Contributions of the $W$-boson propagator to the muon and tau leptonic decay rates}, Eq.~(2).
+\bibitem{pdg} Particle Data Group (2026), \href{https://pdg.lbl.gov/2026/reviews/rpp2026-rev-phys-constants.pdf}{constants}, \href{https://pdg.lbl.gov/2026/tables/rpp2026-sum-gauge-higgs-bosons.pdf#page=2}{gauge bosons} and \href{https://pdg.lbl.gov/2026/listings/rpp2026-list-pi-zero.pdf}{neutral pion}.
+\bibitem{angle} A. Rivero, \href{https://arxiv.org/pdf/hep-ph/0511165#page=2}{GUT angle minimises $Z^0$ decay}, Eqs.~(4)--(6).
+\bibitem{pion} A. Rivero, \href{https://arxiv.org/pdf/hep-ph/0507144#page=2}{Anomaly-driven decay of massive vector bosons} (2005), p.~2.
+\bibitem{anomaly} J. L. Goity, A. M. Bernstein and B. R. Holstein, \href{https://arxiv.org/pdf/hep-ph/0206007#page=4}{The decay $\pi^0\to\gamma\gamma$ to next to leading order in chiral perturbation theory}, Eq.~(1).
+\bibitem{higgsless} C. Quigg and R. Shrock, \href{https://arxiv.org/pdf/0901.3958#page=10}{Gedanken worlds without Higgs}, Eqs.~(2.29)--(2.31).
+\bibitem{induced} V. Agrawal et al., \href{https://arxiv.org/pdf/hep-ph/9801253}{Anthropic considerations in multiple-domain theories and the scale of electroweak symmetry breaking}, Fig.~1.
+\bibitem{thermal} M. D'Onofrio and K. Rummukainen, \href{https://arxiv.org/abs/1508.07161}{The Standard Model cross-over on the lattice}.
+\end{thebibliography}
+\endgroup
+\end{document}
