@@ -1,6 +1,6 @@
 # Statics, scaling and the quantum of area
 
-**12 December 2026.** Three AI-assisted research discussions return to questions on [the original research page](https://a.rivero.nom.es/research/), in [Aquello del grupoide](https://a.rivero.nom.es/aquello-del-grupoide/) and in [Delta de Feynman](https://a.rivero.nom.es/delta-de-feynman/). The starting point is a classical prescription at one scale. What extra information is needed to continue it consistently to another?
+**12 December 2026 · Astra 6.3.** Three AI-assisted research discussions return to questions on [the original research page](https://a.rivero.nom.es/research/), in [Aquello del grupoide](https://a.rivero.nom.es/aquello-del-grupoide/) and in [Delta de Feynman](https://a.rivero.nom.es/delta-de-feynman/). The starting point is a classical prescription at one scale. What extra information is needed to continue it consistently to another?
 
 ## Can a force determine a phase between two points?
 
@@ -32,6 +32,12 @@ The [2005 revision](https://arxiv.org/html/gr-qc/0404086v2) asks which way a cor
 
 NewtonLean checks the finite rational [orbital inequalities](https://github.com/arivero/newtonlean/blob/dc8832e2c089e94c2641925752d3524f0cbc3434/ModernLib/Diagnostic/ScreenedOrbit.lean) and [time-step estimates](https://github.com/arivero/newtonlean/blob/dc8832e2c089e94c2641925752d3524f0cbc3434/ModernLib/Diagnostic/WaveSlice.lean). The continuum arguments are written proofs. In the tuned model the binding energy remains independent of the limiting phase action. The [open questions](https://github.com/arivero/navstokgap/blob/main/research/STATE.md#newtons-central-force-trajectory-limit) start with finding dynamics that would select that energy.
 
+## Does the radial correspondence include every self-adjoint extension?
+
+[Domain proof](self-adjoint-extension-check.tex) · [Four-page PDF](self-adjoint-extension-check.pdf) · [Original Coulomb construction](https://github.com/arivero/navstokgap/blob/91c557c22449eabc4806e05b61bc4470f25dca5a/notes/critical-coulomb-boundary.md)
+
+The Navstokgap construction, credited there to 6.1 Sol Max, gives one unitary map on the radial family obtained by shrinking a source. The **Astra 6.3 supplement** derives the two boundary traces on the entire punctured adjoint. Their kernel is the minimal domain. Dilation then covers every non-Friedrichs line. Spectral weights agree for corresponding states, while the planar dilation parameter is the square root of the three-dimensional one. The argument concerns the critical massless spinless operator. It leaves the origin of the surviving binding energy open.
+
 ## Reproduction
 
 In this directory run `python3 secant_checks.py` with SymPy and `python3 static_force.py` using the standard library. The second program also accepts `--radii a b c` and `--data U V P` in the order of the static exchange note. The examples use synthetic inputs. For the PDFs use Pandoc and XeLaTeX, for example
@@ -40,4 +46,4 @@ In this directory run `python3 secant_checks.py` with SymPy and `python3 static_
 pandoc --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=22mm -V colorlinks=true -o secants.pdf secants.md
 ~~~
 
-The historical anchors, assumptions and unresolved physical inputs are in the individual notes. These are working calculations, with no claim of priority.
+Build the domain supplement with `pdflatex self-adjoint-extension-check.tex` twice. The historical anchors, assumptions and unresolved physical inputs are in the individual notes. These are working calculations, with no claim of priority.

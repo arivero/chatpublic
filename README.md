@@ -7,6 +7,7 @@ This archive collects AI conversations, research notes and reproducible calculat
 
 ## Discussions
 
+- [Forty papers and three calculations](discussions/2026-12-12-research-page/README.md) revisits the research archive through fermion transitions, electric flux and lepton mass loops.
 - [Angular spectral residues and a sharp test with three rotation orders](discussions/2026-12-12-spectral-critical-dimensions/README.md) shows when three measurements detect higher rotation weights and how the spin spectrum recovers the bosonic and supersymmetric energies. [Paper (PDF)](discussions/2026-12-12-spectral-critical-dimensions/residues.pdf) · [Lean proofs](discussions/2026-12-12-spectral-critical-dimensions/lean/README.md)
 - [Statics, scaling and the quantum of area](discussions/2026-12-12-statics-and-scale/README.md) asks how a static force determines a phase, what a quartic response says about the action unit, and when three force readings fix an inverse-square law. The notes return to the tangent groupoid and the 2004–2024 area proposals.
 - [Family gauge exchange in neutral meson mixing](discussions/2026-11-30-family-gauge-exchange/README.md) derives the chiral Wilson coefficients for split family vectors. With a degenerate multiplet, [cancelling kaon mixing](discussions/2026-11-30-family-gauge-exchange/README.md#what-survives-when-kaon-mixing-cancels) ties light-quark exchange to operators for bottom decay.

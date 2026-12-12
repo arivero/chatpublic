@@ -1,0 +1,240 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=24mm,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathtools,microtype,xcolor,fancyhdr}
+\definecolor{ink}{HTML}{15334A}
+\definecolor{accent}{HTML}{06675D}
+\usepackage[colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Astra 6.3},pdftitle={Do the critical Coulomb extensions exhaust the family?}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Critical Coulomb and planar contact}
+\fancyhead[R]{\small\sffamily\color{ink}Domain check \enspace / \enspace 12 December 2026}
+\fancyfoot[L]{\small\sffamily\color{ink}Astra 6.3 \enspace / \enspace Supplement to Navstokgap \enspace\texttt{91c557c}}
+\fancyfoot[R]{\small\sffamily\color{ink}\thepage}
+\setlength\parindent{0pt}
+\setlength\parskip{5pt plus 1pt}
+\setlength\abovedisplayskip{6pt plus 1pt}\setlength\belowdisplayskip{6pt plus 1pt}
+\newcommand{\sect}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\heading}[1]{\par{\Large\sffamily\bfseries\color{ink}#1}\par\smallskip}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\D}{\mathcal D}
+\newcommand{\U}{\mathcal U}
+\newcommand{\F}{\mathrm F}
+\newcommand{\pp}{\partial}
+\newcommand{\dom}{\operatorname{dom}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\nav}[2]{\href{https://github.com/arivero/navstokgap/blob/3bc80139cb14d0134f68a5f6b8b2da4c12fcbb2e/notes/#1}{#2}}
+\raggedbottom
+\begin{document}
+\heading{Do the critical Coulomb extensions exhaust the family?}
+
+\textit{Astra 6.3 \enspace / \enspace AI-assisted mathematical supplement.}\par
+\textbf{Yes, for the massless spinless operator at critical coupling.}
+The \nav{critical-coulomb-boundary.md}{Coulomb note} constructs a Friedrichs realization
+and one realization for each bound energy $-b<0$ by removing a core.
+It identifies all of those radial operators with planar point interactions
+by one unitary. This supplement checks exhaustiveness by examining
+\emph{arbitrary} vectors of the punctured adjoint, without a core approximation.
+
+Let $h=\pi/2$, $\kappa>0$ and $|D|=\sqrt{-\Delta}$. Write $S$ for the
+closure of the radial restriction of
+\[
+ K=\kappa\big(h|D|-1/r\big)
+ \quad\text{on}\quad C_c^\infty(\R^3\setminus\{0\}).
+\]
+The usual normalization is $|D|-2/(\pi r)$. The coupling $2/\pi$ is
+the threshold for semiboundedness. The threshold for essential
+self-adjointness is $1/2$ \href{https://arxiv.org/pdf/1403.4438v2\#page=3}{(Fall and Felli, Corollary 1.3)}.
+The latter fact alone does not count the missing boundary parameters.
+
+\sect{1 \quad The radial symbol}
+Use the unitary reduction $u(r)=\sqrt{4\pi}\,r\psi(r)$ to $L^2(0,\infty;dr)$.
+The free radial kinetic term becomes the positive square root of the
+Dirichlet half-line Laplacian. This follows by the radial sine transform.
+It is also the negative inward normal derivative of the harmonic extension
+of $u$ to the quadrant $(r,t)>0$, with zero boundary value at $r=0$.
+In the coordinates $r+it=R\exp(x+iy)$ the quadrant is $0<y<h$.
+Here $R>0$ is an arbitrary length and $x=\log(r/R)$ on the lower edge.
+
+Let $U(x)=u(Re^x)$. For punctured smooth tests the bottom value
+$r(Ku)(r)/\kappa$ in the reduced representation is $MU$ with
+\[
+ m(z)=hz\cot(hz)-1,\qquad
+ \widehat{MU}(\xi)=m(i\xi)\widehat U(\xi).
+\]
+Indeed the strip solution for bottom mode $e^{zx}$ has vertical factor
+$\sin(z(h-y))/\sin(zh)$. At $y=0$ the derivative is $-z\cot(zh)$.
+The change of normal variable supplies the factor $r$.
+This is the same strip as in the
+\nav{screened-core-scaling.md}{radial energy calculation}.
+
+The symbol is holomorphic for $|\Re z|<2$. The sole zero in
+$|\Re z|\le 1/2$ is the double zero at $0$. A zero requires a nontrivial
+solution of $-w''=z^2w$, $w(h)=0$, $-hw'(0)=w(0)$. Its form
+$\int_0^h|w'|^2\,dy-|w(0)|^2/h$ is nonnegative by Cauchy--Schwarz,
+so $z^2$ is real and nonnegative. For real $0<|z|\le1/2$,
+$hz\cot(hz)<1$. Finally
+$m(z)=-h^2z^2/3+O(z^4)$.
+
+\newpage
+\heading{The full adjoint domain}
+Put $X_\sigma^j=\{v:e^{-\sigma x}v\in H^j(\R)\}$.
+On either line $\sigma=\pm1/2$ there are positive two-sided bounds
+$|m(\sigma+i\xi)|\asymp 1+|\xi|$ by the zero count and the limits of
+$\cot$ at imaginary infinity. Consequently $M$ has bounded inverses
+\[
+ R_\sigma:X_\sigma^{j-1}\longrightarrow X_\sigma^j,\qquad
+ j=0,1.
+\]
+For compact smooth $F$, write $\mathcal L F(z)=\int e^{-zx}F(x)\,dx$.
+Then
+\[
+ R_\sigma F(x)=\frac{1}{2\pi i}
+ \int_{\sigma-i\infty}^{\sigma+i\infty}
+ e^{zx}\,\frac{\mathcal L F(z)}{m(z)}\,dz .
+\]
+The operators $M$ on the two weights agree on compact tests by shifting
+the Fourier inversion contour. The conjugate line for the unweighted
+duality pairing has weight $-\sigma$, since $m$ is real and even
+on the imaginary axis.
+
+\sect{2 \quad Two traces and no others}
+For any reduced $u\in\dom S^*$ let $F(x)=r(S^*u)(r)/\kappa$.
+Then $U\in X_{-1/2}^0$, $F\in X_{1/2}^0$, and $MU=F$ in distributions.
+The last identity follows by testing the adjoint equation in $dr=r\,dx$.
+Equivalently extend $M:X_{-1/2}^0\to X_{-1/2}^{-1}$ by duality against
+the $+1/2$ line. In particular $F$ is also in $X_{-1/2}^{-1}$. Hence
+\[
+ U=R_{-1/2}F=A+B x+R_{1/2}F,\qquad
+ e^{-x/2}R_{1/2}F\in H^1(\R).
+ \tag{1}
+\]
+To justify the affine term, first take smooth compact $F$. The two
+inverse contours differ only by a residue at the double zero, an affine
+function of $x$. For general $F$ truncate and mollify in the intersection
+$X_{-1/2}^{-1}\cap X_{1/2}^0$. Smooth cutoffs tending to one with uniformly
+bounded derivatives converge strongly on each space by density. On fixed
+compact sets ordinary mollification suffices. The two inverses converge
+locally in $L^2$ and the space of affine functions is closed there.
+This argument gives continuous traces in the adjoint graph norm by
+taking the difference on a fixed finite interval.
+
+In particular $u(r)=A+B\log(r/R)+o(\sqrt r)$ at zero. Both traces
+vanish on the closed minimal domain. If they vanish in (1), then
+$\int |u'|^2dr=R^{-1}\int e^{-x}|U'(x)|^2dx<\infty$ and $u(0)=0$.
+Thus $u\in H^1_0(0,\infty)$. Approximation in this space implies graph
+approximation, since $\|u/r\|_2\le2\|u'\|_2$ and the free kinetic norm
+is $\|u'\|_2$. The trace kernel is exactly $\dom S$.
+
+Both traces occur. Take $U$ equal to $1$ or $x$ on a left half-line and
+smoothly cut it off to zero on the right. Then $U''$ is compactly
+supported. On the $-1/2$ line write $MU$ as $m(z)/z^2$ applied to
+$U''$. This multiplier is regular at zero, so the contour shifts to
+$+1/2$, giving $MU\in X_{1/2}^0$. These vectors belong to $\dom S^*$.
+Thus $\dim(\dom S^*/\dom S)=2$. Conjugation interchanges the deficiency
+spaces, so the indices are exactly $(1,1)$.
+
+\newpage
+\heading{The operator correspondence}
+\sect{3 \quad Matching all self-adjoint domains}
+The adjoint boundary form is nondegenerate on the two traces. It is
+real and skew on real traces, so it is a nonzero real multiple of
+$\overline A_u B_v-\overline B_u A_v$. Its self-adjoint lines are
+\[
+ B=0\qquad\text{or}\qquad A=\tau B,\quad \tau\in\R .
+\]
+Under $\psi(r)\mapsto \rho^{3/2}\psi(\rho r)$ the pair transforms to
+$\sqrt\rho\,(A+B\log\rho,B)$. The Friedrichs extension is homogeneous
+by form closure, hence takes the only invariant line, $B=0$.
+One non-Friedrichs pole at $-d$ then generates every other line by
+dilation, with $b=\rho d$ and $\tau_b-\tau_d=\log(b/d)$.
+All nonradial channels have unique closure. There
+$\|f/r\|\le(2/3)\||D|f\|$ by the angular barrier and radial Hardy
+inequality, so the relative perturbation bound is $4/(3\pi)<1$.
+The punctured free core is dense in $H^1$ in dimension three,
+also after projection off the radial part. Kato--Rellich applies.
+
+For a second, normalization-sensitive check, use the
+\nav{critical-coulomb-boundary.md\#a-single-unitary-for-the-radial-family}{common unitary of the note}
+to energy space $L^2((0,\infty),dE)$. There the Friedrichs operator is
+$Xf=Ef$, and for $\lambda>b$ the difference of the two resolvents is
+\[
+ \frac{|g_\lambda\rangle\langle g_\lambda|}{\log(\lambda/b)},
+ \qquad g_\lambda(E)=(E+\lambda)^{-1}.
+\]
+The intersection of the two domains is exactly the minimal domain,
+since the two self-adjoint lines are distinct. By the resolvent
+difference it is $\{f\in\dom X:\int f\,dE=0\}$. In fact on input
+$(X+\lambda)f$ the rank-one term tests precisely $\int f$.
+This functional is continuous in the graph norm since $g_\lambda\in L^2$.
+The \nav{mass-gap-obligations-lattice.md\#the-contact-domain-and-its-dilation}{planar domain calculation}
+gives the same closed minimal operator in energy coordinates.
+
+Fix $\lambda_0>0$. Every adjoint vector in energy space is uniquely
+$f+c g_{\lambda_0}$ with $f\in\dom X$. The adjoint acts by
+$Xf-\lambda_0 c g_{\lambda_0}$. These facts follow by subtracting
+the Friedrichs solution at $-\lambda_0$ and using the one-dimensional
+kernel of the adjoint shifted by $\lambda_0$. The domains become
+\[
+ \boxed{\quad c=0\quad\text{or}\quad
+        \int_0^\infty f(E)\,dE=c\log(\lambda_0/b),\qquad 0<b<\infty .\quad}
+\]
+Indeed $g_b-g_{\lambda_0}\in\dom X$ has integral $\log(\lambda_0/b)$,
+including zero for $b=\lambda_0$. Every real coefficient occurs.
+The common unitary therefore identifies minimal operators, adjoints,
+and all extension domains. The logarithmic rank-one and inverse-square
+model has prior art in \href{https://arxiv.org/pdf/1709.06628\#page=11}{Dereziński, Theorem 16}.
+Here the additional check concerns the critical three-dimensional
+order-one Coulomb operator.
+
+\newpage
+\heading{Spectral weights and scale conventions}
+\sect{4 \quad What the unitary preserves}
+Let $W$ map three-dimensional radial position space to planar radial
+position space via the common energy representation. Write $K_b$ and
+$H_b$ for the extensions with pole $-b$, and use the label $\F$ for
+the Friedrichs pair. Then for any Borel set $I$ and any corresponding
+state $\Psi$,
+\[
+ W\mathbf1_I(K_b)W^{-1}=\mathbf1_I(H_b),\qquad
+ \|\mathbf1_I(K_b)\Psi\|^2=\|\mathbf1_I(H_b)W\Psi\|^2.
+\]
+These equalities follow from the spectral theorem. They include the
+continuum. In energy space the normalized pole vector is
+$\sqrt b\,g_b$. Its overlap with the vector for $d>0$ is
+\[
+ \sqrt{bd}\int_0^\infty\frac{dE}{(E+b)(E+d)}
+ =\frac{\sqrt{bd}\log(b/d)}{b-d},
+\]
+with value one for $b=d$. The transition probability is its square.
+
+\sect{5 \quad What scales differently}
+Write $D^{(j)}_s\psi(r)=s^{j/2}\psi(sr)$ for spatial dilation in
+dimension $j$. For planar kinetic energy $\alpha p^2$ the pole $-b$
+has inverse length $\sqrt{b/\alpha}$. Its radial profile is proportional
+to the modified Bessel function $K_0(\sqrt{b/\alpha}\,r)$.
+For the trace convention $A_2+B_2\log(r/R_2)$ the planar line is
+\[
+ \frac{A_2}{B_2}=\gamma_{\rm E}+\log\!\left(\frac{R_2}{2}\sqrt{b/\alpha}\right),
+ \qquad \ell_2=2e^{-\gamma_{\rm E}}\sqrt{\alpha/b}.
+\]
+Here $\gamma_{\rm E}$ is Euler's constant. The change in this ratio
+is half the change in $\tau_b$ above. The normalized pole vectors
+are mapped with positive phase, and their linear span is dense by
+the common-unitary proof. Equality on these vectors gives
+\[
+ \boxed{\,W D^{(3)}_\rho W^{-1}=D^{(2)}_{\sqrt\rho}\,}.
+\]
+Both sides send the pole energy $-b$ to $-\rho b$. This is an
+intertwining with a change of dilation parameter. The map is nonlocal,
+so it gives no equality of position densities at the same radius.
+
+\sect{Scope of this check}
+The proof uses the Navstokgap construction of the pole vectors and its
+common unitary. It supplies the missing domain count separately.
+It covers radial massless unscreened motion at the critical coupling.
+It makes no assertion of a corresponding full-space equivalence,
+of a massive or screened contact equivalence, or of selection of $b$
+by the dynamics. This calculation has not been independently
+refereed or formalized in Lean.
+\end{document}
