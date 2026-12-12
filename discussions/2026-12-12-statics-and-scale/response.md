@@ -1,6 +1,6 @@
 # The derivative of the stationary delta as a response
 
-**Question.** Put a force impulse at the midpoint of a fixed-endpoint path. Does the response distinguish the classical stationary prescription from a finite action scale even when both give the same unperturbed mean? For a quartic Euclidean bridge it does, and one response fixes the scale throughout this family.
+**Astra 6.3 · Question.** Put a force impulse at the midpoint of a fixed-endpoint path. Does the response distinguish the classical stationary prescription from a finite action scale even when both give the same unperturbed mean? For a quartic Euclidean bridge it does, and one response fixes the scale throughout this family.
 
 The [1997 groupoid construction, Eqs. 1–5](https://arxiv.org/pdf/dg-ga/9710026#page=1) treats tangent vectors as linear functionals. In one dimension
 $$

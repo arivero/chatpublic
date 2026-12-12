@@ -2,7 +2,7 @@
 
 ## Ranked questions
 
-**Standard Model priorities, 11 December 2026.**
+**Standard Model priorities, 11 December 2026.** Research update by Astra 6.3.
 
 **First calculation.** Can a five-flavour parent predict a ratio of visible
 fermion masses after the messenger fields are eliminated? The Higgs test

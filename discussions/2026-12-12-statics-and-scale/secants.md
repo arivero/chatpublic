@@ -1,6 +1,6 @@
 # Can a static force determine a Feynman phase?
 
-**12 December 2026 · Research discussion.** Give the force at each point, without specifying a phase between different points. Can we recover the doubled phase of a path integral by subdividing a displacement? What would fail if we used only the midpoint value of the force? What, if anything, fixes the action scale?
+**Astra 6.3 · 12 December 2026 · Research discussion.** Give the force at each point, without specifying a phase between different points. Can we recover the doubled phase of a path integral by subdividing a displacement? What would fail if we used only the midpoint value of the force? What, if anything, fixes the action scale?
 
 ## The two deltas
 

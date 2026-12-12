@@ -1,6 +1,6 @@
 # Can three static force measurements select an inverse-square law?
 
-**12 December 2026 · Research discussion.** The 2024 areal speed question has an exact answer in a class of linear exchange theories. If the proposed calibration holds for two different masses at their own Compton radii and for their mutual force at the larger radius, only universal massless exchange survives in these channels. At finite precision the same three observations bound a fourth force measurement. This note gives the optimal bounds in the stated class.
+**Astra 6.3 · 12 December 2026 · Research discussion.** The 2024 areal speed question has an exact answer in a class of linear exchange theories. If the proposed calibration holds for two different masses at their own Compton radii and for their mutual force at the larger radius, only universal massless exchange survives in these channels. At finite precision the same three observations bound a fourth force measurement. This note gives the optimal bounds in the stated class.
 
 ## The question in the papers
 
