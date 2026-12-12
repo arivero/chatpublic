@@ -1,0 +1,183 @@
+\section{Exact shape constraints and a test of the trace force}
+\label{sec:positive-mixtures}
+
+The sign in Eq.~\eqref{eq:shape-ratio} has an all-momentum extension.
+It also constrains the response of the relative coordinate,
+which enters the inelastic strength. The proof uses the positive
+orbital ground state of the two attractive contacts with no direct
+endpoint force. It applies at arbitrary depth whenever the ground
+orbital is isolated.
+
+\subsection{Positive mixtures from imaginary time}
+
+Return to $\mathbf X=\mathbf x/R,\ \mathbf Y=\mathbf y/R$ and
+$E_R=\hbar^2/(2\mu R^2)$. In these units write
+$H=K-U$, $K=-\nabla\cdot(J_\eta\otimes\mathbf1_3)\nabla$,
+$U=\gamma(e^{-X^2}+e^{-Y^2})$ with
+$J_\eta=\left(\begin{smallmatrix}1&\eta\\ \eta&1\end{smallmatrix}\right)$.
+Start with a centered isotropic Gaussian. For each Gaussian term below
+write the covariance as $\Sigma\otimes\mathbf1_3$ and the inverse
+covariance as $P\otimes\mathbf1_3$. The relevant restriction is
+\begin{equation}
+ \Sigma=\begin{pmatrix}x&c\\c&y\end{pmatrix},\qquad
+ 0\le c\le\eta\min(x,y)
+ \quad\Longleftrightarrow\quad
+ 0\le -P_{12}\le\eta\min(P_{11},P_{22}).
+ \label{eq:cov-cone}
+\end{equation}
+A heat step $e^{-\tau K}$ adds $2\tau J_\eta$ to the covariance.
+An insertion of $U$ gives a positive sum of terms, each adding two
+to one diagonal of $P$. Both operations preserve
+Eq.~\eqref{eq:cov-cone}. Iterating
+\[
+ e^{-\tau H}=e^{-\tau K}+\int_0^\tau e^{-(\tau-t)K}Ue^{-tH}\,dt
+\]
+gives a norm-convergent expansion, with the $n$-insertion term bounded
+by $(2\tau\gamma)^n/n!$. Multiplication adds inverse covariances, so
+squaring the orbital preserves the representation.
+
+Normalized long-time evolution converges in norm to the positive
+ground orbital, hence the densities converge in $L^1$. Tightness of
+the spatial probabilities implies tightness of the mixing measures.
+Indeed any diagonal variance above $L^2$ gives one coordinate a fixed
+positive probability of exceeding $L$ in absolute value. Take a weak
+limit of the covariance measures and use Gaussian characteristic
+functions. Singular covariances would place mass on $\mathbf X=0$
+or $\mathbf Y=0$ by Eq.~\eqref{eq:cov-cone} at $\eta<1$, excluded
+by absolute continuity. Thus the exact density is a positive mixture
+of centered Gaussians satisfying Eq.~\eqref{eq:cov-cone}. The same
+argument in one coordinate applies to the even dimer.
+
+\subsection{Comparing two observables}
+
+The internal endpoint and separation variances per component, in units
+of $R^2$, are
+\[
+ V_1=\frac{x+\eta^2y-2\eta c}{(1+\eta)^2},\qquad
+ V_2=\frac{y+\eta^2x-2\eta c}{(1+\eta)^2},\qquad D=x+y-2c .
+\]
+For $s=Q^2R^2/(2\hbar^2)$ write
+$F_F(Q)=\mathbb E[e^{-sV_1}]=\mathbb E[e^{-sV_2}]$ and
+$F_{12}(Q)=\mathbb E[e^{-sD}]$. For either elastic current and also
+for the relative phase average, the appropriate variance $V$ gives
+\begin{align}
+ (-1)^n\frac{d^n F}{ds^n}&\ge0,\qquad
+ F(Q)\ge \exp[-Q^2r^2/(6\hbar^2)],\qquad r^2=3R^2\mathbb E[V],\nonumber\\
+ F(\sqrt2 Q)-F(Q)^2&=\operatorname{Var}(e^{-sV})\ge0.
+ \label{eq:all-shapes}
+\end{align}
+In particular an elastic zero at finite $Q$ would exclude this density
+model. The mixed covariance contains more information. Term by term,
+\[
+ (1+\eta)(V_1+V_2)\le D\le\frac{(1+\eta)^2}{1+\eta^2}(V_1+V_2),
+ \qquad V_i\ge\frac{\eta^2 D}{(1+\eta)^2}.
+\]
+The first difference is $(1-\eta)[\eta(x+y)-2c]/(1+\eta)$.
+The upper bound uses $c\ge0$. For the last bound,
+$(1+\eta)^2 V_1-\eta^2D=(1-\eta)[(1+\eta)x-2\eta c]\ge0$ and exchange
+gives the other. Exponentiate and bound the geometric mean by
+the arithmetic mean. At $M=m$ this proves
+\begin{equation}
+ F_F(3Q)\le F_{12}(Q)\le F_F(\sqrt3 Q),\qquad
+ 3\le\frac{\langle|\mathbf x-\mathbf y|^2\rangle}{r_{E,F}^2}
+ \le\frac{18}{5}.
+ \label{eq:relative-bounds}
+\end{equation}
+For the even state $F_{12}=F_B(2Q)$ and the radius ratio is four.
+Examples of discriminating measurements follow from closure. With
+$w_1+w_2=1$, the inelastic strength divided by the elastic deficit obeys
+\[
+ \frac{1-2w_1w_2(1-F_{12})-|F|^2}{1-|F|^2}
+ \ \longrightarrow\
+ 1-w_1w_2\frac{\langle|\mathbf x-\mathbf y|^2\rangle}{r_E^2},
+ \qquad Q\to0 .
+\]
+At weights $1/3,2/3$ the limit is $1/9$ for the dimer and between
+$1/5$ and $1/3$ for the equal-mass odd state. This uses the full
+response integrated over excitation energy, for instance by scanning
+a source in frequency at fixed momentum. A finite-speed projectile
+need not see the entire sum.
+
+For $w_1w_2<0$ the ratio can exceed one because of destructive
+interference. For exactly opposite charges $e_1=-e_2=e_p$ there is
+no normalized electric form factor. Exchange symmetry makes the elastic
+amplitude vanish. The physical strength is then $2e_p^2(1-F_{12})$,
+entirely in transitions.
+
+\subsection{Changing the sign of the central color interaction}
+
+Set the coefficient of $T^0_i T^0_j$ in Eq.~\eqref{eq:trace-pair} to
+$\xi=-1$. At fixed $G$ the even attraction becomes $7/9$ of its former
+value and the shallow dimer disappears. Instead refit $G$ to keep
+the even binding at the same $R$. The odd carrier contacts now have
+depth $\gamma'=9\gamma/7$, with a repulsive direct potential
+$(2\gamma/7)e^{-|\mathbf X-\mathbf Y|^2}$ in $E_R$ units.
+The negative insertion from this term removes the mixture proof.
+This control changes the defining zero-force condition.
+
+Denote the original and new odd bindings relative to three free
+constituents by $b_+E_R$ and $b_-E_R$. In the original ground state put
+$I_X=\langle e^{-X^2}\rangle=I_Y$ and
+$I_{12}=\langle e^{-|\mathbf X-\mathbf Y|^2}\rangle$.
+At $\eta=1/2$, Eq.~\eqref{eq:cov-cone} gives $D\ge\max(x,y)$.
+The Gaussian average $(1+2D)^{-3/2}$ thus implies $I_{12}\le I_X$.
+The original state used as a trial for the reversed sign yields
+\[
+ b_-\ge b_+ +\frac{2\gamma}{7}(2I_X-I_{12})
+ \ge\frac87 b_+,
+\]
+where $b_+\le2\gamma I_X$ by nonnegative kinetic energy.
+
+A second test separates the two fragmentation thresholds. Write
+$B_\lambda$ for the physical binding of one endpoint to the adjoint.
+The openings above the odd ground orbital are $b_\pm E_R-B_\lambda$
+and $b_\pm E_R$. The endpoint pair itself has no attractive channel
+inside the odd singlet. For the reversed sign there is still a trimer
+below both openings. Use the product of the two dimer orbitals of
+depths $\gamma'$ in $\mathbf X$ and $\gamma$ in $\mathbf Y$.
+The mixed kinetic mean vanishes. At each fixed $\mathbf X$,
+the expectation of $e^{-|\mathbf X-\mathbf Y|^2}$ in the second
+dimer is at most that of $e^{-Y^2}$. Indeed the radial ground density
+decreases, and the convolution of two such profiles is maximal at
+coinciding centers by superposition of concentric balls.
+Thus repulsion costs at most the extra attraction $\gamma'-\gamma$
+in $\mathbf Y$, giving a trial energy at most $-B_\lambda-E_B$.
+
+At $\xi=+1$, $B_\lambda=E_B$. At $\xi=-1$ take
+$g_a=(a/\pi)^{3/4} e^{-a X^2/2}$ and use the trial $g_{1/10}+g_1/2$.
+The two matrices are
+\[
+ S_{ab}=\left(\frac{2\sqrt{ab}}{a+b}\right)^{3/2},\qquad
+ H_{ab}=S_{ab}\left[\frac{3ab}{a+b}
+    -\gamma'\left(\frac{a+b}{a+b+2}\right)^{3/2}\right].
+\]
+The quotient is below $-0.043$ already at $\gamma'=9(2.683)/7$.
+Thus $B_\lambda>0.04E_R$. With Eq.~\eqref{eq:binding-margin}
+the ratio of the spacing of the openings to the even binding is one
+for the original sign and above $5\times10^{10}$ for the reversal.
+This comparison requires global color so the fragments exist, and
+nonzero overlaps and adequate energy resolution to see both edges.
+
+\subsection{Removing the interaction range}
+
+The form-factor inequalities pass to weak limits of the position
+probabilities. Moment statements require moment convergence as well.
+Take $R\to0$ at fixed $\hbar,m,\kappa$ by tuning the first dimer
+threshold. The even amplitude converges by Eq.~\eqref{eq:halo-current}
+to a positive mixture,
+\[
+ \frac{\arctan y}{y}=\int_0^1\frac{dt}{1+t^2y^2}
+ =\int_0^1 dt\int_0^\infty e^{-u}e^{-ut^2 y^2}\,du,\qquad
+ y=\frac{Q}{4\hbar\kappa}.
+\]
+In the odd sector the binding certificate is uniform for
+$\gamma\ge2.683$. The physical ground energy falls below
+$-0.00035\hbar^2/(mR^2)$ and Eq.~\eqref{eq:local-moments}
+gives $r_{E,F}^2=O(R^2)$. Thus $F_F$ and $F_{12}$ tend to one at
+each fixed momentum. This is a collapse of the ground state
+in the sense of the Thomas effect~\cite{BraatenTwo}.
+Uncertainty forces endpoint momenta to grow at least as $\hbar/R$,
+eventually violating the nonrelativistic condition at fixed $m$.
+A new three-body boundary condition, repulsive interaction or
+selection of an excited trimer need not preserve the ground-state
+mixture argument.

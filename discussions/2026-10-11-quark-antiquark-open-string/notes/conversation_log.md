@@ -197,6 +197,10 @@ The [next construction](../blackboard/019_same_contact_two_sectors.md) uses the 
 
 [020](../blackboard/020_scattering_window.md) and [paper v0.17](../manuscript/scattering_window.tex) specify an interval without inferring an excitation gap from two variational upper bounds. The dimer comparison and the independent trial evaluation give one-sided energy bounds at the same coupling. Moment estimates then restrict the excited response at a specified probe speed. The interval extends over a factor of 50 in momentum, well below the inverse contact range times $\hbar$. Analysis by 6.3 astra and [numerical implementation by Sol](../calculations/adjoint_gap/README.md). The next tests concern the shape at general coupling, the trace force and the sensitivity of the diffuse state to physical electromagnetism.
 
+## 12 December 2026 — current shape beyond perturbation theory
+
+[021](../blackboard/021_positive_mixtures.md) and [paper v0.18](../manuscript/positive_mixtures.tex) use positive Gaussian mixtures to constrain the current at all momenta. At equal masses the low-momentum inelastic share of the elastic deficit differs between the two sectors for the same charge split. This uses the full excitation sum. The two fragmentation openings test the sign of the central color interaction at fixed even binding. The zero-range comparison shows that a nominally pointlike current can be accompanied by collapse. Analytic work by 6.3 astra. Physical Coulomb forces are the next test.
+
 ## Ongoing note-taking convention
 
 ### Deferred radius calculation — historical request, 12 October 2026

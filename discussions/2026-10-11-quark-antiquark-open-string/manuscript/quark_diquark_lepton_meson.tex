@@ -4,12 +4,12 @@
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb,bm,booktabs,microtype}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
-\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.17, a certified interval for scattering}}
+\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.18, exact shape constraints and the central force}}
 \setlength{\parskip}{3pt}
 \setlength{\emergencystretch}{2em}
 \title{Retained adjoint-fermion binding with explicit $\hbar$:\\
 recoil, quantum corrections and the whole-state current}
-\author{Research-notebook draft, version 0.17}
+\author{Research-notebook draft, version 0.18}
 \date{12 December 2026}
 \begin{document}
 \maketitle
@@ -32,6 +32,12 @@ This focused revision develops that selection. It does not identify a contact tr
 \input{nine_dimensions}
 
 \section*{Reproducibility and review scope}
+Version 0.18 (6.3 astra) proves the current inequalities in
+Sec.~\ref{sec:positive-mixtures} by positive imaginary-time evolution.
+The sign test changes one term of the color interaction and keeps the
+even dimer binding fixed. Its numerical threshold comparison uses
+the previous energy bounds and a two-Gaussian trial.
+
 Version 0.17 (6.3 astra) gives an explicit interval in
 Sec.~\ref{sec:window-certificate}. Sol implemented the Gaussian
 search and the separate certificate calculations. From the discussion
@@ -74,7 +80,8 @@ interspecies interaction}, \href{https://arxiv.org/pdf/1001.4371v2#page=2}{arXiv
 \bibitem{BraatenTwo} E. Braaten and H.-W. Hammer,
 \emph{Universality in Few-body Systems with Large Scattering Length},
 \href{https://arxiv.org/pdf/cond-mat/0410417v3#page=171}{arXiv:cond-mat/0410417v3},
-two resonant pairs at equal masses.
+two resonant pairs at equal masses and
+\href{https://arxiv.org/pdf/cond-mat/0410417v3#page=28}{the Thomas effect}.
 \bibitem{KSWCharge} D. B. Kaplan, M. J. Savage and M. B. Wise,
 \emph{A Perturbative Calculation of the Electromagnetic Form Factors
 of the Deuteron}, \href{https://arxiv.org/pdf/nucl-th/9804032v3#page=11}{arXiv:nucl-th/9804032v3},

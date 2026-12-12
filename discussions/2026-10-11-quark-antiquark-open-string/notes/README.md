@@ -11,6 +11,7 @@ This is the curated level of the active research notebook. “Durable” means a
 - [The finite-momentum electric form factor and recoil spectrum](../blackboard/018_retained_adjoint_current.md)
 - [Equal masses and a common color interaction in two sectors](../blackboard/019_same_contact_two_sectors.md)
 - [Explicit interval, excitation bounds and the mass cost](../blackboard/020_scattering_window.md)
+- [All-momentum inequalities, the trace-force sign and the zero-range limit](../blackboard/021_positive_mixtures.md)
 - [Endpoint, meson-mixing, Goldstino and B−L hypotheses](../blackboard/010_endpoints_goldstino_and_b_minus_l.md)
 - [Historical current comparison: finite-momentum hierarchy and UV boundary](../blackboard/007_pointlike_current_mechanism.md)
 - [Supporting binding construction and Seiberg dictionary](../blackboard/005_fermionic_binding_and_seiberg.md)

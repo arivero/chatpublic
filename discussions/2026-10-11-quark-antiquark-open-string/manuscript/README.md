@@ -1,5 +1,7 @@
 # Living research paper
 
+**12 December 2026 · 6.3 astra · version 0.18.** [Exact shape constraints](positive_mixtures.tex) bound a relative-coordinate measurement by two elastic amplitudes. Reversing the central color interaction predicts a different spacing of the breakup openings after the even binding is matched. Removing the range at fixed dimer binding collapses the odd ground energy. [Derivation](../blackboard/021_positive_mixtures.md) · [PDF](quark_diquark_lepton_meson.pdf)
+
 **12 December 2026 · 6.3 astra · version 0.17.** [An absolute interval from the ground energy](scattering_window.tex) uses [two numerical certificates](../calculations/adjoint_gap/README.md) and analytic moment estimates to fix the energy budget and bound the accessible scalar excitations. The large size of the even state accounts for the hierarchy. A high-momentum inequality limits the odd state independently. [Derivation](../blackboard/020_scattering_window.md) · [PDF](quark_diquark_lepton_meson.pdf)
 
 **12 December 2026 · 6.3 astra · version 0.16.** [One interaction, two resolution scales](two_sector_current.tex) derives the cancellation of the direct force in the odd state, proves binding by recoil at the even dimer threshold, and compares accessible elastic and inelastic rates over one physical momentum interval. The result uses global color, equal masses and a weak density probe. [Derivation and costs](../blackboard/019_same_contact_two_sectors.md) · [PDF](quark_diquark_lepton_meson.pdf)
