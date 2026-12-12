@@ -1,0 +1,51 @@
+Matter n=2, gauge side 4, normalized plaquette chord 0.2467719
+  charges +0,+0 surplus +0  Wilson gap 3.6055513  min paired singular value 0.9570920
+  charges +1,+0 surplus +0  Wilson gap 2.2490702  min paired singular value 0.9169103
+  charges +0,+1 surplus +0  Wilson gap 2.2490702  min paired singular value 0.9169103
+  charges +1,+1 surplus +0  Wilson gap 0.5939681  min paired singular value 0.8320065
+  charges -1,-1 surplus +0  Wilson gap 0.5939681  min paired singular value 0.8320065
+  charges +1,-1 surplus +0  Wilson gap 0.5939681  min paired singular value 0.8320065
+Matter n=3, gauge side 6, normalized plaquette chord 0.1102443
+  charges +0,+0 surplus +0  Wilson gap 2.0000000  min paired singular value 0.8660254
+  charges +1,+0 surplus +0  Wilson gap 1.2667458  min paired singular value 0.7860378
+  charges +0,+1 surplus +0  Wilson gap 1.2667458  min paired singular value 0.7860378
+  charges +1,+1 surplus +1  Wilson gap 0.3455098  min paired singular value 0.6855090
+  charges -1,-1 surplus +1  Wilson gap 0.3455098  min paired singular value 0.6855090
+  charges +1,-1 surplus -1  Wilson gap 0.3455098  min paired singular value 0.6855090
+  rank excess per generation [3, 1]; n^4 sum rho^2 = 1.597781096
+  vertex sum (one generation, paired determinant removed) = 0.3156110807
+  log determinant ratio (one generation) = 2.044789253
+  log of summed three-generation amplitude / free overlap (matter only) = 2.674634016
+Matter n=4, gauge side 8, normalized plaquette chord 0.0620662
+  charges +0,+0 surplus +0  Wilson gap 1.4245832  min paired singular value 0.7484775
+  charges +1,+0 surplus +0  Wilson gap 1.0251483  min paired singular value 0.6240079
+  charges +0,+1 surplus +0  Wilson gap 1.0251483  min paired singular value 0.6240079
+  charges +1,+1 surplus +1  Wilson gap 0.6186815  min paired singular value 0.5065916
+  charges -1,-1 surplus +1  Wilson gap 0.6186815  min paired singular value 0.5065916
+  charges +1,-1 surplus -1  Wilson gap 0.6186815  min paired singular value 0.5065916
+  rank excess per generation [3, 1]; n^4 sum rho^2 = 1.484823355
+  vertex sum (one generation, paired determinant removed) = 0.0928014597
+  log determinant ratio (one generation) = 1.086126931
+  log of summed three-generation amplitude / free overlap (matter only) = -3.873497935
+Matter n=5, gauge side 10, normalized plaquette chord 0.0397318
+  charges +0,+0 surplus +0  Wilson gap 1.1990388  min paired singular value 0.6336872
+  charges +1,+0 surplus +0  Wilson gap 0.9677765  min paired singular value 0.4937304
+  charges +0,+1 surplus +0  Wilson gap 0.9677765  min paired singular value 0.4937304
+  charges +1,+1 surplus +1  Wilson gap 0.7534939  min paired singular value 0.3922822
+  charges -1,-1 surplus +1  Wilson gap 0.7534939  min paired singular value 0.3922822
+  charges +1,-1 surplus -1  Wilson gap 0.7534939  min paired singular value 0.3922822
+  rank excess per generation [3, 1]; n^4 sum rho^2 = 1.457088576
+  vertex sum (one generation, paired determinant removed) = 0.0373014675
+  log determinant ratio (one generation) = 0.392841679
+  log of summed three-generation amplitude / free overlap (matter only) = -8.687642789
+Matter n=6, gauge side 12, normalized plaquette chord 0.0275939
+  charges +0,+0 surplus +0  Wilson gap 1.1024474  min paired singular value 0.5380642
+  charges +1,+0 surplus +0  Wilson gap 0.9579961  min paired singular value 0.4032231
+  charges +0,+1 surplus +0  Wilson gap 0.9579961  min paired singular value 0.4032231
+  charges +1,+1 surplus +1  Wilson gap 0.8277975  min paired singular value 0.3187159
+  charges -1,-1 surplus +1  Wilson gap 0.8277975  min paired singular value 0.3187159
+  charges +1,-1 surplus -1  Wilson gap 0.8277975  min paired singular value 0.3187159
+  rank excess per generation [3, 1]; n^4 sum rho^2 = 1.439290779
+  vertex sum (one generation, paired determinant removed) = 0.0177690220
+  log determinant ratio (one generation) = 0.170797624
+  log of summed three-generation amplitude / free overlap (matter only) = -11.578503159

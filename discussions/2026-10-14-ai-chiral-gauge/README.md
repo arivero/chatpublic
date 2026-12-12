@@ -4,6 +4,12 @@ Conversation: [01a136ff-1cb1-7630-9ebf-a2cadf002050](https://chatgpt.com/local/0
 
 This notebook records the Craig-focused part of a discussion begun on 13 October 2026 about scientific questions suited to AI. It distinguishes the paper's claims, our reading of its supplied evidence, and computations actually performed in this cloud.
 
+## Chiral SU(5) on the November lattice
+
+[One unit of topology and a twelve-fermion insertion](su5-topology/README.md) addresses [issue 8](https://github.com/arivero/chatpublic/issues/8). An explicit Abelian field inside SU(5) has a surplus of nine occupied states in the tens and three in the conjugate fives. The calculation proves the finite index and gives a local singlet whose integral with a gauge probe is nonzero. [Matrix checks](su5-topology/finite/README.md) include reversal of one flux.
+
+## October experiments
+
 **Final status:** the independent 4D background-field campaign ran on 14 October from 02:28:55 to 07:28:55 UTC (04:28:55–09:28:55 Madrid), reaching its 18,000-second wall-time budget. **42 cases completed all grids through N=27; two cases were interrupted at the deadline.** Their completed N=3 and N=9 levels are retained separately from their incomplete N=27 momentum sums. The committed snapshot records the final execution state, `budget_exhausted`.
 
 **Resumed inspection, 15 October:** the original calculation remains finished. The credit interruption occurred after the follow-up feasibility analyses were written, before any B0 pilot code or new experiment was saved or launched. Those analyses are now archived below as proposals, with no pilot timing or numerical result claimed.
