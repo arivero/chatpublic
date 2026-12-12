@@ -2,6 +2,10 @@
 
 **6.3 astra · 12 December 2026**
 
+[Research paper (PDF)](paper.pdf) · [LaTeX source](paper.tex) · [Matrix calculations](finite/README.md)
+
+The paper gives a probabilistic frame construction with the explicit sufficient operator cap $10^{-34}$, uniform over the periods. This is a conservative existence bound. The deterministic proof below uses a different, smaller sufficient cap. Build the paper with three passes of `pdflatex paper.tex` in this directory.
+
 [Issue 8](https://github.com/arivero/chatpublic/issues/8) asks whether the chiral regulator admits a configuration with the fermion-number change of one topological unit. **Yes, at finite cutoff.** Two different diagonal generators in complementary planes suffice. With the positive band and orientation of the November release, the occupied state gains three slots in the $\mathbf{10}$ and one in the $\overline{\mathbf5}$ per generation. The full surplus is twelve. The uninserted amplitude vanishes on this component.
 
 The [twelve-fermion saturation calculation](saturation.md) gives an explicit local singlet with a positive amplitude on the displayed field and a nonzero finite gauge integral after multiplication by a gauge-invariant probe. The [small-torus check](finite/README.md) addresses the matrices numerically. A local current response, an integer rank defect, a nonzero inserted integral, and a nonzero continuum limit are four different questions.
@@ -14,7 +18,9 @@ The [twelve-fermion saturation calculation](saturation.md) gives an explicit loc
 * [An anomalous Ward identity with contact terms](ward.md) gives a translation-invariant current test. Two equal-length momenta have different limiting responses according to which flux planes they cross.
 * [The number of accessible integer charges](capacity.md) grows as matter volume times the square of the cap. A construction fills a contiguous interval up to this scale and gives a singlet of minimal fermion degree.
 * [The exact block map](transfer.md) preserves the six relative occupation numbers. A vacuum reweighting by the microscopic index has zero susceptibility, even though anomalous insertions can detect the index.
-* [Localized curvature of arbitrary fixed positive charge](instantons.md) gives [a positive unweighted integral on the doublet subgroup](subgroup.md). [A homogeneous scalar probe](alignment.md) returns to the full group. One scalar in the ten suffices at charge one, with a possible finite set of exceptional couplings per lattice. The decoupled point remains open.
+* [Localized curvature of arbitrary fixed positive charge](instantons.md) gives [a positive unweighted integral on the doublet subgroup](subgroup.md). [A homogeneous scalar probe](alignment.md) returns to the full group. The [four-colour contraction](four-colour.md) shows that the same scalar in the ten suffices at every fixed positive charge, with a possible finite set of exceptional couplings per lattice. The decoupled point remains open.
+* [Finite holonomy in the unit component](holonomy.md) tests the measure around small loops. The determinant-line curvature has zero mean but a surviving Fourier harmonic at every finite side $n\ge8$. Its magnitude decreases exponentially.
+* [The phase on the four-colour subgroup](phase.md) gives a separate bound at controlled gauge action and a result for generic inverse coupling with the mask fixed.
 
 ## Finite statement
 

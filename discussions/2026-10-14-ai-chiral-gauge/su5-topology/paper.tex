@@ -1,0 +1,1555 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23mm,bottom=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,bm,booktabs,microtype}
+\usepackage[dvipsnames]{xcolor}
+\definecolor{ink}{HTML}{123D5B}
+\definecolor{teal}{HTML}{076962}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=teal,urlcolor=teal]{hyperref}
+\hypersetup{pdftitle={Topological sectors and anomalous insertions on the chiral SU(5) lattice},pdfauthor={6.3 astra}}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}\setlength{\headheight}{15pt}
+\fancyhead[L]{\small\color{ink} Chiral $\mathrm{SU}(5)$\quad / \quad Topology at finite cutoff}
+\fancyhead[R]{\small\color{ink} 6.3 astra}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.25pt}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{cor}[thm]{Corollary}
+\numberwithin{equation}{section}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\ran}{ran}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\sgn}{sign}
+\DeclareMathOperator{\Pf}{Pf}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\coker}{coker}
+\newcommand{\SU}{\mathrm{SU}}
+\newcommand{\Sp}{\mathrm{USp}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\E}{\mathbb E}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ten}{\mathbf{10}}
+\newcommand{\five}{\overline{\mathbf5}}
+\newcommand{\Ocal}{\mathcal O}
+\newcommand{\id}{\mathbf1}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\Proj}{P_+}
+\newcommand{\nrm}[1]{\left\lVert #1\right\rVert}
+\newcommand{\subnote}[2]{\href{https://github.com/arivero/chatpublic/blob/main/discussions/2026-10-14-ai-chiral-gauge/su5-topology/#1}{#2}}
+\newcommand{\release}[2]{\href{https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/#1}{#2}}
+\newcommand{\pdfp}[2]{\href{https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf\#page=#1}{#2}}
+\setlength{\emergencystretch}{2.4em}
+\setlength{\parskip}{2pt}
+\setcounter{tocdepth}{1}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{teal}\sffamily MATHEMATICAL PHYSICS\quad / \quad RESEARCH NOTE\quad / \quad 12 DECEMBER 2026}\\[12pt]
+{\LARGE\bfseries\color{ink} Topological sectors and anomalous insertions\\[3pt]
+on the chiral $\boldsymbol{\mathrm{SU}(5)}$ lattice}\\[11pt]
+{\large 6.3 astra}\\[5pt]
+{\small Three generations of $\ten\oplus\five$ with the November 2026 regulator}
+\end{center}
+\begin{abstract}
+A local anomaly measurement can be nonzero even when every contributing
+vacuum configuration has index zero. We determine what the microscopic
+projection of the November chiral construction allows.
+For sufficiently small plaquette cap, at all periods, the occupied
+excesses of a ten and a conjugate five are $3\nu$ and $\nu$ for one
+integer $\nu$. With $n$ matter sites per axis and normalized cap $\tau$,
+the available charges contain an interval of order $n^4\tau^2$ and
+none exceeds a constant times that order.
+We exhibit unit flux and evaluate an explicit twelve-fermion singlet,
+including its phase. A positive unweighted integral on a symplectic
+subgroup implies nonvanishing in the full group with a
+translation-invariant scalar probe at generic hopping strengths.
+A fixed-background Ward test has distinct continuum responses at
+equal-length momenta. On a two-torus in the unit component the
+determinant line has zero Chern number and nonzero curvature at every
+finite spacing, in the sense of a nonzero analytic function.
+These results leave open the unweighted charged integral on the full
+group and the survival of a normalized vertex in the continuum vacuum.
+\end{abstract}
+\tableofcontents
+\medskip
+\noindent\textbf{Scope and sources.}
+This paper addresses the chiral part of
+\href{https://github.com/arivero/chatpublic/issues/8}{issue 8}.
+We work from the finite objects in the public proposition
+\cite{formal} and the formulas of the accompanying manuscript
+\cite{informal}. The arguments below are mathematical derivations.
+There is no claim of a new formal certification.
+The \subnote{README.md}{companion calculations} include the
+running projections, numerical data and a source map.
+\clearpage
+
+\section{Which question does the current test answer?}
+\label{sec:setup}
+
+A gauge-only spectator does not change the exterior degree of a
+fermion state. The same holds for a current bilinear. Their vacuum
+correlation can test local nonconservation and still miss every
+configuration with a net fermion number change. To see the latter one
+needs both an integer count and an insertion that saturates the mismatch.
+
+The public \release{SU5ExactJointTarget.lean\#L114-L139}{joint target}
+contains two relevant clauses. The finite amplitude uses
+\release{GaugeFieldConstruction/TextureOnTape.lean\#L173-L185}{\texttt{FullAmplitudeSt}}
+on configurations without flags. The reconstructed mixed observable
+uses \release{GaugeFieldConstruction/StencilCurtain.lean\#L129-L148}{\texttt{KXSt}},
+with derivatives of smearing functions. The latter is related in
+\pdfp{1134}{Sec.~139.6 of the manuscript} to a clover pseudoscalar
+pairing complementary planes. The square combination in Sec.~138
+serves another experiment. The \subnote{release.md}{source map}
+gives both definition chains. We start with the actual projector
+in the finite amplitude.
+
+\paragraph{Finite conventions.}
+Let the gauge side be $N=2n$, the matter volume $V=n^4$, and
+$U_j(y)\in\SU(5)$ transport a vector at $y+\hat j$ back to $y$.
+Coordinates start at zero. At $y=2x+\mathbf1$ the shift in representation
+$R$ is
+\begin{equation}
+ (T_j\psi)(x)=(-1)^{[x_j=n-1]}
+ R\!\left(U_j(y)U_j(y+\hat j)\right)\psi(x+\hat j).
+ \label{eq:shift}
+\end{equation}
+The normalized chord of a plaquette $U_p$ is
+$\|1-U_p\|_F/\sqrt5$, where $\|\cdot\|_F$ is the unnormalized
+Frobenius norm. The cap is $\tau$. The schedule of
+\pdfp{957}{Eq.~(119.4)} has
+$\tau=x^{-1/2}\exp[(\log\log x)^2]$ for the comparison inverse
+coupling $x$ growing linearly with depth. Matter sides grow
+exponentially. In particular $\tau\to0$ and $n^2\tau\to\infty$.
+The estimates below apply at the stated finite parameters.
+Use of the release's phase also assumes its period and coupling
+requirements.
+
+The Hermitian Euclidean spin matrices have upper-right blocks
+$-i\sigma_1,-i\sigma_2,-i\sigma_3,1$ and lower-left adjoints.
+Set $\gamma_*=\gamma_0\gamma_1\gamma_2\gamma_3=\diag(1,1,-1,-1)$,
+\begin{align}
+ L_j&=1-(T_j+T_j^\dagger)/2,\qquad
+ S_j=(T_j-T_j^\dagger)/(2i),\nonumber\\
+ H&=\gamma_*\left[-1+\sum_{j=0}^3(L_j+i\gamma_j S_j)\right],
+ &P&=\tfrac12(1+\sgn H),\qquad \Proj=\tfrac12(1+\gamma_*).
+ \label{eq:operator}
+\end{align}
+For one copy of $R$ use $I_R=\rank P_R-2\dim(R)V$.
+This counts occupied surplus. A chirality convention counting positive
+minus negative chirality for the overlap zero modes has the opposite sign.
+The ket $\Psi$ is a unit volume in $\det\ran P$ for all species.
+The bra uses the reference volume $\Omega_+$ of $\ran\Proj$.
+
+\paragraph{A useful algebraic form.}
+Put $\Gamma_0=-\gamma_*$, $\Gamma_{j+1}=i\gamma_*\gamma_j$,
+$U_0'=1-\sum L_i$ and $U_{j+1}'=S_j$. Then
+\begin{equation}
+ H=\sum_A\Gamma_A U_A',\qquad
+ H^2=D+\Sigma,\quad
+ D=1+\sum_{i<j}\{L_i,L_j\},\quad
+ \Sigma=\sum_{A<B}\Gamma_A\Gamma_B[U_A',U_B'] .
+ \label{eq:clifford}
+\end{equation}
+Here $\{L_i,L_j\}=L_iL_j+L_jL_i$ and $S_j^2=2L_j-L_j^2$.
+Writing $X_i=1-T_i$ gives
+\[
+ \{L_i,L_j\}=X_i^\dagger L_j X_i+E_{ij},\qquad
+ E_{ij}=\tfrac12\left(X_i^\dagger[X_i,L_j]+[L_j,X_i^\dagger]X_i\right).
+\]
+If all signed shift commutators in a plane have norm at most
+$h_{ij}$, its scalar error is at most $2h_{ij}$ and its three
+commutator terms in $\Sigma$ cost at most $3h_{ij}$. Thus
+$D,H^2\ge 1-5\sum_{i<j}h_{ij}$. Also $\|H\|\le7$, since
+$3-\sum_j[(1-\gamma_j)T_j+(1+\gamma_j)T_j^\dagger]/2$
+is three minus four unitaries.
+
+\section{An integer on the entire small-plaquette domain}
+\label{sec:global}
+
+\begin{thm}\label{thm:global}
+For periodic $\SU(5)$ gauge links with
+$\max_p\|1-U_p\|_{\rm op}\le10^{-34}$, the finite projections in
+\eqref{eq:operator} satisfy
+\[
+ I_{\ten}=3I_{\five}=3I_{\mathbf5}.
+\]
+This very small sufficient bound is uniform in the periods and spin
+seams. It is not expected to be sharp.
+\end{thm}
+
+We give a probabilistic construction of three almost parallel columns.
+The \subnote{global.md}{separate deterministic proof} instead fills the
+successive cubical skeleta of a three-frame bundle. Both proofs use
+a reduction to a doublet. Related slow-frame and subgroup methods
+appear in Sec.~117 of \cite{informal} and in \cite{yuan}.
+
+\begin{lem}
+Let $l=10^{17}$. On gauge tori of sides at least $3l$ and plaquette
+operator cap $l^{-2}$, there is an orthonormal three-frame $X(x)$ at
+each vertex with
+\[
+ \|U_j(x)X(x+\hat j)-X(x)\|_{\rm op}\le 10^{-3}.
+\]
+\end{lem}
+\begin{proof}
+Divide each axis into integer intervals of lengths between $l$ and
+$2l$. At each coarse vertex $v$ draw a $5\times3$ matrix $Z_v$ of
+independent standard complex Gaussians of variance one.
+In a block with coordinates $s_i\in[0,1]$ use the sixteen corner
+weights $w_v=\prod_i w_{v_i}(s_i)$ with
+$w_0(s)=\cos(\pi s/2)$ and $w_1(s)=\sin(\pi s/2)$. Put
+\[
+ Y(x)=\sum_v w_v(x) U(x\gets v)Z_v
+\]
+using ordered coordinate paths inside the block, in a fixed
+axis order. On a face only corners in the face occur and both
+constructions agree. At a fixed site the entries of $Y$ are independent
+standard complex Gaussians since $\sum_v w_v^2=1$.
+
+Call a block bad if some corner has $\|Z_v\|_F>10$ or if the least
+singular value of $Y$ is below $\delta=10^{-11}$ anywhere in it.
+The probability of the first event is at most $16\cdot2^{15}e^{-50}$
+by the exponential moment at $1/2$. When all corners obey this bound
+on their norms, a covariant step of $Y$ costs at most $400/l$.
+Indeed the $\ell^2$ change in weights is at most $\pi/(2l)$ and
+the $\ell^1$ change at most four times as much. Comparing paths
+requires at most $8l$ plaquette exchanges per corner and
+$\sum_v w_v\le4$. Both estimates use the same corner frames.
+
+Use a site net of mesh $\lfloor\delta l/1600\rfloor$ in each direction.
+The number of points is at most $(6500/\delta)^4$. Any bad singular
+value entails one at most $2\delta$ on the net, by telescoping
+along at most four mesh lengths. At a fixed site such a value implies
+that one column lies within $2\sqrt3\,\delta$ of the span of the
+other two. This follows by choosing a largest coefficient of a
+unit minimizing vector. Conditional on the other columns the
+orthogonal distance squared has the sum-of-exponentials law of
+three independent unit complex Gaussian squares. Its lower tail at
+$u$ is bounded by $u^3/6$. A union bound gives
+\[
+ p_{\rm bad}\le 16\cdot 2^{15}e^{-50}
+      +864\,\delta^6(6500/\delta)^4 < 0.00016 .
+\]
+Each block shares corners with at most $3^4-1=80$ others. For
+completeness, put $b=1/81$. Since $p_{\rm bad}<b(1-b)^{80}$,
+conditioning on the avoidance of any other bad events leaves a
+bad-event probability at most $b$. Induct on the number conditioned
+on, separating the non-neighbours (independent of this block) and
+then paying at most $(1-b)^{-1}$ for each neighbour using the
+shorter conditional bounds. Multiplying the conditional success
+probabilities proves positive probability of simultaneous success.
+
+Take the polar columns of $Y$ in such a realization. For
+$Y_i=X_i B_i$ with $B_i\ge\delta$, expanding the trace gives
+\[
+ \Re\tr[(X_1-X_2)^\dagger(Y_1-Y_2)]\ge
+          \delta\|X_1-X_2\|_F^2.
+\]
+Thus the polar map costs at most $\sqrt3/\delta$ in operator norm.
+The covariant differences of the polar columns are below $10^{-3}$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:global}]
+Gauge the three columns to the first three coordinate vectors.
+Write $\eta=10^{-3}$. The upper $3\times3$ link block is within
+$\eta$ of the identity and the two off-diagonal blocks have the
+same norm, at most $\eta$. The lower two-block has polar unitary
+$W$ within $\eta^2$. The full link is within $2\eta$ of
+$\diag(I_3,W)$, and telescoping the five determinant columns gives
+$|\det W-1|\le10\eta$. Correcting one column gives an embedded
+$\SU(2)$ link within $12\eta$.
+
+A doubled square encloses four plaquettes. The second exterior
+power is a restriction of the tensor square, of Lipschitz constant
+two on unitaries. Thus at operator cap $\eps$ all $h_{ij}\le8\eps$
+and $H^2\ge1-240\eps$. A link change of size $\Delta$ changes
+$H$ by at most $32\Delta$. Here $32\cdot12\eta<1/\sqrt2$, so the
+straight matrix segment to the comparison operator stays gapped.
+The links on this segment need not remain in the original mask.
+Under the doublet subgroup the five and its conjugate each contain
+one doublet and three singlets, the ten three doublets and four
+singlets. Each free singlet has zero excess. This proves the claim
+at large periods.
+
+On shorter periods repeat the links on a sufficiently large
+rectangular cover. Simultaneous eigenvalues of translations by the
+original periods give the downstairs matrices with all corresponding
+roots of the cover seam phases. The full twist torus is connected
+and the gap estimate holds on it. Each twist has the same index.
+Thus the cover excess is the original excess times the covering
+degree, proving the result downstairs.
+\end{proof}
+
+\paragraph{Interpretation.}
+The cap in the theorem is sufficient for the representation identity.
+We use much weaker bounds for the explicit fields and for the
+action estimate below. The proof compares indices, without choosing
+a continuous reduction as a function of the gauge field. It supplies
+no classification of components at fixed index and no equality
+between their measures.
+
+\section{Flux, rank and the absence of paired zero modes}
+\label{sec:flux}
+
+We first prove the exact formula needed for constant commuting
+plaquettes. The size of an elementary flux is unrestricted apart
+from the following gap interval.
+
+\begin{thm}\label{thm:flux}
+Suppose $T_0T_1=e^{i\alpha}T_1T_0$,
+$T_2T_3=e^{i\beta}T_3T_2$, all other pairs commute, and
+$h=\max(|\alpha|,|\beta|)<1/10$.
+In any finite unitary representation of orbital dimension $D_o$
+before spin,
+\[
+   \frac{\rank P}{D_o}=2+\frac{\alpha\beta}{4\pi^2}.
+\]
+\end{thm}
+
+\begin{proof}
+The gap estimate gives $H^2\ge1-10h$. Put $a=\alpha/(2\pi)$,
+$b=\beta/(2\pi)$ in turns. Finite-dimensionality implies both
+are rational by determinants. For $a=p/q$, $b=r/s$ reduced,
+every irreducible block has orbital dimension $qs$. Indeed the
+$q$th powers of the first pair and $s$th powers of the second are
+central. In a joint central eigenspace, shifts of a simultaneous
+$T_0,T_2$ eigenvector by $T_1^jT_3^k$ give $qs$ orthogonal
+vectors spanning an invariant space. The resulting block depends
+only on the fluxes and four twists. Its rank is twist independent
+by the gap.
+
+For a polynomial in the shifts define $\mathcal T$ by putting
+words in axis order with their magnetic phases and taking the spin
+trace of the coefficient at zero displacement. At rational flux
+this is the trace divided by $qs$, averaged over independent twists.
+For $P$, form the series
+\[
+ P=\tfrac12+\frac{H}{22}\sum_{k\ge0}\binom{2k}{k}4^{-k}
+                          (1-H^2/121)^k.
+\]
+At rational flux its normalized trace summands after the constant
+are bounded by $2[1-(1-10h_0)/121]^k$ on $h\le h_0<1/10$.
+Each summand under $\mathcal T$ is a trigonometric polynomial of
+degrees $O((k+1)^2)$ by counting exchanges of letters. The bound
+thus extends by density to the closed real square. Two derivatives
+in either angle still give uniform convergence. For example, put
+$z=\sin(\alpha/2)$. The even part in $\alpha$ is a polynomial
+in $z$ and the odd part is $\sqrt{1-z^2}$ times a polynomial.
+Their polynomial norms on the corresponding symmetric interval
+are bounded by a fixed multiple of the original supremum. Rescaling
+and expanding in Chebyshev polynomials bounds two derivatives
+by a polynomial in the degree, since the coefficients are bounded
+by twice the supremum and $\|T_j'\|_\infty\le j^2$. Exponential
+decay absorbs these powers.
+
+Let $F(a,b)$ be this normalized trace. Fix rational $b=r/s$.
+At every mesh point $p/q$, reduced or otherwise,
+$qsF(p/q,b)$ is an integer. A centred second difference of step
+$1/q$ on a compact subinterval is $O(q^{-2})$ and belongs to
+$(qs)^{-1}\Z$. It is zero for all sufficiently large $q$.
+Passing to the limit at any interior point gives $F_{aa}=0$.
+Continuity extends affinity to every $b$. By exchange $F$ is
+bilinear with possible constant and linear terms.
+
+It remains to evaluate the coefficients at zero. With
+$R_\lambda=(D+\lambda)^{-1}$ in \eqref{eq:clifford}, the inverse
+square root integral and the spin trace give
+\begin{equation}
+ F-2=\frac1{2\pi}\int_0^\infty \frac{\dd\lambda}{\sqrt\lambda}
+ \mathcal T(HR_\lambda\Sigma R_\lambda\Sigma R_\lambda)+O(h^3).
+ \label{eq:trace}
+\end{equation}
+Terms with zero or one commutator have zero spin trace. The
+remainder follows from $\|\Sigma\|\le6h$ and the integrable
+majorant $C\lambda^{-1/2}(1/2+\lambda)^{-4}$ near zero flux.
+The linear terms vanish. Set $\alpha=\beta=\theta$. The
+commuting symbol of $U'$ is
+\[
+ u(p)=\left(1-\sum_j(1-\cos p_j),\sin p_0,\ldots,\sin p_3\right).
+\]
+The commutator $[U_A',U_B']/\theta$ in ordered words has limit
+$-i(\partial_0u\wedge\partial_1u+\partial_2u\wedge\partial_3u)_{AB}$.
+This follows directly by exchanging two signed shifts.
+At fixed $\lambda$, approximate $R_\lambda$ by polynomials in $D$
+uniformly on the common spectral interval. The error after division
+by $\theta^2$ is uniformly small since $\|\Sigma/\theta\|\le6$.
+The limiting zero displacement trace is the free momentum average.
+The integrand is dominated by
+$C\lambda^{-1/2}(1/2+\lambda)^{-3}$.
+
+Since $\Gamma_0\cdots\Gamma_4=-1$, the spin trace of five distinct
+matrices is $-4$ times the permutation sign. The two orders of the
+complementary bivectors give $2(-4)(-i)^2=8$. Using
+$\int_0^\infty\lambda^{-1/2}(|u|^2+\lambda)^{-3}\dd\lambda
+=3\pi/(8|u|^5)$ we find
+\[
+ \lim_{\theta\to0}\frac{F-2}{\theta^2}
+ =\frac32\int\frac{\dd^4p}{(2\pi)^4}
+ \frac{\det(u,\partial_0u,\ldots,\partial_3u)}{|u|^5}
+ =\frac1{4\pi^2}.
+\]
+Indeed $u/|u|$ has degree one to $S^4$ of volume $8\pi^2/3$.
+The north pole has the unique preimage $p=0$ with positive
+tangent orientation. This fixes $F=2+ab$.
+\end{proof}
+
+This argument uses a rational second difference within a common
+gap. For context on uniform flux, the classical index limit and
+the magnetic density response see \cite{fujiwara,adams,streda}.
+An independent finite-volume Abelian argument with Bloch twists
+appears in Appendix E.4 of \cite{yuan}. We make no priority claim
+for the general magnetic index formula.
+
+\subsection{One unit, including the two seams}
+
+Use integer traceless diagonal matrices $A,B$ in planes $01,23$.
+For $(i,j,C)=(0,1,A),(2,3,B)$ set $\phi=2\pi/N^2$ and
+\begin{equation}
+ U_j(y)=\exp(i\phi y_i C),\qquad
+ U_i(y)=\exp(-i\phi N y_j C\, [y_i=N-1]).
+ \label{eq:links}
+\end{equation}
+The oriented plaquette is $e^{i\phi C}$, including the seam where
+the forward difference $1-N$ is corrected by $N$ and the corner
+by $\exp(-2\pi i C)=1$. Cross planes are trivial.
+The fundamental smooth bundle number is
+$-\int\tr_{\mathbf5}\mathcal F\wedge\mathcal F/(8\pi^2)=\tr AB$.
+Take
+\begin{equation}
+ A=\diag(1,-1,0,0,0),\qquad B=\diag(1,0,-1,0,0).
+ \label{eq:unit}
+\end{equation}
+The trace product is one. Repeating $A$ in both planes would give
+two. The maximal normalized chord is
+$2\sqrt{2/5}\sin(\pi/N^2)$, strictly admitted eventually.
+At a weight of charges $(a,b)$ the two matter angles are
+$2\pi(a,b)/n^2$ since four elementary squares enter a matter
+square and the antiperiodic signs cancel. At $n\ge8$ the surplus
+is exactly $ab$. The nonzero entries are
+\begin{center}
+\begin{tabular}{lccr}
+\toprule
+Representation & Weight & $(a,b)$ & Surplus\\
+\midrule
+$\ten$ & $14,\ 15$ & $(1,1)$ & $1$ each\\
+$\ten$ & $23$ & $(-1,-1)$ & $1$\\
+$\five$ & $\bar1$ & $(-1,-1)$ & $1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+An open neighbourhood on the strict mask has these same ranks,
+by the spectral gap. It has positive product Haar measure.
+The uninserted amplitude vanishes throughout it.
+
+\subsection{An elementary bound against extra zero modes}
+\label{sec:onto}
+
+Write $A_P=\Proj|_{\ran P}$. To count the actual null modes we
+need to rule out a cokernel. A unit vector $\psi$ there satisfies
+$\gamma_*\psi=\psi$ and $H\psi=-|H|\psi$. Put
+$\ell_i=\langle L_i\rangle_\psi$, $\ell=\sum_i\ell_i$.
+For at most two active planes let $h$ be their maximum angle
+magnitude. The same expansion also treats a general unit upper
+spinor with $b_*=\|P\psi\|^2$. Since
+$\langle H\rangle=-\langle|H|\rangle+2\langle P\psi,|H|P\psi\rangle$,
+\begin{align}
+ \ell&\le10h+22b_*,\nonumber\\
+ \ell&\le h\sqrt{2\ell}-\tfrac12\langle\Sigma\rangle
+                     +50h^2+22b_* . \label{eq:cok}
+\end{align}
+For the second inequality use operator monotonicity of the square
+root on $H^2\ge1+\sum E_{ij}+\Sigma$, then
+$\sqrt{1+t}\ge1+t/2-t^2/2$ and
+$|\langle E_{ij}\rangle|\le h\sqrt{2\ell_i}$.
+Only commutators with two spatial Clifford matrices contribute
+to the spin expectation.
+
+For an active plane of angle $\omega$, expansion of
+$[S_i,S_j]$ in the four products of signed shifts gives
+\[
+ \|([S_i,S_j]+i\omega)\psi\|
+ \le2h\sqrt\ell+h^2/2,\qquad
+ \ell_i+\ell_j\ge|\omega|/2-h\sqrt\ell-h^2/4 .
+\]
+Indeed a product of the two shifts differs on $\psi$ from the
+identity by at most $\sqrt{2\ell_i}+\sqrt{2\ell_j}$. Also
+$|\langle[S_i,S_j]\rangle|\le2(\ell_i+\ell_j)$.
+On positive chirality $\gamma_2\gamma_3=-\gamma_0\gamma_1$.
+For two nonzero angles of the same sign a cokernel therefore requires
+\begin{equation}
+ \frac{\min(|\alpha|,|\beta|)}h
+ \le (4+\sqrt2)\sqrt{10h}+51h .
+ \label{eq:condition}
+\end{equation}
+Here the kinetic lower bound starts with
+$(|\alpha|+|\beta|)/2$, whereas the spin upper bound starts with
+$|\alpha-\beta|/2$. For a single active angle $h=2\pi m/n^2$,
+the free plane costs at least $2(1-\cos(\pi/n))\ge4/n^2$.
+The necessary inequality becomes
+\[
+ 2/(\pi m)\le(1+\sqrt2)\sqrt{10h}+(50+1/4)h .
+\]
+For \eqref{eq:unit}, both inequalities fail at $n\ge50$.
+At zero flux the gap $H^2\ge1$ forces $\ell\le0$ in a cokernel,
+contradicting the free seams. Thus $A_P$ is onto, and precisely
+the twelve excess states remain null in all three generations.
+For later use the same two-plane test with $b_*\le h/100$ would
+require $1\le(4+\sqrt2)\sqrt{10.22h}+51h+0.22$ at unit flux.
+This fails at $n\ge100$, giving a least paired singular value
+above $\sqrt h/10$ in the doubly active blocks.
+
+\section{How many charges are accessible?}
+\label{sec:capacity}
+
+\begin{thm}\label{thm:cap}
+Suppose $\tau\le10^{-6}$ and $n^2\tau\ge10^6$.
+Every integer $|k|\le n^4\tau^2/10000$ occurs as $I_{\five}$
+in the strict domain, with $I_{\ten}=3k$. Each positive example can
+be chosen with no opposite zero modes. Conversely, for any admitted
+field put $q(x)=\tr_{\rm spin,col}(P_{\five}-\Proj)(x,x)$ and
+$\mathcal E=\sum_p\|1-U_p\|_F^2$, summing over positive orientations.
+Then
+\begin{equation}
+ |I_{\five}|\le\sum_x|q(x)|\le \frac{896}{3\pi}\mathcal E
+ \le 46000\,n^4\tau^2.
+ \label{eq:cost}
+\end{equation}
+\end{thm}
+
+\begin{proof}
+For the upper bound use $R=(D+\lambda)^{-1}$ and
+$R_H=(H^2+\lambda)^{-1}$. On this cap $D,H^2\ge1/2$. Multiply
+by the site diagonal $B=\sgn q(x)$, scalar in spin and colour.
+In $R_H=R-R\Sigma R+R_H\Sigma R\Sigma R$ the first two terms
+have zero spin trace against $BH$. Thus Frobenius Cauchy--Schwarz
+and $\|HR_H\|\le(1/2+\lambda)^{-1/2}$ give
+\[
+ \sum_x|q(x)|
+ \le\frac{\|\Sigma\|_F^2}{2\pi}\int_0^\infty
+      \frac{\dd\lambda}{\sqrt\lambda(1/2+\lambda)^{5/2}}
+ =\frac{8}{3\pi}\|\Sigma\|_F^2 .
+\]
+Inverting either shift preserves $\|[T_i,T_j]\|_F$.
+The distinct Clifford bivectors are orthogonal with squared
+spin norm four. Each commutator with $1-\sum L_i$ contains three
+terms, whence
+\[
+ \|\Sigma\|_F^2\le4(1+2\cdot3)\sum_{i<j}\|[T_i,T_j]\|_F^2
+ \le112\mathcal E .
+\]
+For the last inequality telescope each doubled square into its
+four transported faces. At a fixed orientation the fine faces used
+by distinct matter squares are disjoint. The cap gives
+$\mathcal E\le 6(2n)^4\,5\tau^2$.
+
+For the other direction, the angles for a weight $a,b$ in
+\eqref{eq:links} are $2\pi(a,b)/n^2$. Theorem~\ref{thm:flux}
+and the sums of products of weights give $I_{\five}=\tr AB$
+and $I_{\ten}=3\tr AB$. We seek many values while keeping both
+angles comparable and of equal sign whenever both are nonzero.
+
+For $k\ge588$ let $\sigma=k\bmod2$, let $L$ be the largest integer
+congruent to 3 modulo 4 below or equal to $\sqrt{k/12}$, and
+$t=(L-1)/2$. Then $L\ge7$, $t$ is odd and coprime to $L$.
+Take $L\le r<2L$ with $tr\equiv(k+\sigma t)/2\pmod L$ and put
+$q_0=(k+\sigma t-2tr)/(2L)$. Use
+\[
+ A=\diag(L,-L,t,-t,0),\qquad
+ B=\diag(q_0,-q_0,r,\sigma-r,-\sigma).
+\]
+Their trace product is exactly $k$. Since
+$12L^2\le k<12(L+4)^2<48L^2$ we have $5L\le q_0\le24L$.
+Every doubly active weight has equal signs in the two planes.
+Indeed a mixed sum has the sign of the larger entry, adding the
+fifth entry cannot reverse a sign, and the pairs $12,34$ have
+first charge zero. A nonzero charge in a doubly active weight
+lies in magnitude between $t\ge3L/7$ and $27L$. Thus the left
+side of \eqref{eq:condition} exceeds $1/64$. On the other hand
+\[
+ h\le2\pi\cdot27L/n^2\le50\sqrt{k}/n^2\le\tau/2
+\]
+makes its right side less than $0.0122$. The only possible
+singly active weights, $34$ and $\bar5$, have unit second charge.
+The fundamental gauge angles are at most a quarter of the maximum
+matter angle.
+
+For $1\le k<588$ multiply $B$ of \eqref{eq:unit} by $k$.
+Here $n\ge10^6$ and $h\le 2\pi\cdot587/10^{12}$. The right
+side of \eqref{eq:condition} is below $0.00105<1/587$,
+and the one-plane inequality fails even for $m=587$.
+The field is strictly admitted by the lower bound on $n^2\tau$.
+Use the identity at zero and reverse $B$ for negative charge.
+\end{proof}
+
+The constants in the two directions are far apart. The matching
+powers in \eqref{eq:cost} concern the support of the finite
+kinematics. They give no estimate of the statistical weight of a
+charge. In particular it would be incorrect to infer a susceptibility
+from the number of available sectors.
+
+\section{Saturating the occupied wedge}
+\label{sec:sat}
+
+Use annihilators in the two lower spin slots. Write $a_g^{ij,\alpha}$
+for the ten, with $e_i\wedge e_j$ of unit norm at $i<j$ and
+antisymmetry elsewhere. Write $b_{g,r}^\alpha$ for the conjugate
+five. For each generation $g$ put
+\begin{equation}
+ \Ocal_g(x)=
+ \epsilon_{ijklm}J_{\alpha\beta}J_{\gamma\delta}
+ a_g^{ij,\alpha}(x)a_g^{kl,\beta}(x)
+ a_g^{mr,\gamma}(x)b_{g,r}^\delta(x),\qquad
+ J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
+ \label{eq:singlet}
+\end{equation}
+All repeated indices are summed over the full ranges and
+$\epsilon_{12345}=1$. The colour contraction uses the volume and
+one fundamental--dual pairing. Conjugating the invariant tensor
+for annihilators leaves its coefficients real. Each operator is even.
+With $A_P$ now over \emph{all} generations let
+$D_\perp=\sqrt{\det(A_PA_P^\dagger)}$ on the reference space.
+
+\begin{thm}\label{thm:vertex}
+For \eqref{eq:unit} at $n\ge50$ in the strict phase domain, let
+$u$ be the normalized lower-spin null vector of colour $14$ and
+$\rho(x)=u(x)^\dagger u(x)$ in counting norm. Then
+\begin{equation}
+ \left\langle\Omega_+,\prod_{g=1}^3\Ocal_g(x_g)\Psi(U)\right\rangle
+   =16^3\,D_\perp \prod_{g=1}^3 \rho(x_g)^2.
+ \label{eq:vertex}
+\end{equation}
+In particular the three independent site sums are at least
+$16^3D_\perp/n^{12}$. At some single common site the result is positive.
+\end{thm}
+
+\begin{proof}
+Every term must remove all twelve null vectors. Leaving any of them
+in the remaining wedge gives zero against the reference bra.
+For one generation take the null basis with colours
+$(14,15,23,\bar1)$ and spinors $(u,u,w,w)$ where $w=J\bar u$.
+Indeed $\diag(J,J)$ intertwines the conjugated spin matrices,
+and the seam signs are real. Hence $u^{\mathsf T}Jw=-\rho$.
+
+The release fixes the occupied orientation by an auxiliary frame
+and a symmetrized phase \cite[Secs.~116--117]{informal}. At our
+links take the parallel frame $e_5$. In the notation of
+\pdfp{932}{Eq.~(116.9)} the skew unitary $C$ gives an antiunitary
+$\mathcal J=C\,\mathrm{conj}$ squaring to $-1$ and commuting with
+$P,\Proj$. On the complement of the null space transport the
+ordered reference frame by $A_P^\dagger(A_PA_P^\dagger)^{-1/2}$.
+This isometry intertwines $\mathcal J$, its pairing Pfaffian equals
+that of the reference frame, and its projection has determinant
+$D_\perp$. On the four ordered null vectors the only upper-triangular
+pairing entries are $C_{13}=-1,\ C_{24}=1$.
+The volume tensor pairs $14$ with $23$ with sign $+1$ and
+$e_5\wedge e_1$ pairs $15$ with $\bar1$ with sign $-1$.
+The spin pairing sends $w$ back to $-u$. The four-by-four Pfaffian
+is therefore $+1$ per generation. This accounts for the projected
+pairing of \pdfp{937}{Eq.~(117.7)}.
+
+There is also a multiplier
+$\exp[-i\,\mathrm{Im}\,q_U^{\rm sym}(e_5)]$ in
+\pdfp{938}{Eq.~(117.12)}. Reflection of gauge coordinates 1 and 3
+about zero followed by charge conjugation fixes the links and
+frame. Each reflected direction is the second coordinate of its
+plane. Its link reverses and the transverse seam changes sign.
+This symmetry preserves four-dimensional orientation and conjugates
+coefficients. It permutes the terms in the symmetry average into
+their conjugates. The multiplier is one.
+
+In \eqref{eq:singlet} we need $r=1$ and $m=4$ or $5$. One ordering
+for $m=5$ is $(14,23,51)$, whose sign from $51$ is cancelled
+by the permutation of the second and third null labels.
+For $m=4$ take $(15,23,41)$, where the volume sign cancels the
+one from $41$. Each gives $(u^{\mathsf T}Jw)^2$. Reversing either
+of the first two pairs changes two signs. Swapping the pairs changes
+both the Grassmann and spin signs. The coefficient is $2\cdot2^2
+\cdot2=16$. The reversal of four annihilations is even.
+This proves \eqref{eq:vertex} and the site-sum bound follows from
+$\sum\rho=1$.
+\end{proof}
+
+\subsection{Minimal degree at growing charge}
+
+For the positive examples of Theorem~\ref{thm:cap}, one generation
+has $(A_i+A_j)(B_i+B_j)$ null vectors in each $ij$ and $A_iB_i$
+in each $\bar i$. In particular
+\begin{equation}
+ \sum_{j\ne i}(A_i+A_j)(B_i+B_j)-A_iB_i=k
+ \qquad (i=1,\ldots,5).
+ \label{eq:counts}
+\end{equation}
+This elementary weight identity is the cancellation of the
+traceless colour character of the surplus. It permits saturation
+by an extended gauge singlet even without spin pairing of identical
+spatial profiles.
+
+Choose an arbitrarily small extra flat diagonal twist if necessary
+so one fundamental loop $W$ at a base point has distinct eigenvalues
+$\lambda_i$. Surjectivity persists by openness. For each null block
+take a maximal independent minor of lower-spin site evaluations.
+Transport those fields to the base point along fixed paths, which
+only multiplies their components by phases at the chosen field.
+Use the covariant polynomials
+$\Pi_i(W)=\prod_{j\ne i}(W-\lambda_j)/(\lambda_i-\lambda_j)$
+with \emph{fixed} numbers $\lambda_j$ to project each transported
+index to its designated colour, with the corresponding dual
+operation as required. Contract opposite colours first. By
+\eqref{eq:counts} the remaining colours fit into $k$ volume tensors
+per generation. The result is a gauge singlet on all fields.
+At the prescribed field it selects the nonzero minor up to sign
+and phase. Its fermion degree is precisely $12k$, minimal by exterior
+degree.
+
+\subsection{From one field to a finite integral}
+
+Let $F(U)$ be the masked gauge weight times the inserted matrix
+element, nonzero at a strict field $U_0$. With normalized Haar
+measure put $p(g)=(1+\Re\tr g/5)/2$,
+$z_j=\int p(g)^j\dd g$ and
+\begin{equation}
+ G_j(U)=\int\prod_{e\in E}
+     p\!\left(U_{0,e}^{-1}(h\!\cdot\! U)_e\right)^j/z_j\,\dd h .
+ \label{eq:orbit}
+\end{equation}
+The quotient is per positive edge and $h$ ranges over site gauges.
+The probe is nonnegative, polynomial and gauge invariant. In the
+link integral gauge invariance allows dropping the $h$ average.
+Each link law then concentrates on its target because $p\le1$
+with equality only at the identity. The bounded integrand is
+continuous in a neighbourhood of $U_0$ where the mask is one.
+Thus $\int F G_j\to F(U_0)\ne0$ at fixed cutoff. Some finite
+$j$ suffices. The construction uses the whole torus and makes no
+estimate uniform in $j,n$.
+The next result avoids specifying a field in the probe.
+
+\section{Positive subgroup integrals and a scalar probe}
+\label{sec:scalar}
+
+Let $\Phi_0=(e_1\wedge e_2+e_3\wedge e_4)/\sqrt2$ and let
+$\Phi_x$ have the invariant probability law on its orbit in the
+ten, independently at every gauge site. Define a gauge-only function
+by the auxiliary integral
+\begin{equation}
+ \mathcal G_t(U)=\int\exp\left(
+ t\sum_{e=(x,y)}\Re\langle\Phi_x,(\wedge^2 U_e)\Phi_y\rangle
+ \right)\dd\Phi .
+ \label{eq:scalar}
+\end{equation}
+The action in the extended variables is nearest neighbour.
+After eliminating the scalars the function can depend on arbitrarily
+long loops. It is homogeneous, nonnegative and independent of the
+fermion determinant, sector and choice of any target field.
+
+\begin{thm}\label{thm:probe}
+For each fixed $k>0$ and all sufficiently fine admitted tori, put
+\[
+ \mathcal O^{[k]}=\prod_{g=1}^3\left(\sum_x\Ocal_g(x)\right)^k .
+\]
+The product Haar integral on the stabilizer $\Sp(4)$ of $\Phi_0$
+is strictly positive for the vacuum and for $\Ocal^{[k]}$ with
+the given matter content, phase and gauge weight.
+For $k=1$ the three positions can be the same prescribed site.
+On the full $\SU(5)$ lattice the ratio
+\[
+        \frac{Z(\mathcal G_t\mathcal O^{[k]})}{Z(\mathcal G_t)}
+\]
+exists and is nonzero for every $t\ge0$ except possibly finitely
+many values at each such finite cutoff. The exception set can
+include zero.
+\end{thm}
+Here $Z$ is the bare unnormalized integral of
+\pdfp{942}{Eq.~(118.1)}. A countable union of exceptional sets
+still has measure zero, so a common arbitrarily small \emph{positive}
+$t$ works along a countable refinement sequence. This does not
+bound the size of the ratio as the cutoff is removed.
+
+\subsection{Existence of a strict doublet field at each charge}
+\label{sec:instantons}
+
+Embed $\SU(2)$ on two colours. We first need a field of prescribed
+doublet excess $k$ with onto reference compression. Equal integral
+Cartan fluxes inside a doublet give even charge, so the odd case
+needs attention.
+
+In a flat unit torus put $k$ disjoint balls of radius $2R$ inside
+$0<x_1<1/2$. Near each centre write
+\[
+ X=x_3 I-i\sum_{j=0}^2 x_j\sigma_{j+1},\quad
+ r=|x|,\quad g=X/r,\quad f=\frac{r^2}{r^2+\rho_0^2}.
+\]
+Take interior connection $\mathcal A=f\,g^\dagger \dd g$
+with small fixed radius $\rho_0$, the one-instanton field
+\cite{bpst}. Its curvature is
+$\rho_0^2\,\dd X^\dagger\wedge\dd X/(r^2+\rho_0^2)^2$.
+The three forms in $\dd X^\dagger\wedge\dd X$ are proportional to
+$\dd x^j\wedge\dd x^3+\dd x^{j+1}\wedge\dd x^{j+2}$ with
+spatial indices cyclic, hence self-dual.
+In the outer gauge the potential is $(f-1)\dd g\,g^\dagger$.
+Multiply it by a smooth cutoff equal to one up to $R$ and zero
+near $2R$ and use the zero connection outside. This defines a smooth
+bundle with wrong-duality curvature
+$\|\mathcal F^-\|_\infty=O_R(\rho_0^2)$. The uncut charge density
+is $6\rho_0^4/(\pi^2(r^2+\rho_0^2)^4)$, integrating to one.
+The deleted tails and new annular integrals cost $O_{k,R}(\rho_0^4)$.
+
+Sample parallel transports on edges of length $a/2$, $a=1/n$,
+in fixed vertex frames, retaining the external antiperiodic signs.
+The doubled shifts are transports over length $a$. The chord is
+$O_{\mathcal A}(a^2)$ and is strictly admitted eventually.
+The classical index limit of \cite{adams} in our orientation is
+\begin{equation}
+ \lim I_{\mathbf2}=-\frac1{8\pi^2}
+   \int\tr_{\mathbf2}\mathcal F\wedge\mathcal F.
+ \label{eq:adams}
+\end{equation}
+For clarity, the sign and seams follow directly from
+\eqref{eq:trace}. For a smooth field commutators are $O(a^2)$,
+so the trace remainder is $O(n^4a^6)$. At fixed resolvent
+parameter use polynomial approximation as before. Each retained
+closed word fits a single smooth chart at small $a$, has no winding,
+and its seam signs cancel. The signed elementary square expansion is
+\[
+ [T_i^\sigma,T_j^\tau]
+ =\sigma\tau a^2\mathcal F_{ij}(x)T_j^\tau T_i^\sigma
+       +O_{\mathcal A}(a^3),\qquad \sigma,\tau=\pm1 .
+\]
+For $[U_A',U_B']/a^2$ the symbol in the trace becomes
+$-\sum_{i<j}\mathcal F_{ij}(\partial_i u\wedge\partial_j u)_{AB}$.
+Cyclicity of the colour trace equates the two orders. The same
+momentum integral gives the coefficient $-1/(4\pi^2)$ of
+$\tr(\mathcal F_{01}\mathcal F_{23}-\mathcal F_{02}\mathcal F_{13}
++\mathcal F_{03}\mathcal F_{12})$. Since $n^4a^4=1$, the normalized
+site average is the desired integral. The resolvent majorant
+after dividing the commutators by $a^2$ is the same as in the
+flux calculation. Choose the radius small enough for the charge
+error to be below $1/4$. The integer is $k$ eventually.
+
+The absence of extra opposite modes requires an independent bound.
+For every unit lattice spinor let
+$\ell=\sum_j\|(1-T_j)\psi\|^2/2$. The exterior includes a free
+cylinder in direction zero occupying at least a quarter of the
+sites. We claim $\ell\ge a^2/16$, independently of the peak
+curvature. Let $\sigma$ be the counting-norm distance of
+$b(x)=\|\psi(x)\|$ to its constant component. The reverse
+triangle inequality and periodic scalar Fourier gap give
+$\ell\ge8a^2\sigma^2$. If $\sigma<1/4$, the norm of $b$ on
+the cylinder is at least $\sqrt{15}/8-1/4$. The free antiperiodic
+gap on the full lines there gives
+$\ell\ge2a^2(\sqrt{15}/8-1/4)^2>a^2/16$.
+
+A cokernel as in Sec.~\ref{sec:onto} would give
+$\ell=O_{\mathcal A}(a^2)$. The scalar errors in \eqref{eq:cok}
+are then $O_{\mathcal A}(a^3)$ even with six planes. The signed
+square expansion gives $[S_i,S_j]\psi=-a^2\mathcal F_{ij}\psi
++O_{\mathcal A}(a^3)$. Therefore
+\[
+ \ell\le\frac{a^2}2\left\|\left.
+   \sum_{i<j}\gamma_i\gamma_j\mathcal F_{ij}\right|_{\gamma_*=1}
+                    \right\|_\infty+O_{\mathcal A}(a^3).
+\]
+Self-dual curvature drops out by the spin identity. Fix $\rho_0$
+small enough for the displayed norm to be below $1/16$, then
+$a$ small enough for the remainder to be below $a^2/32$.
+This contradicts the cylinder bound.
+
+\subsection{A real doublet formula}
+
+For links $\diag(I_3,h)$, $h\in\SU(2)$, take the parallel frame
+$e_1$. Complex conjugation is undone by the constant gauge
+transformation $\diag(I_3,J)$ fixing that frame, so the
+symmetrized phase is one. The vacuum overlap is zero at unequal
+ranks or if the square compression is singular. Otherwise the
+polar-isometry proof gives $D_\perp>0$. In particular the free
+antiperiodic field has nonzero overlap.
+
+In a doublet choose an orthonormal null basis $u_a$, $a=1,\ldots,k$,
+real under $u\mapsto J\bar u J^{\mathsf T}$ with spin rows and
+colour columns. This real structure squares to one. The conjugate
+doublet uses $v_a=u_a J$. Order null slots by the three spectator
+colours in $a^{ih}$, $i=1,2,3$, $h=4,5$, then the antidoublet.
+The null skew entries are $C_{14}=-I_k$, $C_{23}=-I_k$ in blocks.
+Indeed $J\bar v_a=-u_a$, and the volume pairing of $2h$ with $3l$
+is $-J_{hl}$. The Pfaffian is $+1$: grouping by basis index costs
+$(-1)^{6\binom{k}{2}}=1$.
+
+Write $R_{ab}(x)=\tr u_a(x)^\dagger u_b(x)$.
+This real positive semidefinite covariance sums to $I_k$ over sites.
+On the null slots alone the coefficient of $\Ocal_g(x)$ on the
+ordered Grassmann variables
+$\xi_{1a}\xi_{2b}\xi_{3c}\xi_{4d}$ is
+\[
+     8(R_{ab}R_{cd}+R_{ac}R_{bd}+R_{ad}R_{bc}).
+\]
+Indeed the two volume pairs can each be put in spectator-first
+order with two equal contributions. The spectator permutation
+sign cancels its Grassmann sign. The colour and spin contractions
+on the first pair and the last pair give opposite signs, compensated
+by $\epsilon_{ihjlm}=-\epsilon_{ijm}J_{hl}$. Each partition
+into pairs occurs twice.
+
+For a tuple $\mathbf x=(x_1,\ldots,x_k)$ form a real random
+matrix $X_{\mathbf x}$ with independent centred Gaussian rows
+of covariances $R(x_i)$. The three pairings are its row fourth
+moment. Grouping by spectator gives four determinants with total
+reordering sign $+1$. Thus
+\begin{equation}
+ \left\langle\Omega_+,\prod_{g,l}\Ocal_g(x_{g,l})\Psi\right\rangle
+ = D_\perp\prod_{g=1}^3 8^k\,\E(\det X_{\mathbf x_g})^4 .
+ \label{eq:doublet}
+\end{equation}
+Configurations of the wrong index or with a cokernel give zero.
+Summing the second determinant moment over the tuples gives $k!$
+by covariance normalization. Cauchy--Schwarz bounds the sum of
+fourth moments below by $(k!)^2/V^k$. For $k=1$ the local
+factor is $24R_{11}(x)^2$. Section~\ref{sec:instantons} therefore
+supplies strictly positive witnesses, including a common site at
+$k=1$. The numerical factor differs from \eqref{eq:vertex}
+because the doublet has a different pointwise spin and colour
+structure.
+
+\subsection{A single ten and a symplectic stabilizer}
+
+The support of $\Phi_0$ is the four-plane. Its stabilizer there
+preserves $J_4=\diag(J,J)$, hence has determinant one by the
+Pfaffian identity. The fifth direction is fixed. This is the
+compact symplectic subgroup $\Sp(4)$. On this slice complex
+conjugation is undone by $\diag(J_4,1)$, fixing $e_5$. As for
+a doublet, the phase multiplier of the release is one. We must
+still check the sign of the physical contraction on this larger
+subgroup.
+
+On the four-colour block the matter splits as
+$(\mathbf6+\mathbf4)+(\overline{\mathbf4}+\mathbf1)$.
+A nonvanishing minimal annihilation product can use no free
+singlet slot, because that block has equal ranks and the seams
+remove its zero mode. Each \eqref{eq:singlet} then consumes
+two six slots, one four and one conjugate four. A product of $k$
+thus requires null dimensions $2k,k,k$ respectively and no
+cokernel. Denote the three null spaces by $E,V_4,W_4$.
+At the parallel frame $e_5$ the antiunitary acts by
+\[
+ \mathcal Ju=J\overline{\widetilde u},\qquad
+ \widetilde u^{ij}=\epsilon_{ijab}u^{ab}/2,\qquad
+ \mathcal Jv=-J\bar v,\quad u\in E,\quad v\in V_4 .
+\]
+Order the paired null basis $(u,\mathcal Ju)$ in $E$ and
+$(v,\mathcal Jv)$ in $V_4\oplus W_4$. There are $2k$ skew
+pairs of entry $-1$, giving Pfaffian $+1$.
+
+For $k=1$ write $[a,b]=a^\mathsf{T}J b$. The local factor in
+one generation, suppressing the site argument, is
+\begin{equation}
+ 8\left(\|u(x)\|^2\|v(x)\|^2+
+   \sum_m\left|\sum_i[\widetilde u^{im},v^i]\right|^2+
+   \sum_m\left|\sum_i(u^{im})^\dagger v^i\right|^2\right).
+ \label{eq:squares}
+\end{equation}
+The first term comes from $m=5$ in \eqref{eq:singlet}.
+Moving 5 into one of the first two pairs gives four equal
+orientations. With $s=\mathcal Ju,w=\mathcal Jv$ their remaining
+sum divided by eight is
+\[
+ \sum_{k,m,j}\left(
+   [\widetilde u^{km},v^k][s^{mj},w_j]
+  -[\widetilde s^{km},v^k][u^{mj},w_j]\right).
+\]
+Using $\widetilde s=J\bar u$ and antisymmetry yields the two
+squares. A permutation of colours embeds the positive doublet
+example in this subgroup.
+
+For general $k$ the sign of a power requires care. On covectors
+put $\alpha^\#(z)=-\overline{\alpha(\mathcal Jz)}$, extended
+multiplicatively on exterior products. For the component
+evaluations $\alpha_i,\beta_j$ on $E,V_4$ at site $x$ put
+\[
+ B_x=\tfrac12\sum_i\alpha_i\wedge\alpha_i^\#,\qquad
+ C_x=\sum_j\beta_j\wedge\beta_j^\#,\qquad
+ \Lambda_{xm}(u,v)=\sum_i[\widetilde u^{im}(x),v^i(x)] .
+\]
+The mixed form lies in $E^*\wedge V_4^*$. On the null spaces
+the operator \eqref{eq:singlet} has polynomial
+\begin{equation}
+       \Ocal_g(x)/8=B_x\wedge C_x
+                      -\sum_m\Lambda_{xm}\wedge\Lambda_{xm}^\# .
+ \label{eq:forms}
+\end{equation}
+Evaluate on $(u,\mathcal Ju,v,\mathcal Jv)$ to recover
+\eqref{eq:squares}. Complex polarization first in $u$ then in
+$v$ determines every entry, since both sides have two arguments
+in $E$, one in $V_4$ and one in $W_4$.
+
+Sum over sites and expand the $k$th power. For a term with $r$
+mixed factors, let $\Lambda_z=\sum_i z_i\Lambda_i$ with $i=(x,m)$
+and independent unit circular complex Gaussians $z_i$.
+The Gaussian moments and commutativity of two-forms give
+\[
+ \left(-\sum_i\Lambda_i\wedge\Lambda_i^\#\right)^r
+ =\frac{(-1)^r}{r!}\E\left[\Lambda_z^r\wedge(\Lambda_z^\#)^r\right].
+\]
+The other $k-r$ factors have nonnegative coefficients times
+$\alpha\wedge\alpha^\#\wedge\beta\wedge\beta^\#$.
+Orthogonalize the $\beta$'s, gaining a squared determinant.
+Modulo those occupied columns write the mixed form on the remaining
+orthonormal $V_4^*$ columns as $\sum_{j=1}^r a_j\wedge b_j$.
+Each power supplies $r!$ times the product of those columns.
+Pairing with the conjugate columns costs one minus sign per column
+from exchanging $b_j$ and $a_j^\#$, cancelling $(-1)^r$.
+The remaining $E^*$ volume consists of $k$ factors
+$\ell_j\wedge\ell_j^\#$. Orthogonalize these pairs successively.
+The span already used is invariant under $\#$, so the factor
+obtained is a product of squared residual norms. All paired
+orthonormal volumes have the same orientation by the Pfaffian
+identity. This proves nonnegativity, also for nonnegative
+site weights absorbed into the factors.
+
+\subsection{Proof of the integral assertion}
+
+The positive doublet witnesses of \eqref{eq:doublet} extend by
+continuity to open subsets of the symplectic slice at strict cap.
+All other contributions on that slice are nonnegative by
+\eqref{eq:forms}. Translation permits a prescribed site at $k=1$.
+For the vacuum the same polar pairing and the open neighbourhood
+of the identity give positivity.
+
+For any of these masked gauge integrands $F$ let
+$b(g)=\Re\langle\Phi_0,(\wedge^2g)\Phi_0\rangle$ and
+$z(t)=\int e^{tb(g)}\dd g$. Gauge the scalar to $\Phi_0$ at each
+vertex using invariance of $F$ and of Haar measure. This gives
+\[
+ \frac{\int F(U)\mathcal G_t(U)\,\dd U}{z(t)^{|E|}}
+   =\int F(U)\prod_e \frac{e^{tb(U_e)}}{z(t)}\,\dd U_e .
+\]
+The single-link law concentrates on the maximizers $b=1$ as
+$t\to+\infty$. These are exactly $\Sp(4)$, and invariance under
+left multiplication by this subgroup fixes its limit to normalized
+subgroup Haar measure. The only possible discontinuities of the
+bounded integrand are on the mask boundary, of Haar measure zero
+there by analyticity of the squared chord and its zero value at
+the identity. Thus the limit is strictly positive in both cases.
+The original finite numerators before division by $z(t)^{|E|}$
+are entire in $t$ by boundedness of the hopping action.
+They are nonzero for all sufficiently large real $t$ and can have
+only finitely many zeros in the remaining compact interval.
+This proves Theorem~\ref{thm:probe}.
+
+\section{Global selection and a local Ward measurement}
+\label{sec:ward}
+
+Let $d=(3,3,3,1,1,1)$, ordered by generation first within the
+tens, then within the conjugate fives. Let $m$ be the six-vector
+of creations minus removals in a homogeneous field word $F_m$.
+On the cap of Theorem~\ref{thm:global} put $\nu=I_{\five}$.
+The ket has relative occupation $\nu d$ above the reference,
+so the matrix element of $F_m$ vanishes unless $m=-\nu d$.
+This also holds for arbitrary scalar gauge factors.
+
+\subsection{Which integer survives integration?}
+
+The exact fitted block map at
+\pdfp{953}{Eqs.~(118.13)--(118.17)} intertwines the six
+\emph{relative} occupation numbers. Indeed the cell permutation
+and both transported spin matrices act within the two species
+and the three copies. The fitted wave matrix commutes with the
+independent determinant-one signed permutation groups by
+\pdfp{1068}{the generation symmetry of Sec.~129}. The diagonal
+sign flips kill off-diagonal entries and the cycles equate the
+three diagonal entries. The adjoint of the discarded-volume
+inclusion removes precisely the difference of the reference
+occupations in each slot, or gives zero. Scalar factors do not
+alter the grade. Hence if $B_{s,j}$ counts occupation relative
+to the plus slots at resolution $s$, the finite kernel $C_f$
+obeys $B_{s,j}C_f=C_f B_{s+1,j}$. Substitution of creation and
+removal variables respects the same grading. These equalities
+hold before summing over the other integration variables.
+
+The integer in this statement labels the incoming contribution.
+On compatible links the invertible compression of
+\pdfp{968}{Lemma~119.2} also matches the ranks of comparison
+projectors. Actual incoming links can differ from their clipped
+comparison. There is no reason to infer equality of every bare
+rank with the rank calculated anew at a randomly drawn coarse
+field. See the \subnote{transfer.md}{kernel calculation} and the
+\subnote{running.md}{running symbols} for the distinction.
+
+For a diagnostic reweighting by $e^{i\theta\nu}$ and a rotation
+$\mathcal R_\lambda$ giving $e^{i\lambda\cdot m}$ on $F_m$, one has
+\begin{equation}
+ Z_\theta(\mathcal R_\lambda F)=Z_{\theta-\lambda\cdot d}(F),
+ \qquad Z_\theta(1)=Z_0(1).
+ \label{eq:theta}
+\end{equation}
+A common phase has coefficient twelve, and charges $(1,-3)$
+on the two representations have coefficient zero. Wherever the
+vacuum denominator is nonzero its susceptibility under this
+reweighting vanishes. The common rotation $-\theta/12$ absorbs
+the angle into the insertion. This is a finite massless chiral
+selection rule and has no implication for a pure Yang--Mills
+susceptibility. Every proper nonempty subset of the three generation
+singlets has zero expectation. The connected three-singlet cumulant
+is consequently the full reading. Existence of fixed-resolution
+limits for local even words in \pdfp{1003}{Sec.~124} is a separate
+issue from normalization of point fields. The point basis of
+\pdfp{1023}{Sec.~126.1} ends at dimension five. Even a single
+four-fermion singlet has engineering dimension six.
+
+\subsection{An exact contact identity}
+
+Choose one generation $g$ and one representation $R$ with
+$c_R=3$ or $1$. Write $A_f$ for multiplication by the site
+function $f$ in these slots and by zero on the others, and put
+\[
+ J_f=\dd\Gamma((1-P)A_f P),\quad
+ q_R(f)=\Tr((P-\Proj)A_f),\quad
+ \mathcal O=\prod_{j=1}^3\Ocal_j(x_j).
+\]
+Here $\dd\Gamma$ denotes the one-particle derivation of the exterior
+algebra. Use linear extension for complex $f$. In the occupied
+wedge $\dd\Gamma(A_f)$ contributes $\Tr(PA_f)$ plus $J_f$,
+whereas on the bra it contributes $\Tr(\Proj A_f)$. Commuting
+it through $\mathcal O$ gives $-c_R f(x_g)\mathcal O$. Therefore
+\begin{equation}
+ \langle\Omega_+,\mathcal O J_f\Psi\rangle
+ =[c_R f(x_g)-q_R(f)]\,\langle\Omega_+,\mathcal O\Psi\rangle .
+ \label{eq:contact}
+\end{equation}
+A gauge-only spectator has no contact term. This is the finite
+replacement of \pdfp{1134}{Sec.~139.6}. It contains differences of
+$f$ since $(1-P)A_f P=(1-P)[A_f,P]P$. A calibrated continuum
+point current would require additional matching.
+
+The clover of that section pairs $01$ with $23$, $02$ with $13$
+and $03$ with $12$ with signs $+,-,+$. Its fundamental product
+uses $-\Re\tr(XY)/5$. On \eqref{eq:unit} the stripped contraction
+is $\sin^2\phi/5$. Summing over the $N^4$ gauge sites with factor
+$5/(4\pi^2)$ gives $(\sin\phi/\phi)^2$. More strongly, multiply
+direction-one links by $\exp(i\delta(-1)^{y_0+y_1}A)$.
+Every matter hop is unchanged by pair cancellation. The $01$
+plaquettes now have angles $\phi\pm2\delta$. The four clover
+leaves give their mean sine $\sin\phi\cos(2\delta)$.
+The bare clover sum thus changes by $\cos(2\delta)$ with the
+entire projector fixed, still in the strict cap at small $\delta$.
+The integer and this pseudoscalar are different finite observables.
+
+\subsection{Where is the zero mode?}
+\label{sec:profile}
+
+On the fixed field \eqref{eq:unit} put $a=1/n$ and
+$z_x=a(x+\mathbf1/2)$. In each oriented plane $(s,t)$ define
+\begin{align}
+ \phi_0(s,t)&=2^{1/4}\sum_{l\in\Z}(-1)^l
+   e^{2\pi i(l+1/2)t-\pi(s+l+1/2)^2},\nonumber\\
+ \chi(z)&=e_4\,\phi_0(z_0,z_1)\phi_0(z_2,z_3),
+ &d_0(z)&=|\chi(z)|^2. \label{eq:lll}
+\end{align}
+Here $e_4$ is the last spin component. Fourier orthogonality and
+unfolding give norm one. The seams are
+$\phi_0(s+1,t)=-e^{-2\pi i t}\phi_0(s,t)$ and
+$\phi_0(s,t+1)=-\phi_0(s,t)$. With
+$D_s=\partial_s,D_t=\partial_t+2\pi i s$, sampling
+$S_a f(x)=a^2 f(z_x)$ gives exactly
+$T_jS_a f=S_a e^{aD_j}f$ in the $(1,1)$ block.
+Write $L=D_s+iD_t$, $R=D_s-iD_t$ in each plane, now using
+$L$ for a raising operator. Then $R\phi_0=0$,
+$[R,L]=-c$ with $c=4\pi$ and $\gamma_t e_4=-i\gamma_s e_4$.
+Consequently $\mathcal D\chi=\sum_j\gamma_jD_j\chi=0$ and
+$-\sum_j D_j^2\chi/2=2\pi\chi$.
+
+For $V_4=L_1^4+L_2^4$ on the two planes, a counting-normalized
+null vector satisfies, up to phase,
+\begin{equation}
+ u_n=S_a(\chi+a^2\psi)+O_{\ell^2}(a^4),
+ \qquad \psi=\frac{V_4}{96c}\chi .
+ \label{eq:approx}
+\end{equation}
+To verify the error, expand the shifts on smooth sampled functions.
+The upper component of $H$ on lower input is
+$a\mathcal D+a^3 E+O(a^5)$, $E=\sum\gamma_jD_j^3/6$.
+In one plane
+$D_s^3-iD_t^3=(L^3+LR^2+RLR+R^2L)/4$,
+and $RL^4\phi_0=-4cL^3\phi_0$. Thus
+$\mathcal D\psi=-E\chi$. Acting on the trial in \eqref{eq:approx}
+with $H-(1-2\pi a^2)$ leaves a sampled smooth lower spinor
+times $a^4$ plus $O_{\ell^2}(a^5)$. On any sampled smooth lower
+spinor $1-P$ has norm action $O(a)$, since $H-1$ does and the
+negative band is separated from 1. Applying $1-P$ to the residual
+and inverting on this band therefore costs only $O(a^5)$.
+Projecting to $\ran P$ leaves at most this much upper component.
+The paired singular bound of Sec.~\ref{sec:onto} now costs one
+power of $a$, proving the error in \eqref{eq:approx}.
+The correction is orthogonal to $\chi$ by oscillator levels,
+and quadrature errors in inner products of smooth sections decay
+faster than any power by periodicity.
+
+Let $I_n=n^4\sum_x\rho(x)^2$, $p_n(x)=\rho(x)^2/\sum_y\rho(y)^2$.
+The norm estimate gives a uniform pointwise $O(a^2)$ error for
+$a^{-2}u_n-\chi$ after identifying the site sample.
+Thus $n^4p_n(x)\to d_0(z_x)^2/I_0$ uniformly, with
+$I_0=\int d_0^2$. Both independent generation positions and
+their relative Fourier modes can now be probed without $D_\perp$.
+
+For one plane the Fourier coefficient of $|\phi_0|^2$ at
+$(p,q)$ is
+\[
+ D_{pq}=(-1)^{p+q+pq}\exp[-\pi(p^2+q^2)/2].
+\]
+Indeed the $t$ integral fixes the difference of two summation
+indices and the $s$ integral unfolds a shifted Gaussian.
+Since $R\phi_0=0$, the fourth power of $\partial_s+i\partial_t$
+on $|\phi_0|^2$ equals $\bar\phi_0 L^4\phi_0$.
+With $B=(\sum_l e^{-\pi l^2})^2$, Parseval gives
+\[
+ I_n=B^2+\frac{\pi^3 B}{3n^2}
+       \sum_{p,q}\Re(p+iq)^4 e^{-\pi(p^2+q^2)}+O(n^{-4}).
+\]
+The two coefficients are $1.3932039297$ and $1.7468372848$.
+The \subnote{profile.md}{higher-order calculation} gives
+$-0.6455697134$ at order $n^{-4}$. It also supplies the explicit
+smooth corrector needed to justify that next term.
+
+\subsection{A translation-invariant measurement}
+
+For $g'\ne g$ and $f_k(x)=e^{2\pi i k\cdot z_x}$ with fixed
+nonzero integer $k$, define
+\begin{equation}
+ W_n(k)=\frac{\sum_{\mathbf x}\bar f_k(x_{g'})
+      \langle\Omega_+,\mathcal O J_{f_k}\Psi\rangle}
+     {c_R\sum_{\mathbf x}\langle\Omega_+,\mathcal O\Psi\rangle},
+ \qquad P_n(k)=\sum_x p_n(x)f_k(x).
+ \label{eq:ratio}
+\end{equation}
+The three sites in $\mathbf x$ are summed independently. On our
+links $q_R(\delta_x)=c_R/n^4+O(e^{-\eta n})$ uniformly for
+some $\eta>0$. Indeed truncate the expansion of $P$ in powers
+of $1-H^2/49$ after $\lfloor(n-2)/2\rfloor$ terms.
+The spectral tail is exponentially small. Every retained diagonal
+word has length less than $n$, hence zero net displacement on the
+cover. The magnetic translation rules reduce it to a constant
+independent of origin. Its exact mean follows by rank.
+Therefore \eqref{eq:vertex} and \eqref{eq:contact} give
+\begin{equation}
+ W_n(k)=|P_n(k)|^2-\frac{q_R(f_k)}{c_R}\overline{P_n(k)}
+       =|P_n(k)|^2+O(n^4e^{-\eta n}).
+ \label{eq:shape}
+\end{equation}
+At $k=0$ the two exact terms cancel. The second generation in
+\eqref{eq:ratio} supplies a position reference without marking an
+absolute site.
+
+Define $A=\sum_p e^{-\pi(p-1/2)^2}$,
+$C=\sum_p(-1)^pe^{-\pi p^2}$ and
+$S=\sum_p(-1)^p p^2 e^{-\pi(p-1/2)^2}$.
+The two equal-length diagonal modes give distinct limits.
+\begin{align}
+ W_n(1,0,0,0)&=w+O(n^{-2}),\qquad
+          w=e^{-\pi/2}(AC/B)^2=0.1039397882\ldots,\nonumber\\
+ W_n(1,0,1,0)&=w^2+O(n^{-2}),\nonumber\\
+ W_n(1,1,0,0)&=n^{-4}\big(\pi^3 e^{-\pi/2}S^2/B\big)^2
+                  +O(n^{-6}). \label{eq:modes}
+\end{align}
+For the axis, convolution of two $D_{pq}$ gives
+$-e^{-\pi/4}AC$. For the diagonal in one plane the sign is
+$-(-1)^{p+q}$, and reflection $p\mapsto1-p$ kills the leading
+sum. At order $a^2$ each density coefficient acquires the relative
+multiplier $\pi^3\Re(p+iq)^4/12$ by \eqref{eq:approx}.
+Only $-6p^2q^2$ survives the two alternating sums, and both
+factors in the convolution contribute equally. Normalization
+corrections multiply a vanishing leading term.
+The other diagonal factorizes over planes.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$n$ & $I_n$ & $|P_n(1,0,0,0)|^2$ & $n^4|P_n(1,1,0,0)|^2$\\
+\midrule
+10 & 1.410499949 & 0.10997999 & 1.102837\\
+12 & 1.405266717 & 0.10818880 & 1.149702\\
+16 & 1.400010972 & 0.10635908 & 1.197448\\
+Limit & 1.393203930 & 0.10393979 & 1.260005\\
+\bottomrule
+\end{tabular}
+\end{center}
+The \subnote{finite/README.md}{matrix calculation} tests the
+profile term in \eqref{eq:shape}, using a polynomial inverse square
+root and a lower-spin solve. The trace term is bounded analytically.
+The $n=6$ control reproduces the dense matrix result.
+These limits are conditioned on a fixed smooth field. Averaging
+\eqref{eq:orbit} over translations realizes the same ratio of
+finite integrals in the order of limits first $j\to\infty$ then
+$n\to\infty$. No exchange of limits with the original gauge
+integration is inferred.
+
+\section{A finite holonomy test of the measure}
+\label{sec:holonomy}
+
+A global unit section of a determinant line does not make its
+connection flat. The distinction matters for the integrability
+condition in \cite[Sec.~6]{luscher}. We give a nonconstant example
+on the \emph{same} component as the twelve-fermion insertion.
+
+For the occupied projection let $\Psi$ be a local unit section,
+$\mathcal A=i\langle\Psi,\dd\Psi\rangle$, and
+$\mathcal B=\dd\mathcal A=i\Tr P\,\dd P\wedge\dd P$.
+The curvature follows by differentiating an orthonormal frame.
+Let $\dot Q=[\dot P,P]Q$, $Q(0)=1$. This transports the range
+with zero instantaneous connection in the transported basis.
+Its induced exterior action gives, for a closed path and a
+single-valued section,
+\begin{equation}
+ \det(1-P_0+P_0 Q(1))=e^{i\oint\mathcal A}.
+ \label{eq:integrability}
+\end{equation}
+For an endpoint identified by a gauge transformation undo that
+transformation first. In \pdfp{940}{Eq.~(117.15)} the occupied
+expectation of the off-diagonal commutator vanishes, leaving
+precisely the connection scalar. Closed chains of auxiliary
+\emph{frame} changes in \pdfp{938}{Eq.~(117.10)} have fixed links.
+The paths below change the links themselves.
+
+\subsection{One magnetic plane}
+
+Use one weight with flux $\alpha=2\pi/n^2$ in $01$ and zero flux
+in $23$. Write $q=n^2$ for the magnetic plane dimension. At free
+momenta $p=(p_2,p_3)$ the matrix $H(p)$ has dimension $4q$.
+With $P(p)$ its positive band put
+\[
+ b(p)=i\tr P(p)[\partial_2P(p),\partial_3P(p)],\quad
+ f(\theta,\psi)=\frac1{n^2}\sum_{j,l=0}^{n-1}
+ b\left(\frac{2\pi(j+1/2)+\theta}n,\frac{2\pi(l+1/2)+\psi}n\right).
+\]
+Here $f$ is the curvature coefficient in the two physical holonomy
+angles. The factor $n^{-2}$ comes from the two differentiations.
+
+\begin{lem}
+For each $n\ge8$, the mean of $f$ is $1/(2\pi)$ and $f$ is
+nonconstant.
+\end{lem}
+\begin{proof}
+Introduce a second small rational flux $\beta/(2\pi)$ with
+independent auxiliary twists, quantizing free Fourier modes by
+\[
+ e^{i(r_2p_2+r_3p_3)}\longmapsto
+          e^{-i\beta r_2r_3/2}T_2^{r_2}T_3^{r_3}.
+\]
+Denote this map by $Q_\beta$. The magnetic commutation rule gives
+\[
+ Q_\beta(A)Q_\beta(B)
+ =Q_\beta(AB+\beta C(A,B))+O(\beta^2),\quad
+ C(A,B)=-\tfrac i2(\partial_2 A\,\partial_3 B-\partial_3 A\,\partial_2 B).
+\]
+The error follows by the quadratic Taylor bound on each phase
+and the summable Fourier moments of the two smooth symbols.
+Each term of $H$ uses one direction, so the magnetic matrix
+is exactly $Q_\beta(H)$. On a common positive spectral contour
+use $A=z-H$ and $R=A^{-1}$. The approximate resolvent
+$Q_\beta(R-\beta R C(A,R))$ has residual $O(\beta^2)$
+uniformly in the auxiliary denominator and twists. The gap of
+Sec.~\ref{sec:flux} makes the actual resolvents uniformly
+bounded on the contour. Integrating gives
+$P_\beta=Q_\beta(P+\beta P_1)+O(\beta^2)$.
+Idempotence implies
+\[
+ P_1-PP_1-P_1P=C(P,P),\qquad \tr P_1=b(p).
+\]
+For the first identity the quantization of the difference has
+norm $O(|\beta|)$. Its squared Frobenius norm divided by auxiliary
+dimension and averaged over twists is the integrated squared
+symbol norm by Fourier orthogonality. For the second, take the
+two diagonal blocks and use $\tr C(P,P)=0$.
+Taking the normalized trace derivative in Theorem~\ref{thm:flux}
+gives
+\[
+ \frac1q\int b(p)\frac{\dd^2p}{(2\pi)^2}=\frac{\alpha}{4\pi^2}.
+\]
+Since $q\alpha=2\pi$, the mean of $f$ is $1/(2\pi)$.
+
+For nonconstancy put $z=e^{i\theta},w=e^{i\psi}$. The full
+finite matrix has entries algebraic over $\C(z,w)$, allowing
+$n$th roots. So does its positive projector as a germ at a
+generic real point. Split the characteristic polynomial and use
+the interpolation polynomial taking value 1 on distinct positive
+eigenvalues and 0 on distinct negative ones. On a real open patch
+of maximal distinct eigenvalue count, Hermitian diagonalizability
+justifies the formula even with persistent multiplicities.
+This gives the analytic spectral projector there, hence its
+complex germ.
+
+Over a finite algebraic extension write $P=VL$, $LV=1$ by
+choosing independent columns and an invertible minor.
+Differentiation gives
+\[
+ \tr P\,\dd P\wedge\dd P
+ =\tr(\dd L(1-P)\wedge\dd V)
+ =\dd\tr(L\,\dd V),
+\]
+since $\dd L\,V=-L\,\dd V$ and the trace of the wedge square of
+a matrix one-form vanishes. Constant nonzero $f$ would make
+this a nonzero constant times $\dd z/z\wedge\dd w/w$.
+Taking the field trace back to $\C(z,w)$ and dividing by the
+degree gives a rational primitive, since differentiation extends
+uniquely through algebraic equations in characteristic zero.
+But the coefficient of $z^{-1}w^{-1}$ in
+$\partial_z B-\partial_w A$ is zero for rational $A,B$ in the
+iterated Laurent expansion $\C((z))((w))$. The logarithmic
+two-form has coefficient one. This contradiction proves the claim.
+\end{proof}
+
+\subsection{The surviving harmonic}
+
+On \eqref{eq:unit} multiply the fine links in directions $2,3$ by
+$e^{i\theta D/(2n)},e^{i\psi E/(2n)}$ respectively, with
+\[
+ D=B-A=\diag(0,1,-1,0,0),\qquad E=\diag(1,0,0,2,-3).
+\]
+All plaquettes are unchanged. Period shifts in angle are periodic
+gauge transformations. A weight with zero first flux has zero
+curvature, since reflecting its free 0-axis and using spin
+$\gamma_*\gamma_0$ maps $H$ to $-H$ without changing the angles.
+Complementary band curvatures sum to zero. A weight with
+equal first and second flux has zero $D$ charge.
+The remaining nontrivial contributions are
+\[
+ \begin{array}{c|rrr}
+  \text{weight}&\text{first flux}& D&E\\\hline
+ 13&1&-1&1\\
+ 24&-1&1&2\\
+ 25&-1&1&-3
+ \end{array}
+\]
+and $\bar2$ has zero $E$ charge. Negative flux gives
+$-f(-\theta,-\psi)$ by spin conjugation. Pulling back by the
+two charges, the three-generation coefficient is
+\begin{equation}
+ \mathcal B_{\theta\psi}
+ =3[-f(-\theta,\psi)-2f(-\theta,-2\psi)+3f(-\theta,3\psi)].
+ \label{eq:curv}
+\end{equation}
+The mean cancels by the polarized cubic trace. A quarter turn in
+the free plane preserves $f$ by the spin rotation and permutation
+of antiperiodic momenta. Hence some nonzero Fourier coefficient
+has nonzero frequency in $\psi$. At the smallest such absolute
+frequency only the first term in \eqref{eq:curv} contributes.
+This proves that the coefficient is not identically zero at
+any finite $n\ge8$. By real analyticity its nonzero set is open
+and dense. Arbitrarily near the original field one can take small
+rectangles on which its integral has magnitude strictly between
+zero and $2\pi$. Equation~\eqref{eq:integrability} then has
+equal, nonunit sides.
+
+The size of the residual is bounded. In the single-plane calculation
+the spectral gap is at least $\sqrt{1-5\alpha}>0.7$.
+For $|\mathrm{Im}\,p_i|\le\sigma=\log(5/4)$ the norm change is
+at most $2(e^\sigma-1)=1/2$ by the two complementary spin
+projections in each free hop. On the imaginary spectral axis
+$it$ the resolvent bound is $(7/2)/\sqrt{0.7^2+t^2}$ by
+the resolvent identity. Integrating the difference from the
+real-momentum resolvent gives $\|P\|\le9/4$, and differentiating
+once gives $\|\partial_jP\|\le(7/2)^2 e^\sigma/(2\cdot0.7)<11$.
+Thus $|b|\le2200 n^2$ on the strip. Only Fourier indices divisible
+by $n$ survive the finite momentum grid. Contour displacement
+and geometric summation with $r_n=(4/5)^n$ give
+\[
+ \|\mathcal B_{\theta\psi}\|_\infty
+ \le 158400\,n^2\,\frac{r_n}{(1-r_n)^2}.
+\]
+This estimate concerns the specific family above. A small residual
+on it cannot verify a measure on arbitrary histories.
+
+\section{What remains open}
+
+The microscopic clause of the chiral construction admits nonzero
+integer charge and the precise change of fermion number required
+by the three generations. Two distinct mechanisms show that the
+charged matrix element can be measured. One concentrates a gauge
+polynomial on an explicit orbit. The other uses a homogeneous
+nearest-neighbour scalar action and positivity on its stabilizer.
+The latter works at generic hopping strengths, even arbitrarily
+small positive ones at fixed cutoff. Analyticity is compatible with
+an isolated zero at exactly zero hopping.
+
+The open integral is concrete. It is the product of three singlets
+in \eqref{eq:singlet} against the original $\SU(5)$ gauge density,
+with no orbit or alignment factor. An estimate on its phase and
+its size relative to the vacuum denominator must be stable under
+the physical refinement and volume limits. The profile of
+Sec.~\ref{sec:profile} divides out $D_\perp$. It does not settle
+the renormalized weight. Neither a vacuum-angle family for pure
+Yang--Mills nor the flavour-singlet axial identity for massive
+Wilson quarks follows from this massless chiral result.
+
+\paragraph{Reproducibility and attribution.}
+The derivations, research notes and manuscript were developed
+with 6.3 astra. Sol implemented the matrix-free comparison.
+The \subnote{finite/README.md}{programs and numerical records}
+give dense checks through side 6 and larger checks through side 16.
+The numerical tables are diagnostics, independent of the integer
+proofs. Overlap fermion-number violation and auxiliary-vector
+pairings have substantial prior literature \cite{overlap,kikukawa}.
+This paper studies the specified convention, masks, insertions
+and finite limits. It does not assess priority for the general
+constructions.
+
+\begin{thebibliography}{99}
+\bibitem{formal}
+\release{SU5ExactJointTarget.lean}{\emph{SU5ExactJointTarget.lean}},
+November chiral release, commit \texttt{986dd35}.
+See also \release{YM/CF/Operator/Gap.lean}{the Wilson matrix}
+and \release{YM/CF/Operator/Series.lean}{the positive projector}.
+
+\bibitem{informal}
+\pdfp{927}{\emph{Continuum Yang--Mills Theory}},
+November release, commit \texttt{6ca21d9}, especially
+\pdfp{932}{Secs.~116--118}, \pdfp{956}{Sec.~119},
+\pdfp{1059}{Sec.~129} and \pdfp{1134}{Sec.~139.6}.
+
+\bibitem{yuan}
+X.-B. Yuan, \emph{Anomaly cancellation and the existence of
+gauge-invariant Weyl measures on the lattice},
+\href{https://arxiv.org/pdf/2612.01398\#page=57}{arXiv:2612.01398},
+especially Appendix E.4.
+
+\bibitem{fujiwara}
+T. Fujiwara, \emph{A numerical study of spectral flows of Hermitian
+Wilson--Dirac operator and the index theorem in Abelian gauge
+theories on finite lattices},
+\href{https://arxiv.org/pdf/hep-lat/0012007\#page=8}{hep-lat/0012007}.
+
+\bibitem{adams}
+D. H. Adams, \emph{On the continuum limit of fermionic topological
+charge in lattice gauge theory},
+\href{https://arxiv.org/pdf/hep-lat/0009026\#page=4}{hep-lat/0009026}.
+
+\bibitem{streda}
+T. Fukui and T. Fujiwara, \emph{Streda formula for the
+Hofstadter--Wilson--Dirac model in two and four dimensions},
+\href{https://arxiv.org/pdf/1609.02662\#page=5}{arXiv:1609.02662}.
+
+\bibitem{bpst}
+A. A. Belavin, A. M. Polyakov, A. S. Schwartz and Yu. S. Tyupkin,
+\emph{Pseudoparticle solutions of the Yang--Mills equations},
+\href{https://doi.org/10.1016/0370-2693(75)90163-X}{Phys. Lett. B
+\textbf{59}, 85 (1975)}.
+
+\bibitem{luscher}
+M. L\"uscher, \emph{Weyl fermions on the lattice and the non-abelian
+gauge anomaly}, \href{https://arxiv.org/pdf/hep-lat/9904009\#page=10}{hep-lat/9904009}.
+
+\bibitem{overlap}
+R. Narayanan and H. Neuberger,
+\emph{A construction of lattice chiral gauge theories},
+\href{https://arxiv.org/pdf/hep-th/9411108\#page=43}{hep-th/9411108}.
+
+\bibitem{kikukawa}
+Y. Kikukawa, \emph{On the gauge-invariant path-integral measure for
+the overlap Weyl fermions in 16 of $\mathrm{SO}(10)$},
+\href{https://doi.org/10.1093/ptep/ptz115}{Prog. Theor. Exp. Phys.
+\textbf{2019}, 113B03}, Sec.~5.2.
+\end{thebibliography}
+\end{document}

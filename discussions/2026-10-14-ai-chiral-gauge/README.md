@@ -6,6 +6,8 @@ This notebook records the Craig-focused part of a discussion begun on 13 October
 
 ## Chiral SU(5) on the November lattice
 
+[Topological sectors and anomalous insertions (PDF)](su5-topology/paper.pdf) · [Source](su5-topology/paper.tex) · [Small-loop holonomy](su5-topology/holonomy.md)
+
 [One unit of topology and a twelve-fermion insertion](su5-topology/README.md) addresses [issue 8](https://github.com/arivero/chatpublic/issues/8). An explicit Abelian field inside SU(5) has a surplus of nine occupied states in the tens and three in the conjugate fives. The calculation proves the finite index and gives a local singlet whose integral with a gauge probe is nonzero. [Matrix checks](su5-topology/finite/README.md) include reversal of one flux.
 
 ## October experiments
