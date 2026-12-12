@@ -1,0 +1,12 @@
+{
+  "n": 16,
+  "degree": 180,
+  "lower_interval_endpoint": 0.7545630739382974,
+  "cg_residual": 7.170799955217011e-12,
+  "projector_residual": 1.420003926441703e-11,
+  "I_n": 1.4000109720046985,
+  "scaled_c4": -1.0840204280844432,
+  "target_c4": -0.6455697134,
+  "first_mode_sq": 0.10635908155345394,
+  "diagonal_mode_sq_scaled": 1.1974475440885182
+}

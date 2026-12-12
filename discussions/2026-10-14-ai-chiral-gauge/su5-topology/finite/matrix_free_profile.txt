@@ -1,0 +1,35 @@
+Matrix-free profile check, 12 December 2026
+
+Run with at most two BLAS threads:
+  python3 -B matrix_free_profile.py 7 8 10 12 16 --degree 180
+
+The operator uses the same fine-link and seam rules as flux.py. A Chebyshev
+polynomial approximates (H^2)^(-1/2), and CG solves the lower-spin projector
+equation. No dense Wilson matrix is formed. JSON files record the occupied-
+projector residual and n^4 sum_x rho(x)^2. The n=6 control gives
+1.4392907794807284, matching the prior dense 1.439290779.
+
+ n    I_n                 n^4 (I_n-I_0-c_2/n^2)   ||P^- u||
+ 7    1.427750766083842   -2.648072798           5.62e-12
+ 8    1.419948430145763   -2.252112401           8.45e-12
+10    1.410499948923532   -1.723536245           5.32e-12
+12    1.405266716767496   -1.410616380           2.99e-12
+16    1.400010972004699   -1.084020428           1.42e-11
+
+Here I_0=1.3932039297 and c_2=1.7468372848 are the rounded analytic
+constants from profile.md. The scaled values move toward the predicted
+-0.6455697134 but are not close to it even at n=16. An O(n^-6) contribution
+is numerically significant. A quadratic extrapolation in 1/n^2 from
+n=10,12,16 gives -0.64147, a diagnostic sensitive to higher orders.
+
+For n>=9 the script uses the proven H^2 lower bound 1-20*pi/n^2 and the
+upper bound 49. For n=6,7,8 it uses a positive working lower endpoint 0.2;
+the approximate projector gives small residuals,
+but no analytic enclosure of the full spectrum is claimed. At n=7,
+increasing degree from 100 to 180 shifts I_n by 3.73e-7.
+
+The degree-180 records also include the first axial mode of normalized
+rho^2 and n^4 times the squared diagonal mode. Both are squared moduli.
+The n=16 values are 0.1063590816 and 1.1974475441. These estimate the
+profile terms in Eq. (4) of ward.md. The exponentially small trace term
+of the Ward ratio is not evaluated.

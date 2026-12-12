@@ -6,6 +6,13 @@
 
 The [twelve-fermion saturation calculation](saturation.md) gives an explicit local singlet with a positive amplitude on the displayed field and a nonzero finite gauge integral after multiplication by a gauge-invariant probe. The [small-torus check](finite/README.md) addresses the matrices numerically. A local current response, an integer rank defect, a nonzero inserted integral, and a nonzero continuum limit are four different questions.
 
+## Further results
+
+* [The three-to-one index relation](global.md) holds on **every** sufficiently small plaquette field at arbitrary periods. The proof compares the links to a two-colour subgroup. At fixed links it also treats the odd running dilations.
+* [The running symbols](running.md) preserve the finite flux count. [Uniform singular-value bounds](running-gap.md) control the pairing under small graph changes.
+* [The spatial profile](profile.md) gives the continuum density of the normalized saturated vertex on the prescribed field and two lattice corrections. [Independent matrix checks](finite/README.md#larger-sides-and-fourier-modes) reach matter side 16.
+* [An anomalous Ward identity with contact terms](ward.md) gives a translation-invariant current test. Two equal-length momenta have different limiting responses according to which flux planes they cross.
+
 ## Finite statement
 
 Take $n$ matter sites per axis and $N=2n$ gauge sites. Keep the two-link hops and all four antiperiodic seams of [§116, pp. 927–929][regulator]. Let $\tau$ be the gauge plaquette cap. For the links below:
