@@ -221,6 +221,10 @@ The [next construction](../blackboard/019_same_contact_two_sectors.md) uses the 
 
 [026](../blackboard/026_anomaly_and_conversion.md) and [paper v0.23](../manuscript/anomaly_conversion.tex) test the 26-coordinate warped target and give a larger one with matching chiral anomaly. A level fixed by three anomaly copies and the equal kinetic terms give the physical pion slope and a relation between three Goldstone vertices. The two conversion widths have octet-to-singlet ratio eight after phase-space correction when both channels open in the global-color model. Gauging the right color and trace directions to remove the nine added modes requires new chiral matter. Analytic work by 6.3 astra. The matrix elements on the vectorlike Dirac modes have scalar pole numerators. Parity and a mechanism for light masses are the following questions.
 
+## 12 December 2026 — parity and mass protection
+
+[027](../blackboard/027_parity_protection.md) and [paper v0.24](../manuscript/parity_protection.tex) treat a parity-invariant alternative to the scalar-pole construction. A doubled interval with nonlinear matter gives a pseudoscalar mass-sum rule and a relative rate test. The additional global axial discrete symmetry forbids the masses while preserving the probe currents. The analysis checks the mixed gravitational index, pure discrete constraints and simultaneous backgrounds via a continuous anomaly-free extension. This requires an explicit symmetry choice and does not determine the mass splittings. Analytic work by 6.3 astra. A local microscopic endpoint model remains separate.
+
 ## Ongoing note-taking convention
 
 ### Deferred radius calculation — historical request, 12 October 2026

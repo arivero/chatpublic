@@ -1,0 +1,230 @@
+\section{Parity, pseudoscalar conversion and a protected zero mass}
+\label{sec:parity-protection}
+
+The scalar poles of Eq.~\eqref{eq:conversion-sum} pose a parity
+problem. A scalar transition between two Dirac species requires the
+emitted field's parity to equal the product of their intrinsic parities.
+If both quark transitions emit the same parity eigenmultiplet, the
+singlet and octet have the same intrinsic parity. Their scalar
+transition cannot then emit an odd pion. Also an automorphism of
+$\mathfrak{su}(6)_L\oplus\mathfrak h_R$ cannot exchange the left
+flavor subalgebra inside a simple ideal with the independent right
+flavor ideal. We give a parity-invariant alternative.
+
+\subsection{Which fields are added?}
+
+Take equal bulk actions for $SU(6)_L\times SU(6)_R$ and break to
+$H_V=S(U(3)_C\times U(3)_F)$ diagonally at the infrared boundary.
+Interchange left and right under ordinary four-dimensional parity.
+All 35 axial generators are broken and give pseudoscalars, including
+the pions and a complex nine $D_-$. The 18 off-diagonal vector
+generators are also broken and give a complex scalar nine $D_+$.
+This makes 53 real coordinates. For the larger unbroken group
+$SU(6)_V$ the vector nine would be absent. The present construction
+needs only the smaller group to act linearly on the eighteen fermions.
+
+Let $u_L,u_R$ be the two ultraviolet Wilson matrices modulo common
+right multiplication by $H_V$. The combination $U=u_Lu_R^\dagger$
+is invariant under this redundancy and goes to $U^\dagger$ under
+parity. The level $-3$ functional of $U$ is parity invariant since
+the orientation and the five-form both change sign. It gives the
+same level $+3$ on conjugate flavor and the same charge-exchange
+slope as in Sec.~\ref{sec:anomaly-conversion}. The vector nine
+does not enter this functional alone.
+Writing $u_{L,R}=\exp[i(\Pi_+\pm\Pi_-)/f]$ to linear order,
+both signs of the off-diagonal modes now have kinetic contributions
+from two gauge blocks. A unit real axial or broken vector generator
+has decay constant $f$ of Eq.~\eqref{eq:warped-decay}.
+For their complex matrix units it is $\sqrt2 f$.
+
+\subsection{Realizing an eighteen with the same profiles}
+
+A full linear multiplet of dimension 18 containing the desired
+triplet and octet is unavailable for the doubled group. Below
+dimension 20 the nontrivial $SU(6)$ irreducibles are a six,
+a fifteen and their conjugates. None contains a flavor octet and
+a product nontrivial on both factors starts at 36.
+We retain an eighteen transforming linearly under $H_V$ and
+nonlinearly under the full group. This changes a physical assumption
+of Sec.~\ref{sec:warped-flavor}.
+
+At each $z$ let $w_s(z)$ transport from the common infrared end
+to $z$ for side $s=L,R$. It transforms as $g_s(z)w_s(z)h^\dagger$,
+$h\in H_V$. Define
+\[
+ B_{s,\mu}=w_s^\dagger(A_{s,\mu}+i\partial_\mu)w_s,\qquad
+ V_\mu=(B_{L,\mu}+B_{R,\mu})/2,\quad
+ A_\mu=(B_{L,\mu}-B_{R,\mu})/2 .
+\]
+The block-diagonal $V_H$ is an $H_V$ connection. The off-diagonal
+$V_D$ and all $A$ transform homogeneously. Use two spinors
+$\Psi_j\mapsto h\Psi_j h_F^\dagger$ with the masses and full
+zero-mode boundary conditions of Eq.~\eqref{eq:complete-eighteen}.
+The radial derivative is covariant since $h$ is independent of $z$.
+With mostly-minus signature and fifth kinetic term
+$-\bar\Psi_j\gamma^5\partial_z\Psi_j$, parity interchanges the fields
+by $\Psi_1\mapsto\gamma^0\gamma^5\Psi_2$,
+$\Psi_2\mapsto-\gamma^0\gamma^5\Psi_1$ at the reflected point.
+This preserves the radial kinetic term, reverses the signed bulk
+masses and gives ordinary parity on the Dirac zero mode.
+
+Use minimal coupling to $V_H$ on both indices. In the four-dimensional
+Dirac kinetic operator at each $z$ include
+\[
+ \gamma^\mu\big[V_{D,\mu}
+      +s_j A_{D,\mu}+s_j\mathcal T(A_{\pi,\mu})\big],
+ \qquad s_1=-1,\quad s_2=+1.
+\]
+The two off-diagonal matrices act on the six rows.
+For $A_\pi=A_\pi^a\bar t^a$ in the flavor block take
+\[
+ \mathcal T(A_\pi)=\sqrt{2/3}\,A_\pi^a
+        (|8,a\rangle\langle1|+|1\rangle\langle8,a|).
+\]
+This is the singlet--octet part of the anticommutator in the
+preceding section. It is covariant under $H_V$.
+All three homogeneous couplings and the omission of diagonal axial
+terms are choices. One axial insertion changes the fermion block,
+whereas two unbroken vector sources preserve it. Their fermion triangle
+therefore has zero trace. The three-copy pion normalization still
+comes from the specified anomalous sector.
+
+With $x^0=c_{\rm light}t_{\rm phys}$ the connections have inverse-length
+units. Integrating with the normalized $z^{-2}$ zero-mode density gives
+the vector and axial off-diagonal coefficients $C_\rho$ and the
+singlet--octet coefficient $\sqrt{2/3}C_\rho$, since all three use the
+same Dirichlet profile at zero virtuality. The signs $s_j$ give
+$\gamma^\mu\gamma^5$ for the axial matrix elements. The elastic electric
+source and the first vector couplings are unchanged. This realization
+is local in four dimensions but uses Wilson lines along the interval.
+A minimally coupled local five-dimensional realization of this
+nonlinear matter sector remains open.
+
+\subsection{Two poles with different mass dependence}
+
+For equal intrinsic parities the axial Ward identity replaces the
+bracket in Eq.~\eqref{eq:broken-pole} by
+\[
+ \gamma^\mu\gamma^5+
+ \frac{(M_i+M_f)k^\mu}{\hbar c_{\rm light} k^2}\gamma^5,\qquad
+ k=(p_i-p_f)/\hbar,\qquad M_i=m_i c_{\rm light}^2 .
+\]
+Its divergence vanishes by anticommutation of $\gamma^5$ with the
+Dirac matrices. With the same external matrix elements as before,
+use $c_8=1$ for an off-diagonal octet entry and $c_1=1/\sqrt3$.
+In a fixed field-phase convention take the scalar and pseudoscalar
+reduced couplings multiplying $1$ and $i\gamma^5$ to be
+\begin{align}
+ g_{qr}^{+}&=\frac{C_\rho c_r}{\sqrt2 F_\pi}(M_q-M_r),&
+ g_{qr}^{-}&=\frac{C_\rho c_r}{\sqrt2 F_\pi}(M_q+M_r),\qquad r=8,1,
+ \nonumber\\
+ g_{18\pi}^{-}&=\sqrt{\frac23}\frac{C_\rho}{F_\pi}(M_1+M_8)
+ \nonumber\\
+ &=\frac{g_{q8}^{-}-g_{q8}^{+}}{\sqrt3}
+     +g_{q1}^{-}-g_{q1}^{+}.
+ \label{eq:parity-sum}
+\end{align}
+Here $F_\pi=\hbar c_{\rm light} f$. The last relation tests the
+specified common coefficients. Symmetry alone permits changes in them.
+At equal nonzero masses the pseudoscalar residues survive even though
+phase space closes.
+
+For zero emitted mass the spin-averaged scalar and pseudoscalar traces
+give $(M_q+M_r)^2$ and $(M_q-M_r)^2$, respectively, before multiplying
+by the squared couplings. Thus for $M_q>M_r$ the partial energy widths
+satisfy
+\begin{equation}
+ \Gamma_r^+=\Gamma_r^-=
+ \frac{C_\rho^2 S_r M_q^3}{32\pi F_\pi^2}
+       \left(1-\frac{M_r^2}{M_q^2}\right)^3 .
+ \label{eq:parity-width}
+\end{equation}
+Their sum recovers Eq.~\eqref{eq:conversion-rate} and the relative
+octet and singlet weights remain $8:1$. At equal positive emitted
+rest energy $M_D$, if explicit breaking shifts only the phase space
+and spin traces at this order, the ratio becomes
+\[
+ \frac{\Gamma_r^-}{\Gamma_r^+}=
+ \frac{(M_q+M_r)^2[(M_q-M_r)^2-M_D^2]}
+      {(M_q-M_r)^2[(M_q+M_r)^2-M_D^2]} .
+\]
+For $M_r>0$ the pseudoscalar channel has the extra threshold
+suppression. All rate statements inherit the global-color and
+leading-order assumptions of Eq.~\eqref{eq:conversion-rate}.
+
+\subsection{A discrete symmetry that allows the currents}
+
+Let $\omega=e^{2\pi i/3}$. Impose a global axial $\mathbb Z_3$ by
+$\Psi_1\mapsto\omega\Psi_1$, $\Psi_2\mapsto\omega^{-1}\Psi_2$,
+leaving the Wilson fields invariant. Parity conjugates the generator
+to its inverse. In four dimensions the left and right modes have
+opposite charges. Every current above preserves this symmetry.
+A Dirac bilinear $\bar\chi_L\chi_R$ has charge one modulo three.
+A single-chirality Majorana bilinear also carries nonzero charge.
+Thus while this symmetry remains unbroken, the zero modes have no
+such mass. Small nonzero masses in Eq.~\eqref{eq:parity-sum} require
+breaking it, for instance by a small coefficient of charge $-1$
+on $\bar\chi_L\chi_R$ plus its conjugate. Such a coefficient can
+be $H_V$ invariant in each block. This protection is an added
+symmetry, and does not fix a hierarchy between its breaking parameters.
+
+For the anomaly check use the genuine rank-three bundles $C,F$ of
+$H_V$ with $c_1(C)+c_1(F)=0$, and an independent vector-number line
+bundle $N$. Put $E=(C\oplus F)\otimes F^*$.
+The left-handed Weyl list consists of $E N$ and its conjugate,
+both with axial charge one. In a continuous background the phase
+under the generator is governed by twice the spin Dirac index of
+$E N$. With $n=c_1(N)$,
+\[
+ \operatorname{ch}_2(E N)=
+ 3\operatorname{ch}_2(C)+9\operatorname{ch}_2(F)
+ -6n\,c_1(F)+9n^2 .
+\]
+On a closed spin four-manifold the integrated degree-four characters
+are integral, and the gravitational contribution is
+$18\int\widehat A_4$. The index is therefore a multiple of three,
+also for $H_V$ bundles that do not lift to separate special-unitary
+and trace factors. For a pure untwisted spin $\mathbb Z_3$ background
+the linear and cubic charge sums of the 36 Weyls are both 36,
+obeying the mod-three and mod-nine tests~\cite{HsiehDiscrete}.
+
+\paragraph{A check with simultaneous backgrounds.}
+Embed the axial transformation in an auxiliary $U(1)_A$ with a
+singlet scalar of charge 3. Add four heavy Weyl pairs, each a bundle
+and its conjugate with axial charges $(-3,-3)$:
+\[
+ C N,\quad F N^{-1},\quad F,\quad F .
+\]
+Their mixed axial term is $-6$ times the sum of their
+$\operatorname{ch}_2$'s, exactly cancelling $2\operatorname{ch}_2(E N)$.
+The axial-squared times vector terms cancel within each pair.
+The linear and cubic axial sums are now $-36,-612$. Add neutral
+pairs with axial charges $(1,2)$ twice, $(0,3)$ six times and
+$(6,6)$ once. These contribute $36,612$. All extra masses can be
+generated by integral powers of the charge-three scalar or its
+conjugate. The unequal-charge pairs can be grouped with reversed
+copies for parity. This construction checks anomalies and does not
+require those particles in the low-energy spectrum.
+
+For the connected product
+$K=H_V\times U(1)_N\times U(1)_A$ there is no remaining spin
+bordism obstruction in degree five. Indeed $BH_V$ is the circle
+bundle over $BU(3)^2$ with Euler class $c_1(C)+c_1(F)$.
+The Gysin sequence gives the polynomial ring modulo that primitive
+relation. Thus $H^*(BK,\mathbb Z)$ is free in even degrees and zero
+in odd degrees. In the spin Atiyah--Hirzebruch spectral sequence
+the only candidate in total degree five is $H_4(BK,\mathbb Z_2)$.
+The outgoing $d_2$ is dual to $\mathrm{Sq}^2$ on the three degree-two
+generators and removes the duals of their squares.
+The incoming $d_2$ from integral degree six uses reduction and the
+dual of $\mathrm{Sq}^2$~\cite{DGLBordism}. The mixed products
+$xy$ of distinct degree-two generators map to $x^2 y+x y^2$,
+and each second Chern class maps to $c_1c_2+c_3$ in its own bundle.
+These five images are independent modulo two and lift integrally.
+Thus the remaining five duals are hit. Restriction of this anomaly-free
+extension to the charge-three stabilizer covers simultaneous spin
+$H_V$, vector-number and axial $\mathbb Z_3$ backgrounds. We have
+not tested further quotients identifying centers or fermion parity,
+non-spin or parity-twisted backgrounds, or a proposed microscopic
+string completion. Spontaneous breaking of the discrete symmetry
+would also invalidate the mass protection.

@@ -4,17 +4,17 @@
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb,bm,booktabs,microtype}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
-\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.23, the pion anomaly and quark-lepton conversion}}
+\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.24, parity and fermion mass protection}}
 \setlength{\parskip}{3pt}
 \setlength{\emergencystretch}{2em}
 \title{Retained adjoint-fermion binding with explicit $\hbar$:\\
 recoil, quantum corrections and the whole-state current}
-\author{Research-notebook draft, version 0.23}
+\author{Research-notebook draft, version 0.24}
 \date{12 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study two fermionic endpoints bound to a retained adjoint fermion by regulated contacts. In a global-color model one pair interaction binds the endpoints directly in the even singlet while its direct contribution vanishes in the odd singlet. For equal masses the odd ground state stays bound at the first dimer threshold. At a specified small detuning we exhibit a factor of 50 in momentum where the fermion gives over 99 percent of the point rate in elastic scattering. For the same weak density probe the boson gives below 3.3 percent elastic and over 47 percent in accessible inelastic scattering. The hierarchy comes from a very diffuse boson. Equal attractive color couplings extend the result to the diquark and a triplet fermion. An additional three-body potential raises a lower triplet and the unwanted spin partners, predicting a magnetic transition centroid ratio of $5/3$. The static moments still disagree with point Dirac matching. Adding static Coulomb forces excludes the rate contrast at $\hbar/(mc_{\rm light}R)=0.01$ for the charge products tested. These are nonrelativistic results. An alternative warped gauge theory produces the two current profiles and all four label sets. A complete fermion multiplet eliminates an unwanted light tower and predicts a large broken-current transition despite the small first vector coupling. Matching the three-color pion anomaly requires a larger Goldstone space or extra anomalous matter. A completion gives a mass-difference rule for the conversion pole and an octet-to-singlet width ratio of eight after phase-space correction. Derivation from a microscopic string remains open.
+We study two fermionic endpoints bound to a retained adjoint fermion by regulated contacts. In a global-color model one pair interaction binds the endpoints directly in the even singlet while its direct contribution vanishes in the odd singlet. For equal masses the odd ground state stays bound at the first dimer threshold. At a specified small detuning we exhibit a factor of 50 in momentum where the fermion gives over 99 percent of the point rate in elastic scattering. For the same weak density probe the boson gives below 3.3 percent elastic and over 47 percent in accessible inelastic scattering. The hierarchy comes from a very diffuse boson. Equal attractive color couplings extend the result to the diquark and a triplet fermion. An additional three-body potential raises a lower triplet and the unwanted spin partners, predicting a magnetic transition centroid ratio of $5/3$. The static moments still disagree with point Dirac matching. Adding static Coulomb forces excludes the rate contrast at $\hbar/(mc_{\rm light}R)=0.01$ for the charge products tested. These are nonrelativistic results. An alternative warped gauge theory produces the two current profiles and all four label sets. A complete fermion multiplet eliminates an unwanted light tower and predicts a large broken-current transition despite the small first vector coupling. Matching the three-color pion anomaly requires a larger Goldstone space or extra anomalous matter. A completion gives a mass-difference rule for the conversion pole and an octet-to-singlet width ratio of eight after phase-space correction. A parity-invariant alternative has pseudoscalar residues proportional to mass sums and admits a discrete chiral symmetry protecting the zero modes. Derivation from a microscopic string remains open.
 \end{abstract}
 
 \paragraph{Research scope and provenance.}
@@ -25,6 +25,7 @@ This focused revision develops that selection. It does not identify a contact tr
 \input{retained_adjoint_hbar}
 \input{warped_flavor}
 \input{anomaly_conversion}
+\input{parity_protection}
 \input{supersymmetry_dictionary}
 \input{partial_compositeness_comparison}
 \input{sbootstrap_so32}
@@ -34,6 +35,12 @@ This focused revision develops that selection. It does not identify a contact tr
 \input{nine_dimensions}
 
 \section*{Reproducibility and review scope}
+Version 0.24 (6.3 astra) adds Sec.~\ref{sec:parity-protection}.
+The parity realization uses nonlinear matter and a specified set of
+axial coefficients. The symmetry and anomaly checks apply to the
+stated spin backgrounds. The auxiliary heavy spectrum is an existence
+construction for the anomaly test.
+
 Version 0.23 (6.3 astra) adds Sec.~\ref{sec:anomaly-conversion}.
 The anomaly restriction, extra right gauge block, current matching
 and tree-level decay tests are analytic. The anomaly level and the
@@ -105,6 +112,14 @@ The living source and PDF are in
 The research notebook records the model assumptions, source exposure, prior results and next task. The historical motivations include Schwarz's dual quark--gluon model~\cite{Schwarz}, with Seiberg duality~\cite{Seiberg} retained as a possible later connection. Neither reference proves the contact interaction or its intended string interpretation.
 
 \begin{thebibliography}{99}
+\bibitem{HsiehDiscrete} C.-T. Hsieh,
+\emph{Discrete gauge anomalies revisited},
+\href{https://arxiv.org/pdf/1808.02881#page=3}{arXiv:1808.02881},
+Eq.~(1.2).
+\bibitem{DGLBordism} J. Davighi, B. Gripaios and N. Lohitsiri,
+\emph{Global anomalies in the Standard Model(s) and Beyond},
+\href{https://arxiv.org/pdf/1910.11277#page=19}{arXiv:1910.11277},
+Eqs.~(3.15) and (4.32).
 \bibitem{LOTWZW} Y. Lee, K. Ohmori and Y. Tachikawa,
 \emph{Revisiting Wess--Zumino--Witten terms},
 \href{https://arxiv.org/pdf/2009.00033v2#page=9}{arXiv:2009.00033v2},

@@ -28,6 +28,7 @@ This is the exploratory level of the notebook. It contains user motivations, exp
 - [024 — Raising the competing triplet without changing the electric response](024_spin_selection.md)
 - [025 — A warped gauge theory for all four label sets](025_warped_flavor.md)
 - [026 — Can the quark–lepton conversion current coexist with the pion anomaly?](026_anomaly_and_conversion.md)
+- [027 — Parity, conversion and a protected zero mass](027_parity_protection.md)
 - [Idea bank — hypotheses, objections, next tests and revival conditions](ideas.md)
 
 Earlier exploratory constructions remain in [dual_qcd_cp2_s1.md](../dual_qcd_cp2_s1.md); the distinction between checked ingredients and an unconstructed model is recorded in [notes/state.md](../notes/state.md).
