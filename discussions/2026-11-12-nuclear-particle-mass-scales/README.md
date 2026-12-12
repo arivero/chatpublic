@@ -21,6 +21,10 @@ These [audit values](calculations/audit_output.txt) use AME2020 atomic tin masse
 - [Which nuclear pair survives the charged pion?](notes/phase_windows.md) Applying a common flavour-charge bound to the pion cuts the allowed phase range. Only Fe-58 and Ni-62 remain near the charm measurement if two different nuclear compositions must saturate. Extending the same bound to weak lepton channels fails.
 - [Can the light-mass proxy follow isospin?](notes/charm_isospin.md) Swapping the up and down masses tests the sign of a prediction independently of helium binding. A separate proposal tests the average and the splitting of the charm doublet.
 
+## Related alphaology discussion
+
+[The Z⁰ and neutral pion on the same width scale](notes/neutral_widths.md) traces the cubic rescaling to the June 2005 conversation and distinguishes two predictions for the measured two-photon channel.
+
 ## Contents
 
 | Path | Content |
@@ -77,6 +81,7 @@ python3 -I calculations/alpha_transfer.py > calculations/alpha_transfer_output.t
 python3 -I calculations/phase_windows.py > calculations/phase_windows_output.txt
 python3 -I calculations/plot_tin_tests.py
 python3 -I calculations/infrared.py > calculations/infrared_output.txt
+python3 -I calculations/neutral_widths.py > calculations/neutral_widths_output.txt
 ```
 
 The audit reads `data/ame2020_mass_table.csv` (built from `mass_1.mas20.txt` with `make_ame_csv.py`; the checksum is in `data/README.md`). The yield check needs the two unpacked ENDF/B-VIII.0 sublibraries named in `data/README.md`.

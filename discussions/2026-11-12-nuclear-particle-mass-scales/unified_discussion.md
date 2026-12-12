@@ -723,6 +723,8 @@ Three remarks follow.
 * The Higgs boson is the exception, in time and in energy. Its lifetime matches the nucleon crossing time and the rupture of the neck, and its width is a nuclear energy, of the size of the shell spacing $41\,A^{-1/3}$ MeV (8 MeV at $A = 132$) or of the binding per nucleon. The width is dominated by the bottom Yukawa coupling, $\Gamma(H \to b\bar b) = \frac{3\,G_F}{4\sqrt2\,\pi}\,M_H\,m_b^2$ at tree level, about 2.4 MeV with QCD corrections, so the quark placed among the alpha-cluster nuclei in section 1.2 controls this time.
 * The Z width, 2.5 GeV, is six times the 0.42 GeV offset of R2. The relation concerns the pole of the propagator, a parameter of the theory, and the mass of a single Z fluctuates far more than the offset.
 
+[The neutral-pion comparison](notes/neutral_widths.md) uses the total Z width divided by the cube of the Z mass. It gives separate predictions for a pion lifetime and a two-photon amplitude.
+
 ## 12. Catalogue of explanations
 
 Status is given under the working hypothesis. Sources: the 2003 text, the brief, replies A and B, the passes in this folder, and the literature of sections 7 to 10.

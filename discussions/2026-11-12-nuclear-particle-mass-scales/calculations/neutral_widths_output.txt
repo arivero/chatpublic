@@ -1,0 +1,7 @@
+PDG 2026 BW convention, independent errors, all widths in eV
+Cubic rescaling 8.093257 +/- 0.007479
+Ratio to listed total 1.036268, difference 2.36 sigma
+PrimEx combined 7.802 +/- 0.117171
+Match total: two-photon width 7.997999 +/- 0.007886, difference 1.67 sigma
+Match two-photon: two-photon width 8.093257 +/- 0.007479, difference 2.48 sigma
+Two-photon predictions differ by 0.095258 eV
