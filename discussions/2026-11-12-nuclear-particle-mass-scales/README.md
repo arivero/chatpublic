@@ -27,6 +27,8 @@ These [audit values](calculations/audit_output.txt) use AME2020 atomic tin masse
 
 Lowering the W mass at fixed Fermi constant pushes the quintic regime to the origin. Lowering the Higgs expectation value at fixed couplings keeps a chiral parent at fixed distance from the pole in mass-ratio units. The paper derives the threshold profiles and constructs a limiting spectrum where the charged and neutral cubic coefficients agree.
 
+[Where Υ(4S) lands](notes/upsilon.md) checks the historical plot against PDG 2026, removes the B-pair channel and tests a P-wave model with the correlated Belle and Belle II energy bins.
+
 ## Related alphaology discussion
 
 [The Z⁰ and neutral pion on the same width scale](notes/neutral_widths.md) traces the cubic rescaling to the June 2005 conversation and distinguishes two predictions for the measured two-photon channel. The [photon conversion calculation](notes/photon_conversion.md) tests the lepton mass dependence. The [anomaly amplitude](notes/pion_amplitude.md) and [radiative charged-pion decay](notes/charged_pion_current.md) give two further tests.
@@ -89,6 +91,7 @@ python3 -I calculations/plot_tin_tests.py
 python3 -I calculations/infrared.py > calculations/infrared_output.txt
 python3 -I calculations/neutral_widths.py > calculations/neutral_widths_output.txt
 python3 -I calculations/photon_conversion.py --figure > calculations/photon_conversion_output.txt
+python3 -I calculations/upsilon.py --figure > calculations/upsilon_output.txt
 ```
 
 The audit reads `data/ame2020_mass_table.csv` (built from `mass_1.mas20.txt` with `make_ame_csv.py`; the checksum is in `data/README.md`). The yield check needs the two unpacked ENDF/B-VIII.0 sublibraries named in `data/README.md`.

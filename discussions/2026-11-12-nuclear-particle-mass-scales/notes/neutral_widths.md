@@ -19,6 +19,8 @@ The [cubic and Sargent analysis](../cubic-sargent/README.md) follows the moving 
 
 **Source status — ok for the historical statements.** The public links establish this chain of references. They leave the wording of other alphaology conversations unresolved.
 
+The [bottomonium follow-up](upsilon.md) returns to the exception in post 141, including the first level above the open-bottom threshold.
+
 ## Which prediction does a two-photon measurement test?
 
 With the PDG 2026 running-width Breit–Wigner $M_Z=91.1879(20)$ GeV, total $\Gamma_Z=2.4955(23)$ GeV and $m_{\pi^0}=134.9768(5)$ MeV, define

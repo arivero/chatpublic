@@ -43,6 +43,10 @@ For a positive construction change the spectrum. In one complete generation with
 
 The [neutral-pion comparison](../notes/neutral_widths.md) still requires a relation between $F_\pi$, $v_F$ and the anomaly amplitude. With chirally broken QCD retained, the electroweak gauge bosons can acquire mass from the quark condensate, and the neutral Goldstone direction carrying the leading nonsinglet two-photon anomaly is absorbed in the degenerate Higgsless model. Section 9 explains why the pion cannot simply be carried to the symmetric endpoint.
 
+## An open-bottom control
+
+[The fourth Upsilon level](../notes/upsilon.md) moves from below the empirical Z cubic to above it as B pairs become accessible. The new decay is a P wave. Its threshold cube involves the B momentum. The note tests the channel dependence with Belle and Belle II data.
+
 ## Reproduce
 
 Run from this directory. The numerical calculation needs Python 3, SciPy and mpmath. Figures additionally need NumPy and Matplotlib. The PDF uses pdfLaTeX. The supplied figures suffice to rebuild it.
