@@ -1,0 +1,7 @@
+rho=3000, x=10, c=1
+F_F=0.995171330849; F_B=0.0399870912886
+off-diagonal strength F=0.00189108507909; B=0.0117352328998
+first vector s=2.40482605341; d=5.04677093268e-07
+coupling F/B=0.00088251890575; leading C/rho=0.00088296872628, C=2.64890617884
+archive max difference=0
+ODE root difference=2.59e-12; coupling ratio difference=1.42e-15

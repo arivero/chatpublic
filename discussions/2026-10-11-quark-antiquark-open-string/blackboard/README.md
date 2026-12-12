@@ -24,6 +24,7 @@ This is the exploratory level of the notebook. It contains user motivations, exp
 - [020 — A finite scattering window from a bound on the ground energy](020_scattering_window.md)
 - [021 — A shape test at all momenta and a sign test for the color interaction](021_positive_mixtures.md)
 - [023 — Can one interaction produce all four strings?](023_four_sectors.md)
+- [025 — A warped gauge theory for all four label sets](025_warped_flavor.md)
 - [024 — Raising the competing triplet without changing the electric response](024_spin_selection.md)
 - [022 — What if the charged endpoints feel each other?](022_coulomb_ceiling.md)
 - [Idea bank — hypotheses, objections, next tests and revival conditions](ideas.md)

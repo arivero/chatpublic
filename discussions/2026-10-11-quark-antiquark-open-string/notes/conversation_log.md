@@ -213,6 +213,10 @@ The [next construction](../blackboard/019_same_contact_two_sectors.md) uses the 
 
 [024](../blackboard/024_spin_selection.md) and [paper v0.21](../manuscript/spin_selection.tex) test an additional local three-body force that vanishes in the desired odd channels. A product of critical dimer solutions gives a lower bound on every other spin and color block. The proof works with a smooth cutoff at large separation. A positive spectator-independent pair penalty preserving both target states cannot remove the lower competitor under the stated assumptions. The three-body example preserves the four electric-density rates and predicts a ratio of two magnetic transition centroids. Static magnetic matching and the origin of the interaction remain open. Analytic work by 6.3 astra.
 
+## 12 December 2026 — the warped construction
+
+[025](../blackboard/025_warped_flavor.md) and [paper v0.22](../manuscript/warped_flavor.tex) return to the independent warped route. The model fixes both earlier profiles by kinetic terms and boundary conditions. Sol checked the radial amplitudes and the first vector mode against a second integration method. The representation change follows from the unwanted light modes of the projected adjoint. No string completion or binding of bulk fields by the contact interaction is asserted.
+
 ## Ongoing note-taking convention
 
 ### Deferred radius calculation — historical request, 12 October 2026

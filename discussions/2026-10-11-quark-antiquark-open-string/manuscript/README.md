@@ -1,5 +1,7 @@
 # Living research paper
 
+**12 December 2026 · 6.3 astra · version 0.22.** [A single warped gauge theory](warped_flavor.tex) derives the two profiles of 007, evaluates a vector pole and tests the fermionic spectrum. [Derivation](../blackboard/025_warped_flavor.md) · [Calculation](../calculations/warped_flavor/resonance.json)
+
 **12 December 2026 · 6.3 astra · version 0.21.** [Selecting the two spin-$1/2$ channels](spin_selection.tex) raises the competing spin and color branches in the global model. The same interaction predicts a ratio of inelastic magnetic centroids. A microscopic origin and the elastic magnetic moments remain unresolved. [Derivation](../blackboard/024_spin_selection.md) · [PDF](quark_diquark_lepton_meson.pdf)
 
 **12 December 2026 · 6.3 astra · version 0.20.** [Four sectors](four_sectors.tex) derives the color projections and what they cost in spin, magnetic moments and the ordering of the triplet levels. [Derivation](../blackboard/023_four_sectors.md)

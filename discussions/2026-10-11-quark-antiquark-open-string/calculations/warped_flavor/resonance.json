@@ -1,0 +1,41 @@
+{
+  "conventions": {
+    "rho": 3000,
+    "a": 0.0003333333333333333,
+    "x_Qz1_over_hbar": 10,
+    "c": 1,
+    "strength": "complete off-diagonal radial sum under the assumed density"
+  },
+  "form_factors": {
+    "F_F": 0.9951713308486835,
+    "F_B": 0.039987091288629706,
+    "F_F_sq": 0.9903659777431398,
+    "F_B_sq": 0.0015989674697252057,
+    "E_F_V_sq": 0.9922570628222342,
+    "E_B_V_sq": 0.013334200369520358,
+    "offdiagonal_F": 0.0018910850790944123,
+    "offdiagonal_B": 0.011735232899795152
+  },
+  "first_vector": {
+    "s": 2.404826053406833,
+    "d": 5.046770932683398e-07,
+    "coupling_F_raw": 0.00031688928242527614,
+    "coupling_B_raw": 0.359073647443048,
+    "coupling_ratio_F_over_B": 0.0008825189057504906,
+    "j_first_J0_zero": 2.404825557695773,
+    "leading_C": 2.6489061788392636,
+    "leading_C_over_rho": 0.0008829687262797546
+  },
+  "checks": {
+    "archive_F_F": 0.9951713308486835,
+    "archive_F_B": 0.039987091288629706,
+    "max_archive_difference": 0.0,
+    "mpmath_F_F": 0.9951713308486844,
+    "mpmath_F_B": 0.03998709128862972,
+    "mpmath_E_F_V_sq": 0.9922570628222351,
+    "ode_root_s": 2.404826053404243,
+    "ode_coupling_ratio": 0.0008825189057490684,
+    "ode_boundary_derivative_residual": 5.348965714802034e-11
+  },
+  "scope": "Fixed hard-wall profiles and external vector only; no dynamical flavor spectrum."
+}

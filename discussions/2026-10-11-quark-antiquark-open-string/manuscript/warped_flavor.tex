@@ -1,0 +1,270 @@
+\section{A single warped gauge theory for the four label sets}
+\label{sec:warped-flavor}
+
+We now take a different route to the size question. The earlier warped
+overlap experiment assumed a fermion profile and a boson profile.
+We construct a local five-dimensional boundary problem producing both.
+Two predictions are the ratio of couplings to the first vector resonance
+and a transition under a broken current. We also identify a spectrum
+problem with one tempting choice of boundary conditions.
+
+This is a theory of fields with specified color and flavor tensors.
+No contact binding or internal Coulomb potential is assumed here.
+Deriving these fields as a string spectrum or as bound states of
+vectorlike Dirac endpoints and a retained adjoint remains open.
+
+\subsection{The labels and their symmetry}
+Take the Lie algebra of
+\[
+ G=SU(6)\times SU(3)_R,\qquad
+ \mathbf6=C\oplus F,\qquad
+ C=\mathbf3_c,\quad F=\overline{\mathbf3}_L.
+\]
+At the infrared end of an interval break to the subgroup with algebra
+of $H=SU(3)_c\times SU(3)_V\times U(1)_X$.
+We suppress the finite common center in this notation. The vector
+flavor group acts by the conjugate representation on $F$ and the
+fundamental on the right triplet. Use
+$X=(-\mathbf1_C+\mathbf1_F)/3$ on the six, so $3X$ is integral.
+The electric generator acts by $Z=\operatorname{diag}(2,-1,-1)/3$
+on ordinary flavor triplets, by $-Z$ on $F$ and by zero on $C$.
+
+At the ultraviolet end prescribe four-vector sources. Gauge
+redundancies vanish there. At the infrared end use Neumann
+conditions for the $H$ vectors and Dirichlet for their complement
+as in the interval construction of Ref.~\cite{PWInterval}.
+With equal kinetic coefficients, no explicit source and the
+symmetry-preserving fermion choice below, the axial generators are
+spontaneously broken in the boundary realization. The Wilson line
+modulo $H$ has $35+8-(8+8+1)=26$ real coordinates,
+\begin{equation}
+ (\mathbf1,\mathbf8)_0\oplus
+ (\mathbf3,\mathbf3)_{-2/3}\oplus
+ (\overline{\mathbf3},\overline{\mathbf3})_{2/3}.
+ \label{eq:warped-goldstones}
+\end{equation}
+The real octet is the axial flavor direction. The remaining fields
+are a complex diquark multiplet and its conjugate, from the
+off-diagonal blocks of the six. Color is global for a prescribed
+ultraviolet source. These classical fields have the pion quantum
+numbers in the octet. Matching the chiral anomaly needs a separate
+test of the Goldstone action.
+
+To see the endpoint tensors consider the twenty,
+\[
+ \wedge^3(C\oplus F)=\wedge^3 F\oplus(C\otimes\wedge^2 F)
+ \oplus(\wedge^2 C\otimes F)\oplus\wedge^3 C
+ =\mathbf1_{+1}\oplus E_{1/3}\oplus E^*_{-1/3}\oplus\mathbf1_{-1}.
+\]
+Here $E=(\mathbf3_c,\mathbf3_V)$ supplies precisely the nine
+color and flavor labels of three flavors with electric charges
+$2/3,-1/3,-1/3$. The two singlets are electrically neutral.
+Wedge to degree six is a nondegenerate skew pairing, so for each
+generator $T$ the tensor $(a,b)\mapsto a\wedge Tb$ is symmetric.
+The off-diagonal generator replacing $f_i$ by $c_a$ acts on exactly
+six unit wedge monomials. Four contain one color and two flavor
+indices. On these, the map $E\to E^*$ is the product
+$\epsilon_{abc}\epsilon_{ijk}$ up to a basis sign. The other two
+arrows are $\wedge^3F\to E$ and $E^*\to\wedge^3C$. Thus exactly
+two thirds of the squared matrix norm lies on the paired endpoint
+block. The extra neutral transitions are required by the
+representation. This fraction has no interpretation as a
+constituent probability.
+
+\begin{center}
+\begin{tabular}{llll}
+\toprule
+State & Label tensor & Color and flavor & Realization\\
+\midrule
+Meson & traceless $q\bar q$ & $(1,8)$ & axial Wilson coordinate\\
+Diquark & antisymmetric in color and flavor, $qq$ & $(\bar3,\bar3)$ & Wilson coordinate\\
+Lepton & traceless $q\bar q$ & $(1,8)$ & spinor block\\
+Quark & $\bar q\bar q$ & $(3,3)$ & spinor block\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two spinor blocks match these labels under vector flavor.
+Their fermion parity is a property of the dynamical field. The
+number three here counts endpoint flavors.
+
+\subsection{Kinetic terms fix the two radial distributions}
+
+Use $x^0=c_{\rm light}t_{\rm phys}$ and the metric
+$(\ell/z)^2(dx_\mu dx^\mu-dz^2)$ on $z_0\le z\le z_1$.
+In the quadratic Yang--Mills action $S/\hbar$ the $F_{\mu z}^2$
+term has weight proportional to $\ell/z$. A broken vector
+vanishes at both ends at zero source. The vanishing of the scalar
+mixing with these vectors selects $\partial_z(A_z/z)=0$,
+as in Ref.~\cite{GaugeZero}. The kinetic measure of the zero mode
+$A_z\propto z$ is also the measure in the electric cubic vertex
+from $[\mathcal A_\mu,A_z]$. Each of the 26 modes thus has normalized
+density
+\[
+ P_B(z)=\frac{2z}{z_1^2-z_0^2}.
+\]
+This recovers the Yang--Mills pion form factor of Ref.~\cite{PionYM}
+in the zero-ultraviolet-cutoff-length limit.
+
+For the first construction use two bulk Dirac fields in the
+$SU(6)$ adjoint and singlets of $SU(3)_R$ with signed masses
+$\pm\hbar/(\ell c_{\rm light})$. In a flat $dz$ norm after removing
+$(z/\ell)^2$ from the spinors, the equations for positive bulk mass
+are~\cite{BulkSpinor}
+\begin{equation}
+ (\partial_z+1/z)f_L=\mu f_R,\qquad
+ (-\partial_z+1/z)f_R=\mu f_L,\qquad \mu=m_4 c_{\rm light}/\hbar .
+ \label{eq:warped-dirac}
+\end{equation}
+Interchange the chiralities with a relative sign at opposite mass.
+At positive mass take $f_R=0$ at the ultraviolet boundary.
+At the infrared boundary take $f_R=0$ on
+$\mathcal U=(1,8)_0\oplus(3,3)_{-2/3}$ and $f_L=0$ on its
+complement in the complexified adjoint. This preserves $H$ and
+kills the boundary form. Interchanging left and right for the
+negative mass supplies the other chirality of each zero mode.
+The profiles are $1/z$ on both and minimal coupling gives
+\[
+ P_F(z)=\frac{z^{-2}}{1/z_0-1/z_1}.
+\]
+A common vector fermion charge $+1$ added to $X$ on these fields
+gives the quark and antilepton values of $B-L$. The bulk mass,
+boundary conditions and unbroken generators each play a role in
+this construction. Statistics alone would not select the localization.
+
+\subsection{Two measurements beyond the elastic overlap}
+
+Set $a=z_0/z_1=1/\rho$, $t=z/z_1$, $x=Qz_1/\hbar$ for physical
+spacelike momentum $Q$. The densities in $dt$ are
+$p_F=a/[(1-a)t^2]$ and $p_B=2t/(1-a^2)$.
+The transverse electric source reaches both fields through
+\[
+ \partial_t(t^{-1}\partial_t V)=x^2 V/t,\qquad V(a)=1,\quad V'(1)=0,
+ \qquad
+ V(t)=\frac{t[K_1(xt)+b I_1(xt)]}{a[K_1(xa)+b I_1(xa)]},
+ \quad b=\frac{K_0(x)}{I_0(x)} .
+\]
+Thus $F_i(Q)=\langle V\rangle_i$ has $F_i(0)=1$. For the tower
+$f_n$ in the chirality containing the fermion zero mode, completeness
+and $0\le V\le1$ give
+\begin{equation}
+ \sum_{n>0}|\langle f_n,V f_0\rangle|^2
+  =\langle V^2\rangle_F-F_F^2\le F_F(1-F_F).
+ \label{eq:radial-strength}
+\end{equation}
+This sums radial current coefficients at a common virtuality.
+Cross sections also involve phase space, spin factors and thresholds.
+
+The lowest normalizable electric vector has mass
+$m_V=s\hbar/(z_1 c_{\rm light})$. Its radial function with
+Dirichlet ultraviolet value and Neumann infrared derivative is,
+up to normalization,
+\[
+ v(t)=t[J_1(st)+dY_1(st)],\quad d=-J_1(sa)/Y_1(sa),\qquad
+ J_0(s)+dY_0(s)=0 .
+\]
+Choose the smallest positive root. Let $j$ be the first positive
+zero of $J_0$. The ratio of couplings per unit charge is also
+the ratio of the first vector pole residues,
+\begin{equation}
+ \frac{g_{1F}}{g_{1B}}=
+ \frac{\langle v\rangle_F}{\langle v\rangle_B}
+ =\frac C\rho+O(\rho^{-2}),\qquad
+ C=\frac{j^2}{4J_1(j)}\int_0^j\frac{J_1(t)}t\,dt .
+ \label{eq:first-vector}
+\end{equation}
+Indeed $d=O(a^2)$, $s=j+O(a^2)$ and the weighted $Y_1$ term
+in the fermion integral is $O(a^2)$. The limiting boson integral
+is $2J_2(j)/j=4J_1(j)/j^2$.
+
+At $\rho=3000$, $Q=10\hbar/z_1$ one finds
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+Observable & Value\\
+\midrule
+Fermion elastic amplitude $F_F$ & 0.995171331\\
+Boson elastic amplitude $F_B$ & 0.039987091\\
+Fermion transition sum in Eq.~\eqref{eq:radial-strength} & 0.001891085\\
+Vector mass $m_V c_{\rm light}z_1/\hbar$ & 2.404826053\\
+First vector coupling ratio $g_{1F}/g_{1B}$ & 0.000882519\\
+Leading estimate $C/\rho$ & 0.000882969\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{A light companion and a complete representation}
+
+The first boundary construction has an unwanted low scale.
+For each complementary component at positive bulk mass,
+$f_R(z_0)=f_L(z_1)=0$. The equation
+$-f_R''=\mu^2 f_R$ and the infrared condition
+$(-\partial_z+1/z_1)f_R(z_1)=0$ give
+\[
+ \tan[(1-a)y]=y,\qquad y=m_{\rm extra} c_{\rm light}z_1/\hbar.
+\]
+Zero is spurious since the linear solution fails the infrared
+condition. The smallest positive root has $y^2=3a+O(a^2)$.
+In this construction Eq.~\eqref{eq:first-vector} thus implies
+$g_{1F}/g_{1B}=Cy^2/3+O(y^4)$.
+The color octet, singlet and conjugate triplet of flavors give
+18 extra components per bulk field with $y\simeq0.032$ at
+$\rho=3000$. For any finite positive infrared boundary penalty
+on that left component, the trial $f(t)=t^{-1}(1-t^3)$ kills the
+penalty. Its quotient
+\[
+ \frac{\int_a^1|(\partial_t+1/t)f|^2\,dt}{\int_a^1|f|^2\,dt}
+ =\frac{3(1-a^3)}{1/a-9/5+a^2-a^5/5}
+\]
+gives the same leading upper bound on the lowest squared mass.
+Moving the projection to the ultraviolet end gives
+$\tan[(1-a)y]=-ay$, whose first positive root exceeds
+$\pi/[2(1-a)]$, at the cost of explicitly breaking the ultraviolet
+symmetry.
+
+A different route preserves the full ultraviolet symmetry. Replace
+the two adjoint fields by the same opposite-mass pair in
+\begin{equation}
+ \mathcal W=(\mathbf6,\mathbf3_R),\qquad
+ \mathcal W|_H=(\mathbf3,\mathbf3)_{-1/3}\oplus
+ (\mathbf1,\mathbf8)_{1/3}\oplus(\mathbf1,\mathbf1)_{1/3}.
+ \label{eq:complete-eighteen}
+\end{equation}
+Use the zero-mode boundary conditions on every component. The extra
+electrically neutral singlet completes the flavor matrix
+$F\otimes\mathbf3_R$. Adding $2/3$ times the vector fermion
+number to $X$ gives $B-L=1/3$ on the quark block and $+1$ on
+the antilepton block. The two chiralities supply one Dirac zero
+mode per complex component. The first nonzero fermion mass is now
+exactly $\pi\hbar/[(z_1-z_0)c_{\rm light}]$ by the two Dirichlet
+conditions on $f_R$ at positive mass and their exchanged partners.
+The electric profiles and Eqs.~\eqref{eq:radial-strength}
+and~\eqref{eq:first-vector} are unchanged.
+
+Dimension 18 is minimal for a complete complex multiplet of this
+$G$ containing $(3,3)$ in the stated orientations. Below 18
+the only nontrivial $SU(6)$ possibilities are the six, fifteen
+and their conjugates paired with a right singlet. The fundamental
+weights have dimensions $6,15,20,15,6$ and a sum of two nonzero
+fundamental weights starts at 21 by the Weyl dimension formula.
+The fifteen contains $(\bar3,1),(3,\bar3),(1,3)$, while its
+conjugate reverses these. None supplies the required $(3,3)$.
+
+The broken generator $c_a\mapsto f_i$ now maps a quark
+$c_a\otimes e_j$ into the antilepton matrix entry $f_i\otimes e_j$.
+For $i=j$ the squared projections are $1/3$ singlet and $2/3$
+octet. For $i\ne j$ the entry is entirely traceless. A transverse
+source in this direction has zero infrared value. At spacelike
+$Q\to0$ its profile is $(1-t^2)/(1-a^2)$. Since
+$\langle t^2\rangle_F=a$, the coefficient per unit matrix element
+is
+\begin{equation}
+ F_{q\to\ell}(0^+)=\frac{\rho}{\rho+1}.
+ \label{eq:broken-current}
+\end{equation}
+It is $0.999667$ at the same parameters giving a first vector
+coupling ratio below $0.001$. This transverse matrix element is
+distinct from a longitudinal Goldstone pole or a decay rate.
+The full multiplet still includes an excess of charged lepton
+labels in a literal particle assignment and allows a common
+Dirac mass. The construction provides no mass protection and
+no derivation of the fields as bound states.

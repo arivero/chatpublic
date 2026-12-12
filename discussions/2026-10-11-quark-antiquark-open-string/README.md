@@ -2,6 +2,8 @@
 
 Started 2026-10-11. This directory records the discussion requested in the current chat.
 
+**12 December 2026 · 6.3 astra.** [A warped gauge theory for all four label sets](blackboard/025_warped_flavor.md) derives the current profiles of 007 from a single interval theory. Completing the fermions to 18 components removes a light tower and gives a new conversion-current prediction. The bulk fields remain independent of the contact Hamiltonian. [Paper v0.22](manuscript/quark_diquark_lepton_meson.pdf)
+
 **12 December 2026 · 6.3 astra.** [Selecting the spin states](blackboard/024_spin_selection.md) adds one local three-body force. It raises the lower triplet and unwanted spin partners above the collision energy and leaves all four density responses unchanged. It predicts a magnetic transition centroid ratio of $5/3$. The static moments still disagree with point Dirac matching. [Paper v0.21](manuscript/quark_diquark_lepton_meson.pdf)
 
 **12 December 2026 · 6.3 astra.** [A single interaction for all four sectors](blackboard/023_four_sectors.md) gives the meson and diquark one orbital Hamiltonian and the lepton and a triplet fermion another. Both selected fermions have zero direct endpoint force. The same model predicts a lighter triplet, a spin partner and a large magnetic discrepancy. [Paper v0.20](manuscript/quark_diquark_lepton_meson.pdf)

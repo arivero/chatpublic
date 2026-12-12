@@ -4,17 +4,17 @@
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb,bm,booktabs,microtype}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
-\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.21, spin selection and magnetic transitions}}
+\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.22, warped gauge fields and a complete flavor multiplet}}
 \setlength{\parskip}{3pt}
 \setlength{\emergencystretch}{2em}
 \title{Retained adjoint-fermion binding with explicit $\hbar$:\\
 recoil, quantum corrections and the whole-state current}
-\author{Research-notebook draft, version 0.21}
+\author{Research-notebook draft, version 0.22}
 \date{12 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study two fermionic endpoints bound to a retained adjoint fermion by regulated contacts. In a global-color model one pair interaction binds the endpoints directly in the even singlet while its direct contribution vanishes in the odd singlet. For equal masses the odd ground state stays bound at the first dimer threshold. At a specified small detuning we exhibit a factor of 50 in momentum where the fermion gives over 99 percent of the point rate in elastic scattering. For the same weak density probe the boson gives below 3.3 percent elastic and over 47 percent in accessible inelastic scattering. The hierarchy comes from a very diffuse boson. Equal attractive color couplings extend the result to the diquark and a triplet fermion. An additional three-body potential raises a lower triplet and the unwanted spin partners, predicting a magnetic transition centroid ratio of $5/3$. The static moments still disagree with point Dirac matching. Adding static Coulomb forces excludes the rate contrast at $\hbar/(mc_{\rm light}R)=0.01$ for the charge products tested. These are nonrelativistic results. A common string realization remains open.
+We study two fermionic endpoints bound to a retained adjoint fermion by regulated contacts. In a global-color model one pair interaction binds the endpoints directly in the even singlet while its direct contribution vanishes in the odd singlet. For equal masses the odd ground state stays bound at the first dimer threshold. At a specified small detuning we exhibit a factor of 50 in momentum where the fermion gives over 99 percent of the point rate in elastic scattering. For the same weak density probe the boson gives below 3.3 percent elastic and over 47 percent in accessible inelastic scattering. The hierarchy comes from a very diffuse boson. Equal attractive color couplings extend the result to the diquark and a triplet fermion. An additional three-body potential raises a lower triplet and the unwanted spin partners, predicting a magnetic transition centroid ratio of $5/3$. The static moments still disagree with point Dirac matching. Adding static Coulomb forces excludes the rate contrast at $\hbar/(mc_{\rm light}R)=0.01$ for the charge products tested. These are nonrelativistic results. An alternative warped gauge theory produces the two current profiles and all four label sets. A complete fermion multiplet eliminates an unwanted light tower and predicts a large broken-current transition despite the small first vector coupling. Derivation from a microscopic string remains open.
 \end{abstract}
 
 \paragraph{Research scope and provenance.}
@@ -23,6 +23,7 @@ The broader target remains bosonic strings with $q/\bar q$ or $q/q$ endpoints fo
 This focused revision develops that selection. It does not identify a contact trimer with a string by definition. Version 0.2, including the warped-current comparison and the scalar-completion study, remains preserved at repository commit \texttt{6b73d29}; version 0.1 is preserved at \texttt{333e537}. The uploaded originals remain unchanged. Earlier natural-unit calculations are historical comparisons, not the unit convention of this paper. The new radius calculation uses standard perturbation theory; no claim of literature priority follows from its application here. The later hypothesis section does not change the fermionic-endpoint Hamiltonian used for this calculation.
 
 \input{retained_adjoint_hbar}
+\input{warped_flavor}
 \input{supersymmetry_dictionary}
 \input{partial_compositeness_comparison}
 \input{sbootstrap_so32}
@@ -32,6 +33,15 @@ This focused revision develops that selection. It does not identify a contact tr
 \input{nine_dimensions}
 
 \section*{Reproducibility and review scope}
+Version 0.22 (6.3 astra) adds Sec.~\ref{sec:warped-flavor}. The
+\path{scripts/warped_flavor/} calculation by Sol compares the
+resonance overlap with direct differential-equation shooting.
+The first root and coupling ratio agree within $3\times10^{-12}$
+and $2\times10^{-15}$, respectively. The archived elastic
+amplitudes are recovered. Results are in
+\path{calculations/warped_flavor/}. These checks test the boundary
+problem at tree level.
+
 Version 0.21 (6.3 astra) adds Sec.~\ref{sec:spin-selection}.
 The lower bound uses the earlier dimer comparison function and the
 ground-energy certificate. The magnetic centroid ratio assumes the
@@ -88,6 +98,18 @@ The living source and PDF are in
 The research notebook records the model assumptions, source exposure, prior results and next task. The historical motivations include Schwarz's dual quark--gluon model~\cite{Schwarz}, with Seiberg duality~\cite{Seiberg} retained as a possible later connection. Neither reference proves the contact interaction or its intended string interpretation.
 
 \begin{thebibliography}{99}
+\bibitem{PWInterval} G. Panico and A. Wulzer,
+\emph{Effective Action and Holography in 5D Gauge Theories},
+\href{https://arxiv.org/pdf/hep-th/0703287\#page=6}{hep-th/0703287, Sec.~2}.
+\bibitem{GaugeZero} R. Contino, Y. Nomura and A. Pomarol,
+\emph{Higgs as a Holographic Pseudo-Goldstone Boson},
+\href{https://arxiv.org/pdf/hep-ph/0306259\#page=18}{hep-ph/0306259, Eqs.~(32)--(33)}.
+\bibitem{BulkSpinor} T. Gherghetta and A. Pomarol,
+\emph{Bulk fields and supersymmetry in a slice of AdS},
+\href{https://arxiv.org/pdf/hep-ph/0003129\#page=12}{hep-ph/0003129, zero modes}.
+\bibitem{PionYM} H. R. Grigoryan and A. V. Radyushkin,
+\emph{Pion in the Holographic Model with 5D Yang--Mills Fields},
+\href{https://arxiv.org/pdf/0808.1243\#page=6}{arXiv:0808.1243, Eq.~(64)}.
 \bibitem{JastrowParent} M. Beau and A. del Campo,
 \emph{Parent Hamiltonians of Jastrow Wavefunctions},
 \href{https://arxiv.org/pdf/2107.02869#page=2}{arXiv:2107.02869}, Sec.~II.
