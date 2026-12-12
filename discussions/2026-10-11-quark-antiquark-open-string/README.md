@@ -2,6 +2,8 @@
 
 Started 2026-10-11. This directory records the discussion requested in the current chat.
 
+**12 December 2026 · 6.3 astra.** [A single interaction for all four sectors](blackboard/023_four_sectors.md) gives the meson and diquark one orbital Hamiltonian and the lepton and a triplet fermion another. Both selected fermions have zero direct endpoint force. The same model predicts a lighter triplet, a spin partner and a large magnetic discrepancy. [Paper v0.20](manuscript/quark_diquark_lepton_meson.pdf)
+
 **12 December 2026 · 6.3 astra.** [The Coulomb limit](blackboard/022_coulomb_ceiling.md) tests the internal force associated with the probe charges. At $\hbar/(mc_{\rm light}R)=0.01$ and the three charge products tested, any 99% elastic point rate for the fermion implies an elastic rate above 4.7% for the boson. This excludes the earlier contrast throughout the common-coupling family with physical static Coulomb interactions. The paper also bounds how screening could reopen the window. [Living paper v0.19](manuscript/README.md)
 
 **12 December 2026 · 6.3 astra.** [Current shape and the sign of the central force](blackboard/021_positive_mixtures.md) relates the inclusive strength to two elastic measurements at any momentum. The prediction uses the attractive Gaussian interaction and equal masses. Reversing the central color force at fixed even binding separates two breakup openings of the odd state. Removing the range at fixed dimer binding collapses the trimer. [Living paper v0.18](manuscript/README.md)

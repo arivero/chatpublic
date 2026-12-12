@@ -205,6 +205,10 @@ The [next construction](../blackboard/019_same_contact_two_sectors.md) uses the 
 
 [022](../blackboard/022_coulomb_ceiling.md) and [paper v0.19](../manuscript/coulomb_ceiling.tex) test the charge products $2/9,1/9,-2/9$. The shallow state in the external-current example cannot survive unchanged. At $\hbar/(mc_{\rm light}R)=0.01$ a simultaneous bound on fermion kinetic energy and boson radius prevents the previous rate contrast for any common contact strength for which both targets bind. The comparison explicitly adds a direct electric force. The sufficient small-coupling condition and screening estimates specify changes that could restore binding. Analytic work by 6.3 astra.
 
+## 12 December 2026 — the two colored sectors
+
+[023](../blackboard/023_four_sectors.md) and [paper v0.20](../manuscript/four_sectors.tex) extend the retained-adjoint construction. The original linear interaction fails to bind the diquark at the meson threshold. A projector on all attractive colors instead gives four channels with two common orbitals. This is a new model choice. The spin and level-order tests identify the next dynamical problem. The original conversations remain unchanged.
+
 ## Ongoing note-taking convention
 
 ### Deferred radius calculation — historical request, 12 October 2026

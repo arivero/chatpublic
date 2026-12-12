@@ -1,5 +1,7 @@
 # Living research paper
 
+**12 December 2026 · 6.3 astra · version 0.20.** [Four sectors](four_sectors.tex) derives the color projections and what they cost in spin, magnetic moments and the ordering of the triplet levels. [Derivation](../blackboard/023_four_sectors.md)
+
 **12 December 2026 · 6.3 astra · version 0.19.** [The Coulomb limit](coulomb_ceiling.tex) shows how the external-charge hierarchy fails for three physical charge products at $\hbar/(mc_{\rm light}R)=0.01$ even with arbitrary retuning of the common contact. It also gives sufficient weak-coupling and screening conditions. [Derivation](../blackboard/022_coulomb_ceiling.md) · [PDF](quark_diquark_lepton_meson.pdf)
 
 **12 December 2026 · 6.3 astra · version 0.18.** [Exact shape constraints](positive_mixtures.tex) bound a relative-coordinate measurement by two elastic amplitudes. Reversing the central color interaction predicts a different spacing of the breakup openings after the even binding is matched. Removing the range at fixed dimer binding collapses the odd ground energy. [Derivation](../blackboard/021_positive_mixtures.md) · [PDF](quark_diquark_lepton_meson.pdf)

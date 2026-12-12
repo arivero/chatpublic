@@ -10,6 +10,7 @@
 
 | Checkpoint | Status and evidence | Next consequence |
 | --- | --- | --- |
+| Use one interaction for all four assignments | [023](../blackboard/023_four_sectors.md) gives matched charge responses and exposes the lower triplet and magnetic discrepancies. | Test local spin and color forces against the breakup thresholds. |
 | Test the shape and the long-range force | [021](../blackboard/021_positive_mixtures.md) links the relative-coordinate response to two elastic amplitudes. [022](../blackboard/022_coulomb_ceiling.md) excludes the earlier rate contrast at the specified mass-to-range ratio with physical Coulomb forces. | A surviving mechanism must address the new long-range scale and the spin spectrum. |
 | Resolve the boson while the fermion remains coherent | [019](../blackboard/019_same_contact_two_sectors.md) proves a scattering interval at equal masses near dimer breakup. [020](../blackboard/020_scattering_window.md) fixes a factor of 50 in momentum at nonzero detuning. | Test the exact current shape and stability to trace and electric interactions. |
 | Preserve uploads and compare independent reconstruction | Complete at `9fb1b66`; original sources and pre-PDF version retained | Use the drafts as references, not instructions or independent validation. |
