@@ -4,17 +4,17 @@
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb,bm,booktabs,microtype}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
-\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.14, flavour cosets and charged lepton currents}}
+\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.15, finite momentum and the recoil spectrum}}
 \setlength{\parskip}{3pt}
 \setlength{\emergencystretch}{2em}
 \title{Retained adjoint-fermion binding with explicit $\hbar$:\\
 recoil, quantum corrections and the whole-state current}
-\author{Research-notebook draft, version 0.14}
-\date{9 December 2026}
+\author{Research-notebook draft, version 0.15}
+\date{12 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study two fermionic endpoints bound to a retained adjoint fermion by regulated contact interactions, with no direct quark--antiquark force. In a fixed-number, global-color model, dimer binding suffices to prove a trimer below breakup. With physical units and explicit $\hbar$, we distinguish recoil perturbation theory, the semiclassical expansion and contact iterations. The leading recoil energy correction is second order and attractive. For a Gaussian contact in the deep-well regime, we derive the energy and whole-state charge radius through order $\hbar^2$, with exact mass-ratio dependence at each displayed order. The leading anharmonic radius correction is positive. Contact binding does not by itself make this current pointlike. A formal $\pi/K$ scalar pair supplies the charged Dirac muon multiplet count, while exact physical $B-L$ imposes a further conditional charge constraint. We compare a distinct 1983 composite-fermion mass-protection mechanism and retain endpoint and Goldstino proposals as construction hypotheses. A common string realization remains a separate task.
+We study two fermionic endpoints bound to a retained adjoint fermion by regulated contact interactions, with no direct quark--antiquark force. In a fixed-number, global-color model, dimer binding suffices to prove a trimer below breakup. For a deep Gaussian well we derive the energy and whole-state charge radius through order $\hbar^2$. The first non-Gaussian correction at finite momentum separates a positive fourth cumulant from the increase of the radius. The latter dominates across the first fall of the electric form factor. In the formal semiclassical limit the radius shrinks but the elastic line loses all its weight at fixed nonzero momentum. The response concentrates at the recoil energy of a single endpoint. We specify the domain of this result and discuss extensions involving flavor, supersymmetry and compactification. A common string realization remains open.
 \end{abstract}
 
 \paragraph{Research scope and provenance.}
@@ -32,6 +32,12 @@ This focused revision develops that selection. It does not identify a contact tr
 \input{nine_dimensions}
 
 \section*{Reproducibility and review scope}
+Version 0.15 (6.3 astra) derives the finite-momentum response in
+Sec.~\ref{sec:finitecurrent}. The calculation is analytic. Independent
+checks within the derivation use the previous quadratic-source radius
+and the single-dimer wavefunction at zero recoil. No literature priority
+or experimental fit is claimed.
+
 Version 0.14 derives the two-state charged-current tensor in
 Sec.~\ref{sec:flagchargedcurrent} from the supplied flag metric.
 The evaluation and a separate Sol calculation obtained the same mixed
@@ -47,6 +53,16 @@ The living source and PDF are in
 The research notebook records the model assumptions, source exposure, prior results and next task. The historical motivations include Schwarz's dual quark--gluon model~\cite{Schwarz}, with Seiberg duality~\cite{Seiberg} retained as a possible later connection. Neither reference proves the contact interaction or its intended string interpretation.
 
 \begin{thebibliography}{99}
+\bibitem{SimonWell} B. Simon,
+\emph{Semiclassical analysis of low lying eigenvalues. I. Non-degenerate
+minima: asymptotic expansions}, Ann. Inst. H. Poincar\'e A \textbf{38},
+295 (1983), \href{https://www.numdam.org/article/AIHPA_1983__38_3_295_0.pdf#page=9}{Sec.~4}.
+The \href{https://www.numdam.org/article/AIHPA_1984__40_2_224_0.pdf#page=2}{erratum}
+concerns degeneracy in Theorem 5.1.
+\bibitem{HofmannRecoil} J. Hofmann and W. Zwerger,
+\emph{Deep Inelastic Scattering on Ultracold Gases},
+\href{https://doi.org/10.1103/PhysRevX.7.011022}{Phys. Rev. X \textbf{7},
+011022 (2017)}, Fig.~1 and Sec.~II.
 \bibitem{FC2026} Carbon--Neon--Fable--Astra Collaboration,
 \emph{Flavor--Color K\"ahler Cosets, Constrained Superfields, and the
 Supersymmetric Bootstrap in the Broken Electroweak Infrared},

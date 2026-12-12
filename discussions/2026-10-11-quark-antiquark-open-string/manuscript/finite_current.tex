@@ -1,0 +1,227 @@
+\section{Resolving the bound state at finite momentum}
+\label{sec:finitecurrent}
+
+There are two distinct effects of the quartic interaction. Softening the
+well increases the radius. At that new radius the current falls more
+slowly than a Gaussian would predict. We calculate both effects, then
+determine which mass appears in the recoil spectrum at finer resolution.
+
+Let $w_j=e_j/(e_1+e_2)$, with nonzero total charge. For a transfer
+$\mathbf Q$ of physical momentum, use the internal electric density
+\begin{equation}
+ \rho=w_1U_1+w_2U_2,\qquad
+ U_j=\exp(i\mathbf Q\cdot\mathbf a_j/\hbar),\qquad
+ \mathbf a_1=\frac{\mathbf x-\eta\mathbf y}{1+\eta},\quad
+ \mathbf a_2=\frac{\mathbf y-\eta\mathbf x}{1+\eta}.
+\end{equation}
+The coordinate potential commutes with the density. Before removing
+center-of-mass motion the continuity equation follows directly from
+the kinetic energy, with each current equal to half the anticommutator
+of velocity and its weighted density. Exchange symmetry of the orbital
+ground state makes $F=\langle\rho\rangle=\langle U_1\rangle$.
+
+\subsection{The shape beyond the charge radius}
+Introduce
+\begin{align}
+ A&=\sqrt{1+\eta},\quad B=\sqrt{1-\eta},\quad
+ S_\eta=A+B,\quad b=B^2/A^2,\quad P=b^2A+B, \nonumber\\
+ \ell^2&=\frac{\hbar}{\mu\omega}=\varepsilon R^2,\qquad
+ Q_{\rm loc}=\frac{\hbar}{\ell},\qquad q=\frac{Q}{Q_{\rm loc}},\qquad
+ z=\frac{q^2P}{8}=\frac{Q^2r_{E,{\rm harm}}^2}{6\hbar^2}.
+\end{align}
+At fixed $0\le\eta<1$, the normalized elastic amplitude is
+\begin{align}
+ F(Q)&=e^{-z}\left[1+\varepsilon
+    \left(-\frac{5S_\eta}{8}z+D_\eta^{(4)}z^2\right)\right]
+     +O_\eta(\varepsilon^2), \label{eq:finiteQ}\\
+ D_\eta^{(4)}&=\frac{b^4 A^3+B^3+12b^2A^2B^2/S_\eta}{16P^2},
+ \qquad 0<D_\eta^{(4)}\le S_\eta/16. \label{eq:fourth}
+\end{align}
+To see the upper bound put $t=B/A$. Multiplying
+$1-16D_\eta^{(4)}/S_\eta$ by $(1+t)^2(1+t^3)^2$ gives the sum of squares
+$(1-t^4)^2+t(1-t^3)^2+2t^3(1-t)^2$. The first correction is therefore
+negative for $0<z<10$. Its zero away from the origin lies at
+$5S_\eta/(8D_\eta^{(4)})\ge10$. This signs a perturbative coefficient.
+The absolute error can exceed an exponentially small leading term.
+
+\paragraph{Derivation.}
+In harmonic imaginary time $\tau$ measured in units of $1/\omega$,
+the component covariance of $\mathbf x(\tau)$ or $\mathbf y(\tau)$
+with $\mathbf a_1(0)=(b\mathbf u_++\mathbf u_-)/\sqrt2$ is
+\[
+ C_{x,y}(\tau)=\frac{\ell^2}{4}\big(bA e^{-A\tau}\ \pm B e^{-B\tau}\big).
+\]
+Inserting $V_4$ once in the ket and once as the alternative bra correction
+gives the connected insertion integrated over $\tau>0$ with prefactor
+$-2/(\hbar\omega)$. Each excitation of energy $E_n-E_0$ contributes
+$\int_0^\infty e^{-\tau(E_n-E_0)/(\hbar\omega)}d\tau
+=\hbar\omega/(E_n-E_0)$. Subtraction of the vacuum term enforces
+normalization. In the Gaussian integral the current, divided by $e^{-z}$,
+shifts the mean of the three-vector at the insertion to
+$\mathbf h=iC_j\mathbf Q/\hbar$ at unchanged component variance
+$s=\ell^2 S_\eta/4$. The fourth radial moment is
+$15s^2+10s\,\mathbf h^2+(\mathbf h^2)^2$. Removing $15s^2$ leaves
+\begin{equation}
+ \frac{\Delta F}{e^{-z}}=
+ \frac{V_0}{\hbar\omega R^4}
+ \int_0^\infty d\tau\sum_{j=x,y}
+ \left(-10s C_j^2\frac{Q^2}{\hbar^2}
+       +C_j^4\frac{Q^4}{\hbar^4}\right).
+\end{equation}
+The two covariance integrals are $\ell^4P/16$ and
+$\ell^8[b^4 A^3+B^3+12b^2A^2B^2/S_\eta]/512$. This proves
+Eqs.~\eqref{eq:finiteQ}--\eqref{eq:fourth}, including the mixed-frequency
+term. The amplitude at zero is one and its slope reproduces
+Eq.~\eqref{eq:radius-correction}.
+
+For an independent check let $\eta=0$ and $\mathbf X=\mathbf x/\ell$.
+The dimer orbital is the oscillator Gaussian times
+$1+\varepsilon p(X)$ at this order. Solving
+$(-\nabla_X^2/2+\mathbf X\cdot\nabla_X)p=X^4/4-15/16$
+with zero harmonic mean gives $p=X^4/16+5X^2/16-45/64$.
+Fourier transforming the density with factor $1+2\varepsilon p$ yields
+$e^{-q^2/4}[1+\varepsilon(-5q^2/16+q^4/128)]$,
+in agreement with $D_0^{(4)}=1/8$.
+
+\paragraph{Two observable tests.}
+A ratio at two momenta removes every Gaussian radius. For $0<z\le1/2$,
+\begin{equation}
+ \log\frac{F(\sqrt2 Q)}{F(Q)^2}
+   =2\varepsilon D_\eta^{(4)} z^2+O_\eta(\varepsilon^2 z^2).
+ \label{eq:shape-ratio}
+\end{equation}
+Equivalently the excess $3\langle a_1^4\rangle/(5r_E^4)-1$ is
+$2\varepsilon D_\eta^{(4)}+O_\eta(\varepsilon^2)$.
+For the single electric Born insertion, impose $|F|^2\ge 1-\delta$
+throughout the interval from zero transfer. Setting
+$z_\delta=-\log(1-\delta)/2$ with $0<z_\delta<1$, its upper endpoint is
+\begin{equation}
+ Q_\delta=Q_{\rm loc}\sqrt{\frac{8z_\delta}{P}}
+   \left[1-\frac{\varepsilon}{2}
+   \left(\frac{5S_\eta}{8}-D_\eta^{(4)} z_\delta\right)
+   +O_\eta(\varepsilon^2)\right].
+ \label{eq:window}
+\end{equation}
+The correction narrows the interval. At $m=M$ the harmonic endpoint
+for a one-percent rate tolerance is about $0.218\,Q_{\rm loc}$.
+The derivative control below ensures a monotone fall on $0\le z\le1$
+at sufficiently small $\varepsilon$.
+
+\subsection{An absolute error estimate and the fixed-momentum limit}
+The following argument specializes the semiclassical expansion at a
+simple minimum~\cite{SimonWell}. With $\mathbf Y=\mathbf y/\ell$,
+$\mathbf Z=(\mathbf X,\mathbf Y)$ and
+$L_\eta=\left(\begin{smallmatrix}1&\eta\\ \eta&1\end{smallmatrix}\right)
+\otimes\mathbf1_3$, write
+\begin{equation}
+ h_\varepsilon=\frac{H_{\rm rel}+2V_0}{\hbar\omega}
+ =-\tfrac12\nabla\cdot L_\eta\nabla+W_\varepsilon,\qquad
+ W_\varepsilon=\frac{2-e^{-\varepsilon X^2}-e^{-\varepsilon Y^2}}
+                        {2\varepsilon}.
+\end{equation}
+The first orbital gap in these units tends to $B$. Indeed the first
+two variational energies are bounded above by their oscillator limits.
+The lower bound $W_\varepsilon\ge
+(1-e^{-\varepsilon|\mathbf Z|^2})/(2\varepsilon)$ gives tight squared
+norms for bounded-energy sequences as $\varepsilon\to0$, and $1-\eta>0$
+bounds the first derivatives. Compactness on each ball and weak lower
+semicontinuity give the oscillator lower bounds on the limiting
+subspaces. The dimer threshold is at least $1/(2\varepsilon)$
+in these units.
+
+At any fixed order $N$, the perturbation equations have polynomial
+times Gaussian solutions. Multiplication by a polynomial excites
+only finitely many oscillator levels, and the ground projection fixes
+each energy coefficient. Taylor's inequality for $e^{-u}$, $u\ge0$,
+bounds the residual of the normalized truncation pointwise by
+$\varepsilon^{N+1}$ times a polynomial bound times a Gaussian.
+The spectral gap gives a norm error $O_{\eta,N}(\varepsilon^{N+1})$.
+The same bound holds with any fixed polynomial weight. In fact the
+state difference $r$ satisfies $(h_\varepsilon-e_\varepsilon)r=f$
+at the exact scaled energy $e_\varepsilon$, with the same residual
+bound on $f$. Multiply by $\chi^2\bar r$ for
+$\chi=\exp(\min(|\mathbf Z|,L))$ and integrate by parts. The potential
+in the real weighted identity is
+$W_\varepsilon-e_\varepsilon-
+(\nabla\log\chi)^T L_\eta(\nabla\log\chi)/2$.
+Outside a fixed ball this exceeds one for small $\varepsilon$,
+uniformly in $L$. Inside the ball use the unweighted norm bound. Hence
+$\|\chi r\|_2^2\le C\|r\|_2^2+\|\chi r\|_2\|\chi f\|_2$,
+and we may send $L$ to infinity. This controls the fixed-order $q$
+derivatives used above.
+
+The phase in $U_j$ has unit modulus for all real $\mathbf Q$.
+Consequently the \emph{absolute} error in the current is uniform there.
+At any fixed order its expansion is a polynomial in $q$ times
+$e^{-z}$. For fixed $V_0,R,m,M$ and fixed physical $Q>0$,
+\begin{equation}
+ q^2=\frac{Q^2}{2\mu V_0\varepsilon},\qquad
+ |F(Q)|=O_{\eta,Q,N}(\varepsilon^N)
+ \quad\text{for every fixed }N,\qquad \hbar\to0.
+ \label{eq:fixed-q}
+\end{equation}
+The rate of exponential decay, if any, remains undetermined.
+This limit shrinks the radius while the resolution length $\hbar/Q$
+shrinks faster. Raising both masses proportionally at fixed
+$\hbar,V_0,R$ instead sends $Q_{\rm loc}\propto\mu^{1/4}$ to infinity.
+The elastic amplitude then tends to one at fixed $Q$, at the cost of
+a growing total mass and a vanishing internal gap.
+
+\subsection{Which mass recoils?}
+Let $\mathcal S_Q$ be the spectral measure of $H_{\rm rel}-E_3$ in
+$\rho\psi$ for the normalized ground orbital $\psi$. Its elastic atom
+has weight $|F|^2$. Closure gives
+\begin{equation}
+ \int d\mathcal S_Q=w_1^2+w_2^2+2w_1w_2 F_{12},\qquad
+ F_{12}=\langle e^{i\mathbf Q\cdot(\mathbf x-\mathbf y)/\hbar}\rangle.
+\end{equation}
+For $\mathbf x-\mathbf y=\sqrt2\,\mathbf u_-$ the same covariance
+calculation gives $z_{12}=Bq^2/2$ and $D_{12}^{(4)}=B/16$
+in Eq.~\eqref{eq:finiteQ}. At fixed $Q>0$ in the semiclassical limit
+the total strength tends to $w_1^2+w_2^2$, which equals $5/9$ for a
+$1:2$ charge split.
+
+The peak can be located without a continuum approximation. For the
+endpoint momentum $p_{j\parallel}$ along $\mathbf Q$ in the center of mass,
+\begin{align}
+ U_j^\dagger (H_{\rm rel}-E_3)U_j
+ &=H_{\rm rel}-E_3+\frac{Q}{m}p_{j\parallel}+\Delta,\nonumber\\
+ \Delta&=\frac{Q^2}{2m}-\frac{Q^2}{2(2m+M)} .
+ \label{eq:recoil-kick}
+\end{align}
+The cross kinetic term cancels the other endpoint's momentum.
+For internal excitation energy $E$ define $Y=(E-\Delta)/\sigma_0$,
+$\sigma_0=Q Q_{\rm loc}/m$. The translated operator for $Y$ is
+\[
+ \pi_j+\frac{m}{\mu q}(h_\varepsilon-e_\varepsilon),
+ \qquad \pi_j=p_{j\parallel}/Q_{\rm loc}.
+\]
+The measure in $Y$ converges weakly to a centered Gaussian of total
+weight $w_1^2+w_2^2$ and variance parameter $(A^{-1}+B^{-1})/4$.
+To prove this, take a fixed Fourier argument $t$. Replacing $\psi$ by
+the oscillator ground state costs $O_\eta(\varepsilon)$ in the
+characteristic function. Duhamel's identity then replaces the evolution
+of that Gaussian under the translated operator by $e^{it\pi_j}$ with
+norm error $O_{\eta,t}(1/q)$. Indeed $h_\varepsilon-e_\varepsilon$ acts
+on a Gaussian translated by a bounded amount and
+$W_\varepsilon\le|\mathbf Z|^2/2$. Diagonal terms give the oscillator
+momentum characteristic function. Cross terms contain $U_1^\dagger U_2$
+between a Gaussian and a translated Gaussian and vanish by Fourier
+decay. This gives a direct bound-state version of a familiar
+single-particle recoil effect~\cite{HofmannRecoil}.
+
+For an initially resting state add the center-of-mass recoil
+$Q^2/[2(2m+M)]$. The peak tends to $Q^2/(2m)$, whereas the elastic
+line stays at the recoil energy of the whole mass $2m+M$. The breakup
+threshold above the ground level tends to $V_0$. For fixed
+$0<\Delta<V_0$ the limiting strength resides in internal excitations
+below breakup.
+
+Both the internal momenta and $Q$ must be small against $mc_{\rm light}$
+and $Mc_{\rm light}$, with the carrier constraint dropped in the static
+limit. At fixed recoil ratio, $Q_{\rm loc}^2=2\mu V_0\varepsilon$
+allows this budget alongside $V_0\ll\min(m,M)c_{\rm light}^2$.
+The response measures strength integrated over available final energies.
+A restricted probe may miss part of it. Equation~\eqref{eq:fixed-q}
+applies only to this Hamiltonian and density. Even small relativistic
+or additional current terms could dominate its tiny elastic amplitude.

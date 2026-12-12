@@ -1,5 +1,7 @@
 # Research checkpoints
 
+**12 December 2026 · 6.3 astra.** The retained-adjoint investigation has reopened. Paper v0.15 adds the finite-momentum calculation and the energy-resolved response.
+
 **Cycle closed on 13 October 2026, pending new models.** Physics consolidation and paper v0.5 were pushed as `210d0b4`. The closure adds shared conversation links and the completed recap; it does not add a physics result or rerun the unchanged paper build.
 
 13 October 2026. One active physical target per checkpoint; supporting source recovery and housekeeping are recorded separately. A gate is crossed by a result with stated assumptions, not by another checklist. No percentages or passing-script counts.
@@ -10,7 +12,7 @@
 | --- | --- | --- |
 | Preserve uploads and compare independent reconstruction | Complete at `9fb1b66`; original sources and pre-PDF version retained | Use the drafts as references, not instructions or independent validation. |
 | Fix the four string sectors | User's controlling definition: bosonic q/qbar meson and q/q diquark; fermionic q/qbar lepton and qbar/qbar quark | Retain the wider whole-state scattering goal while developing the user-selected retained-adjoint model. |
-| Develop retained-adjoint contact binding and current | **Current result:** [008](../blackboard/008_retained_adjoint_hbar.md), [009](../blackboard/009_anharmonic_radius.md) and paper v0.5 establish the earlier binding/energy results and positive leading radius correction $5S_\eta\varepsilon/8$ | Derive the non-Gaussian finite-$Q$ current shape; retain physical $Q/\hbar$. |
+| Develop retained-adjoint contact binding and current | [008](../blackboard/008_retained_adjoint_hbar.md) and [009](../blackboard/009_anharmonic_radius.md) establish binding and the positive leading radius correction $5S_\eta\varepsilon/8$. [018](../blackboard/018_retained_adjoint_current.md) gives the finite-$Q$ shape and the limiting recoil spectrum. | Compare the currents and excitation budgets of the two sectors for common interactions. |
 | Clarify endpoint/SUSY branch | [010](../blackboard/010_endpoints_goldstino_and_b_minus_l.md) records a separate scalar-endpoint proposal, Goldstino conjecture and conditional $B-L$ ledger; [source reading](../references/literature_2026-10-13.md) establishes Rivero prior art; paper v0.5 adds a formal $\pi/K$ Dirac count and [GMY 1983](../references/greenberg_mohapatra_yasue.md) as a distinct mass-protection precedent | Specify conserved charges, mixing dynamics and interactions before identifying observed partners. |
 | Quantify a possible current hierarchy | **Achieved conditionally:** [007](../blackboard/007_pointlike_current_mechanism.md), analytic overlap and finite-Q calculation; c=1 reaches F_F²=0.99 at Q=10Λ_had with ρ≈2888.50, F_B≈0.0399872 | The assumed profiles supply a target for a common construction, not a full scattering prediction. |
 | Determine the localization requirement | **Achieved within the profile family:** marginal/subcritical modes cannot efficiently match the tolerance; c≥1/2 needs a physical UV boundary | Explain the UV mode and any elementary-source admixture. |

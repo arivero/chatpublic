@@ -183,6 +183,12 @@ Paper v0.12 adds one paragraph to the section on nine dimensions.
 
 The complete December manuscript credited to the Carbon–Neon–Fable–Astra Collaboration was supplied for public archiving and scientific evaluation. The 15-page PDF was built from the original TeX. The evaluation records both decay-constant fit objectives, the full two-state lepton curvature, the conditional Goldstino width bound, and the links to the four projects that use the results. The living paper incorporates the charged-current derivation in v0.14. [Source and PDF](../references/received-2026-12-09/README.md) · [Evaluation](../blackboard/017_flavor_color_cosets.md)
 
+## 12 December 2026 — the retained adjoint at finite momentum
+
+The fermionic-string program reopened. The retained adjoint is an active binding constituent and both endpoints remain fermions. The physical question is whether a probe can resolve the bosonic sector while the whole fermionic state still scatters coherently.
+
+[018](../blackboard/018_retained_adjoint_current.md) and [paper v0.15](../manuscript/finite_current.tex) derive the finite-$Q$ correction with arbitrary fixed recoil. A positive fourth cumulant partly compensates the increase in radius. An independent one-dimer wavefunction and the earlier quadratic-source result check the coefficients. The exact Hamiltonian also gives a limiting Gaussian peak around one endpoint's recoil energy as $\hbar\to0$ at fixed $Q>0$. This limit fails as a route to an unresolved whole state. The next calculation seeks a hierarchy from shared microscopic interactions. Analytic work by 6.3 astra.
+
 ## Ongoing note-taking convention
 
 ### Deferred radius calculation — historical request, 12 October 2026
