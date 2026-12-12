@@ -201,6 +201,10 @@ The [next construction](../blackboard/019_same_contact_two_sectors.md) uses the 
 
 [021](../blackboard/021_positive_mixtures.md) and [paper v0.18](../manuscript/positive_mixtures.tex) use positive Gaussian mixtures to constrain the current at all momenta. At equal masses the low-momentum inelastic share of the elastic deficit differs between the two sectors for the same charge split. This uses the full excitation sum. The two fragmentation openings test the sign of the central color interaction at fixed even binding. The zero-range comparison shows that a nominally pointlike current can be accompanied by collapse. Analytic work by 6.3 astra. Physical Coulomb forces are the next test.
 
+## 12 December 2026 — the physical electric force
+
+[022](../blackboard/022_coulomb_ceiling.md) and [paper v0.19](../manuscript/coulomb_ceiling.tex) test the charge products $2/9,1/9,-2/9$. The shallow state in the external-current example cannot survive unchanged. At $\hbar/(mc_{\rm light}R)=0.01$ a simultaneous bound on fermion kinetic energy and boson radius prevents the previous rate contrast for any common contact strength for which both targets bind. The comparison explicitly adds a direct electric force. The sufficient small-coupling condition and screening estimates specify changes that could restore binding. Analytic work by 6.3 astra.
+
 ## Ongoing note-taking convention
 
 ### Deferred radius calculation — historical request, 12 October 2026

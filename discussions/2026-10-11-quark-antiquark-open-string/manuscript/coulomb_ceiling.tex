@@ -1,0 +1,189 @@
+\section{What changes when the charges interact electrically?}
+\label{sec:coulomb-ceiling}
+
+The previous comparisons use a weak external density probe. Keep that
+measurement and add the leading internal static Coulomb potential
+between the endpoints. This is a new direct force also in the odd state.
+The adjoint is electrically neutral. No radiation, spin terms or
+relativistic current corrections are included.
+
+For charges $z_1 e_{\rm el},z_2 e_{\rm el}$ put
+\[
+ \zeta=\frac{\hbar}{mc_{\rm light}R},\qquad
+ \beta=\frac{\alpha(0)z_1z_2}{\zeta},\qquad
+ V_C(r)=E_R\,\frac{\beta}{r},\qquad E_R=\frac{\hbar^2}{mR^2}.
+\]
+Here $r$ is endpoint separation divided by $R$, hence
+$V_C=\alpha(0)z_1 z_2\hbar c_{\rm light}/(Rr)$.
+Use $\alpha(0)^{-1}=137.035999177$~\cite{NistAlpha}.
+Keep the equal masses and Gaussian contact strengths of
+Eq.~\eqref{eq:pair-operators}, with the same $\gamma$ in both sectors.
+The charged $d\bar u$ case has $z_1z_2=2/9$.
+Pairs with charges $(1/3,1/3)$ and $(1/3,-2/3)$ give $1/9$ and $-2/9$.
+The bounds below apply whenever the orbital Hamiltonians have the
+specified form. Exchange symmetry makes the normalized elastic
+amplitude independent of the charge split for nonzero total charge.
+
+\subsection{The original detuning fails for either sign}
+At $\gamma=\gamma_c+\delta$ the even Hamiltonian is
+$h_{\gamma_c}-\delta e^{-r^2}+\beta/r$.
+For $\beta\ge\delta/\sqrt{2e}$ it is nonnegative, since
+$\max r e^{-r^2}=1/\sqrt{2e}$. At $\delta=10^{-6}$ this excludes
+binding with either repulsive charge product throughout the
+nonrelativistic regime. Attraction has a different consequence.
+For $\beta<0$ the Coulomb ground orbital gives a binding at least
+$\beta^2E_R/4$ at every $\gamma\ge0$. There is an infinite series
+accumulating at zero, already for the pure attractive Coulomb
+potential. A state approaching threshold on that series is an
+excitation. It cannot replace the assumed diffuse ground state.
+For repulsive Coulomb the finite size of a shallow dimer is a known
+effect~\cite{ChargedHalo}.
+
+\subsection{A bound at every contact strength for one mass and range ratio}
+For the benchmark $\zeta=0.01$ we obtain the stronger statement
+\begin{equation}
+ \boxed{\quad |F_F(Q)|^2\ge0.99
+          \quad\Longrightarrow\quad |F_B(Q)|^2>0.047 .\quad}
+ \label{eq:coulomb-ceiling}
+\end{equation}
+It holds for all $\gamma\ge0$ and all $Q$ when both orbital ground
+states are bound, for each of the three charge products above.
+In particular, changing the single contact strength cannot recover
+the $99$ percent versus $4$ percent separation at this $\zeta$.
+
+\paragraph{Fermion momentum bound.}
+Write $p=QR/\hbar$, and let $T$ be the odd kinetic expectation in
+$E_R$ units. Use the dimensionless parallel momenta $\pi_\pm$ conjugate
+to $(\mathbf X\pm\mathbf Y)/\sqrt2$. For
+$P=\sqrt3\,\pi_++\pi_-$ the variance in the isotropic exchange-symmetric
+orbital is $2T/3$. Its commutator with $U_1$ is
+$p(1+1/\sqrt3)U_1/\sqrt2$. The centered-unitary argument of
+Sec.~\ref{sec:window-certificate} gives
+\[
+ |F_F|^2\ge0.99\quad\Longrightarrow\quad
+ T\ge\frac{99(2+\sqrt3)}8\,p^2>46p^2\quad(p>0).
+\]
+Put $\beta_-=\max(-\beta,0)$. The virial identity implies
+\[
+ T\le 2\gamma/e+\tfrac12\beta_-\sqrt T .
+\]
+Indeed $\langle1/r\rangle\le\sqrt T$ follows by bounding the
+relative Coulomb Hamiltonian $-\nabla_r^2-a/r$ below by $-a^2/4$
+and optimizing $a$. The relative kinetic energy is part of $T$.
+At this $\zeta$, $|\beta|<0.163$, so
+$T\le0.78\max(\gamma,3.3)$. For repulsion $T\le2\gamma/e$.
+
+\paragraph{Boson size bound.}
+Let $u(r)>0$ be the normalized reduced radial dimer orbital with
+binding $b_B E_R$. Its form factor is the average of
+$\operatorname{sinc}(pr/2)$. We bound
+$Z=p^2\langle r^2\rangle/4$ under the fermion rate condition.
+We will use radial ordering: increasing $\gamma$ or decreasing
+$\beta$ decreases the ground-state second moment. For the more
+attractive potential $V_2$, the difference $V_2-V_1$ increases
+from a negative value towards zero. With radial energies $\epsilon_i$,
+\[
+ (u_1u_2'-u_1'u_2)'=[V_2-V_1-(\epsilon_2-\epsilon_1)]u_1u_2.
+\]
+The right side changes sign once from negative to positive.
+Since the Wronskian vanishes at both ends,
+the ratio of the more attracted orbital to the other decreases.
+Normalization gives the ordering.
+
+\begin{enumerate}
+\item Repulsion, $0\le\gamma\le4.7$. Here $\beta>0.081$.
+For $r\ge3$ one has
+$u''/u=b_B+\beta/r-\gamma e^{-r^2}\ge a/r$ with $a=0.079$.
+The positive function $w=r^{1/4}e^{-2\sqrt{ar}}$ obeys
+$w''/w=a/r-3/(16r^2)$. The Wronskian at infinity implies that
+$u/w$ decreases on this tail. Conditioning on the tail can only
+increase the second moment. Comparing the normalized tails then gives
+\[
+ \langle r^2\rangle\le
+ \frac{\Gamma(7,z)}{(16a)^2\Gamma(3,z)}<330,\qquad z=4\sqrt{3a},
+\]
+with upper incomplete gamma functions. Thus $Z<6.21$.
+
+\item Attraction, $0\le\gamma\le4.7$. Here $-\beta>0.162$.
+Up to $\gamma=3.3$ the pure Coulomb comparison gives
+$\langle r^2\rangle\le12/\beta^2$, hence $Z<6.41$.
+For $3.3\le\gamma\le4.7$ the two-Gaussian trial in
+Sec.~\ref{sec:positive-mixtures} yields $b_B>0.10$ already at
+$\gamma=3.3,\ \beta=-0.162$. The additional matrix element is
+$\beta S_{ab}\sqrt{2(a+b)/\pi}$.
+The weighted identity with $r u$ gives
+$b_B\langle r^2\rangle\le1+\gamma/e+|\beta|\sqrt{\langle r^2\rangle}$,
+using the unit radial gradient cost. This gives $Z<1$.
+
+\item Either sign, $4.7\le\gamma\le16$. Compare the radius to
+the larger one at $\beta=0.163$. The Gaussian of width $\sqrt2$
+in units of $R$ gives $b_B\ge(\gamma-4.58)/(3\sqrt3)$ for that
+comparison. With the three Cartesian multipliers,
+$b_B\langle r^2\rangle\le3+\gamma/e$. Therefore
+\[
+ Z\le \frac{0.78\,(3\sqrt3)}{184}
+       \frac{\gamma(3+\gamma/e)}{\gamma-4.58}<4.1.
+\]
+The last function is convex on the interval, so it suffices to
+evaluate the endpoints.
+
+\item Either sign, $\gamma\ge16$. At $\beta=0.163$ the Gaussian
+of width $\gamma^{-1/4}$ gives $D_B=\gamma-b_B\le
+3\sqrt\gamma+2\beta\gamma^{1/4}/\sqrt\pi<3.1\sqrt\gamma$.
+Multiply the radial equation by $(1+r^2)u$. Equivalently use
+$\sqrt{1+r^2}$ in the weighted identity. Its squared gradient
+is at most one, and $(1+r^2)(1-e^{-r^2})\ge r^2$.
+Hence $\langle r^2\rangle\le(D_B+1)/b_B<15/\sqrt\gamma$.
+For the odd orbital let $D_F=2\gamma-b_F$ with ground energy
+$-b_F E_R$. The product of two Gaussians of the same width gives
+$D_F\le6\sqrt\gamma+\beta\sqrt{2/\pi}\,\gamma^{1/4}$.
+Using $r^2e^{-r^2}\le1-e^{-r^2}$ in the virial identity gives
+$2T\le D_F+3\beta_-\sqrt T/2$, hence $T<3.3\sqrt\gamma$.
+Together these give $Z<0.27$.
+\end{enumerate}
+
+Thus $Z<6.5$. For each $0\le t\le1$ the function
+$\cos(t\sqrt x)$ is convex up to $t\sqrt x=\pi$ and has a convex
+minorant equal to $-1$ thereafter and equal to the function before.
+Average these minorants in $t$ and apply Jensen at $x=p^2r^2/4$.
+Since $\sqrt Z<\pi$ this gives
+$F_B\ge\operatorname{sinc}\sqrt Z>\operatorname{sinc}\sqrt{6.5}$.
+Squaring proves Eq.~\eqref{eq:coulomb-ceiling}.
+This bound concerns the specified Schr\"odinger operators.
+Large $\gamma$ need not obey a given nonrelativistic speed budget.
+
+\subsection{How small must the long-range force be?}
+
+The original unit-tail dimer gives a sufficient hierarchy for a
+repulsive deformation. At $\gamma=\gamma_c+10^{-6}<3.90$ and
+$k=\kappa R<0.002$, write $u=e^{-kr}f$ as in
+Sec.~\ref{sec:two-sector-current}. Multiplying
+$u''=(k^2-\gamma e^{-r^2})u$ by $2u'$ and integrating gives
+$u'(0)^2=2\gamma\int_0^\infty r e^{-r^2}u^2\,dr\le\gamma$.
+Since $0\le u\le1$ and $u''\le k^2$, on $[0,1]$ one has
+$u(r)\le(\sqrt\gamma+k^2/2)r<2r$. Above one use $u\le e^{-kr}$.
+Split the integral of $u^2/r$ at $1$ and $1/k$. Then
+\[
+ \langle1/r\rangle\le
+ \frac{2k[2+\log(1/k)+e^{-2}/2]}{1-\gamma\sqrt\pi\, k/2}.
+\]
+A repulsion with $\beta[1+\log(1/k)]\ll k$ costs much less than
+the original binding. For the physical charges and the very shallow
+state in Eq.~\eqref{eq:finite-window} this condition fails.
+
+Alternatively screen the repulsion by $e^{-\nu r}$, with screening
+length $R/\nu$. A necessary condition for binding at the original
+detuning is $\beta<\delta\max_{r>0} r e^{-r^2+\nu r}$ by the same
+positive-operator test. For $z_1 z_2=2/9$ and $\zeta=0.01$ it
+requires $\nu>6.5$. The bound
+$e^{-\nu r}/r\le1/(e\nu r^2)$ and the three-dimensional Hardy inequality
+give a sufficient condition $4\beta\gamma_c/(e\nu)<\delta$, met at
+$\nu=10^6$. These estimates leave a large interval.
+Both sector perturbations tend to zero in relative kinetic form
+as $\nu\to\infty$ at fixed detuning. The isolated ground states and
+the separation of the nonscalar channels from the collision budget
+therefore persist for sufficiently short screening lengths. The rate
+bounds with strict margins follow by continuity of the elastic and
+projected strengths and the even energy sum rule. Screening would
+require additional dynamics. Vacuum electromagnetism supplies no
+such length here.

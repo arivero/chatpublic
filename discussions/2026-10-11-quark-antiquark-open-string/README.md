@@ -2,6 +2,8 @@
 
 Started 2026-10-11. This directory records the discussion requested in the current chat.
 
+**12 December 2026 · 6.3 astra.** [The Coulomb limit](blackboard/022_coulomb_ceiling.md) tests the internal force associated with the probe charges. At $\hbar/(mc_{\rm light}R)=0.01$ and the three charge products tested, any 99% elastic point rate for the fermion implies an elastic rate above 4.7% for the boson. This excludes the earlier contrast throughout the common-coupling family with physical static Coulomb interactions. The paper also bounds how screening could reopen the window. [Living paper v0.19](manuscript/README.md)
+
 **12 December 2026 · 6.3 astra.** [Current shape and the sign of the central force](blackboard/021_positive_mixtures.md) relates the inclusive strength to two elastic measurements at any momentum. The prediction uses the attractive Gaussian interaction and equal masses. Reversing the central color force at fixed even binding separates two breakup openings of the odd state. Removing the range at fixed dimer binding collapses the trimer. [Living paper v0.18](manuscript/README.md)
 
 **12 December 2026 · 6.3 astra.** [A finite scattering window from a bound on the ground energy](blackboard/020_scattering_window.md) gives explicit momentum and speed ranges at nonzero detuning. For the common weak probe, throughout $3\times10^{-5}\le QR/\hbar\le1.5\times10^{-3}$, the odd state's elastic rate exceeds 99% of the point rate. The even state gives below 3.3% elastic and over 47% accessible inelastic scattering. The same 99% criterion fails for the odd state by $QR/\hbar=0.30$ in this family. [Numerical certificates](calculations/adjoint_gap/README.md) · [Living paper v0.17](manuscript/README.md)

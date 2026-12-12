@@ -4,17 +4,17 @@
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb,bm,booktabs,microtype}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
-\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.18, exact shape constraints and the central force}}
+\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.19, the Coulomb limit on the scattering contrast}}
 \setlength{\parskip}{3pt}
 \setlength{\emergencystretch}{2em}
 \title{Retained adjoint-fermion binding with explicit $\hbar$:\\
 recoil, quantum corrections and the whole-state current}
-\author{Research-notebook draft, version 0.18}
+\author{Research-notebook draft, version 0.19}
 \date{12 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study two fermionic endpoints bound to a retained adjoint fermion by regulated contacts. In a global-color model one pair interaction binds the endpoints directly in the even singlet while its direct contribution vanishes in the odd singlet. For equal masses the odd ground state stays bound at the first dimer threshold. At a specified small detuning we exhibit a factor of 50 in momentum where the fermion gives over 99 percent of the point rate in elastic scattering. For the same weak density probe the boson gives below 3.3 percent elastic and over 47 percent in accessible inelastic scattering. The hierarchy comes from a very diffuse boson. The fermion must become resolvable by the contact momentum scale. Separately, a deep-well expansion gives the finite-momentum electric form factor and resolves a recoil peak at the energy of one endpoint in the semiclassical limit. These are nonrelativistic results. A common string realization remains open.
+We study two fermionic endpoints bound to a retained adjoint fermion by regulated contacts. In a global-color model one pair interaction binds the endpoints directly in the even singlet while its direct contribution vanishes in the odd singlet. For equal masses the odd ground state stays bound at the first dimer threshold. At a specified small detuning we exhibit a factor of 50 in momentum where the fermion gives over 99 percent of the point rate in elastic scattering. For the same weak density probe the boson gives below 3.3 percent elastic and over 47 percent in accessible inelastic scattering. The hierarchy comes from a very diffuse boson. Adding static Coulomb interactions excludes this contrast for the charged examples at $\hbar/(mc_{\rm light}R)=0.01$, even after retuning the common contact. Separately, a deep-well expansion gives the finite-momentum electric form factor and resolves a recoil peak at the energy of one endpoint. These are nonrelativistic results. A common string realization remains open.
 \end{abstract}
 
 \paragraph{Research scope and provenance.}
@@ -32,6 +32,10 @@ This focused revision develops that selection. It does not identify a contact tr
 \input{nine_dimensions}
 
 \section*{Reproducibility and review scope}
+Version 0.19 (6.3 astra) adds Sec.~\ref{sec:coulomb-ceiling}.
+The comparison uses analytic kinetic and radial bounds for the
+nonrelativistic static deformation. It does not include radiation.
+
 Version 0.18 (6.3 astra) proves the current inequalities in
 Sec.~\ref{sec:positive-mixtures} by positive imaginary-time evolution.
 The sign test changes one term of the color interaction and keeps the
@@ -74,6 +78,11 @@ The living source and PDF are in
 The research notebook records the model assumptions, source exposure, prior results and next task. The historical motivations include Schwarz's dual quark--gluon model~\cite{Schwarz}, with Seiberg duality~\cite{Seiberg} retained as a possible later connection. Neither reference proves the contact interaction or its intended string interpretation.
 
 \begin{thebibliography}{99}
+\bibitem{NistAlpha} NIST, \href{https://physics.nist.gov/cuu/Constants/Table/allascii.txt}{2022 CODATA recommended values}, inverse fine-structure constant.
+\bibitem{ChargedHalo} C. H. Schmickler, H.-W. Hammer and A. G. Volosniev,
+\emph{Universal physics of bound states of a few charged particles},
+\href{https://arxiv.org/pdf/1904.00913#page=2}{arXiv:1904.00913},
+Eq.~(9) and the discussion of the limiting radius.
 \bibitem{HelfrichTwo} K. Helfrich, H.-W. Hammer and D. S. Petrov,
 \emph{Three-body problem in heteronuclear mixtures with resonant
 interspecies interaction}, \href{https://arxiv.org/pdf/1001.4371v2#page=2}{arXiv:1001.4371v2}, p.~2.
