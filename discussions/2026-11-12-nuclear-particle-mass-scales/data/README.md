@@ -90,3 +90,7 @@ The [2026 covariance extract](iron-nickel/phase-covariance-2026.tsv) and [2020 c
 **Qualified.** [HFLAV, Eq. (16) and Table 4](https://arxiv.org/pdf/2411.18639#page=20) gives the known hidden-bottom sum including inferred neutral dipions and explains its use as a lower limit. [BaBar, Fig. 1 and Table IV](https://arxiv.org/pdf/hep-ex/0405025#page=7) compares phase space with a dynamical form factor and reports the fit dependence of the width.
 
 **Ok for the data, convention for the fit.** Belle and Belle II, [JHEP 05 (2026) 172](https://doi.org/10.1007/JHEP05(2026)172), [Tables 5–6 and Eqs. (11.1)–(11.2)](https://arxiv.org/pdf/2511.15926#page=23). The extract retains bins 3 through 12 used in §11. Each is 2.5 MeV wide. The two systematic columns give signed shifts for a one-standard-deviation increase of the visible ratio and mass difference, respectively. The correlation array is the upper triangle of the corresponding statistical submatrix. The alternate threshold calculation uses the central mass difference 0.495 MeV from Eq. (12.1), at fixed charged mass. The constant fit in the note uses the printed numbers and is separate from the collaboration's likelihood analysis.
+
+## Opening the ground-state bottom channel
+
+The [input record](open-bottom/README.md) joins heavy-light and heavyonium masses at matched valence masses and documents the independent static-potential test. The [calculation](../calculations/open_bottom.py) uses these extracts and the previous [Upsilon data](upsilon.json).

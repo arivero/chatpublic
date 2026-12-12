@@ -1,0 +1,58 @@
+PDG 2026 central values, threshold minus vector (MeV)
+1S +1098.420
+2S +535.420
+3S +203.720
+4S -20.580
+1S independent mass error 0.1720
+Opposite fractional shifts for equality 0.05486827
+Charm analogue +632.780, strange analogue -32.106
+Physical proxies: hyperfine 61.700, spectator shift 995.060, needed at fixed charm/hyperfine 1461.195
+Charm decomposition 932.270 + 166.150 = 1098.420
+Hyperfine fit: vector mass (GeV), connected splitting, pion minus splitting (MeV)
+  2.5   142.3420    -7.3420
+  4.9    84.4320    50.5680
+ 10.0    55.7830    79.2170
+
+Matched lattice sets: am_h, M_V, 2M_H, gap, mass-fit sigma cap (MeV)
+(3, 2) 0.800 4715.900 5550.952 835.052 2.214
+(6, 1) 0.800 4595.694 5455.373 859.678 1.874
+(7, 3) 0.274 3098.460 3778.493 680.033 1.953
+(7, 3) 0.600 5380.131 6292.713 912.582 3.275
+(7, 3) 0.800 6686.846 7682.874 996.028 3.772
+(8, 5) 0.194 3098.972 3775.409 676.437 2.235
+(8, 5) 0.600 6998.773 8012.869 1014.096 4.711
+(8, 5) 0.800 8769.276 9868.421 1099.144 5.495
+(7, 3) .8 to .6 drops in V, pair, gap (MeV): 1306.715 1390.161 83.446
+  sigma caps from fits 7.047, scale 0.611, log secant 290.064 MeV, gap ratio 0.916221
+(8, 5) .8 to .6 drops in V, pair, gap (MeV): 1770.503 1855.551 85.048
+  sigma caps from fits 10.206, scale 0.709, log secant 295.633 MeV, gap ratio 0.922623
+
+Three-channel model, gaps in MeV. y multiplies the heavy kinetic mass.
+D200
+  trial lower gaps at y=1, .9, .5 and joint stress (MeV): 506.25 487.69 339.26 169.48
+  y=0.5 ground 900.264 mesh change 0.005
+  y=0.9 ground 1119.003 mesh change 0.035
+  y=1.0 ground 1162.099 mesh change 0.048
+  y=1.1 ground 1202.622 mesh change 0.063
+  fourth threshold y, 600/3.0, 1200/3.0, 1440/3.6: 0.9700254 0.9701664 0.9701664
+N200
+  trial lower gaps at y=1, .9, .5 and joint stress (MeV): 509.69 491.13 342.70 161.79
+  y=0.5 ground 927.070 mesh change 0.007
+  y=0.9 ground 1160.464 mesh change 0.046
+  y=1.0 ground 1207.100 mesh change 0.062
+  y=1.1 ground 1251.149 mesh change 0.082
+  fourth threshold y, 600/3.0, 1200/3.0, 1440/3.6: 0.9627127 0.9628524 0.9628524
+N203
+  trial lower gaps at y=1, .9, .5 and joint stress (MeV): 517.05 498.50 350.06 169.33
+  y=0.5 ground 929.978 mesh change 0.008
+  y=0.9 ground 1166.107 mesh change 0.052
+  y=1.0 ground 1213.742 mesh change 0.069
+  y=1.1 ground 1258.867 mesh change 0.091
+  fourth threshold y, 600/3.0, 1200/3.0, 1440/3.6: 0.9378519 0.9379836 0.9379836
+physical
+  trial lower gaps at y=1, .9, .5 and joint stress (MeV): 506.56 488.01 339.57 171.63
+  y=0.5 ground 897.810 mesh change 0.004
+  y=0.9 ground 1112.580 mesh change 0.032
+  y=1.0 ground 1154.584 mesh change 0.043
+  y=1.1 ground 1193.986 mesh change 0.056
+  fourth threshold y, 600/3.0, 1200/3.0, 1440/3.6: 0.9733432 0.9734857 0.9734857

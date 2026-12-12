@@ -29,6 +29,8 @@ Lowering the W mass at fixed Fermi constant pushes the quintic regime to the ori
 
 [Where Υ(4S) lands](notes/upsilon.md) checks the historical plot against PDG 2026, removes the B-pair channel and tests a P-wave model with the correlated Belle and Belle II energy bins.
 
+[Can a small parameter change open Υ(1S) → B B̄?](notes/open_bottom.md) combines matched lattice masses with a positivity inequality and a calculation of the different sensitivities of the first and fourth levels.
+
 ## Related alphaology discussion
 
 [The Z⁰ and neutral pion on the same width scale](notes/neutral_widths.md) traces the cubic rescaling to the June 2005 conversation and distinguishes two predictions for the measured two-photon channel. The [photon conversion calculation](notes/photon_conversion.md) tests the lepton mass dependence. The [anomaly amplitude](notes/pion_amplitude.md) and [radiative charged-pion decay](notes/charged_pion_current.md) give two further tests.
@@ -92,8 +94,11 @@ python3 -I calculations/infrared.py > calculations/infrared_output.txt
 python3 -I calculations/neutral_widths.py > calculations/neutral_widths_output.txt
 python3 -I calculations/photon_conversion.py --figure > calculations/photon_conversion_output.txt
 python3 -I calculations/upsilon.py --figure > calculations/upsilon_output.txt
+python3 -I calculations/open_bottom.py > calculations/open_bottom_output.txt
 ```
 
 The audit reads `data/ame2020_mass_table.csv` (built from `mass_1.mas20.txt` with `make_ame_csv.py`; the checksum is in `data/README.md`). The yield check needs the two unpacked ENDF/B-VIII.0 sublibraries named in `data/README.md`.
 
 The photon conversion calculation uses SciPy for integration and root finding. The optional figure uses NumPy and Matplotlib.
+
+The open-bottom calculation uses NumPy and SciPy.

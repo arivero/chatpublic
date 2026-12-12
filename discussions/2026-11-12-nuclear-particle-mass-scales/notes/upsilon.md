@@ -6,6 +6,8 @@ The [2006 plot, Fig. 2](https://arxiv.org/pdf/hep-ph/0603145#page=5) includes th
 
 ![Four upsilon widths compared with the two Z guides and the measured ratio after removal of P-wave phase space](../calculations/figures/upsilon.png)
 
+The [ground-state threshold calculation](open_bottom.md) follows the B mesons together with the heavy vector as the heavy mass changes. It also tests how easily the fourth model level can cross.
+
 ## Which factor changed?
 
 Set $C_Z(M)=\Gamma_Z(M/M_Z)^3$ and $Q_Z(M)=\Gamma_Z(M/M_Z)^5$. Use the mass and total width in the same edition for each particle. The [2004 and 2026 inputs](../data/README.md#upsilon-threshold) use the tabulated Breit–Wigner Z mass. The last three columns use PDG 2026.

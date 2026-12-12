@@ -1,0 +1,12 @@
+{
+  "units": "MeV unless marked otherwise",
+  "physical": {"B_plus_sigma": 0.07, "B_c": 6274.47, "eta_c": 2984.09, "eta_b": 9398.7,
+               "phi": 1019.46, "K_plus": 493.677, "D_zero": 1864.84, "Jpsi": 3096.9},
+  "hyperfine": {"scale": 100, "c0": 0.4407, "c1": 0.5031, "knots_GeV": [2.5, 4.9, 10.0],
+                "G0": [0.3790, 0.0956, -0.0338], "pion_reference": 135},
+  "w0_fm": 0.1715,
+  "w0_sigma_fm": 0.0009,
+  "hbar_c_MeV_fm": 197.3269804,
+  "model": {"sqrt_t0_fm": 0.1443, "mass_GeV": [4.977, 5.313, 5.403], "threshold_GeV": 10.627,
+            "profile_fm": [0.95, 1.72, 0.50], "trial_interval_fm": [0.27, 0.95]}
+}
