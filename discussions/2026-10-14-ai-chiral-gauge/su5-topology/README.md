@@ -12,6 +12,9 @@ The [twelve-fermion saturation calculation](saturation.md) gives an explicit loc
 * [The running symbols](running.md) preserve the finite flux count. [Uniform singular-value bounds](running-gap.md) control the pairing under small graph changes.
 * [The spatial profile](profile.md) gives the continuum density of the normalized saturated vertex on the prescribed field and two lattice corrections. [Independent matrix checks](finite/README.md#larger-sides-and-fourier-modes) reach matter side 16.
 * [An anomalous Ward identity with contact terms](ward.md) gives a translation-invariant current test. Two equal-length momenta have different limiting responses according to which flux planes they cross.
+* [The number of accessible integer charges](capacity.md) grows as matter volume times the square of the cap. A construction fills a contiguous interval up to this scale and gives a singlet of minimal fermion degree.
+* [The exact block map](transfer.md) preserves the six relative occupation numbers. A vacuum reweighting by the microscopic index has zero susceptibility, even though anomalous insertions can detect the index.
+* [Localized curvature of arbitrary fixed positive charge](instantons.md) gives [a positive unweighted integral on the doublet subgroup](subgroup.md). [A homogeneous scalar probe](alignment.md) returns to the full group. One scalar in the ten suffices at charge one, with a possible finite set of exceptional couplings per lattice. The decoupled point remains open.
 
 ## Finite statement
 
