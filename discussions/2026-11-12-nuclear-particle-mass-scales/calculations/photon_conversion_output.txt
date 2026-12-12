@@ -1,0 +1,14 @@
+Q=91187.9 MeV, pair threshold M/2=67.488400 MeV, 4 alpha/(3 pi)=0.0030970926
+a,b=(0, 0), LO Dalitz ratio 0.0118513954, electron matching Q*=53.962882 MeV
+a,b=(0.0315, 0.00114), LO Dalitz ratio 0.0118760318, electron matching Q*=54.394083 MeV
+lepton mass (MeV), H, J, log response exclusive, inclusive
+  0.51099895 0.9999999998 0.9997475141 0.0030970926 0.0000007820
+  5.00000000 0.9999999820 0.9762734962 0.0030970926 0.0000734831
+ 30.00000000 0.9999993506 0.4141165072 0.0030970906 0.0018145334
+ 67.48840000 0.9999967135 0.0000000000 0.0030970824 0.0030970824
+105.65837550 0.9999919449 0.0000000000 0.0030970677 0.0030970677
+Gamma_D in meV, independent marginal propagation
+dalitz_ratio              total       95.800033 +/- 0.105953
+dalitz_ratio              two-photon  96.941029 +/- 0.101895
+dalitz_ratio_above_0.232  total       3.039240 +/- 0.016274
+dalitz_ratio_above_0.232  two-photon  3.075438 +/- 0.016434

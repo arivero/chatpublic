@@ -2,6 +2,12 @@
 
 **12 December 2026 · 6.3 astra**
 
+## Three tests beyond the original coincidence
+
+1. **Which width can follow an inclusive weak rate?** At fixed hard electromagnetic coupling, counting internal photon conversions removes the leading electron mass logarithm. The muon contribution survives. The [finite-mass calculation and graph](photon_conversion.md) show the threshold and give two absolute Dalitz-width predictions.
+2. **How large a change in the pion amplitude is required?** Relative to the charged-pion anomaly reference, the two hypotheses require enhancements of 1.633% and 2.237%. The [independent lattice and chiral comparison](pion_amplitude.md) identifies which uncertainties must shrink.
+3. **Can a charged weak decay pick between them?** The [charged-pion current](charged_pion_current.md) tests the two normalizations in a separate process, provided the isospin and electromagnetic correction can be calculated independently. The present data lack the required precision.
+
 ## Where the comparison appeared
 
 - **15 June 2005.** [Physics Forums, post 140](https://www.physicsforums.com/threads/all-the-lepton-masses-from-g-pi-e.46055/post-604713) compared **total widths** divided by the cube of the mass. With PDG 2004 inputs the ratio was about 1.04. [Post 141, 17 June](https://www.physicsforums.com/threads/all-the-lepton-masses-from-g-pi-e.46055/post-607477) added the $J/\psi$ and the failure of the same rule for the $\Upsilon$.
@@ -15,7 +21,7 @@
 
 With the PDG 2026 running-width Breit–Wigner $M_Z=91.1879(20)$ GeV, total $\Gamma_Z=2.4955(23)$ GeV and $m_{\pi^0}=134.9768(5)$ MeV, define
 $$
- S=\Gamma_Z\left(\frac{m_{\pi^0}}{M_Z}\right)^3=8.09326(75)\ {\rm eV}.
+ S=\Gamma_Z\left(\frac{m_{\pi^0}}{M_Z}\right)^3=(8.09326\pm0.00748)\ {\rm eV}.
 $$
 
 The listed total pion width is $7.81(12)$ eV, so the historical ratio is still $S/\Gamma_{\pi^0}=1.0363$. The [combined PrimEx I and II result](https://pdg.lbl.gov/2026/listings/rpp2026-list-pi-zero.pdf#page=2) measures the **partial** width $7.802\pm0.117$ eV. Put $B=\operatorname{Br}(\pi^0\to\gamma\gamma)=0.98823(34)$. Both hypotheses can be tested on that same final state.
