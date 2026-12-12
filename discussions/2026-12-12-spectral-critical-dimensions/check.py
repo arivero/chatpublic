@@ -175,6 +175,50 @@ def projected_fermions(n, last):
     return ns, ramond
 
 
+def check_three_orders():
+    """Positive mixtures. Unlike the twist table, use R=W/p with p=N/2."""
+    def reading(q, weights):
+        # Use the cyclic difference equation, independent of interpolation.
+        g = scalar_green(q)
+        return sum(2 * w * g[((k + q*(k % 2))//2) % q]
+                   for k, w in weights.items()) / (q*q-1)
+
+    def coord(q):
+        return F(q-1, q+1)
+
+    def gap(a, b, c):
+        return (b-a)*(c-b)/(4*b)
+
+    # Keys are twice the absolute normal weight.
+    orders = (3, 5, 7)
+    high = {2: F(5, 8), 3: F(3, 8)}
+    low = {0: F(3, 8), 1: F(5, 8)}
+    assert [reading(q, high) for q in orders] == [F(1, 192), 0, F(1, 192)]
+    assert [reading(q, low) for q in orders] == [F(1, 192)]*3
+    assert [reading(q, {210: F(1)}) for q in orders] == [F(1, 12)]*3
+    count = 0
+    for first in range(3, 22, 2):
+        a = coord(first)
+        allowed = list(range(0, 2*first+1, 2)) + list(range(1, first+1, 2))
+        weights = {k: F(k+1, sum(i+1 for i in allowed)) for k in allowed}
+        mass = sum(w for k, w in weights.items() if k >= 2)
+        moment = sum(w*((k//2)*(k//2+1)//2) for k, w in weights.items())
+        for last in range(first+4, 36, 2):
+            c = coord(last)
+            peaks = {2: 1-a*c, 3: a*c}
+            top = reading(first, peaks)
+            assert top == reading(last, peaks)
+            for middle in range(first+2, last, 2):
+                count += 1
+                b = coord(middle)
+                g = gap(a, b, c)
+                assert g == top - reading(middle, peaks) > 0
+                x, y, z = (reading(q, weights) for q in (first, middle, last))
+                assert (c-b)*a*(x-y)+(b-a)*c*(z-y) == (b-a)*(c-b)*(c-a)*moment/4
+                assert mass*g <= moment*g <= max(x-y, z-y)
+    print(f"Sharp three-order tests: {count} triples. Orders 3, 5, 7 give gap 1/192.")
+
+
 def check_levels():
     # Keep the heat calculation independent of the oscillator vacuum sums.
     for d in range(3, 65):
@@ -200,4 +244,5 @@ if __name__ == "__main__":
     check_characters()
     check_sphere()
     check_angular_modes()
+    check_three_orders()
     check_levels()

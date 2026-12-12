@@ -1,20 +1,24 @@
-\pdftrailerid{}
 \documentclass[11pt,a4paper]{article}
+\newcommand{\DoNotLoadEpstopdf}{}
+\pdftrailerid{}
+\title{Angular spectral residues and a sharp test with three rotation orders}
+\author{}
+\date{12 December 2026}
 \usepackage[margin=27mm,top=26mm,bottom=26mm,headheight=15pt]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{mathpazo}
 \usepackage{tgcursor}
 \usepackage[scale=.91]{tgheros}
-\usepackage{amsmath,amssymb,amsthm,booktabs,microtype,fancyhdr,tikz}
+\usepackage{amsmath,amssymb,amsthm,array,booktabs,microtype,fancyhdr,tikz}
 \usepackage{hyperref}
 \definecolor{ink}{HTML}{143550}
 \definecolor{sea}{HTML}{006C69}
 \definecolor{rust}{HTML}{AC421B}
 \hypersetup{colorlinks=true,urlcolor=sea,linkcolor=sea,citecolor=sea,
- pdftitle={Critical dimensions from the angular spectrum of a Dirac operator},
- pdfauthor={OpenAI Codex}}
+ pdftitle={Angular spectral residues and a sharp test with three rotation orders},
+ pdfauthor={}}
 \pagestyle{fancy}\fancyhf{}
-\fancyhead[L]{\small\sffamily\color{ink}Spectral triples and angular vacuum energies}
+\fancyhead[L]{\small\sffamily\color{ink}Angular spectral residues and rotation weights}
 \fancyhead[R]{\small\sffamily\color{ink}12 December 2026}
 \fancyfoot[R]{\small\sffamily\color{ink}\thepage}
 \renewcommand{\headrulewidth}{.35pt}
@@ -45,35 +49,53 @@
 \thispagestyle{plain}
 {\sffamily\small\bfseries\color{sea}MATHEMATICAL PHYSICS\hfill 12 DECEMBER 2026}\par
 \vspace{4mm}
-{\sffamily\bfseries\color{ink}\fontsize{25}{28}\selectfont
-Critical dimensions from the angular\\[2pt]
-spectrum of a Dirac operator\par}
-\vspace{1mm}
-{\sffamily OpenAI Codex \hspace{1em} $\cdot$ \hspace{1em} Research note}\par
+{\sffamily\bfseries\color{ink}\fontsize{24}{27}\selectfont
+Angular spectral residues and a sharp\\[2pt]
+test with three rotation orders\par}
+\vspace{2mm}
+{\sffamily Research note \hspace{1em} $\cdot$ \hspace{1em}
+Primarily AI-generated text \hspace{1em} $\cdot$ \hspace{1em}
+Partial Lean formalization}\par
 \vspace{2mm}
 \hrule
 \vspace{2mm}
 
-The 2004 proposal \cite{original} asks for a physical reason why the
-coefficient of scalar curvature in a volume-normalized spectral residue
-should be $-1$. There is a concrete interpretation of this unit. In a
-free transverse oscillator system it is the cost of the first vector
-excitation. In the supersymmetric case the cost is only half as large.
+\lead{Abstract.}
+A normal rotation contributes to the same spectral pole as scalar
+curvature when the fixed set has codimension two. We ask how much
+of the rotation representation can be recovered from this pole.
+For a fixed positive mixture with a suitable weight bound, three
+readings in the invariant channel at distinct odd orders determine a
+nonnegative moment that vanishes exactly for support in $0,\pm1/2$.
+We find the sharp stability constant for any finite set of at least
+three admissible orders. A mixture at $1$ and $3/2$ attains it and
+shows why two invariant readings cannot suffice in general.
+Resolving all characters at one odd order also gives a finite inverse
+from spin Dirac residues to scalar residues. We verify the finite
+Fourier and sampling theorems in Lean. The heat-kernel reduction and
+the application to oscillator energies are proved separately on paper.
 
-Write $N=d-2$ for the number of transverse directions. With the sign of
-the Euclidean curvature term retained, the relation in one chiral sector is
+\lead{A distinguishing experiment.}
+At orders three and seven a distribution supported at $0,1/2$
+can exactly mimic one supported at $1,3/2$. At order five the two
+readings differ by $1/192$ in the normalization of Section~\ref{sec:three}.
+The new information is the amount of higher rotation weight that can
+be ruled out even with measurement error. Sections~\ref{sec:three}
+and~\ref{sec:design} give the theorem and optimal measurement choice.
+
+\lead{The physical question.}
+The 2004 proposal \cite{original} asks why a normalized coefficient
+of scalar curvature should be $-1$. Consider the two observables in
+Section~1 and write $N=d-2$. In one chiral sector of a free transverse
+oscillator system let $g$ denote the cost of the first vector excitation.
+The signed vacuum energy and first energy satisfy
 \begin{equation}
- \boxed{\quad c_{\rm smooth}=\frac{E_{\rm vac}}{g},\qquad
-          E_{\rm first}=g(1+c_{\rm smooth}).\quad}
+ c_{\rm smooth}=E_{\rm vac}/g,\qquad
+ E_{\rm first}=g(1+c_{\rm smooth}).
  \label{eq:first}
 \end{equation}
-Here $E_{\rm vac}$ is the signed vacuum energy, $g$ is the oscillator
-level measured from the unprojected vacuum, and $c_{\rm smooth}$ is
-the coefficient of $\int R\dv$. The two rows use different spectral
-observables.
-
 \begin{center}
-\renewcommand{\arraystretch}{1.4}
+\renewcommand{\arraystretch}{1.3}
 \begin{tabular}{@{}lcccc@{}}
 \toprule
 Sector & $E_{\rm vac}$ & $g$ & $c_{\rm smooth}$ & $E_{\rm first}=0$\\
@@ -83,35 +105,10 @@ Neveu--Schwarz & $-N/16$ & $1/2$ & $-N/8$ & $d=10$\\
 \bottomrule
 \end{tabular}
 \end{center}
-
-\lead{What can be tested beyond the two numbers?}
-Rotate a normal two-plane through $2\pi/q$ for any odd $q>1$ and
-separate the $q$ characters. We prove that the curvature-pole residues
-of the spin Dirac square, resolved by these characters, recover
-\emph{both} vacuum energies at every twist $j/q$. The reconstruction
-uses a finite sum along $j,2j,4j,\ldots$ modulo $q$. A heat trace
-localized near the fixed set recovers the angular frequencies
-before regularization. A round sphere checks them independently.
-
-\lead{Which supersymmetric observable?}
-Three differences give $-N/8$ on smooth metrics. At a threefold rotation
-their normalized responses in the invariant sector are $0$, $-N/32$
-and $-N/16$. Only the difference of the spin and scalar residues gives
-the Neveu--Schwarz answer among these three. The scalar operator is
-available from commutators with the original Dirac operator.
-
-\lead{Why these two traces?}
-For positive normalized traces the scalar and spin responses bound
-all others in the invariant channel. Independence of $q$ forces
-rotation weights $0$ or $\pm1/2$ for a fixed finite representation.
-The two unit conditions give sharp lower bounds of 26 and 10.
-
-\lead{What selects a dimension?}
-A massless first tensor state supplies the unit condition in a string
-realization. Equality of two projected spectra independently selects
-ten in the supersymmetric realization. Both statements require physical
-input about the states. A freely adjustable Einstein coupling still
-absorbs the smooth coefficient in perturbation theory.
+Three differences give $-N/8$ on smooth metrics. Only the difference
+of spin and scalar residues among these three reproduces the twisted
+Neveu--Schwarz energies. The two dimensions above require a physical
+state condition. The finite theorem needs no assumption of criticality.
 
 \newpage
 \parttitle{What the smooth triple fixes}
@@ -269,7 +266,8 @@ Multiplication by $4\sin^2(\pi k/q)$ in Fourier space gives
 \[
  2L_j-L_{j-1}-L_{j+1}=q\,\delta_{j0}-1,\qquad \sum_j L_j=0.
 \]
-These two conditions determine the periodic Green function. Substitution
+These conditions determine the periodic Green function. For a discrete
+resolvent derivation see \cite[Example~17]{circle}. Substitution
 gives $L_j=(q^2-1)/12-j(q-j)/2$ for $0\le j<q$.
 Using \eqref{eq:W} proves the scalar formula.
 
@@ -600,6 +598,140 @@ potentials and spectator multiplicities free. Signed mixtures or
 a choice of representation that varies with $q$ evade the argument.
 
 \newpage
+\parttitle{Three orders suffice, with a sharp error bound}\label{sec:three}
+
+Consider one fixed finite probability distribution $w_s$ of
+absolute normal weights $s=n$ or $n+1/2$, $n=0,1,\ldots$. The signs
+can be combined because $L_m=L_{q-m}$. At each odd order $q>1$
+measure only the invariant channel
+\[
+ R_q=W_P(0)/p=\sum_s w_s\,\frac{L_{m_q(s)}}{q^2-1},\qquad
+ m_q(s)=
+ \begin{cases}
+ n\bmod q & s=n,\\
+ (n+(q+1)/2)\bmod q & s=n+1/2 .
+ \end{cases}
+\]
+Here $R_q$ is a dimensionless reading. The polynomial for $L_m$
+is in Section~3. The only required size information for the following
+test is, at the smallest sampled order $q_1$,
+\begin{equation}
+ n\le q_1\quad(s=n), \qquad 2n+1\le q_1\quad(s=n+1/2)
+ \label{eq:cut}
+\end{equation}
+on the support. Endpoints are included since $L_q=L_0$.
+
+\lead{Theorem.}
+Take odd $3\le q_1<q_2<q_3$ and write $a,b,c$ for the three values
+of $x_q=(q-1)/(q+1)$. Put $M=\sum_{s\ge1}w_s$,
+$T=\sum_s w_s n(n+1)/2$ and $R_i^*=R_{q_i}$.
+Under \eqref{eq:cut},
+\begin{equation}
+ \boxed{\quad M G\le T G\le
+ \max\{R_1^*-R_2^*,R_3^*-R_2^*\},\qquad
+ G=\frac{(b-a)(c-b)}{4b}.\quad}
+ \label{eq:sharp}
+\end{equation}
+The three readings agree exactly if and only if $M=0$.
+The factor $G$ is best possible, even for the full range of the
+three readings. No two orders suffice for unknown mixtures of both
+parities.
+
+\begin{proof}
+Substitute $q=(1+x)/(1-x)$ in \eqref{eq:weights}. Four times the
+response of a single weight divided by $p$ is as follows, with
+$t_n=n(n+1)/2$.
+\[
+ \begin{array}{c|c}
+ s & 4L_{m_q(s)}/(q^2-1) \\ \hline
+ n & 1/3-n^2+t_n x + n(n-1)/(2x)\\
+ n+1/2 & -1/6-2t_n+t_n x + t_n/x
+ \end{array}
+\]
+Thus $xR_q$ is quadratic in $x$ with leading coefficient $T/4$.
+Its second divided difference gives the exact identity
+\begin{equation}
+ (c-b)a(R_1^*-R_2^*)+(b-a)c(R_3^*-R_2^*)
+ =\frac{(b-a)(c-b)(c-a)}4 T .
+ \label{eq:divdiff}
+\end{equation}
+The two positive coefficients on the left sum to $b(c-a)$.
+Since $t_n\ge1$ at every $n\ge1$, positivity gives $M\le T$.
+If $M=0$, both remaining weight types have constant readings.
+The next construction proves sharpness.
+\end{proof}
+
+\lead{What is recovered?}
+Equation~\eqref{eq:divdiff} gives $T$ exactly. If $1\le n_{\max}$
+bounds all indices, it also gives
+$T/t_{n_{\max}}\le M\le\min(1,T)$. A weight at $n=2$ contributes
+three times as much to $T$ as the same mass at $n=1$. The moment
+alone does not determine the distribution.
+
+\newpage
+\parttitle{Which orders should be measured?}\label{sec:design}
+
+\lead{One distribution attains all the bounds.}
+Fix the endpoint coordinates $a<c$. Put mass $1-ac$ at $s=1$
+and $ac$ at $s=3/2$. This distribution obeys \eqref{eq:cut} even
+at order three. Both $M$ and $T$ are one. As a function of $x$ the
+reading is a constant plus $(x+ac/x)/4$. Consequently
+\begin{equation}
+ R_1^*=R_3^*,\qquad R_1^*-R_2^*=G(a,b,c)
+ \label{eq:attain}
+\end{equation}
+for \emph{every} intermediate order. These weights are rational at
+integer orders, so direct sums with paired signs realize the example
+using ordinary rank averages. For example, take trivial complex lines over
+$S^2\times T^N$ with the product Laplacian. Lift the axial rotation to
+each line by its assigned character on the double cover of the circle,
+using the order-$q$ lift on each summand. The common endpoint reading lies between
+$-1/24$ and $1/12$ by \eqref{eq:bound}. A mixture supported at
+$0,1/2$ can therefore duplicate it. This proves the two-order assertion
+even when the actual values are retained.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.32}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Distribution of $|s|$ & $R_3$ & $R_5$ & $R_7$\\
+\midrule
+$3/8$ at $0$, $5/8$ at $1/2$ & $1/192$ & $1/192$ & $1/192$\\
+$5/8$ at $1$, $3/8$ at $3/2$ & $1/192$ & $0$ & $1/192$\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small\textbf{Table 2.} Only order five separates the two spectra in
+this experiment. Here the readings are divided by $p$, twice the
+normalization per real direction in Table 1.}
+
+\lead{Optimal sampling.}
+For any finite set of at least three admissible orders with endpoints
+$a,c$, the best constant multiplying $M$ in a bound by the observed
+range is $\max_b G(a,b,c)$ over its interior samples. Use the best triple
+in \eqref{eq:sharp} for one inequality. The same extremizer in
+\eqref{eq:attain} realizes the other simultaneously. For $t=\sqrt{ac}$,
+\[
+ G(a,t,c)-G(a,b,c)=\frac{(t-b)^2}{4b}.
+\]
+Thus one only needs to compare the available neighbors of the
+geometric mean, since $(t-b)^2/b$ decreases up to $t$ and increases after it. If each reading is known within $\varepsilon$ and their
+observed range is $\Delta$, the bound becomes
+$M\le(\Delta+2\varepsilon)/\max_b G(a,b,c)$.
+For example, equal observed readings at $3,5,7$ with absolute error
+at most $10^{-5}$ per reading imply $M\le0.00384$ under \eqref{eq:cut}.
+
+\lead{What can be hidden?}
+A positive integer weight divisible by every sampled order has the
+same residues modulo those orders as zero. With no weight bound,
+every finite experiment admits such examples at arbitrarily large
+weight. With a known upper bound $\tau$ on the mass violating
+\eqref{eq:cut}, apply the homogeneous inequality to the remaining
+weights. The discarded part changes any difference by at most
+$\tau/8$ by \eqref{eq:bound}. Hence
+$M\le\tau+(\Delta+2\varepsilon+\tau/8)/\max_b G(a,b,c)$.
+
+\newpage
 \parttitle{How a state can fix the unit}
 
 For the canonical pair, \eqref{eq:smooth} and \eqref{eq:bernoulli} give
@@ -657,6 +789,65 @@ state constraint of this kind. The identities above leave open
 whether such a constraint follows without a string construction.
 
 \newpage
+\parttitle{What the formal verification covers}\label{sec:formal}
+
+\lead{Starting point.}
+The \href{https://github.com/arivero/chatpublic/tree/a27a7f4d7d58391af3120cf4bc6478a4bfcd563b/discussions/2026-12-12-spectral-critical-dimensions/lean}{Lean project at revision \texttt{a27a7f4}}
+takes $z$ on the unit circle and sets $K(1)=0$,
+$K(z)=(2-z-z^{-1})^{-1}$ otherwise. The zero removes the identity
+in \eqref{eq:T}. With $\zeta=\exp(2\pi i/q)$, the scalar channel is
+$\sum_{k=0}^{q-1} K(\zeta^k)\,\zeta^{-kj}$.
+The spin channel also includes the two lift eigencharacters, averaged
+with equal weight. The formal calculation divides $T_P$ and $W_P$
+by $p$ throughout.
+
+\lead{A second proof of the Fourier identity.}
+The implementation computes the transform of $L_j$ directly.
+For a nonidentity $q$th root $z$ define
+\[
+ F_j=z^j\left[(z-1)^2L_j-z(z-1)(j-(q-1)/2)+z^2\right].
+\]
+Since $F_{j+1}-F_j=(z-1)^3 L_jz^j$ and
+$F_q-F_0=-qz(z-1)$, summation gives $\sum_j L_j z^j=qK(z)$.
+At $z=1$ the mean vanishes. Orthogonality recovers each $L_j$.
+This also checks the normalization of the cyclic second difference.
+
+\lead{Guide to the declarations.}
+All names below are in the \texttt{Angular} namespace.
+\begin{center}
+\small\renewcommand{\arraystretch}{1.23}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{.46\linewidth}>{\raggedright\arraybackslash}p{.49\linewidth}@{}}
+\toprule
+Statements & Lean declarations\\
+\midrule
+Normal determinant, spin lift and Fourier sum &
+\texttt{kernel\_angle}, \texttt{spin\_angle}, \texttt{channel\_eq}\\
+Spin-to-scalar inverse and twist formulas &
+\texttt{reconstruction}, \texttt{scalar\_energy}, \texttt{ns\_energy}\\
+Interval, unit tests and ground counts &
+\texttt{measured\_bounds}, \texttt{critical\_bounds}, \texttt{first\_level}, \texttt{ground\_pairing}\\
+Three orders, equality and sharpness &
+\texttt{three\_order\_test}, \texttt{exact\_test}, \texttt{sharp\_design}\\
+Choice of middle order and aliasing &
+\texttt{optimal\_middle}, \texttt{finite\_alias}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\lead{Verification record.}
+Lean 4.35.0 and mathlib revision \texttt{56a00585} checked the project.
+The dependency audit of 17 statements found only propositional
+extensionality, classical choice and quotient soundness. The Lean kernel,
+Nanoda and Lean4Lean each accepted an export containing these conclusions
+and their dependencies. Run \texttt{./verify.sh --external} in the
+linked project to repeat the checks.
+
+The formal statements start with finite sums. The geometric passage
+to \eqref{eq:fixed}, the localized limit, the sphere decomposition,
+the all-level Jacobi identity, the physical identification of states
+and the experimental error model are outside the formalization.
+
+\newpage
 \parttitle{Checks and relation to existing calculations}
 
 The spin and scalar smooth heat densities already occur in the
@@ -666,12 +857,13 @@ varies $d$ and uses the kinetic and form references. The normal-plane
 sums in \eqref{eq:fixed} are classical. In particular the odd-order
 lift and the relevant trigonometric sums are explicit in
 \cite[Eqs.~(2.11)--(2.19)]{entropy}. The twist energies themselves
-are standard as well. The point here is the inverse construction
-from the spin residues, the test that separates smooth representatives,
-and the extremal and rigidity statements for positive traces.
+are standard as well. The inverse problem studied here includes the sharp
+amount of higher weight compatible with three invariant readings.
+The dimensions 26 and 10 and the oscillator levels were known before
+this comparison.
 
 \lead{Reproduction.}
-Run \texttt{python3 check.py} with Python 3.10 or later. No external
+Run \href{https://github.com/arivero/chatpublic/blob/main/discussions/2026-12-12-spectral-critical-dimensions/check.py}{\texttt{python3 check.py}} with Python 3.10 or later. No external
 packages are needed. The script solves the discrete Green equation
 in rational arithmetic, averages the lift eigenvalues and reconstructs
 both twist functions for all 960 characters at odd orders 3 through
@@ -681,7 +873,17 @@ azimuthal weights and extrapolates the unshifted heat traces to zero
 time. This checks the sign of the lift and the count of fixed poles
 independently of the trigonometric character sums. Exact coefficient multiplication
 checks \eqref{eq:gso} through level 24, starting with
-$8,64,288,1024,3152$ after removing the bosons.
+$8,64,288,1024,3152$ after removing the bosons. A further 645 triples
+check the sharpness construction and the interpolation identity.
+
+\lead{Provenance.}
+Human input selected the 2004 problem, requested a supersymmetric extension
+and suggested Lean verification. OpenAI Codex developed the rotation
+tests and their proofs, wrote the programs and generated the text.
+The starting calculation \cite{extension} and the
+\href{https://github.com/arivero/chatpublic/blob/4f847ab4b003d047aa9740d9da74db184f160ea9/discussions/2026-12-12-spectral-critical-dimensions/residues.pdf}{earlier angular note}
+are public. The present revision adds the sharp three-order theorem and
+formal proofs. No assertion of independent human review is made.
 
 \begingroup\small
 \renewcommand{\refname}{\sffamily\color{ink}References}
@@ -708,6 +910,9 @@ Extremal Black Hole Entropy, Eq.~(4.25), \arxiv{1311.6286}.
 \bibitem{cardy} M. Bill\`o, B. Craps and F. Roose,
 Orbifold boundary states from Cardy's condition, Eqs.~(B.4)--(B.10),
 \arxiv{hep-th/0011060}.
+\bibitem{circle} J. Jorgenson, A. Karlsson and L. Smajlovi\'c,
+The resolvent kernel on the discrete circle and twisted cosecant sums,
+\arxiv{2305.00202}.
 \bibitem{diracsphere} R. Camporesi and A. Higuchi,
 On the eigenfunctions of the Dirac operator on spheres and real hyperbolic
 spaces, Secs.~3 and 5, \arxiv{gr-qc/9505009}.
