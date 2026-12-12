@@ -89,6 +89,10 @@ The next physical input has a simpler formulation for the bounded coarse approxi
 
 A two-link $SU(2)$ Wilson circle admits a first excitation that neither of two center-even boundary preparations can see. The mixed open-slab matrix and a periodic integral at twice the slab width certify $a_t\Delta>0.0321141$. Propagating one boundary function in step with the periodic time improves this to $a_t\Delta>0.2067478$, against the exact value $0.2067498<a_t\Delta<0.2067499$. The calculation includes the full physical trace, an exact check against the center-even sector, and a proof that the propagated test converges at fixed cutoff and box under a simple-vacuum hypothesis. [Derivation](open-slab-heat-trace.md) · [PDF](open-slab-heat-trace.pdf) · [Rational interval calculation](check_wilson_trace.py)
 
+### Several nearly degenerate vacua
+
+[Separating a low band with periodic Wilson integrals](low-band.md) gives a sharp bound on the gap above $g$ states from $g+1$ thermal traces. Three traces can thus test the separation above a tunnelling doublet. If the low band collapses and the thermal tail decays exponentially in the physical period, the reconstructed Hamiltonian inherits the lower bound and has at most $g$ vacuum characters. The required thermal estimates remain open for four-dimensional Wilson theory. *6.3 astra · 12 December 2026*
+
 ### Six periodic integrals bound the gap from both sides
 
 **12 December 2026 · 6.3 astra.** On the same two-link Wilson circle, periodic time lengths of 22, 24, 26, 28, 30 and 32 lattice steps give
