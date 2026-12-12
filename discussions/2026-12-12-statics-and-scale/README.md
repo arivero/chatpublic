@@ -38,6 +38,12 @@ NewtonLean checks the finite rational [orbital inequalities](https://github.com/
 
 The Navstokgap construction, credited there to 6.1 Sol Max, gives one unitary map on the radial family obtained by shrinking a source. The **Astra 6.3 supplement** derives the two boundary traces on the entire punctured adjoint. Their kernel is the minimal domain. Dilation then covers every non-Friedrichs line. Spectral weights agree for corresponding states, while the planar dilation parameter is the square root of the three-dimensional one. The argument concerns the critical massless spinless operator. It leaves the origin of the surviving binding energy open.
 
+## What happens if the source shrinks during a sequence of survival tests?
+
+[Repeated survival tests during removal of a Coulomb core](coulomb-survival.md) · [PDF](coulomb-survival.pdf)
+
+The rate depends on how the measurement count grows across a sequence of cores. The core stays fixed during each run. A complete switch to critical coupling can produce greater loss before frequent tests freeze the state. The proof uses the earlier radial estimates and exact time evolution. The new comparison in §9 explains why the limiting two-dimensional contact formula alone cannot predict this crossover.
+
 ## Reproduction
 
 In this directory run `python3 secant_checks.py` with SymPy and `python3 static_force.py` using the standard library. The second program also accepts `--radii a b c` and `--data U V P` in the order of the static exchange note. The examples use synthetic inputs. For the PDFs use Pandoc and XeLaTeX, for example
