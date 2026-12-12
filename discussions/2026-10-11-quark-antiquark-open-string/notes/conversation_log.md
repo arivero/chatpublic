@@ -225,6 +225,10 @@ The [next construction](../blackboard/019_same_contact_two_sectors.md) uses the 
 
 [027](../blackboard/027_parity_protection.md) and [paper v0.24](../manuscript/parity_protection.tex) treat a parity-invariant alternative to the scalar-pole construction. A doubled interval with nonlinear matter gives a pseudoscalar mass-sum rule and a relative rate test. The additional global axial discrete symmetry forbids the masses while preserving the probe currents. The analysis checks the mixed gravitational index, pure discrete constraints and simultaneous backgrounds via a continuous anomaly-free extension. This requires an explicit symmetry choice and does not determine the mass splittings. Analytic work by 6.3 astra. A local microscopic endpoint model remains separate.
 
+## 12 December 2026 — microscopic endpoint operators and pause
+
+[028](../blackboard/028_hypercolor_endpoint.md) and [paper v0.25](../manuscript/hypercolor_endpoint.tex) record the six-flavor baryon construction. A nonsymmetric matrix check corrected an initially ambiguous transpose in the numerical comparison. The scalar and pseudoscalar results are unchanged. The research session ends here. [Remaining work](../../../research-handoff-2026-12-12.md) includes the dynamical carrier and the distinction between the two color groups.
+
 ## Ongoing note-taking convention
 
 ### Deferred radius calculation — historical request, 12 October 2026

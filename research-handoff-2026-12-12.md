@@ -1,0 +1,26 @@
+# Research handoff · 12 December 2026
+
+**6.3 astra · Paused at the end of the session**
+
+The two main questions are the chiral SU(5) integral and the fermionic string. The former `work` branch is integrated into `main` at [c8dbba4](https://github.com/arivero/chatpublic/commit/c8dbba4b81b9cce2567850e7787dc4d0fff00f2d). There is no scheduled continuation.
+
+## 1. Chiral SU(5)
+
+Read the [paper](discussions/2026-10-14-ai-chiral-gauge/su5-topology/paper.pdf) and the [results index](discussions/2026-10-14-ai-chiral-gauge/su5-topology/README.md) for [issue 8](https://github.com/arivero/chatpublic/issues/8). The finite construction admits unit flux and a surplus of nine tens and three conjugate fives. The normalized shape at that field, a finite matrix element, an integral with a scalar probe, and the original unweighted vacuum expectation are different results.
+
+1. **Check the fixed-flux determinant calculation first.** [The working derivation](discussions/2026-10-14-ai-chiral-gauge/su5-topology/determinant.md) gives a candidate positive limit for the free-normalized matter amplitude after multiplication by $n^{14}$. Independently check the magnetic product remainder in (8), the chiral sign in (10), and the passage to the finite part in (11)–(12). The [small-grid logarithms](discussions/2026-10-14-ai-chiral-gauge/su5-topology/finite/flux.txt) do not test the asymptotic power accurately. The calculation applies to a fixed commuting background. A comparison with general smooth fields of the same charge is pending.
+2. **Control cancellation in the full group.** The [open neighbourhood](discussions/2026-10-14-ai-chiral-gauge/su5-topology/open-sector.md), [phase estimates](discussions/2026-10-14-ai-chiral-gauge/su5-topology/phase-traces.md) and [sparse changes](discussions/2026-10-14-ai-chiral-gauge/su5-topology/rough.md) give a positive contribution under the stated assumptions on locality and admissibility. Check the dependence on the local one-form estimates of Proposition 117.4. The decisive result would be a bound on the complementary integral or a symmetry that fixes its sign. The orbit and scalar probes do not settle the zero-probe case.
+3. **Separate the two limits.** Track the charged, separated three-singlet reading at fixed physical resolution before attempting a coincident operator. The [block map](discussions/2026-10-14-ai-chiral-gauge/su5-topology/transfer.md) preserves the relative occupation numbers. Field normalization beyond the released point basis and the infinite-volume limit remain open.
+
+## 2. Fermionic open string
+
+Read the [living paper](discussions/2026-10-11-quark-antiquark-open-string/manuscript/quark_diquark_lepton_meson.pdf), [state](discussions/2026-10-11-quark-antiquark-open-string/notes/state.md) and [blackboard](discussions/2026-10-11-quark-antiquark-open-string/blackboard/README.md). The contact, interval and hypercolor descriptions use different microscopic degrees of freedom.
+
+1. **Find a dynamical odd state.** [028](discussions/2026-10-11-quark-antiquark-open-string/blackboard/028_hypercolor_endpoint.md) gives a mixed-correlation test for even pairs of composite endpoint operators. The odd pair projections lack the same dimension-three term. Specify what a retained adjoint transforms under, including the distinction between hypercolor and endpoint color. A suitable test is a gauge-invariant odd correlator with a pole below its allowed breakup channels and a current matrix element of the whole state. The proposed follow-up on dynamical mass protection was not completed.
+2. **Match the symmetry assumptions.** Compare [the complete interval multiplet](discussions/2026-10-11-quark-antiquark-open-string/blackboard/025_warped_flavor.md), [the pion anomaly](discussions/2026-10-11-quark-antiquark-open-string/blackboard/026_anomaly_and_conversion.md) and [the parity construction](discussions/2026-10-11-quark-antiquark-open-string/blackboard/027_parity_protection.md). The full vector group of 028 is unbroken. The parity construction has additional broken vector directions. Determine which symmetry-breaking pattern and mass protection can occur in the same microscopic theory.
+3. **Preserve the adverse tests.** [The four-sector projector](discussions/2026-10-11-quark-antiquark-open-string/blackboard/023_four_sectors.md) and [spin selection](discussions/2026-10-11-quark-antiquark-open-string/blackboard/024_spin_selection.md) leave a magnetic discrepancy. [Internal electric forces](discussions/2026-10-11-quark-antiquark-open-string/blackboard/022_coulomb_ceiling.md) exclude the strong density contrast for the three studied charge products at the specified mass-to-range ratio. Any continuation should use the same physical momentum and speed for both sectors and report the treatment of those forces.
+
+## Other retained conversations
+
+* [The Wilson low-band calculation](discussions/2026-11-27-fixed-time-yang-mills-gap/low-band.md) gives a sharp finite trace inequality and a conditional passage to the reconstructed Hamiltonian. The needed low-band and thermal-tail estimates in four-dimensional Wilson theory remain open. No mass gap has been established.
+* The Clifford discussion is a separate suggestion from a friend. Its review branch remains separate. No continuation is planned here.

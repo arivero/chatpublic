@@ -1,0 +1,14 @@
+Exact microscopic endpoint tensor checks
+Basis: C0,C1,C2,F0,F1,F2; W=Lambda^3 C^6; E has one C, E* has two C.
+dim W=20; dim E=dim E*=9.
+||T_F0,F1: E->E||_F^2=3; full=6.
+||T_C0,F0: E->E*||_F^2=4; full=6.
+All 1296 gl(6) commutators and 1296 trace-pair identities agree exactly.
+Trace identity: tr(T_ij T_kl)=6 delta_jk delta_il+4 delta_ij delta_kl.
+sum_bc epsilon_abc epsilon_a_prime_bc = 2 delta_a_a_prime
+For four coordinate axes and n=(1,2,2,4)/5, M^2=I and det M=1.
+Exact brute-force spin contraction: G=I -> K=-2 I_4; G=gamma5 -> K=+2 gamma5.
+Nonsymmetric G=E_01 distinguishes the order: K equals the adjugate derivative itself, not its transpose, in all five directions.
+K equals 2 det(M)[tr(M^-1 G) M^-1 - M^-1 G M^-1] with rows b_prime and columns b.
+Assumptions: Euclidean Hermitian gamma matrices in a chiral basis; gamma5=diag(1,1,-1,-1).
+These finite algebra checks do not establish dynamics, a bound state, or an OPE remainder.

@@ -3,6 +3,8 @@ This archive collects AI conversations, research notes and reproducible calculat
 
 [What to learn next in the mathematical-physics repositories](what-to-learn-next.md) ranks the next Standard Model calculations and links the evidence that would change the priorities. The 11 December review updates the earlier nine-question agenda.
 
+[December research handoff](research-handoff-2026-12-12.md) links the chiral SU(5) and fermionic string results, their open questions and the conditional Yang–Mills bound.
+
 ## Discussions
 
 - [Angular spectral residues and a sharp test with three rotation orders](discussions/2026-12-12-spectral-critical-dimensions/README.md) shows when three measurements detect higher rotation weights and how the spin spectrum recovers the bosonic and supersymmetric energies. [Paper (PDF)](discussions/2026-12-12-spectral-critical-dimensions/residues.pdf) · [Lean proofs](discussions/2026-12-12-spectral-critical-dimensions/lean/README.md)

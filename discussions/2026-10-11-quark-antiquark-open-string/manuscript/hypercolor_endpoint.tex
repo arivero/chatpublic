@@ -1,0 +1,140 @@
+\section{A microscopic endpoint test in the vector-symmetric phase}
+\label{sec:hypercolor-endpoint}
+
+There is a four-dimensional test of the twenty-dimensional label
+calculation of Sec.~\ref{sec:warped-flavor}. It gives a mixed-correlation
+identity for actual composite endpoint operators. This section uses
+the alternative vacuum with unbroken vector $SU(6)$. It does not
+assume the interval model or an elementary eighteen.
+
+\subsection{The chiral integer and the Dirac endpoints}
+Use hypercolor $SU(3)_h$ and six equal-mass Dirac fundamentals $\psi_I$.
+With Euclidean lengths, $x^0=c_{\rm light}t$ before continuation,
+write
+\[
+ \frac{S_E}{\hbar}=\int d^4x\left[
+ \frac{\operatorname{tr} F_{\mu\nu}^\dagger F_{\mu\nu}}{2g_h^2}
+ +\bar\psi\left(\gamma_\mu D_\mu+\frac{mc_{\rm light}}{\hbar}\right)\psi
+ \right].
+\]
+Here and below $\operatorname{tr}$ denotes the fundamental trace.
+Endpoint color $SU(3)_c$ is a global subgroup of flavor.
+At zero mass label the chiral sources by
+$\psi_R\sim\mathbf6_L$, $\psi_L\sim\mathbf6_R$.
+This interchange matches the previous source convention.
+The cubic anomaly polynomial, omitting the common descent factor, is
+$-3\operatorname{tr}{\cal F}_{6L}^3+3\operatorname{tr}{\cal F}_{6R}^3$.
+The integer comes from the three hypercolors.
+The conjugate flavor block gives the physical left pion level $+3$.
+Assuming chiral breaking to vector $SU(6)$ gives 35 Goldstones.
+Six-flavor lattice calculations~\cite{SixFlavor} study this regime.
+The correlator identity below requires only the unbroken vector
+symmetry. Existence of a Goldstone pole requires the additional
+chiral assumption.
+
+For a wedge of three distinct flavor labels take the local hypercolor
+singlet
+\begin{equation}
+ {\cal B}_{IJK,\alpha}=\epsilon_{abc}\epsilon_{\alpha\beta\gamma\delta}
+ \psi_I^{a\beta}\psi_J^{b\gamma}\psi_K^{c\delta}.
+ \label{eq:baryon-endpoint}
+\end{equation}
+Use the dual alternating tensors and reverse the three barred factors
+in the dual operator. No factorials are included. Each exchange gives
+three signs from the two alternating tensors and the fermions, hence
+the flavor tensor is $\wedge^3\mathbf6$. The spin factor is the
+dual Dirac representation. Indeed $\wedge^3(S_L\oplus S_R)$ consists
+of $(\wedge^2 S_L)\otimes S_R$ and $S_L\otimes(\wedge^2 S_R)$.
+Both chiralities occur, while a common two-component Pauli subspace
+would kill the operator. Related local three-flavor baryons are
+discussed in Ref.~\cite{SingletBaryon}.
+
+The two nine-dimensional blocks are $E=C\otimes\wedge^2 F$
+and $E^*=\wedge^2 C\otimes F$. Both have hyperbaryon number $+1$.
+To make a Goldstone source with \emph{two quark labels}, take a
+baryon from $E$ and the antiparticle of a baryon from $E^*$.
+Their hyperbaryon numbers cancel. Two $E$ baryons would carry two
+units and cannot excite this Goldstone. The second baryon block
+is essential.
+
+\subsection{A mixed correlation and its short-distance coefficient}
+
+For $i\ne j$ and an unordered common spectator pair $A,B$ disjoint
+from $i,j$, define
+\[
+ {\cal P}_{ij}^{AB}(X,z)=
+ \overline{\cal B}^{jAB,\lambda}(X-z/2)
+ (\gamma_5)^\alpha{}_\lambda{\cal B}_{iAB,\alpha}(X+z/2),
+ \qquad P_{ij}=\bar\psi^j\gamma_5\psi_i .
+\]
+Each mixed correlation with $P_{ij}^\dagger(Y)$ at identical
+separations is the same by flavor permutations. Diagonal phases
+restoring determinant one cancel between the operators.
+For the pion, $i,j\in F$ with different charges. Restricting to $E$
+at both ends leaves one spectator in $F$ and three choices in $C$.
+For the diquark, $i\in F,j\in C$, keeping $E$ and the conjugate of
+$E^*$ leaves two choices of spectator in each block. Hence, for
+unnormalized sums and a common unit far source,
+\begin{equation}
+ C_\pi=3C_{\rm one},\qquad C_D=4C_{\rm one},\qquad
+ C_{\rm all}=6C_{\rm one}.
+ \label{eq:spectator-count}
+\end{equation}
+The difference $3C_D-4C_\pi$ vanishes at every separation.
+Normalizing each sum by the square root of its number of terms
+changes the ratio $C_D/C_\pi$ to $2/\sqrt3$. This is an
+interpolator comparison, with no rate normalization.
+
+For $|z|$ small compared with the distance to the far insertion,
+contract the two common spectators. Write the massless propagator
+as $sM$ with $s=1/(2\pi^2|z|^3)$ and $M=\gamma\cdot\hat z$.
+The hypercolor contraction gives $2\delta_a^{a'}$. For the spin
+insertion $G_s$, the remaining tensor is
+\begin{align*}
+ K_{\beta'\beta}
+ &=\epsilon_{\alpha\beta\gamma\delta}
+   \epsilon^{\lambda\beta'\gamma'\delta'}(G_s)^\alpha{}_\lambda
+     M^\gamma{}_{\gamma'} M^\delta{}_{\delta'}\\
+ &=2\left.\frac{d}{d\eta}\operatorname{adj}(M+\eta G_s)_{\beta'\beta}
+             \right|_{\eta=0}.
+\end{align*}
+This is the cofactor expansion. Since $M^2=1$ and $\det M=1$ it
+gives $-2\mathbf1$ for $G_s=\mathbf1$ and $+2\gamma_5$ for
+$G_s=\gamma_5$. With the reversed ordering the two propagators
+give $4s^2$ in the pseudoscalar channel. At renormalization momentum
+$\hbar/|z|$, in a common mass-independent convention, the leading
+operator is
+\[
+ {\cal P}_{ij}^{AB}(X,z)=
+ \frac{1+O(g_h^2)}{\pi^4|z|^6} P_{ij}(X)
+ +\text{higher-dimensional terms}.
+\]
+In a chirally broken phase with nonzero bilinear condensate and
+decay constant, the nonsinglet axial Ward identity gives a
+nonzero Goldstone residue for $P_{ij}$. The bilocal therefore has
+a pole at short nonzero splitting with the same relative factors
+as Eq.~\eqref{eq:spectator-count}. This does not require an isolated
+baryon pole or prove molecular binding.
+
+\subsection{Why the odd pair is different}
+
+Treat the adjoint carrier as an external color tensor. Any
+hyperquark bilinear, including derivatives and hypergluons, transforms
+within
+\[
+ (\mathbf1\oplus\mathbf8,\mathbf1)\oplus
+ (\mathbf1,\mathbf1\oplus\mathbf8)\oplus
+ (\mathbf3,\mathbf3)\oplus(\bar{\mathbf3},\bar{\mathbf3}).
+\]
+This excludes both the $(8,8)$ pair for the traceless lepton
+channel and the $(\bar6,3)$ pair for the quark with vanishing
+direct force. Hyperbaryon number zero excludes an odd number of
+microscopic quark fields. Thus the first possible endpoint
+operators in those channels have dimension at least six.
+For example, the triples $(C_a,F_m,F_n)$ and $(C_b,F_l,F_n)$
+with $a\ne b$ and distinct $m,l,n$ share only $F_n$.
+One contraction leaves four fermions with a coefficient of order
+$|z|^{-3}$, odd in the oriented split. A symmetric average removes
+this term. Introducing a dynamical carrier may change the operator
+basis or the symmetry. The odd bound state and its electric radius
+remain open.

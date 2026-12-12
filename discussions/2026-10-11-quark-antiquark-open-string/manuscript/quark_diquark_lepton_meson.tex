@@ -4,17 +4,17 @@
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb,bm,booktabs,microtype}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
-\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.24, parity and fermion mass protection}}
+\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.25, microscopic endpoint operators}}
 \setlength{\parskip}{3pt}
 \setlength{\emergencystretch}{2em}
 \title{Retained adjoint-fermion binding with explicit $\hbar$:\\
 recoil, quantum corrections and the whole-state current}
-\author{Research-notebook draft, version 0.24}
+\author{Research-notebook draft, version 0.25}
 \date{12 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study two fermionic endpoints bound to a retained adjoint fermion by regulated contacts. In a global-color model one pair interaction binds the endpoints directly in the even singlet while its direct contribution vanishes in the odd singlet. For equal masses the odd ground state stays bound at the first dimer threshold. At a specified small detuning we exhibit a factor of 50 in momentum where the fermion gives over 99 percent of the point rate in elastic scattering. For the same weak density probe the boson gives below 3.3 percent elastic and over 47 percent in accessible inelastic scattering. The hierarchy comes from a very diffuse boson. Equal attractive color couplings extend the result to the diquark and a triplet fermion. An additional three-body potential raises a lower triplet and the unwanted spin partners, predicting a magnetic transition centroid ratio of $5/3$. The static moments still disagree with point Dirac matching. Adding static Coulomb forces excludes the rate contrast at $\hbar/(mc_{\rm light}R)=0.01$ for the charge products tested. These are nonrelativistic results. An alternative warped gauge theory produces the two current profiles and all four label sets. A complete fermion multiplet eliminates an unwanted light tower and predicts a large broken-current transition despite the small first vector coupling. Matching the three-color pion anomaly requires a larger Goldstone space or extra anomalous matter. A completion gives a mass-difference rule for the conversion pole and an octet-to-singlet width ratio of eight after phase-space correction. A parity-invariant alternative has pseudoscalar residues proportional to mass sums and admits a discrete chiral symmetry protecting the zero modes. Derivation from a microscopic string remains open.
+We study two fermionic endpoints bound to a retained adjoint fermion by regulated contacts. In a global-color model one pair interaction binds the endpoints directly in the even singlet while its direct contribution vanishes in the odd singlet. For equal masses the odd ground state stays bound at the first dimer threshold. At a specified small detuning we exhibit a factor of 50 in momentum where the fermion gives over 99 percent of the point rate in elastic scattering. For the same weak density probe the boson gives below 3.3 percent elastic and over 47 percent in accessible inelastic scattering. The hierarchy comes from a very diffuse boson. Equal attractive color couplings extend the result to the diquark and a triplet fermion. An additional three-body potential raises a lower triplet and the unwanted spin partners, predicting a magnetic transition centroid ratio of $5/3$. The static moments still disagree with point Dirac matching. Adding static Coulomb forces excludes the rate contrast at $\hbar/(mc_{\rm light}R)=0.01$ for the charge products tested. These are nonrelativistic results. An alternative warped gauge theory produces the two current profiles and all four label sets. A complete fermion multiplet eliminates an unwanted light tower and predicts a large broken-current transition despite the small first vector coupling. Matching the three-color pion anomaly requires a larger Goldstone space or extra anomalous matter. A completion gives a mass-difference rule for the conversion pole and an octet-to-singlet width ratio of eight after phase-space correction. A parity-invariant alternative has pseudoscalar residues proportional to mass sums and admits a discrete chiral symmetry protecting the zero modes. A separate six-flavor gauge theory gives a mixed-correlation test for composite endpoint operators. Derivation from a microscopic string remains open.
 \end{abstract}
 
 \paragraph{Research scope and provenance.}
@@ -26,6 +26,7 @@ This focused revision develops that selection. It does not identify a contact tr
 \input{warped_flavor}
 \input{anomaly_conversion}
 \input{parity_protection}
+\input{hypercolor_endpoint}
 \input{supersymmetry_dictionary}
 \input{partial_compositeness_comparison}
 \input{sbootstrap_so32}
@@ -35,6 +36,12 @@ This focused revision develops that selection. It does not identify a contact tr
 \input{nine_dimensions}
 
 \section*{Reproducibility and review scope}
+Version 0.25 (6.3 astra) adds Sec.~\ref{sec:hypercolor-endpoint}.
+The exact checks in \path{scripts/hypercolor_endpoint/} were implemented
+by Sol, with output in \path{calculations/hypercolor_endpoint/}.
+A nonsymmetric spin matrix fixes the order of the adjugate indices.
+The checks address finite tensors only.
+
 Version 0.24 (6.3 astra) adds Sec.~\ref{sec:parity-protection}.
 The parity realization uses nonlinear matter and a specified set of
 axial coefficients. The symmetry and anomaly checks apply to the
@@ -112,6 +119,11 @@ The living source and PDF are in
 The research notebook records the model assumptions, source exposure, prior results and next task. The historical motivations include Schwarz's dual quark--gluon model~\cite{Schwarz}, with Seiberg duality~\cite{Seiberg} retained as a possible later connection. Neither reference proves the contact interaction or its intended string interpretation.
 
 \begin{thebibliography}{99}
+\bibitem{SixFlavor} T. Appelquist et al., \emph{Toward TeV Conformality},
+\href{https://arxiv.org/abs/0910.2224}{arXiv:0910.2224}.
+\bibitem{SingletBaryon} H.-X. Chen, V. Dmitra\v{s}inovi\'c and A. Hosaka,
+\emph{Chiral Properties of Baryon Fields with Flavor SU(3) Symmetry},
+\href{https://arxiv.org/pdf/0806.1997\#page=6}{arXiv:0806.1997}.
 \bibitem{HsiehDiscrete} C.-T. Hsieh,
 \emph{Discrete gauge anomalies revisited},
 \href{https://arxiv.org/pdf/1808.02881#page=3}{arXiv:1808.02881},

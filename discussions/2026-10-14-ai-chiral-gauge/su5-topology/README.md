@@ -10,6 +10,10 @@ The paper gives a probabilistic frame construction with the explicit sufficient 
 
 The [twelve-fermion saturation calculation](saturation.md) gives an explicit local singlet with a positive amplitude on the displayed field and a nonzero finite gauge integral after multiplication by a gauge-invariant probe. The [small-torus check](finite/README.md) addresses the matrices numerically. A local current response, an integer rank defect, a nonzero inserted integral, and a nonzero continuum limit are four different questions.
 
+## Working notes after the paper
+
+The [free-normalized determinant](determinant.md) restores the paired singular values in the fixed-field amplitude. The [open-set estimate](open-sector.md), [phase trace bounds](phase-traces.md) and [sparse link variations](rough.md) concern a positive part of the full-group integration domain. They leave possible cancellation elsewhere unresolved. See the [handoff](../../../research-handoff-2026-12-12.md) for the next checks. These notes postdate the linked PDF.
+
 ## Further results
 
 * [The three-to-one index relation](global.md) holds on **every** sufficiently small plaquette field at arbitrary periods. The proof compares the links to a two-colour subgroup. At fixed links it also treats the odd running dilations.

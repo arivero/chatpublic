@@ -28,6 +28,7 @@ This is the exploratory level of the notebook. It contains user motivations, exp
 - [024 — Raising the competing triplet without changing the electric response](024_spin_selection.md)
 - [025 — A warped gauge theory for all four label sets](025_warped_flavor.md)
 - [026 — Can the quark–lepton conversion current coexist with the pion anomaly?](026_anomaly_and_conversion.md)
+- [028 — Composite endpoints and the pion pole of the endpoint pair](028_hypercolor_endpoint.md)
 - [027 — Parity, conversion and a protected zero mass](027_parity_protection.md)
 - [Idea bank — hypotheses, objections, next tests and revival conditions](ideas.md)
 

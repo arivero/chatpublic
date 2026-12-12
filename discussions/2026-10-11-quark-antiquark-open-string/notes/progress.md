@@ -10,6 +10,7 @@
 
 | Checkpoint | Status and evidence | Next consequence |
 | --- | --- | --- |
+| Put Dirac fields on endpoint labels | [028](../blackboard/028_hypercolor_endpoint.md) gives a four-to-three correlation identity and an exact tensor check. | Decide whether the odd operators support a light pole. |
 | Derive both warped profiles and match the pion anomaly | [025](../blackboard/025_warped_flavor.md) obtains the vector resonance and a broken-current transition. [026](../blackboard/026_anomaly_and_conversion.md) matches the pion anomaly. [027](../blackboard/027_parity_protection.md) gives parity-sensitive emission rates and a discrete symmetry protecting zero masses. | Test a microscopic origin for the endpoint multiplets, couplings and symmetry. |
 | Use one interaction for all four assignments | [023](../blackboard/023_four_sectors.md) gives matched charge responses and exposes the lower triplet. [024](../blackboard/024_spin_selection.md) raises it and the unwanted spin partners with an additional local interaction. | Test the magnetic sum and seek a microscopic source of the spin interaction and currents. |
 | Test the shape and the long-range force | [021](../blackboard/021_positive_mixtures.md) links the relative-coordinate response to two elastic amplitudes. [022](../blackboard/022_coulomb_ceiling.md) excludes the earlier rate contrast at the specified mass-to-range ratio with physical Coulomb forces. | A surviving mechanism must address the new long-range scale and the spin spectrum. |

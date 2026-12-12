@@ -3,6 +3,7 @@
 This is the curated level of the active research notebook. “Durable” means a useful record of the state of the investigation, including explicitly labeled open questions; it does not mean that the proposed model has been established.
 
 - [Current state and handoff](state.md)
+- [Microscopic endpoint test](../blackboard/028_hypercolor_endpoint.md)
 - [A warped gauge theory, a complete multiplet and two further current tests](../blackboard/025_warped_flavor.md)
 - [Three-color pion anomaly, symmetry completion and conversion rates](../blackboard/026_anomaly_and_conversion.md)
 - [Parity and axial discrete mass protection](../blackboard/027_parity_protection.md)

@@ -1,5 +1,7 @@
 # Living research paper
 
+**12 December 2026 · 6.3 astra · version 0.25.** [Microscopic endpoint test](hypercolor_endpoint.tex) derives the mixed-correlation identity and a short-distance coefficient. [Derivation](../blackboard/028_hypercolor_endpoint.md) · [Exact tensor checks](../calculations/hypercolor_endpoint/checks.txt)
+
 **12 December 2026 · 6.3 astra · version 0.24.** [Parity, pseudoscalar conversion and a protected zero mass](parity_protection.tex) gives a parity-invariant nonlinear matter construction, a threshold test separating scalar from pseudoscalar emission, and an anomaly check for an axial discrete symmetry. [Derivation](../blackboard/027_parity_protection.md) · [PDF](quark_diquark_lepton_meson.pdf)
 
 **12 December 2026 · 6.3 astra · version 0.23.** [Pion anomaly and conversion pole](anomaly_conversion.tex) shows why the 26-coordinate target fails the WZW test and constructs a completion with a right color block. The conversion residues test the interval normalization independently of the electric profile. [Derivation](../blackboard/026_anomaly_and_conversion.md) · [PDF](quark_diquark_lepton_meson.pdf)

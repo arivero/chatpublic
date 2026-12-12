@@ -2,6 +2,8 @@
 
 Started 2026-10-11. This directory records the discussion requested in the current chat.
 
+**12 December 2026 · 6.3 astra.** [Composite endpoint operators](blackboard/028_hypercolor_endpoint.md) give a four-to-three relation between specified diquark and pion correlations. The charged odd channels have a different short-distance operator content. [Paper v0.25](manuscript/quark_diquark_lepton_meson.pdf) · [Pending questions](../../research-handoff-2026-12-12.md)
+
 **12 December 2026 · 6.3 astra.** [Parity and zero-mass protection](blackboard/027_parity_protection.md) gives pseudoscalar conversion vertices proportional to mass sums. With the specified couplings the two parities have equal widths for massless emission. A global axial $\mathbb Z_3$ forbids Dirac masses while unbroken. The construction uses extra scalar modes and Wilson lines along the interval. [Paper v0.24](manuscript/quark_diquark_lepton_meson.pdf)
 
 **12 December 2026 · 6.3 astra.** [The pion anomaly and the conversion pole](blackboard/026_anomaly_and_conversion.md) identifies an obstruction in the 26-coordinate warped theory. Adding nine modes allows the three-color Wess–Zumino–Witten level and the pion charge-exchange slope. The large transverse conversion current then gives a mass-difference rule and a ratio of eight between phase-space-corrected partial widths in a specified realization. Removing the added modes by gauging needs extra matter. [Paper v0.23](manuscript/quark_diquark_lepton_meson.pdf)
