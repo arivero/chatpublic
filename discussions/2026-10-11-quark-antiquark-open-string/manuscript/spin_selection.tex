@@ -1,0 +1,171 @@
+\section{Selecting the two spin-\texorpdfstring{$1/2$}{1/2} channels}
+\label{sec:spin-selection}
+We add one local three-body potential to the model of
+Sec.~\ref{sec:four-sectors}. It leaves all four desired orbital
+operators unchanged and raises every competing odd spin and color
+block above the collision energy. The additional interaction is a model
+input. It predicts a magnetic transition ratio independent of its radial
+profile. The static magnetic discrepancy survives.
+
+\subsection{Why positive pair penalties are restrictive}
+Suppose extra pair forces are nonnegative, diagonal in each pair's
+spin and color representations, independent of spectator and flavor,
+and related by charge conjugation. Require exact preservation of the
+selected orbitals and energies. Each term then vanishes on the pair
+support of each protected state.
+
+In the desired quark, each endpoint--adjoint pair has probabilities
+$3/4,1/4$ in colors $\bar3,6$, from the mean $-5/4$ of the two eigenvalues
+$-3/2,-1/2$. For total spin $1/2$ and endpoint spin one the mean
+$\langle\mathbf s_i\cdot\mathbf s_\lambda\rangle=-\hbar^2/2$
+gives probabilities $3/4,1/4$ in spin zero and one. Spin and color
+factor, so all four pair combinations occur with nonzero weight.
+The ground orbital is positive. Consequently such a penalty vanishes
+on both carrier contacts available to the lower triplet. Its spin-zero
+antisymmetric endpoint pair is conjugate to the protected diquark.
+This class of pair additions cannot remove the lower competitor.
+Changing the desired orbitals would relax this constraint.
+
+\subsection{A three-body interaction that vanishes in the desired states}
+
+Use $X_{12}$ at $\xi=1$ and define
+$\mathbf S_{12}=\mathbf s_1+\mathbf s_2$,
+$\mathbf S=\mathbf S_{12}+\mathbf s_\lambda$. For each triple containing
+two endpoints and the carrier add
+\begin{align}
+ \mathcal B&=4\left(X_{12}-\frac{\mathbf S_{12}^2}{4\hbar^2}\right)^2
+    +\frac{\mathbf S^2/\hbar^2-3/4}{3},\nonumber\\
+ V_3&=E_R W(\rho)\,\mathcal B,\qquad
+ W(\rho)=\frac{24}{(1+\rho^2)^{9/8}},\qquad
+ \rho^2=\frac{a^2+b^2+c^2}{3}.
+ \label{eq:spin-lift}
+\end{align}
+The sides $a,b,c$ are the three pair separations in units of $R$.
+The interaction acts by multiplication in position space and
+vanishes on separation of any cluster. Its tail falls as $\rho^{-9/4}$.
+A compactly supported version can also be used, unchanged through 80
+and smoothly cut to zero by 81. These lengths are sufficient for the
+bound below. The operator is invariant under rotations, global color
+and endpoint exchange. Its local potential form does not establish
+a microscopic field-theory origin.
+
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+Whole color and pair color & Pair spin & Total spin & $\mathcal B$\\
+\midrule
+$1,\ 8$ & 0 & $1/2$ & 0\\
+$1,\ 8$ & 1 & $1/2,\ 3/2$ & 1, 2\\
+$3,\ \bar6$ & 1 & $1/2,\ 3/2$ & 0, 1\\
+$3,\ \bar6$ & 0 & $1/2$ & 1\\
+$3,\ 3$ & 0 & $1/2$ & 1\\
+$3,\ 3$ & 1 & $1/2,\ 3/2$ & 4, 5\\
+\bottomrule
+\end{tabular}
+\end{center}
+The eigenvalues follow from $X_{12}=0,+1/2,-1/2$ for endpoint color
+$8,\bar6,3$. Both desired channels have $\mathcal B=0$ at every
+configuration. This preserves the absence of a direct force there.
+The even sectors contain no such triple.
+
+\subsection{A lower bound on every competitor}
+The lowest pointwise orbital operator available to any competitor is
+$H_A$ with all three pair attractions. In dimensionless positions
+$\mathbf r_i$, acting on translation-invariant functions,
+\[
+ H_A=-\tfrac12\sum_i\nabla_i^2-\gamma\sum_{d=a,b,c}e^{-d^2}.
+\]
+Let $\phi(d)=v(d)/d$ be the positive zero-energy solution at the first
+dimer threshold $\gamma_c$ from Sec.~\ref{sec:two-sector-current}.
+Use the product $\Phi=\phi(a)\phi(b)\phi(c)$ as a positive comparison
+function. It need not be normalizable. Put $g(d)=-\phi'(d)/\phi(d)$
+and let $C$ be the angle opposite side $c$, and cyclically.
+Differentiating the product as in the Jastrow
+construction~\cite{JastrowParent} gives
+\[
+ \frac{H_A\Phi}{\Phi}=-\delta\sum_{d=a,b,c}e^{-d^2}-D,\qquad
+ D=\sum_{\rm cyc}g(a)g(b)\cos C,\qquad \delta=\gamma-\gamma_c.
+\]
+Each Laplacian acting twice on one pair cancels that pair potential
+at $\gamma_c$. The remaining terms join two sides at one vertex.
+For compact smooth internal trials, division by $\Phi$ and integration
+by parts leave a nonnegative gradient cost in addition to this potential.
+
+To control $D$ when one side stays short, write
+$h(d)=d g(d)=1-dv'(d)/v(d)$. Positivity, concavity and monotonicity of
+$v$ give $0\le h\le1$. The radial equation implies
+\[
+ h(d)=\frac{\gamma_c}{v(d)}\int_0^d t e^{-t^2}v(t)\,dt\le2d^2,\qquad
+ 1-h(d)=\frac{\gamma_c d}{v(d)}\int_d^\infty e^{-t^2}v(t)\,dt
+ \le2e^{-d^2}.
+\]
+The last step uses $v(t)/t\le v(d)/d$ for $t\ge d$.
+Thus $g(d)\le\min(2d,1/d)\le\sqrt2$ and $D\le6$.
+
+Order the sides $a\le b\le c$. Then $b\ge c/2$ and
+$\cos A,\cos B\ge0$. Replace $h(b),h(c)$ by one. The two terms with
+$\cos A,\cos B$ can only increase. In the remaining term the possible
+decrease is at most $g(a)[1-h(b)]/b\le4\sqrt2 e^{-c^2/4}/c$.
+After replacement the sum is affine in $h(a)\in[0,1]$.
+At zero it is $\cos A/(bc)\le2/c^2$. At one it is
+$8\mathcal A^2/(a^2b^2c^2)\le2/c^2$ since the triangle area satisfies
+$2\mathcal A\le ab$. Consequently
+\begin{equation}
+ D\le\frac{2+4\sqrt2\, c e^{-c^2/4}}{c^2}\le\frac7{c^2}.
+\end{equation}
+Use $\rho\le c$. Below $\rho=1$ the multiplier $W$ exceeds 6.
+On $1\le\rho\le80$ the minimum of $\rho^2 W$ occurs at an endpoint
+and exceeds 7. Beyond 80, $D\le2.01/80^2$ even if the added
+interaction is removed there. By continuity the bounds extend to
+coincident points. At $\delta=10^{-6}$ we obtain
+\begin{equation}
+ \frac{E_{\rm comp}}{E_R}\ge-3\delta-\frac{2.01}{80^2}>-0.000318 .
+ \label{eq:comp-gap}
+\end{equation}
+The selected ground energy is below $-0.00035 E_R$. Thus all other
+spin and color blocks lie more than $0.000032 E_R$ above the selected
+level, beyond the $0.0000135 E_R$ collision budget.
+The interaction in the two odd sectors is bounded by $120 E_R$,
+compatible with $\hbar/(mR)\ll c_{\rm light}$ for sufficiently
+small ratios. The original orbital excitations and flavor
+multiplicities within the selected blocks remain. The electric density
+commutes with the added interaction, so all four rate bounds of
+Sec.~\ref{sec:four-sectors} persist exactly.
+
+\subsection{A magnetic transition test}
+Keep the endpoint Dirac moments and zero carrier moment. For nonzero
+charge $q_T$, measure the longitudinal moment in units of
+$q_T\hbar/(2m)$. Its operator is
+\[
+ \mathcal M=w_1\sigma_{1z}+w_2\sigma_{2z}
+ =\frac{S_{12,z}}{\hbar}+d\frac{s_{1z}-s_{2z}}{\hbar},\qquad
+ d=w_1-w_2 .
+\]
+Choose a spin-up target. The lepton pair singlet goes to the pair
+triplet of projection zero with strength $d^2$. With the carrier up,
+the two total spins $1/2,3/2$ have weights $1/3,2/3$, hence penalties
+1 and 2. The elastic moment vanishes.
+
+For the quark the coupled spin wave is
+$\sqrt{2/3}\,|1,1\rangle|\downarrow\rangle
+-\sqrt{1/3}\,|1,0\rangle|\uparrow\rangle$.
+Its diagonal element is $2/3$. The first term contributes $2/9$
+inelastic weight into spin $3/2$ and the second contributes $d^2/3$
+into the endpoint singlet with symmetric flavor. Both final spin
+channels have penalty 1.
+
+Let $\bar E$ be the first moment of the inelastic spectral measure
+of $\mathcal M$ in excitation energy divided by its zeroth moment.
+All reachable channels have the same baseline orbital Hamiltonian
+as the ground state. Only the added operator contributes to the
+energy-weighted sum. With $I=E_R\langle W(\rho)\rangle$ in the common
+orbital,
+\[
+ \bar E_{\rm lepton}=\frac53 I,\qquad \bar E_{\rm quark}=I .
+\]
+The ratio requires a nonzero lepton transition strength, equal masses
+and the same radial multiplier. It includes the continuum and refers
+to the zero-momentum spin response to an external source. Real photons
+tie frequency to momentum and do not directly measure this sum.
+Changing the relative spin coefficients can alter the prediction
+while preserving the density contrast.

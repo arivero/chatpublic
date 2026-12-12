@@ -13,6 +13,7 @@ This is the curated level of the active research notebook. “Durable” means a
 - [Explicit interval, excitation bounds and the mass cost](../blackboard/020_scattering_window.md)
 - [All-momentum inequalities, the trace-force sign and the zero-range limit](../blackboard/021_positive_mixtures.md)
 - [A common projector for all four sectors, spin and the magnetic moment](../blackboard/023_four_sectors.md)
+- [A local three-body spin interaction and a magnetic transition test](../blackboard/024_spin_selection.md)
 - [Physical Coulomb forces, retuning the common contact and screening](../blackboard/022_coulomb_ceiling.md)
 - [Endpoint, meson-mixing, Goldstino and B−L hypotheses](../blackboard/010_endpoints_goldstino_and_b_minus_l.md)
 - [Historical current comparison: finite-momentum hierarchy and UV boundary](../blackboard/007_pointlike_current_mechanism.md)

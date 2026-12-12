@@ -4,17 +4,17 @@
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb,bm,booktabs,microtype}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
-\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.20, a color interaction for all four sectors}}
+\hypersetup{pdftitle={Retained adjoint-fermion binding with explicit hbar},pdfauthor={Research notebook},pdfsubject={Version 0.21, spin selection and magnetic transitions}}
 \setlength{\parskip}{3pt}
 \setlength{\emergencystretch}{2em}
 \title{Retained adjoint-fermion binding with explicit $\hbar$:\\
 recoil, quantum corrections and the whole-state current}
-\author{Research-notebook draft, version 0.20}
+\author{Research-notebook draft, version 0.21}
 \date{12 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study two fermionic endpoints bound to a retained adjoint fermion by regulated contacts. In a global-color model one pair interaction binds the endpoints directly in the even singlet while its direct contribution vanishes in the odd singlet. For equal masses the odd ground state stays bound at the first dimer threshold. At a specified small detuning we exhibit a factor of 50 in momentum where the fermion gives over 99 percent of the point rate in elastic scattering. For the same weak density probe the boson gives below 3.3 percent elastic and over 47 percent in accessible inelastic scattering. The hierarchy comes from a very diffuse boson. Giving all attractive color channels the same strength extends the result to the diquark and a triplet fermion with no direct endpoint force. It also predicts a lighter triplet, an extra spin state and non-Dirac magnetic moments. Adding static Coulomb interactions excludes this contrast for the charged examples at $\hbar/(mc_{\rm light}R)=0.01$, even after retuning the common contact. Separately, a deep-well expansion gives the finite-momentum electric form factor and resolves a recoil peak at the energy of one endpoint. These are nonrelativistic results. A common string realization remains open.
+We study two fermionic endpoints bound to a retained adjoint fermion by regulated contacts. In a global-color model one pair interaction binds the endpoints directly in the even singlet while its direct contribution vanishes in the odd singlet. For equal masses the odd ground state stays bound at the first dimer threshold. At a specified small detuning we exhibit a factor of 50 in momentum where the fermion gives over 99 percent of the point rate in elastic scattering. For the same weak density probe the boson gives below 3.3 percent elastic and over 47 percent in accessible inelastic scattering. The hierarchy comes from a very diffuse boson. Equal attractive color couplings extend the result to the diquark and a triplet fermion. An additional three-body potential raises a lower triplet and the unwanted spin partners, predicting a magnetic transition centroid ratio of $5/3$. The static moments still disagree with point Dirac matching. Adding static Coulomb forces excludes the rate contrast at $\hbar/(mc_{\rm light}R)=0.01$ for the charge products tested. These are nonrelativistic results. A common string realization remains open.
 \end{abstract}
 
 \paragraph{Research scope and provenance.}
@@ -32,6 +32,11 @@ This focused revision develops that selection. It does not identify a contact tr
 \input{nine_dimensions}
 
 \section*{Reproducibility and review scope}
+Version 0.21 (6.3 astra) adds Sec.~\ref{sec:spin-selection}.
+The lower bound uses the earlier dimer comparison function and the
+ground-energy certificate. The magnetic centroid ratio assumes the
+given spin interaction and the leading endpoint moments.
+
 Version 0.20 (6.3 astra) adds Sec.~\ref{sec:four-sectors}. The color
 projection, exchange constraints and magnetic test are analytic.
 The density rates use the same certified Hamiltonians as version 0.17.
@@ -83,6 +88,9 @@ The living source and PDF are in
 The research notebook records the model assumptions, source exposure, prior results and next task. The historical motivations include Schwarz's dual quark--gluon model~\cite{Schwarz}, with Seiberg duality~\cite{Seiberg} retained as a possible later connection. Neither reference proves the contact interaction or its intended string interpretation.
 
 \begin{thebibliography}{99}
+\bibitem{JastrowParent} M. Beau and A. del Campo,
+\emph{Parent Hamiltonians of Jastrow Wavefunctions},
+\href{https://arxiv.org/pdf/2107.02869#page=2}{arXiv:2107.02869}, Sec.~II.
 \bibitem{NistAlpha} NIST, \href{https://physics.nist.gov/cuu/Constants/Table/allascii.txt}{2022 CODATA recommended values}, inverse fine-structure constant.
 \bibitem{ChargedHalo} C. H. Schmickler, H.-W. Hammer and A. G. Volosniev,
 \emph{Universal physics of bound states of a few charged particles},

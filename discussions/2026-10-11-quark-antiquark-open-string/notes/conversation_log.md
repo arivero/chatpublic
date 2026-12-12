@@ -209,6 +209,10 @@ The [next construction](../blackboard/019_same_contact_two_sectors.md) uses the 
 
 [023](../blackboard/023_four_sectors.md) and [paper v0.20](../manuscript/four_sectors.tex) extend the retained-adjoint construction. The original linear interaction fails to bind the diquark at the meson threshold. A projector on all attractive colors instead gives four channels with two common orbitals. This is a new model choice. The spin and level-order tests identify the next dynamical problem. The original conversations remain unchanged.
 
+## 12 December 2026 — separating the unwanted triplet and spin partners
+
+[024](../blackboard/024_spin_selection.md) and [paper v0.21](../manuscript/spin_selection.tex) test an additional local three-body force that vanishes in the desired odd channels. A product of critical dimer solutions gives a lower bound on every other spin and color block. The proof works with a smooth cutoff at large separation. A positive spectator-independent pair penalty preserving both target states cannot remove the lower competitor under the stated assumptions. The three-body example preserves the four electric-density rates and predicts a ratio of two magnetic transition centroids. Static magnetic matching and the origin of the interaction remain open. Analytic work by 6.3 astra.
+
 ## Ongoing note-taking convention
 
 ### Deferred radius calculation — historical request, 12 October 2026

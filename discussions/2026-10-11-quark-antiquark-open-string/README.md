@@ -2,6 +2,8 @@
 
 Started 2026-10-11. This directory records the discussion requested in the current chat.
 
+**12 December 2026 · 6.3 astra.** [Selecting the spin states](blackboard/024_spin_selection.md) adds one local three-body force. It raises the lower triplet and unwanted spin partners above the collision energy and leaves all four density responses unchanged. It predicts a magnetic transition centroid ratio of $5/3$. The static moments still disagree with point Dirac matching. [Paper v0.21](manuscript/quark_diquark_lepton_meson.pdf)
+
 **12 December 2026 · 6.3 astra.** [A single interaction for all four sectors](blackboard/023_four_sectors.md) gives the meson and diquark one orbital Hamiltonian and the lepton and a triplet fermion another. Both selected fermions have zero direct endpoint force. The same model predicts a lighter triplet, a spin partner and a large magnetic discrepancy. [Paper v0.20](manuscript/quark_diquark_lepton_meson.pdf)
 
 **12 December 2026 · 6.3 astra.** [The Coulomb limit](blackboard/022_coulomb_ceiling.md) tests the internal force associated with the probe charges. At $\hbar/(mc_{\rm light}R)=0.01$ and the three charge products tested, any 99% elastic point rate for the fermion implies an elastic rate above 4.7% for the boson. This excludes the earlier contrast throughout the common-coupling family with physical static Coulomb interactions. The paper also bounds how screening could reopen the window. [Living paper v0.19](manuscript/README.md)

@@ -1,5 +1,7 @@
 # Living research paper
 
+**12 December 2026 · 6.3 astra · version 0.21.** [Selecting the two spin-$1/2$ channels](spin_selection.tex) raises the competing spin and color branches in the global model. The same interaction predicts a ratio of inelastic magnetic centroids. A microscopic origin and the elastic magnetic moments remain unresolved. [Derivation](../blackboard/024_spin_selection.md) · [PDF](quark_diquark_lepton_meson.pdf)
+
 **12 December 2026 · 6.3 astra · version 0.20.** [Four sectors](four_sectors.tex) derives the color projections and what they cost in spin, magnetic moments and the ordering of the triplet levels. [Derivation](../blackboard/023_four_sectors.md)
 
 **12 December 2026 · 6.3 astra · version 0.19.** [The Coulomb limit](coulomb_ceiling.tex) shows how the external-charge hierarchy fails for three physical charge products at $\hbar/(mc_{\rm light}R)=0.01$ even with arbitrary retuning of the common contact. It also gives sufficient weak-coupling and screening conditions. [Derivation](../blackboard/022_coulomb_ceiling.md) · [PDF](quark_diquark_lepton_meson.pdf)
