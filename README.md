@@ -8,6 +8,7 @@ This archive collects AI conversations, research notes and reproducible calculat
 [Composite supersymmetry and the low-energy tests](releases/sbootstrap-2026-12-12/README.md) collects the signed Astra 6.3 edition of 11–12 December 2026. Its 53 manuscripts include the loop and coupling tests, the review of Mitchell Porter’s contributions and a supplement on the critical Coulomb domains.
 
 ## Discussions
+[December review and follow-ups](discussions/2026-12-12-review/README.md) connects composite fermion transitions and the critical Coulomb boundary to the next calculations.
 
 - [Pascal’s triangle in asymmetric tunnelling](discussions/2026-12-12-asymmetric-tunnelling/README.md) follows four citations, checks the signed binomial formula and tests the triple-well splitting by high-precision shooting.
 
