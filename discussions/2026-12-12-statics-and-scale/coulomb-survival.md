@@ -16,7 +16,7 @@ Interpret $K\cot(Ku)$ as $1/u$ for $K=0$. Set $C_\lambda(s)=0$ for $1\le s\le\in
 
 For example, after a complete switch to critical coupling, $N$ growing like the square root of $R/\epsilon$ gives $\exp(-4b|T|/\pi)$. Subpower growth with $N\to\infty$ gives $\exp(-\pi b|T|)$. Growth with exponent one or more gives probability one.
 
-This result builds on the unrefereed radial core and pole susceptibility estimates stated explicitly in §1. Section 10 gives a nonmonotone response and an unequal-grid theorem. The proof below treats a simultaneous limit left open by the [12 December review, §§4–5](https://github.com/arivero/chatpublic/blob/7fdf2bc92f30a4a6c42f0bd056d9d76c507f0cf9/discussions/2026-12-12-review/review.pdf). No selection of $b$ by the dynamics, finite-duration measurement theory or claim of priority is intended.
+This result builds on the unrefereed radial core and pole susceptibility estimates stated explicitly in §1. Section 10 gives a nonmonotone response and an unequal-grid theorem. Sections 11–14 treat a prescribed moving pole and §15 a resolution cutoff. The proof below treats a simultaneous limit left open by the [12 December review, §§4–5](https://github.com/arivero/chatpublic/blob/7fdf2bc92f30a4a6c42f0bd056d9d76c507f0cf9/discussions/2026-12-12-review/review.pdf). No selection of $b$ by the dynamics, finite-duration measurement theory or claim of priority is intended.
 
 <!-- page -->
 
@@ -218,7 +218,7 @@ For the critical case and general allowed cores one may bound the critical resol
 
 **Comparison with the review.** In the already limiting extension family write $d_N=bN^{-\alpha}$. Inserting the core binding exponent into that answer would give the square of $\alpha/(1+\alpha)$ with $\alpha=(1/\sqrt\lambda-1)/s$ for $0<s<1$. This differs in general from the squared coefficient on page one. A limiting pole prescription alone cannot control the moving energy window. For instance at $\lambda=1/4,\ s=1/2$ the two coefficients before squaring are $2/3$ and $1/2$.
 
-The [planar dimer distribution, Eq. (13)](https://arxiv.org/pdf/1111.0999#page=3) and [general work on repeated projections](https://arxiv.org/abs/1702.04284) are background. The claim here concerns simultaneous variation of the three-dimensional core, initial state and measurement number. The $L^3$ susceptibility enters the normalization. The time-grid distortion of a particular numerical integrator is absent. Neither the core lemmas nor this extension of them has received independent peer review. The case of a fraction approaching one with the regulator, finite-resolution projectors and nonradial initial data require separate estimates.
+The [planar dimer distribution, Eq. (13)](https://arxiv.org/pdf/1111.0999#page=3) and [general work on repeated projections](https://arxiv.org/abs/1702.04284) are background. The claim here concerns simultaneous variation of the three-dimensional core, initial state and measurement number. The $L^3$ susceptibility enters the normalization. The time-grid distortion of a particular numerical integrator is absent. Neither the core lemmas nor this extension of them has received independent peer review. Sections 11–14 handle a fraction approaching one. Section 15 treats a spectral filter. Nonradial initial data still require separate estimates.
 
 <!-- page -->
 
@@ -243,3 +243,121 @@ $$
  \sum_j\frac{\tau_j}{|T|}\,\delta_{\log(1/(E_*\tau_j))/L}
 $$
 converge weakly on the compactified positive half-line to $\eta$. Then the survival limit is $\exp[-\pi b |T|\int C_\lambda^2\,d\eta]$. Indeed the single-step logarithm divided by step length differs from $-\pi b C_\lambda^2$ evaluated at that step's exponent by a uniformly vanishing error. A contrary sequence of steps has a subsequence of convergent exponents, contradicting §8 with $z=1/\tau_j$. Continuity including infinity finishes the proof. The weight is the time spent at each rate.
+
+<!-- page -->
+
+# 11 · When the final binding is prescribed
+
+The [December review, §5](https://github.com/arivero/chatpublic/blob/7fdf2bc92f30a4a6c42f0bd056d9d76c507f0cf9/discussions/2026-12-12-review/review.pdf) specifies the final pole directly as $-d_N$ with $d_N=bN^{-\alpha}$, $\alpha>0$. This is a more singular question when $\log N=o(L)$ because the fraction $\lambda$ retained in the core then tends to one. The bound by $(1-\lambda)a$ used in §5 degenerates. Here we resolve this regime by separating the first longitudinal sine.
+
+**Theorem.** Under §1 tune both poles with the same core, changing only the kinetic coefficient. For $s=\lim\log N/L$ the survival limit is $\exp[-\pi b|T|\,G_\alpha(s)^2]$, where
+$$
+ G_\alpha(s)=\begin{cases}
+ \alpha/(1+\alpha),&s=0,\\
+ C_{(1+\alpha s)^{-2}}(s),&0<s<1,\\
+ 0,&s\ge1 .
+ \end{cases}
+$$
+In particular the planar result survives for subpower growth. For $N$ growing as a positive power of $R/\epsilon$, the core generally changes the answer. At $\alpha=1$ the two values at $s=0$ and $s=1/2$ are $1/2$ and $2/(3\sqrt3)$.
+
+**Calibration.** Write $l_i,l_f$ for the two strip lengths $\pi/k_i,\pi/k_f$. The two-sided estimate (4) of the [core calculation](https://github.com/arivero/navstokgap/blob/23bb2c74ca0766c129e4ee649e82006a372a1d04/notes/screened-core-scaling.md#the-scale-of-each-level) has fixed multiplicative constants even for a moving pole. Consequently
+$$
+ l_i=L+O(1),\qquad l_f=L+\alpha\log N+O(1),\qquad
+ \lambda_L=\delta_f/\delta_i=(l_i/l_f)^2[1+O(L^{-2})].
+$$
+The required smaller deficit exists by continuity and monotonicity of the bottom down to zero. If $s>0$ the fractions are eventually bounded away from one. The proof in §§3–8 then passes unchanged to their limit by continuous dependence of the Dirichlet inverse for $s<1$ and the short-interval bounds for $s\ge1$. The argument in §7 for determining the universal constant uses constant fractions only.
+
+<!-- page -->
+
+# 12 · Coercivity at the moving window
+
+More generally take $l=\log(z/E_*)\to\infty$, $l=o(L)$, $\lambda_L\to1$ from below, and assume
+$$
+ (1-\lambda_L)L/l\to\beta\in[0,\infty].
+$$
+Set $j=L-l-\log B$, $J=[-j,0]$, $\varepsilon_L=1-\lambda_L+l/L$. Here $\varepsilon_L L\to\infty$ even at $\beta=0$. In the following bounds $\lambda$ denotes $\lambda_L$. Use $U=pe+Y$ for a test vector in the translated strip. Write
+$$
+ {\cal B}^2=\|Y\|_{H^1}^2+\int e^\xi |g_U|^2d\xi+
+ \|p\|_{H^1(\mathbb R\setminus J)}^2 .
+$$
+For constants $c,C>0$ independent of $L$, one has
+$$
+ A_z(U)\ge c{\cal B}^2+(1-\lambda\delta)\int_J |p'|^2
+       -(\lambda\delta c_0+C\delta^2)\int_J |p|^2.
+$$
+Indeed the cross term of the vertical deficit is bounded by a small fixed fraction of the transverse gap plus $C\delta^2\int |p|^2$. The exterior $L^2$ norm of $p$ on the right is paid for by the weighted trace and $Y$, and on the left by the core penalty and $Y$ up to the fixed interval of length $\log(2AB)$. Use the exterior horizontal derivative across this last interval. This also absorbs the small negative exterior mass term. In particular both endpoint values on $J$ are bounded by $C{\cal B}$.
+
+Subtract the line joining these endpoints, writing $p=p_{\rm line}+v$ on $J$. Its derivative is orthogonal to $v'$. The negative cross term costs at most $CL^{-1/2}{\cal B}\|v'\|$ by Dirichlet Poincaré, and the negative line square costs $C{\cal B}^2/L$. Absorb these at cost $O(1/L)\|v'\|^2$. For the first Dirichlet sine the remaining relative coefficient is
+$$
+ 1-\lambda j^2/L^2+O(1/L)\ \gtrsim\ \varepsilon_L ,
+$$
+since $\delta c_0=\pi^2/L^2+O(L^{-3})$. Higher modes retain a fixed fraction.
+
+<!-- page -->
+
+# 13 · One enhanced sine and its boundary slope
+
+Thus for $A_z(U)\le1$ the exterior and transverse norms in ${\cal B}$ are bounded. The derivative of the first sine part of $v$ has $L^2$ norm $O(\varepsilon_L^{-1/2})$, but its **supremum** is $O((L\varepsilon_L)^{-1/2})=o(1)$. The higher part has bounded derivative in $L^2$. In particular
+$$
+ \|p\|_{L^2(J)}\le CL/\sqrt{\varepsilon_L},\quad
+ |p(-t)|\le C(1+\sqrt t+t/\sqrt{L\varepsilon_L})\quad(0\le t\le j).
+$$
+
+For the comparison in §4 rescale to $w=(\xi+j)/j\in[0,1]$ and divide $P_L$ by $L$. The equation is
+$$
+ (-\partial_w^2-\Omega_L^2)(P_L/L)
+    =(1-\lambda) f_L,\quad
+ \Omega_L^2=\lambda\delta c_0j^2/(1-\lambda\delta).
+$$
+Here $f_L$ tends uniformly to $\pi^2 F(1-w)$ by §3. The first denominator is
+$$
+ \pi^2-\Omega_L^2=\pi^2(1-\lambda+2l/L+o(\varepsilon_L)).
+$$
+The inverse on the remaining modes is bounded from $L^2$ to $H^2$. Consequently $P_L/L$ converges in $C^1$ in the rescaled coordinate to $[\beta/(\beta+2)]F(1-w)$, with the ratio one for infinite $\beta$. The two endpoint slopes are bounded. At the right end $-P_L'(0-)\to m=\sqrt b\,\beta/(\beta+2)$ in the original coordinate.
+
+In §5 the larger test-vector bound changes the cross estimate involving $g_{Y_I}$ and $p_U$ to $O(\delta\sqrt L\, L/\sqrt{\varepsilon_L})=o(1)$. The other errors stay small. Thus the remainder has bounded shifted form norm. The enhanced sine vanishes on fixed intervals next to the right end and has locally vanishing derivative there when its endpoint value is zero. The remaining part has a uniformly bounded derivative norm. Every local limit is therefore in the same limiting energy space as in §6.
+
+<!-- page -->
+
+# 14 · Why the contact prediction reappears
+
+The negative tail in §6 still tends uniformly to zero after weighting, by the polynomial bound of §13 and exponential decay of $e^\xi$. For the right tail use the same localization identity. While the full unshifted coercivity constant degenerates, $A_z\ge zn$ still holds, and the right exterior strip norm is bounded by §12. In detail the localized test gives
+$$
+ A_z(\chi W_z)=\operatorname{Re} A_z(W_z,\chi^2 W_z)
+      +(1-\lambda\delta)\int |\chi'W_z|^2 .
+$$
+The first term is $o(1)$ from the right-hand side of (1), using just the bounded weighted trace there. Thus the right tail is also tight.
+
+The limiting equation of §6 is unchanged with $m_s$ replaced by $m$. The squared norm of the resulting weighted profile is $m^2$ by linearity and the constant determined in §7. This step avoids differentiating any limit in which the Hamiltonian itself varies with the spectral parameter.
+
+For $z=aNE_*$ at every fixed $a>0$, calibration in §11 gives
+$$
+ 1-\lambda_L=\frac{2\alpha\log N}{L}
+    +o\left(\frac{\log N}{L}\right),\qquad
+ l=\log N+\log a .
+$$
+Thus $\beta=2\alpha$ independent of $a$. The compactified-measure proof in §8 gives $G_\alpha(0)=\alpha/(1+\alpha)$, as asserted. This is also the right limit of the interior expression since $K(1-s)=\pi(1-s)/(1+\alpha s)$ there.
+
+## What this leaves open
+
+The comparison now covers all fixed $\alpha>0$ in the power law for binding and all limiting ratios $s$ for equal projection intervals. In particular $d_N=b/N$ yields survival $\exp(-\pi b|T|/4)$ in the subpower regime and $\exp(-4\pi b|T|/27)$ at $s=1/2$. Merely knowing that the limiting Hamiltonian is Friedrichs would miss both answers.
+
+The initial projector still resolves the entire tuned pole vector. A preparation or measurement of finite spectral resolution can change its high-energy response. A continuum statement for such a replacement needs uniform control as the number of tests grows.
+
+<!-- page -->
+
+# 15 · Sharp energy resolution and preparation errors
+
+One replacement can be handled directly. Use the same nonnegative shifted final Hamiltonian $H$ to specify an energy filter on the initial vector. For $\Lambda_N\to\infty$ prepare the unit vector proportional to $\mathbf1_{[0,\Lambda_N]}(H)\psi$ and project repeatedly onto this filtered ray. This is a particular spectral preparation. It need not describe a spatial detector.
+
+Assume $T\ne0$, equal steps and $\Lambda_N|T|/N\to u\in[0,\infty]$. In either of the regimes of §§1 and 11 write $m^2$ for the window limit ($bC_\lambda^2$ or $bG_\alpha^2$). Then the limiting survival probability is
+$$
+ \boxed{\quad\exp\left[-2m^2|T|\int_0^u
+             \frac{1-\cos y}{y^2}\,dy\right].\quad}
+$$
+
+To see that the norm removed tends to zero, use the spectral window bound at $z=\Lambda_N$. For fixed fraction this follows along every subsequence by extracting a limit of $\log(z/E_*)/L$. For the varying fraction of §11, also extract the extended limit of $(1-\lambda_L)L/\log(z/E_*)$ when the first ratio tends to zero and the fraction tends to one. The argument of §§12–14 gives bounded window norm without specifying this second limit in advance. If the fraction tends to one and the first ratio stays positive, the Dirichlet interval in §12 has length strictly below $L$ by a fixed fraction. Thus the same coercivity estimate has a fixed positive margin, with the short or empty interval treated as in §4. Hence $\mu((\Lambda_N,\infty))=O(1/\Lambda_N)$ by the window kernel on that interval.
+
+In §8 simply truncate the oscillatory test at the indicated moving endpoint. The limiting measure has no atoms. Normalization tends to one and the imaginary-part bound persists. This proves the formula including its endpoint cases. In particular a sublinear filter freezes the state even when the unfiltered survival is strictly below one.
+
+There is also a sufficient general stability criterion. For unit rays with projectors $P,P'$ and a one-step unitary $U$, the loss amplitudes $\|(1-P)UP\|$ and $\|(1-P')UP'\|$ differ by at most $2\|P-P'\|$. Thus an error $o(N^{-1/2})$ in projector norm preserves any of the finite exponents above. Norm convergence alone is insufficient, as the sublinear filter shows.

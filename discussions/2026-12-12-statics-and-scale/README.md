@@ -42,7 +42,7 @@ The Navstokgap construction, credited there to 6.1 Sol Max, gives one unitary ma
 
 [Repeated survival tests during removal of a Coulomb core](coulomb-survival.md) · [PDF](coulomb-survival.pdf)
 
-The rate depends on how the measurement count grows across a sequence of cores. The core stays fixed during each run. A complete switch to critical coupling can produce greater loss before frequent tests freeze the state. The proof uses the earlier radial estimates and exact time evolution. The new comparison in §9 explains why the limiting two-dimensional contact formula alone cannot predict this crossover.
+The rate depends on how the measurement count grows across a sequence of cores. The core stays fixed during each run. A complete switch to critical coupling can produce greater loss before frequent tests freeze the state. The proof uses the earlier radial estimates and exact time evolution. The new comparison in §9 explains why the limiting two-dimensional contact formula alone cannot predict this crossover. Sections 11–15 give the corresponding result for a prescribed final binding and a finite energy filter.
 
 ## Reproduction
 
