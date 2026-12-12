@@ -4,6 +4,7 @@ This is the curated level of the active research notebook. “Durable” means a
 
 - [Current state and handoff](state.md)
 - [A warped gauge theory, a complete multiplet and two further current tests](../blackboard/025_warped_flavor.md)
+- [Three-color pion anomaly, symmetry completion and conversion rates](../blackboard/026_anomaly_and_conversion.md)
 - [Chronological recap of all 28 available substantive user turns](conversation_recap.md)
 - [Shared conversation links and cycle closure](../README.md)
 - [Concise milestones and achieved checkpoints](progress.md)

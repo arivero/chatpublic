@@ -2,6 +2,8 @@
 
 Started 2026-10-11. This directory records the discussion requested in the current chat.
 
+**12 December 2026 · 6.3 astra.** [The pion anomaly and the conversion pole](blackboard/026_anomaly_and_conversion.md) identifies an obstruction in the 26-coordinate warped theory. Adding nine modes allows the three-color Wess–Zumino–Witten level and the pion charge-exchange slope. The large transverse conversion current then gives a mass-difference rule and a ratio of eight between phase-space-corrected partial widths in a specified realization. Removing the added modes by gauging needs extra matter. [Paper v0.23](manuscript/quark_diquark_lepton_meson.pdf)
+
 **12 December 2026 · 6.3 astra.** [A warped gauge theory for all four label sets](blackboard/025_warped_flavor.md) derives the current profiles of 007 from a single interval theory. Completing the fermions to 18 components removes a light tower and gives a new conversion-current prediction. The bulk fields remain independent of the contact Hamiltonian. [Paper v0.22](manuscript/quark_diquark_lepton_meson.pdf)
 
 **12 December 2026 · 6.3 astra.** [Selecting the spin states](blackboard/024_spin_selection.md) adds one local three-body force. It raises the lower triplet and unwanted spin partners above the collision energy and leaves all four density responses unchanged. It predicts a magnetic transition centroid ratio of $5/3$. The static moments still disagree with point Dirac matching. [Paper v0.21](manuscript/quark_diquark_lepton_meson.pdf)

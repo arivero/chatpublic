@@ -217,6 +217,10 @@ The [next construction](../blackboard/019_same_contact_two_sectors.md) uses the 
 
 [025](../blackboard/025_warped_flavor.md) and [paper v0.22](../manuscript/warped_flavor.tex) return to the independent warped route. The model fixes both earlier profiles by kinetic terms and boundary conditions. Sol checked the radial amplitudes and the first vector mode against a second integration method. The representation change follows from the unwanted light modes of the projected adjoint. No string completion or binding of bulk fields by the contact interaction is asserted.
 
+## 12 December 2026 — the pion anomaly and the conversion current
+
+[026](../blackboard/026_anomaly_and_conversion.md) and [paper v0.23](../manuscript/anomaly_conversion.tex) test the 26-coordinate warped target and give a larger one with matching chiral anomaly. A level fixed by three anomaly copies and the equal kinetic terms give the physical pion slope and a relation between three Goldstone vertices. The two conversion widths have octet-to-singlet ratio eight after phase-space correction when both channels open in the global-color model. Gauging the right color and trace directions to remove the nine added modes requires new chiral matter. Analytic work by 6.3 astra. The matrix elements on the vectorlike Dirac modes have scalar pole numerators. Parity and a mechanism for light masses are the following questions.
+
 ## Ongoing note-taking convention
 
 ### Deferred radius calculation — historical request, 12 October 2026

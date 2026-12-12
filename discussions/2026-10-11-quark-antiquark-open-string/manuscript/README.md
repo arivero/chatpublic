@@ -1,5 +1,7 @@
 # Living research paper
 
+**12 December 2026 · 6.3 astra · version 0.23.** [Pion anomaly and conversion pole](anomaly_conversion.tex) shows why the 26-coordinate target fails the WZW test and constructs a completion with a right color block. The conversion residues test the interval normalization independently of the electric profile. [Derivation](../blackboard/026_anomaly_and_conversion.md) · [PDF](quark_diquark_lepton_meson.pdf)
+
 **12 December 2026 · 6.3 astra · version 0.22.** [A single warped gauge theory](warped_flavor.tex) derives the two profiles of 007, evaluates a vector pole and tests the fermionic spectrum. [Derivation](../blackboard/025_warped_flavor.md) · [Calculation](../calculations/warped_flavor/resonance.json)
 
 **12 December 2026 · 6.3 astra · version 0.21.** [Selecting the two spin-$1/2$ channels](spin_selection.tex) raises the competing spin and color branches in the global model. The same interaction predicts a ratio of inelastic magnetic centroids. A microscopic origin and the elastic magnetic moments remain unresolved. [Derivation](../blackboard/024_spin_selection.md) · [PDF](quark_diquark_lepton_meson.pdf)

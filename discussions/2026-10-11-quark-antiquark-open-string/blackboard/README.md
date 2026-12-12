@@ -23,10 +23,11 @@ This is the exploratory level of the notebook. It contains user motivations, exp
 - [019 — A compact fermion and a diffuse boson from one interaction](019_same_contact_two_sectors.md)
 - [020 — A finite scattering window from a bound on the ground energy](020_scattering_window.md)
 - [021 — A shape test at all momenta and a sign test for the color interaction](021_positive_mixtures.md)
-- [023 — Can one interaction produce all four strings?](023_four_sectors.md)
-- [025 — A warped gauge theory for all four label sets](025_warped_flavor.md)
-- [024 — Raising the competing triplet without changing the electric response](024_spin_selection.md)
 - [022 — What if the charged endpoints feel each other?](022_coulomb_ceiling.md)
+- [023 — Can one interaction produce all four strings?](023_four_sectors.md)
+- [024 — Raising the competing triplet without changing the electric response](024_spin_selection.md)
+- [025 — A warped gauge theory for all four label sets](025_warped_flavor.md)
+- [026 — Can the quark–lepton conversion current coexist with the pion anomaly?](026_anomaly_and_conversion.md)
 - [Idea bank — hypotheses, objections, next tests and revival conditions](ideas.md)
 
 Earlier exploratory constructions remain in [dual_qcd_cp2_s1.md](../dual_qcd_cp2_s1.md); the distinction between checked ingredients and an unconstructed model is recorded in [notes/state.md](../notes/state.md).
