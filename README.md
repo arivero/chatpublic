@@ -9,6 +9,8 @@ This archive collects AI conversations, research notes and reproducible calculat
 
 ## Discussions
 
+- [Pascal’s triangle in asymmetric tunnelling](discussions/2026-12-12-asymmetric-tunnelling/README.md) follows four citations, checks the signed binomial formula and tests the triple-well splitting by high-precision shooting.
+
 - [Forty papers and three calculations](discussions/2026-12-12-research-page/README.md) revisits the research archive through fermion transitions, electric flux and lepton mass loops.
 - [Angular spectral residues and a sharp test with three rotation orders](discussions/2026-12-12-spectral-critical-dimensions/README.md) shows when three measurements detect higher rotation weights and how the spin spectrum recovers the bosonic and supersymmetric energies. [Paper (PDF)](discussions/2026-12-12-spectral-critical-dimensions/residues.pdf) · [Lean proofs](discussions/2026-12-12-spectral-critical-dimensions/lean/README.md)
 - [Statics, scaling and the quantum of area](discussions/2026-12-12-statics-and-scale/README.md) asks how a static force determines a phase, what a quartic response says about the action unit, and when three force readings fix an inverse-square law. The notes return to the tangent groupoid and the 2004–2024 area proposals.
