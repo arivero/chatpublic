@@ -1,0 +1,73 @@
+repository	commit	author_date	original_git_author	contribution
+physres2	7a5a305cecdeea7ca3b7ff5fe7e705acc88d58a4	2026-12-12T23:05:17+01:00	arivero	Publish the Astra 6.3 review of soft breaking, signed roots and the SQCD branch
+physres2	20b7e7699e0a6cef0dd8d22f3e1269a434b188bc	2026-12-12T22:57:11+01:00	arivero	Derive the joint charge-square trace and select the two top slots in the chiral model
+physres2	176a273db6aa2788e78e4a3f2b3819dd6737d72b	2026-12-12T22:38:59+01:00	arivero	Add an interactive loop comparison and a joint guide to the meson and diquark tests
+physres2	d1b3313c47977fe1bbdd28b107f621f2d4fc7fef	2026-12-12T22:32:28+01:00	arivero	Test composite loop cancellation with charm slopes and a sharp infrared bound
+physres2	812483ef881ad4f4d1c5ba7b0a88fecba3447038	2026-12-12T22:07:46+01:00	arivero	Correct the Type I projection, charge assignments and loop scope in the March texts and slides
+physres2	0152f651636e43c49c7916fd9791ad55171d6844	2026-12-12T21:54:16+01:00	arivero	Reconstruct the projected open strings and classify soft cancellations on their displacement branch
+physres2	bdad0c613f6b4ebe5b8c8a706e07ec6fdd261854	2026-12-12T21:35:46+01:00	arivero	Construct collective meson-loop cancellation and derive the minimum finite term and mixing
+physres2	1116208b43b3d7bd4e57ff7b412dfa7eaa4de03c	2026-12-12T20:34:53+01:00	arivero	Construct chiral diquark and meson matter and test its supersymmetric loops and Z width
+physres2	bf177a47c7328468d89f7a1b4581d1e49c8b2b47	2026-12-12T20:14:50+01:00	arivero	Derive the soft-pion subtraction for symmetric static diquarks and correct the source summaries
+physres2	b42076669e66471cb5517f9566531455e44a581b	2026-12-12T19:50:42+01:00	arivero	Solve stationary meson responses and test fermionic thresholds in the chiral limit
+physres2	c912868242428a54e6343d9aaf822bed1741305b	2026-12-12T19:19:27+01:00	arivero	Test composite cancellation claims and derive the sharp muon content of the charged Ds
+physres2	aa6c01a2e03684bd771f0f4e57af21320b05cc68	2026-12-12T19:00:26+01:00	arivero	Restore the opposite-charge Dirac blocks and correct the canonical meson loop
+physres2	fc9478b4f33bb9645a0a4d063774193e1ca91b53	2026-12-12T16:08:55+01:00	arivero	Publish a linked print edition of the Porter review and add the two-band test
+physres2	2c446b01a01a1ad81cd647d4adcfe44222533a53	2026-12-12T16:02:14+01:00	arivero	Derive a squared-gap residue test for two Bogoliubov bands
+physres2	a6cb99142c77df173e454b3f896aac639462e70c	2026-12-12T15:53:50+01:00	arivero	Review every Mitchell Porter contribution in both pairing and Koide discussions
+physres2	d297d1ecd3d06a4b3028baabc78a765da855f2f9	2026-12-12T15:38:29+01:00	arivero	Derive a strange interference sign and a charged companion test
+physres2	3176d6e0cc50efa5bb3df387862b904331688e63	2026-12-12T15:30:26+01:00	arivero	Bound two strange transition fractions for a single flavour current
+physres2	fce3f5396256178432b8009f6395d5a790f29e90	2026-12-12T15:14:43+01:00	arivero	Distinguish the March braiding proposal from the inverse cone and GST seed
+physres2	792dd2d546d278e4fee17b8cd69cafa67c77da15	2026-12-12T15:05:16+01:00	arivero	Construct a common family frame and bound the up-charm current
+physres2	e0751fa9886a5bc1aa8fb287eef03c4d4974d49e	2026-12-12T14:57:22+01:00	arivero	Construct a mixed Koide potential and invert the two sector traces
+physres2	cf8f7c0ce5b59b2fb414a305cd92563f3e9e66d4	2026-12-12T14:49:41+01:00	arivero	Test the down-quark half-angle against the inverse relation
+physres2	4ab807adbbb66308345f2fab8c728cc1d3d6fb85	2026-12-12T14:35:01+01:00	arivero	Solve the six-root minimization proposed by Mitchell Porter
+physres2	4a3f4c1b5e91cc437ba23f82005d72e424039062	2026-12-12T14:09:37+01:00	arivero	Determine the colourless preon inputs from the chiral quark spectrum
+physres2	b5f49aa32ead5dfeb0d3a87ba2a97cccf1af6a1b	2026-12-12T13:55:40+01:00	arivero	Count lepton families in the meson matrix and derive the cofactor Yukawa test
+physres2	a2e76fb62a31a78640d2a9f1c5a9f06c8c625738	2026-12-12T13:40:06+01:00	arivero	Publish the checked hypercolour and spinor comparison PDF
+physres2	29d228d188c9f6a994199bdbc1cda629d03c023a	2026-12-12T13:39:49+01:00	arivero	Resolve visible colour in the two-colour pairing proposal
+physres2	02b51bcc70a61758d14fd6b4aa411ec65f87f399	2026-12-12T02:15:48+01:00	arivero	Derive the rank-sixteen completion and construct the E8 product and circle realizations
+physres2	9d30adb381d25f7c7ccb1ecda3d1804338bbf064	2026-12-12T01:53:17+01:00	arivero	Construct fermion transitions for the SO(32) diquark pairs and test the exotic spinor channel
+physres2	aa30e3065b73cd5b2c26e030123e1e409973f6a5	2026-12-12T00:45:48+01:00	arivero	Classify Koide spectra under QCD-scale supersymmetry breaking and solve the eight folded equations
+physres2	0aba33ebe5ef5236d71206c0219c6845abd0add0	2026-12-11T21:28:56+01:00	arivero	Continue the rank-two baryonic vacuum through universal soft breaking
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	2026-12-12T23:19:14+01:00	Astra 6.3	Bound the finite gluon amplitude for one Yukawa direction and sign the DualSM papers
+dualsm	85d0b14f4779878217302153baa130d0e12f5757	2026-12-12T22:39:52+01:00	arivero	Connect the composite loop tests to the measured charm response and open calculations
+dualsm	f23624702f2a5c268c44d8b94e9ff5ef990bf395	2026-12-12T22:15:42+01:00	arivero	Test common string shifts and endpoint mass sources against the measured mesons
+dualsm	51f5c68b76ea3475c5b51b8647a9c9fc0d7689c3	2026-12-12T21:07:15+01:00	arivero	Bound weak effects of the charged octet cancellation and test a custodial escape
+dualsm	571d060278c4d91875c9f0635ff5ef0b5a019e0a	2026-12-12T21:03:00+01:00	arivero	Test diquark top cancellation against the Higgs width and resolve the charged octet amplitude
+dualsm	330a2c1d97944ef9a5643f7d7627ed54d79aef73	2026-12-12T20:57:30+01:00	arivero	Prove the weak T sign for adjacent hypercharges and exhibit a negative three-charge sector
+dualsm	25fa33815a40b3f86aac15ac936b2846ff47916b	2026-12-12T20:04:12+01:00	arivero	Match the kaon current to a cofactor metric and resolve the heavy-loop cancellation
+dualsm	fa82db7410380d40f8a8030ed9496b2e9973aa4c	2026-12-12T19:30:29+01:00	arivero	Bound gauge cancellations, radiative lepton masses and widths with measured meson poles
+dualsm	09e0e56d83f844498b4aa4ae2702ee3cbbf7ac2f	2026-12-12T13:24:04+01:00	arivero	Reconstruct the Porter hypercharge table and test additive weak currents
+dualsm	c084cd667c4334e32b3e3c155f97aed751f79abc	2026-12-12T01:40:46+01:00	arivero	Invert three radiative lepton masses and predict the leading dipoles with a common mediator
+dualsm	cfda66c3f958ab2e2a220bd982f819bdc9b79df0	2026-12-12T00:59:52+01:00	arivero	Test mild SUSY breaking on light and heavy poles of the flavour mediator
+dualsm	b04eaaf08218445a8281355b1d070eb40fbf63fb	2026-12-11T23:57:48+01:00	arivero	Compute the inverse response of a squared flavour mass and its pole and static tests
+dualsm	0367e9dfbd9efc683afe366251a3a3037af20700	2026-12-11T23:51:37+01:00	arivero	Derive the spectator current and predict binding shifts from mixed weak transitions
+dualsm	e999c50bdcc295f3961be5abdd957850c5e625bf	2026-12-11T23:13:23+01:00	arivero	Use the missing top direction to construct a weak action on five-flavour pairs
+dualsm	816784c8f29e76ecbfecbb56dfe9a35440ed425f	2026-12-11T23:07:49+01:00	arivero	Relate the aligned charm Higgs and weak currents and refit the finite messenger model
+dualsm	6b12af7537d1a5f4eb7f22d58bec48e706da5cc2	2026-12-11T21:25:32+01:00	arivero	Derive the effect of constituent flavour breaking on weak-singlet decay widths
+piongap	788fd51fc42e3b179553777aac4a3f6b1f8d1c21	2026-12-12T15:24:28+01:00	arivero	Find tangent meson-baryon crossings and test local odd transfer
+piongap	cf87e89f639960219239a78c1fb434730a1d892c	2026-12-12T01:00:08+01:00	arivero	Control the odd transition strength at eight meson–baryon crossings
+piongap	4e263c4ca287f87aaa18ba13c88de16b6fd4c384	2026-12-11T22:48:09+01:00	arivero	Separate wall and interior baryons in the heavy continuum colour chain
+piongap	09f834cae8b4d9cf5af769437b10aea8012d2311	2026-12-11T21:29:58+01:00	arivero	Control real-time density matrices and the extraction of isolated finite-box residues
+piongap	59411ccb9de4cb1ce7581a50f859e7c6597dfc8a	2026-12-11T21:20:11+01:00	arivero	Derive the retuned one-loop mass relation at the three-flavour Dashen boundary
+qcdstring	a5c03b1a084a22509536f2d1da4bb7bd7e4f069c	2026-12-12T01:40:43+01:00	arivero	Bound twisted electric-flux curvature from zero-angle sectors and reconstruct jump rates
+qcdstring	1bddf719c065d3c8af22d284c2dee0dff71f8b31	2026-12-12T00:55:39+01:00	arivero	Test mild SUSY breaking with the projected vortex partner residues
+qcdstring	0c6d3e7871d315835a6c9b541b84d74de7078b5e	2026-12-11T22:53:29+01:00	arivero	Project the two Goldstino channels and test the full-rank vortex width matrix
+qcdstring	bd43cda17700d9a1f03063692964af7eb3bdeebb	2026-12-11T22:43:42+01:00	arivero	Record the two-channel width prediction before the component projection
+qcdstring	45e17423844688b68bf7b038860e41edd6d9db0d	2026-12-11T21:35:55+01:00	arivero	Reconstruct finite radial transport from three static spectra per ensemble
+conneskk	2b43198b58d0f7c2cf52a881e87cfec2d502bc91	2026-12-12T00:55:11+01:00	arivero	Track angular and radial SUSY-breaking responses on the three marked Landau modes
+conneskk	8fc748626628ab56eb076893657f7ca8137df3e5	2026-12-11T22:58:05+01:00	arivero	Match the weak triplet contact after pole subtraction and test unequal roots
+conneskk	26d0c2977c6f8471becde7659901b0e803b34cc3	2026-12-11T22:42:53+01:00	arivero	Register the pole-subtracted current slope and unequal-root test for #36
+particles	2818e1e63d0a1089d3ec69c3b61089e69b31a99c	2026-12-11T21:22:21+01:00	arivero	Construct the top mass projector and the separated neutral mass bands
+chatpublic	183400e8205fec3f69a24d429ca86cf545bede43	2026-12-12T23:05:17+01:00	Alejandro Rivero	Publish the full radial domain proof and the research archive review with Astra 6.3 credit
+chatpublic	9bfbfe7ba6c3dfdd76c00cc9a070a4bbe9cd4e37	2026-12-12T08:31:31+01:00	Alejandro Rivero	Connect the area and scaling discussion to the six papers and finite proofs
+chatpublic	f7eda877cdd69794a8d048184462abdd51f7af26	2026-12-12T02:24:15+01:00	Alejandro Rivero	Connect static deltas, chord refinement and action response, and test the areal-speed converse
+chatpublic	b599ac375904acb9509aea6283b5c564ca8a95fd	2026-12-11T21:41:45+01:00	Alejandro Rivero	Reorder the Standard Model agenda around observable flavour, QCD and weak-current tests
+newtonlean	dc8832e2c089e94c2641925752d3524f0cbc3434	2026-12-12T03:09:41+01:00	arivero	Control real-time energy and tested endpoint errors on arbitrary grids
+newtonlean	c2072ad85616ec24f9920379268ce9c9280d56ab	2026-12-12T02:42:23+01:00	arivero	Separate radial stability from binding for mixtures of screened forces
+navstokgap	3bc80139cb14d0134f68a5f6b8b2da4c12fcbb2e	2026-12-12T08:30:34+01:00	arivero	Preserve a tuned Coulomb pole across time grids with two radial functions
+navstokgap	91c557c22449eabc4806e05b61bc4470f25dca5a	2026-12-12T03:33:30+01:00	arivero	Identify the radial Coulomb limit with the planar contact family
+navstokgap	18bfad6fa9079201ec900b64750f6d965ea61615	2026-12-12T03:26:01+01:00	arivero	Find the sharp logarithmic stability window of a shrinking screened core
+navstokgap	153f3039bd569364ae9016c7977207b6256a7948	2026-12-12T03:16:24+01:00	arivero	Take unequal real and Euclidean steps through critical source removal
+navstokgap	7aa0d21af997d4b0706ead67e49a79e4d4ccdd8e	2026-12-12T03:01:41+01:00	arivero	Construct a positive exchange spectrum at the relativistic binding threshold
+navstokgap	15debc57182dbb589c206ebbc4eb4aa0bf54ef18	2026-12-12T02:49:43+01:00	arivero	Determine the angular actions and clock intervals of screened relativistic wells

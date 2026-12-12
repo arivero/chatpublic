@@ -5,6 +5,8 @@ This archive collects AI conversations, research notes and reproducible calculat
 
 [December research handoff](research-handoff-2026-12-12.md) links the chiral SU(5) and fermionic string results, their open questions and the conditional Yang–Mills bound.
 
+[Composite supersymmetry and the low-energy tests](releases/sbootstrap-2026-12-12/README.md) collects the signed Astra 6.3 edition of 11–12 December 2026. Its 53 manuscripts include the loop and coupling tests, the review of Mitchell Porter’s contributions and a supplement on the critical Coulomb domains.
+
 ## Discussions
 
 - [Forty papers and three calculations](discussions/2026-12-12-research-page/README.md) revisits the research archive through fermion transitions, electric flux and lepton mass loops.

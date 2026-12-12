@@ -1,0 +1,54 @@
+repository	edition	title	source	pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Mitchell Porter on low-energy supersymmetry and Koide mass relations	results/porter-review/README.md	docs/porter-review.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Can a supersymmetric meson vacuum reproduce chiral QCD?	results/axial-vacuum/README.md	results/axial-vacuum/axial-vacuum.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Can the charged mesons be sleptons?	results/cancellations/README.md	results/cancellations/cancellations.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Can QCD supply the meson couplings that cancel lepton loops?	results/charm-response/README.md	results/charm-response/charm-response.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Three quark doublets from diquarks and three lepton doublets from mesons	results/chiral-pairs/README.md	results/chiral-pairs/chiral-pairs.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Fermion partners of the SO(32) diquark spectrum	results/diquark_fermions.md	results/diquark_fermions.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Why two more directions, and where the exceptional groups enter	results/exceptional_lift.md	results/exceptional_lift.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Which soft breakings preserve Koide?	results/koide-review/README.md	results/koide-review/review.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Koide spectra under QCD-scale supersymmetry breaking	results/mild-susy/README.md	results/mild-susy/mild-susy.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	A rank-two flavour vacuum on the baryonic branch	results/nonet_baryon_branch.md	results/nonet_baryon_branch.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	A soft-pion test for the charge-four-thirds diquarks	results/odd-diquark/README.md	results/odd-diquark/odd-diquark.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Can measured mesons cancel lepton loops?	results/pole-loops/README.md	results/pole-loops/pole-loops.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	From 44 Goldstones to the symmetric fifteen and its spinor source	results/porter-colour/README.md	results/porter-colour/porter-colour.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Which Koide tests can family currents perform?	results/porter-currents/README.md	results/porter-currents/porter-currents.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	When does a squared gap give a Koide spectrum?	results/porter-gaps/README.md	results/porter-gaps/porter-gaps.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	When is the down-quark phase half the lepton phase?	results/porter-inverse/README.md	results/porter-inverse/porter-inverse.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Two Yukawa sectors and four overlapping Koide triples	results/porter-matrices/README.md	results/porter-matrices/porter-matrices.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Three lepton families in a meson matrix and an inverse Yukawa test	results/porter-meson/README.md	results/porter-meson/porter-meson.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Does a symmetric Koide potential select a chain?	results/porter-potential/README.md	results/porter-potential/porter-potential.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Can quark preons alone give three chiral families?	results/porter-prebaryons/README.md	results/porter-prebaryons/porter-prebaryons.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	A neutral interference sign and a charged mass test	results/porter-sign/README.md	results/porter-sign/porter-sign.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Can one flavour current select both strange partners?	results/porter-strange/README.md	results/porter-strange/porter-strange.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Can strings supply both the partners and the loop cancellation?	results/string-endpoints/README.md	results/string-endpoints/string-endpoints.pdf
+physres2	b47285b2aac7d1f4fa81d83c5ce6210c6525851d	Can the Higgs select dd and bb as the two top partners?	results/top-source/README.md	results/top-source/top-source.pdf
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	Inferring a squared flavour charge from the weak current of a bound pair	papers/BOUND-PAIR-CURRENT.md	papers/BOUND-PAIR-CURRENT.pdf
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	Charm Higgs, axial Z and charged-current strengths at finite mixing	papers/CHARM-AXIAL-CURRENT.md	papers/CHARM-AXIAL-CURRENT.pdf
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	A photino test for mesons as sleptons	papers/COMPOSITE-PHOTINO.md	papers/COMPOSITE-PHOTINO.pdf
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	A weak current on five string endpoints with the top direction removed	papers/FIVE-ENDPOINT-CURRENT.md	papers/FIVE-ENDPOINT-CURRENT.pdf
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	Can the kaon current fix a composite kinetic term?	papers/KAON-CURRENT.md	papers/KAON-CURRENT.pdf
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	Can three Higgs amplitudes hide the same composite sector?	papers/OCTET-RESPONSE.md	papers/OCTET-RESPONSE.pdf
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	Which weak currents survive the hypercharge pairing table?	papers/PORTER-WEAK-PAIRS.md	papers/PORTER-WEAK-PAIRS.pdf
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	Reconstructing the neutral mass from three charged scalar pairs	papers/RADIATIVE-DIPOLE.md	papers/RADIATIVE-DIPOLE.pdf
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	A SUSY-breaking test for the symmetric flavour mediator	papers/SOFT-MEDIATOR.md	papers/SOFT-MEDIATOR.pdf
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	A squared mass parameter and an inverse mass response in one scalar theory	papers/SQUARED-CHARGE-RESPONSE.md	papers/SQUARED-CHARGE-RESPONSE.pdf
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	Can a string tower cancel loops and fit the meson splittings?	papers/STRING-THRESHOLDS.md	papers/STRING-THRESHOLDS.pdf
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	Can diquarks cancel the top loop?	papers/TOP-RESPONSE.md	papers/TOP-RESPONSE.pdf
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	Flavour breaking and spectator widths of the charge-four-thirds singlets	papers/WEAK-SINGLET-WIDTHS.md	papers/WEAK-SINGLET-WIDTHS.pdf
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	A sign criterion for the one-loop electroweak T parameter	papers/WEAK-T-POSITIVITY.md	papers/WEAK-T-POSITIVITY.pdf
+dualsm	dcae8797a031bbf1fc5aca756d22ef269645c84d	Can mixing hide the gluon signal of top superpartners?	papers/SINGLE-YUKAWA.md	papers/SINGLE-YUKAWA.pdf
+piongap	95535731ba5550f78cdbac7d0f887347d888410b	An odd transition at a meson–baryon crossing	lattice/staggered-hadrons/susy-crossing.md	lattice/staggered-hadrons/susy-crossing.pdf
+piongap	95535731ba5550f78cdbac7d0f887347d888410b	Can a meson and a baryon share the response to quark mass?	lattice/staggered-hadrons/tangent-crossing.md	lattice/staggered-hadrons/tangent-crossing.pdf
+piongap	95535731ba5550f78cdbac7d0f887347d888410b	A one-loop mass relation on the three-flavour Dashen boundary	models/su3_nf3_4d_chiral/dashen_boundary.md	models/su3_nf3_4d_chiral/dashen_boundary.pdf
+piongap	95535731ba5550f78cdbac7d0f887347d888410b	A wall baryon and an interior threshold in the open colour chain	papers/fixed-box-continuum/baryon-wall.md	papers/fixed-box-continuum/baryon-wall.pdf
+piongap	95535731ba5550f78cdbac7d0f887347d888410b	Real-time density correlations in the fixed colour box	papers/fixed-box-continuum/real-time-density.md	papers/fixed-box-continuum/real-time-density.pdf
+qcdstring	ee4413f690ffe021a7a6de5da89737c407d01bcc	Electric flux at nonzero vacuum angle from the spectrum at zero angle	ideas/twisted-flux-response.md	ideas/twisted-flux-response.pdf
+qcdstring	ee4413f690ffe021a7a6de5da89737c407d01bcc	Two decay channels of the electric vortex doublet	outputs/1995-electric-string-corollary/goldstino-widths.md	outputs/1995-electric-string-corollary/goldstino-widths.pdf
+conneskk	978ec172e28b55483858d51aeaa25bca7125cd4e	A weak-current contact from the common metric gradient	results/issues/36.md	results/issues/36.pdf
+particles	c2ff76f33aab16ab31b1f5b15b90921d60cb4d16	Which fermion masses leave 84 states?	mass-bands.md	mass-bands.pdf
+chatpublic	58aaa5c2fc0535ee693b3e033e89b3401725ca9d	What the old research page still has to offer	discussions/2026-12-12-research-page/report.md	discussions/2026-12-12-research-page/archive-review.pdf
+chatpublic	58aaa5c2fc0535ee693b3e033e89b3401725ca9d	The derivative of the stationary delta as a response	discussions/2026-12-12-statics-and-scale/response.md	discussions/2026-12-12-statics-and-scale/response.pdf
+chatpublic	58aaa5c2fc0535ee693b3e033e89b3401725ca9d	Can a static force determine a Feynman phase?	discussions/2026-12-12-statics-and-scale/secants.md	discussions/2026-12-12-statics-and-scale/secants.pdf
+chatpublic	58aaa5c2fc0535ee693b3e033e89b3401725ca9d	Do the critical Coulomb extensions exhaust the family?	discussions/2026-12-12-statics-and-scale/self-adjoint-extension-check.tex	discussions/2026-12-12-statics-and-scale/self-adjoint-extension-check.pdf
+chatpublic	58aaa5c2fc0535ee693b3e033e89b3401725ca9d	Can three static force measurements select an inverse-square law?	discussions/2026-12-12-statics-and-scale/static-area.md	discussions/2026-12-12-statics-and-scale/static-area.pdf
