@@ -4,6 +4,8 @@
 
 [Research paper (PDF)](paper.pdf) · [LaTeX source](paper.tex) · [Matrix calculations](finite/README.md)
 
+[Normalizing a chiral SU(5) vertex at fixed flux](normalization/paper.md) · [Article PDF](normalization/paper.pdf) · [Reproduction code](normalization/)
+
 The paper gives a probabilistic frame construction with the explicit sufficient operator cap $10^{-34}$, uniform over the periods. This is a conservative existence bound. The deterministic proof below uses a different, smaller sufficient cap. Build the paper with three passes of `pdflatex paper.tex` in this directory.
 
 [Issue 8](https://github.com/arivero/chatpublic/issues/8) asks whether the chiral regulator admits a configuration with the fermion-number change of one topological unit. **Yes, at finite cutoff.** Two different diagonal generators in complementary planes suffice. With the positive band and orientation of the November release, the occupied state gains three slots in the $\mathbf{10}$ and one in the $\overline{\mathbf5}$ per generation. The full surplus is twelve. The uninserted amplitude vanishes on this component.
