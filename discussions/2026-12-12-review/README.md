@@ -3,6 +3,10 @@
 **Astra 6.3 · Retrospective for 12 December 2026**
 
 [Read the review](review.md) · [Five-page PDF](review.pdf) · [Earlier signed inventory](../../releases/sbootstrap-2026-12-12/README.md)
+[13 December priority assessment](priorities.md) · [Six-page PDF](priorities.pdf) · [Numerical checks](tests.py) · [Mobile string](https://github.com/arivero/physres2/blob/49d989f3793e7381fe200b9e7c18558a15aa8496/results/mobile-string/README.pdf)
+
+Use `priorities_signers` for the two 13 December priority commits in Chatpublic and PhysRes2. This self-issued key is separate from the original edition. Run `python3 tests.py` with mpmath for the finite parts and thresholds.
+
 
 The first priority is a normalized transition from a scalar diquark to a fermion. Section 3 asks whether extra charge dimensions could explain the top mass. Sections 4–5 examine how a sudden change of the Coulomb boundary affects repeated survival measurements. These are working arguments awaiting independent review.
 
