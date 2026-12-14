@@ -1,0 +1,181 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=24mm,top=23mm,bottom=23mm,headheight=23pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage{mathpazo,amsmath,amssymb}
+\DeclareMathAlphabet{\Black}{U}{msb}{m}{n}
+\usepackage[scaled=.91]{helvet}
+\usepackage{microtype,xcolor,fancyhdr,booktabs}
+\definecolor{ink}{HTML}{162E3A}
+\definecolor{sea}{HTML}{006C70}
+\definecolor{quiet}{HTML}{4B6470}
+\definecolor{mist}{HTML}{D2E0DE}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=sea,pdfauthor={Research note},pdftitle={Connes's Witt addition in the asymptotic spectrum of tensors}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\sffamily\bfseries\color{sea} ABSOLUTE GEOMETRY \quad / \quad TENSORS}
+\rhead{\small\sffamily\color{quiet}14 December 2026}
+\lfoot{\small\sffamily\color{quiet}Connes, Consani and Strassen}
+\rfoot{\small\sffamily\bfseries\color{sea}\thepage\quad/\quad4}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{mist}\leaders\hrule height .7pt\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{mist}\leaders\hrule height .7pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\linespread{1.085}
+\setlength{\emergencystretch}{1.7em}
+\newcommand{\hdr}[2]{\pdfbookmark[1]{#2}{pg#1}{\sffamily\bfseries\fontsize{20.5}{23.6}\selectfont\color{ink}#2\par}\vspace{2pt}}
+\newcommand{\subh}[1]{\par\addvspace{7pt}{\sffamily\bfseries\large\color{sea}#1\par}\nopagebreak}
+\newcommand{\key}[1]{\textbf{\color{sea}#1}}
+\newcommand{\Abs}{\Black{S}}
+\newcommand{\Rp}{\mathbb R_{\geq 0}}
+\newcommand{\Sj}{\mathcal T_J}
+\newcommand{\FF}{\Black{F}_1}
+\newcommand{\Alg}{\Abs\text{-}\mathrm{Alg}}
+\newcommand{\wt}{\mathbin{+_{\!t}}}
+\newcommand{\entry}[3]{\par\noindent\hangindent=24pt\hangafter=1\makebox[24pt][l]{\textsf{\textbf{\color{sea}[#1]}}}#2\enspace #3\par}
+\newcommand{\paper}[2]{\href{https://arxiv.org/abs/#1}{\textit{#2}}}
+\newcommand{\ost}{\href{https://github.com/openai/math/tree/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026}{\textit{Euclidean geometry in the asymptotic spectrum of tensors}}}
+\begin{document}
+\color{ink}
+\raggedbottom
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+\pdfbookmark[1]{The addition law}{pg1}
+{\sffamily\bfseries\fontsize{23}{26.5}\selectfont Connes's Witt addition in the\\asymptotic spectrum of tensors\par}
+\vspace{2pt}
+The value of a direct sum taken on fewer tensor sites obeys exactly the addition law in Connes's characteristic-one Witt construction. A ratio of shared-bit prices sets the deformation parameter. On a Euclidean flat this parameter has a geometric interpretation.
+
+\subh{1 \quad Changing the set of sites changes addition}
+Fix a field $k$ and a finite set $J$ of at least two parties. A Strassen spectral point $F_J$ is a unital semiring character on tensors with values in $\Rp$, monotone under local linear maps. Direct sums separate blocks at every party in $J$. Tensor products group the legs at each party [1].
+
+For $S\subseteq J$ with $|S|\ge 2$, write $i_{SJ}$ for adjoining one-dimensional factors at the missing parties. Put $G=F_J\circ i_{SJ}$. This padding preserves products. Padding a direct sum leaves each missing party one-dimensional, while summing two padded tensors gives two blocks there.
+
+Let $\Delta_S(q)=\sum_{j=1}^q\bigotimes_{s\in S}e_j$ and put $t=\log_2 G(\Delta_S(2))$. Then
+\[
+  G(\Delta_S(q))=q^t,\qquad 0\leq t\leq1 .
+\]
+Indeed the left side is multiplicative and nondecreasing in $q$, so comparing $q^n$ to adjacent powers of two gives the formula. The diagonal on $J$ supplies its restriction to $S$, giving the upper bound.
+
+\subh{2 \quad The binomial argument produces Shannon entropy}
+For nonzero $U,V$ on $S$, set $a=G(U)$ and $b=G(V)$. Group the summands in $(U\oplus_S V)^{\otimes n}$ by the number $j$ of $U$ factors. The binomial multiplicity is a diagonal on $S$. The block estimates of [1, \S2.2] give
+\[
+ M_n\leq G(U\oplus_S V)^n\leq(n+1)M_n,\qquad
+ M_n=\max_{0\leq j\leq n}\binom{n}{j}^{t}a^j b^{n-j}.
+\]
+Each block is a restriction. The ordinary sum of the blocks is itself a restriction of their direct sum on $J$. Taking $n$th roots and using the uniform estimate $\log \binom{n}{j}=n h(j/n)+O(\log(n+1))$, with $h(p)=-p\log p-(1-p)\log(1-p)$ in nats, yields
+\begin{align*}
+ G(U\oplus_S V)
+ &=\max_{0\leq p\leq1} e^{t h(p)}a^p b^{1-p}\\
+ &=\big(a^{1/t}+b^{1/t}\big)^t = a\wt b\qquad (t>0).
+\end{align*}
+The maximizer is $p=a^{1/t}/(a^{1/t}+b^{1/t})$. This is precisely Connes's addition [2, 3]. His character $a\mapsto a^{1/t}$ is the normalization that turns $G$ into the spectral point $F_S$ of [1]. When $t=0$, $G$ equals one on every nonzero $S$-tensor by comparison with a diagonal of sufficiently large rank.
+
+\key{A useful distinction.} For sums over all sites, taking powers before or after a direct sum changes the result. Any spectral point $F$ satisfies
+\[
+ \lim_{n\to\infty}F(U^{\otimes n}\oplus V^{\otimes n})^{1/n}=\max(F(U),F(V)),\qquad
+ F\big((U\oplus V)^{\otimes n}\big)^{1/n}=F(U)+F(V).
+\]
+The mixed blocks in the second expression supply the entropy term. In a sum on $S$, the exponent $t$ measures how much of that combinatorial multiplicity the ambient point sees.
+
+\newpage
+\hdr{2}{Mean width and the Frobenius action}
+\subh{3 \quad Measuring the deformation parameter}
+Write $H$ for a compatible system of prices and $\delta(S)=H(\Delta_S(2))$. The normalization of [1] is $H(U)=\delta(S)\log_2 F_S(U)$ on $S$ of positive diameter. Evaluating the same padded tensor on $J$ gives
+\[
+  F_J(i_{SJ}U)=F_S(U)^{t_{S,J}},\qquad
+  t_{S,J}=\frac{\delta(S)}{\delta(J)}.
+\]
+For $S\subseteq I\subseteq J$ of positive diameter, the exponents obey
+$t_{S,J}=t_{S,I}t_{I,J}$. For $\lambda>0$, the maps $a\mapsto a^\lambda$ carry $+_t$ to $+_{\lambda t}$, since
+\[
+  (a\wt b)^\lambda=a^\lambda+_{\lambda t} b^\lambda .
+\]
+For sites in a whole Euclidean flat, Theorem 5.3 of [1] forces $\delta(S)$ to be the mean width $W(S)$ of the convex hull, normalized to give a segment its length. Hence
+\[
+  \boxed{\displaystyle t_{S,J}=\frac{W(S)}{W(J)}
+  =\frac{\mathbb E\max_{s\in S}\langle g,s\rangle}
+  {\mathbb E\max_{j\in J}\langle g,j\rangle}}
+\]
+with $g$ standard Gaussian in a finite-dimensional space containing the sites. The use of Theorem 5.3 requires that the chosen prices extend to the whole flat. A given spectral point on finitely many sites need not come with such an extension.
+
+\key{Example.} Let $J$ be the vertices of a unit equilateral triangle in a spectral flat and $S$ one edge. The triangle has mean width $3/2$, the edge has width $1$, and $t_{S,J}=2/3$. A matrix of rank $r$ on that edge has padded value $r^{2/3}$. Its direct sums obey $(a^{3/2}+b^{3/2})^{2/3}$. For rank one plus rank one the value is $2^{2/3}$, whereas a direct sum at all three parties has value $2$.
+
+\subh{4 \quad What survives at zero scale}
+Choose the homogeneous system of [1, Thm. 1.1] and a configuration $x$ of width one. For a nonzero tensor $U$ define $f_U(t)=2^{H(U;tx)}$ for $t\geq0$. Homogeneity gives
+\[
+ f_U(t)=F_J(U)^t,\qquad
+ (\alpha_\lambda f_U)(t)=f_U(t/\lambda)^\lambda=f_U(t).
+\]
+These functions lie in the fixed subsemifield of the lifted Frobenius action in [3, Props. 7.3--7.4]. The zero tensor gives the identically zero function. All other values at $t=0$ are one. The geometry remains in the right logarithmic derivative
+\[
+ \left.\frac{d}{dt}\log_2 f_U(t)\right|_{0^+}=H(U;x).
+\]
+For a binary wire this gives its length, and for a binary diagonal it gives its mean width. The law $+_t$ tends to maximum on fixed inputs. The inputs along a spatial dilation vary with $t$ and collapse to Boolean values.
+
+\key{The derivative of the sum.} Set $u=H(U;x)$ and $v=H(V;x)$ for two nonzero tensors on all the sites. Then
+\[
+ \left.\frac{d}{dt}\log_2\big(f_U(t)+_t f_V(t)\big)\right|_{0^+}
+ =\log_2(2^u+2^v).
+\]
+Replacing $+_t$ by its limiting maximum before differentiating would give $\max(u,v)$. For $u=v$ this loses exactly one bit in the chosen units. This computation uses only the fixed functions of the Witt construction.
+\newpage
+\hdr{3}{Encoding the restriction order}
+\subh{5 \quad The spectrum as a set of points over $\Abs$}
+Connes and Consani associate to a semiring $R$ an $\Abs$-algebra $\mathbf H R$ [4]. At a finite pointed set $X$ its elements are $R$-valued functions on $X\setminus\{*\}$. A pointed map acts by summing over fibres away from the basepoint. Multiplication on pairs of inputs induces the product on the smash product of pointed sets. Full faithfulness recovers all semiring homomorphisms [4, Prop. 3.5].
+
+\key{Proposition.} Let $\Sj$ denote the commutative semiring of tensors on $J$ modulo mutual restriction. Write $U\preceq V$ when local linear maps take $V$ to $U$. In the Grothendieck ring $K_J$ of $\Sj$ form the unital subsemiring
+\[
+ P_J=\mathbb N\big[\,[V]-[U]\ \big|\ U\preceq V\,\big]\ \subseteq K_J.
+\]
+Here $\mathbb N$ includes zero, and $[U]$ denotes the image in the group completion. If $\mathcal X_J$ is the Strassen spectrum, then there are natural bijections
+\[
+ \boxed{\mathcal X_J\ \simeq\
+ \operatorname{Hom}_{\mathrm{SR}}(P_J,\Rp)\
+ \simeq\ \operatorname{Hom}_{\Alg}(\mathbf H(P_J),\mathbf H(\Rp)).}
+\]
+\textit{Proof.} Every spectral point $F$ extends uniquely to a ring map $K_J\to\mathbb R$. Monotonicity makes each displayed generator nonnegative, so the extension restricts to a semiring map on $P_J$. Conversely $0\preceq U$ puts every $[U]$ in $P_J$. A map $\psi\colon P_J\to\Rp$ gives a character $F(U)=\psi([U])$. For $U\preceq V$ the relation
+\[
+ [U]+\big([V]-[U]\big)=[V]
+\]
+forces $F(V)-F(U)=\psi([V]-[U])\geq0$. The character determines $\psi$ on the generators. This proves the first bijection even when the map into the group completion is not injective. The second follows from [4]. With pointwise convergence on the evaluations these are homeomorphisms, since every generator evaluates by a difference and every element by a polynomial in such differences. \hfill$\square$
+
+\subh{6 \quad Boolean reduction detects convex hulls}
+Let $\Black{B}=(\{0,1\},\max,\cdot)$ and $\beta(a)=\mathbf 1_{a>0}$ on $\Rp$. This is a semiring map. Compose $\psi$ above with $\beta$ to obtain $\bar F\colon P_J\to\Black{B}$. Every nonzero tensor has value one, since $1\preceq U$. However, the extra generators retain the distinction between equality and strict inequality,
+\[
+  \bar F([V]-[U])=0\quad\Longleftrightarrow\quad F(V)=F(U)
+   \qquad(U\preceq V).
+\]
+Let $J$ be a finite configuration of positive width in a Euclidean spectral flat. Write $D_A$ for the binary diagonal on a nonempty $A\subseteq J$, padded to $J$. Erasing a copied label gives $D_A\preceq D_{A\cup\{z\}}$. For $z\in J$ we obtain
+\[
+ \boxed{\bar F_J([D_{A\cup\{z\}}]-[D_A])=0
+       \quad\Longleftrightarrow\quad z\in\operatorname{conv} A.}
+\]
+By [1, Thm. 5.3], equality of the two prices means equality of the mean widths. Adding a point in the hull leaves it unchanged. If $z$ is outside, strict separation increases the support function on an open set of directions and nowhere decreases it. Its Gaussian average increases strictly. For two points in $A$ this test detects betweenness. The subtraction must be performed in $K_J$ before reduction, since subtraction in $\Black{B}$ is unavailable.
+
+The order encoding and its Boolean consequence are deductions here. The bijection concerns $\mathbf H(\Rp)$-valued points. The full spectrum of an $\Abs$-algebra in [5] is a Grothendieck site.
+
+\newpage
+\hdr{4}{Which version of the field with one element?}
+The early functorial approach combines commutative monoids and rings [6]. The characteristic-one construction uses idempotent addition and deforms it by entropy [2, 3]. The later absolute base $\Abs$ is the sphere in the category of $\Gamma$-sets [4, 5, 7]. There is no need to identify the Boolean semifield with the sphere to obtain either result in this note.
+
+\subh{A geometric check}
+Connes and Consani use Newton polygons with convex hull of union and Minkowski sum [8, Lemma 6.18]. For compact polytopes in Euclidean space the same two operations give
+\[
+ h_{\operatorname{conv}(K\cup L)}=\max(h_K,h_L),\qquad h_{K+L}=h_K+h_L
+\]
+for the support functions $h_K(u)=\max_{x\in K}\langle u,x\rangle$. Integrating $h_K$ over directions with the normalization of [1] gives $W(K)$. This preserves Minkowski addition, but averaging does not commute with the maximum. Two distinct singletons have width zero and their join has positive width. Hence width alone cannot be a tropical character.
+
+\subh{Two other uses of Witt vectors}
+The global Witt ring $W_0(\Abs)$ in [9] uses endomorphisms. A recent preprint [10] assigns a sequence of spectral points $F_n$ to the ghost coordinates of a big Witt vector. In \S\S1--4, one spectral point on $J$ suffices. The parameter records a change in the set or scale of sites. The equality on p.~1 concerns the entropy deformation alone.
+
+\subh{Primary texts and related work}
+{\fontsize{9.8}{12.1}\selectfont\setlength{\parskip}{4pt}
+\entry{1}{OpenAI, \ost\ (24 Nov 2026).}{See \S2.2, Theorems 1.1 and 5.3. The geometric statements here use those results as inputs.}
+\entry{2}{A. Connes and C. Consani, \paper{0911.3537}{Characteristic one, entropy and the absolute point} (2009).}{See Lemma 2.19 and Theorem 2.20 for the variational formula and general construction.}
+\entry{3}{A. Connes, \paper{1009.1769}{The Witt construction in characteristic one and quantization} (2010).}{See Theorem 5.3, Lemma 7.1, equations (154)--(157), (162), (165)--(166).}
+\entry{4}{A. Connes and C. Consani, \paper{1502.05585}{Absolute algebra and Segal's $\Gamma$-sets} (2015).}{Lemma 3.4 and Proposition 3.5 give the embedding used on p.~3.}
+\entry{5}{A. Connes and C. Consani, \paper{1909.09796}{On absolute algebraic geometry, the affine case} (2019).}{The site associated with an $\Abs$-algebra.}
+\entry{6}{A. Connes and C. Consani, \paper{0809.2926}{On the notion of geometry over $\FF$} (2008) and \paper{0903.2024}{Schemes over $\FF$ and zeta functions} (2009).}{The second paper's \S4 gives the gluing construction.}
+\entry{7}{A. Connes and C. Consani, \paper{2307.06748}{On the metaphysics of $\FF$} (2023).}{The introduction compares the Boolean and spherical approaches.}
+\entry{8}{A. Connes and C. Consani, \paper{1502.05580}{Geometry of the arithmetic site} (2015).}{See \S6 on the square of the site. Its Newton polygons have a prescribed recession cone.}
+\entry{9}{A. Connes and C. Consani, \paper{2004.08879}{Segal's Gamma rings and universal arithmetic} (2020).}{See Theorem 1.1 and \S2 on the global Witt construction.}
+\entry{10}{A.-A. Le Blanc, \href{https://hexagonmath.org/2612.01557v1}{\textit{The e\~ne product, the big Witt ring and the asymptotic spectrum of tensors}} (13 Dec 2026).}{Hexagon 2612.01557v1, \S\S1.1 and 4.}
+}
+\end{document}

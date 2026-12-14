@@ -1,0 +1,708 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=25.3mm,top=24mm,bottom=24mm,headheight=23pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage{mathpazo,amsmath,amssymb,amsthm,mathtools}
+\DeclareMathAlphabet{\Black}{U}{msb}{m}{n}
+\usepackage[scaled=.91]{helvet}
+\usepackage{microtype,xcolor,booktabs,array,enumitem,fancyhdr,titlesec,lastpage}
+\definecolor{ink}{HTML}{142C37}
+\definecolor{teal}{HTML}{006964}
+\definecolor{quiet}{HTML}{4A6370}
+\definecolor{linecol}{HTML}{B6D1CD}
+\usepackage[unicode=true,bookmarksopen=true,bookmarksnumbered=true,colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal,pdftitle={Arithmetic derivations of tensor characters and the universal thickening},pdfauthor={}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\small\color{quiet}Arithmetic derivations of tensor characters}
+\rhead{\sffamily\small\color{teal}14 December 2026}
+\lfoot{\small\sffamily\color{quiet}Tensor spectra and noncommutative geometry \enspace / \enspace III}
+\rfoot{\small\sffamily\color{teal}\thepage\ /\ \pageref*{LastPage}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{linecol}\leaders\hrule height .55pt\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{linecol}\leaders\hrule height .55pt\hfill}}
+\titleformat{\section}{\sffamily\Large\bfseries\color{ink}}{\color{teal}\thesection}{.68em}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{teal}}{\thesubsection}{.7em}{}
+\titlespacing*{\section}{0pt}{2.0ex plus .6ex minus .4ex}{.85ex}
+\titlespacing*{\subsection}{0pt}{1.7ex plus .5ex minus .35ex}{.5ex}
+\newtheoremstyle{study}{6pt plus 2pt minus 1pt}{5pt plus 1pt minus 1pt}{\normalfont}{}{\sffamily\bfseries\color{teal}}{.}{.45em}{}
+\theoremstyle{study}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{inputthm}[theorem]{External theorem}
+\newtheorem{remark}[theorem]{Remark}
+\renewcommand{\proofname}{\sffamily\bfseries Proof}
+\newcommand{\labeltext}[1]{\textbf{\color{teal}#1}}
+\numberwithin{equation}{section}
+\setlist{leftmargin=1.65em,topsep=3pt,itemsep=2.2pt,parsep=0pt}
+\setlength{\parskip}{3.7pt plus .8pt minus .4pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.65em}
+\linespread{1.04}
+\widowpenalty=10000 \clubpenalty=10000 \displaywidowpenalty=10000
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}
+\raggedbottom
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\TT}{\mathbb T}
+\newcommand{\NN}{\mathbb N}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\Rp}{\mathbb R_{\geq 0}}
+\newcommand{\Bb}{\Black B}
+\newcommand{\Sphere}{\Black S}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\calT}{\mathcal T}
+\newcommand{\calH}{\mathcal H}
+\newcommand{\calX}{\mathcal X}
+\newcommand{\calO}{\mathcal O}
+\newcommand{\wt}{\mathbin{+_{\!t}}}
+\newcommand{\KL}{\operatorname{KL}}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\spec}{\operatorname{sp}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\ct}{C^*_r}
+\newcommand{\Ht}{\operatorname{ht}}
+\newcommand{\e}{\mathrm e}
+\newcommand{\webref}[2]{\href{#1}{\emph{#2}}}
+\newcommand{\ax}[2]{\href{https://arxiv.org/abs/#1}{\emph{#2}}}
+\newcommand{\Oref}[2]{\href{\csname oai#1\endcsname}{\emph{#2}}}
+\newcommand{\revision}{\href{https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1}{\textsf{0a7d702ba75d}}}
+\newcommand{\refstart}{\section*{References}\pdfbookmark[1]{References}{references}\begingroup\small\setlength{\parskip}{4pt}\renewcommand{\section}[2]{}%
+\begin{thebibliography}{99}\setlength{\itemsep}{3.3pt}\setlength{\parskip}{0pt}}
+\newcommand{\refend}{\end{thebibliography}\endgroup}
+\expandafter\def\csname oai379a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf}
+\expandafter\def\csname oai382a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf}
+\expandafter\def\csname oai382b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf}
+\expandafter\def\csname oai382c\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf}
+\expandafter\def\csname oai382d\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf}
+\expandafter\def\csname oai382e\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf}
+\expandafter\def\csname oai382f\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf}
+\expandafter\def\csname oai382g\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf}
+\expandafter\def\csname oai382h\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf}
+\expandafter\def\csname oai383a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf}
+\expandafter\def\csname oai383b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf}
+\expandafter\def\csname oai383c\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf}
+\expandafter\def\csname oai384a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf}
+\begin{document}
+\color{ink}
+\pdfbookmark[0]{Arithmetic derivations of tensor characters and the universal thickening}{title}
+{\sffamily\bfseries\color{teal}\small RESEARCH PAPER \enspace III \par}
+{\sffamily\bfseries\fontsize{22.8}{25.8}\selectfont\color{ink}Arithmetic derivations of tensor characters\\ and the universal thickening\par}
+\vspace{2pt}
+\begin{abstract}
+A finite-place tensor functional gives a family of semiring characters indexed by inverse spatial scale. Assuming adelic comparison, we prove that almost every such character has a finite right derivative at the geometric endpoint, simultaneously on all integral tensors over a fixed number field at fixed sites. A height inequality controls the derivatives. We also obtain suitable laws from the weaker comparison by suprema and derive an entropy correction involving the archimedean block norms. For matrices the derivative measures the ideal of maximal minors. We identify precisely the quotient of the rational group algebra seen by all these matrix characters. It retains the prime directions of the Connes--Consani thickening and kills every product of directions for distinct primes. For a diagonal tensor on an edge, we characterize membership of its entire scale function in the Laplace algebra of finite signed measures.
+\end{abstract}
+
+\section{Introduction}
+
+The matrices $\diag(1,p^2)$ and $\diag(p,p)$ have the same rational rank and the same determinant. Reduction modulo $p$ distinguishes them. The matrices $\diag(p,p^3)$ and $\diag(p^2,p^2)$ even agree in rank after reduction, yet their elementary divisors differ. Which part of this information can a character in the asymptotic spectrum retain?
+
+There are three levels to the question. One can retain a real point, its value together with a first derivative, or the full function of a scale parameter. We construct all three from the same local tensor functional. The derivative at one endpoint is a derivation at the geometric character. The other endpoint factors through reduction. Between them the functions remember nonunit scalars. At the matrix level this gives an explicit comparison with the universal thickening of Connes and Consani.
+
+\subsection{Previous work}
+
+Strassen's asymptotic spectrum \cite{str} uses monotone semiring homomorphisms. The Euclidean realization in \cite{eu} supplies the mean width governing a shared diagonal. The geometric and local functionals in \cite[Theorem A.1]{ad} have an additional adelic comparison. Section 4 of \cite{ded} gives simultaneous comparison over all number fields, proves joint convexity by a construction with exterior powers, and constructs the residue functional. We give those local arguments explicitly because the integrality of each map is essential to differentiating a character on the correct semiring.
+
+Connes and Consani \cite[Theorem 3]{cc} obtain independent prime classes in the cotangent space of their real thickening. Their formula (24) associates a smooth function to a symbol $[x]$. We restrict this formula to the positive rational subgroup and compute its image using integer matrices. In a separate direction, Section 5.1 of \cite{cc} studies a Banach algebra of Laplace transforms. These two comparisons impose different conditions on the scale function.
+
+Le Blanc \cite{lb} already describes the use of elementary divisors in local Witt polynomials. We include the elementary ghost calculation to relate that construction to the derivative and the two limits. The relation between real powers of transforms and convolution roots belongs to the theory of partial divisibility \cite{divis}. The paths in \cite{vz} concern complex spectral points under field restrictions. Our intermediate characters are sensitive to integral structure.
+
+\subsection{Main statements and their dependencies}
+
+Theorem~\ref{jet} gives the derivative under adelic comparison. Theorem~\ref{laws} proves that a comparison phrased only with suprema also suffices to produce laws with the required first-order behavior. Neither proof identifies a unique law. Theorem~\ref{entropyjet} separates a persistent archimedean entropy correction from a finite-place term that vanishes at the derivative. Sections~\ref{matrices} and~\ref{rational} are independent of the existence of general tensor functionals once the explicit matrix formulas are adopted. In particular Theorem~\ref{kernel} computes an exact kernel for the rational symbols. Theorem~\ref{signed} and Corollary~\ref{positive} give separate criteria for finite signed and positive Laplace representations.
+
+\section{Integral tensor characters}
+
+\subsection{Sites, maps and operations}
+
+Fix a number field $K$, a finite place $v\mid p$, and $\lambda>0$. Use $|p|_v=p^{-1}$ and write
+\[
+ \calO_v=\{c\in K:|c|_v\le1\},\quad
+ \mathfrak m_v=\{c\in K:|c|_v<1\},\quad
+ k_v=\calO_v/\mathfrak m_v .
+\]
+This is the valuation ring in the number field, hence countable. We use finite based free modules. A tensor consists of an array of coefficients and a location $x_j\in\RR^2$ for each leg of size $r_j$. Group legs at the same point by tensor product and permit trivial one-dimensional legs. For a fixed finite set $S$ of sites let $T\preceq_v U$ mean that one integral linear map at each site sends $U$ to $T$. A change of basis is reversible for this relation if its inverse is also integral.
+
+\begin{definition}
+Let $\calT_v(S)$ be the set of integral arrays modulo mutual restriction. Addition $\oplus_S$ is block direct sum at \emph{every} site, and multiplication is tensor product grouped at the sites. Write $\Delta_S(n)=\bigoplus_{j=1}^n 1$. The order is induced by $\preceq_v$.
+\end{definition}
+
+Block sums and tensor products of integral maps are integral. They preserve the equivalence and the order. Reindexing by permutation matrices proves commutativity, associativity and distributivity. Inserting zero coordinates is reversible by projection, so all zero arrays give the additive zero. The unit is the scalar $1$ with trivial legs. Thus $\calT_v(S)$ is an ordered commutative semiring.
+
+Put $h_S(u)=\max_{x\in S}\langle x,u\rangle$ and
+\[
+ W(S)=\frac12\int_0^{2\pi}h_S((\cos\theta,\sin\theta))\,d\theta,\quad
+ L_b(y)=b\log\sum_j \exp(y_j/b)\ (b>0),\quad L_0(y)=\max_j y_j .
+\]
+For a segment $W$ is its length, by integration of a positive half-cosine. Dilation by $a\ge0$ multiplies $W$ by $a$. Set $w=W(S)>0$ unless a collapsed placement is explicitly being considered. All logarithms are natural.
+
+\begin{definition}[Local rules]\label{rules}
+A finite-place functional $P$ is defined for all placed tensors over $K$, including those with denominators. It has value $-\infty$ at zero, is finite elsewhere, is additive on products, takes the value $\lambda\log |c|_v$ on a scalar $c\ne0$, and cannot increase under integral restrictions. It respects grouping and trivial legs. Its direct-sum rule on every set $S$ is $L_{W(S)}$. A geometric functional $H$ has the same product and sum rules, is monotone under arbitrary field restrictions, is invariant under nonzero scalar multiplication and is homogeneous of degree one under positive spatial dilation.
+\end{definition}
+
+Let $P(a;T)$ denote the value after dilating the placement by $a$ with coefficients unchanged. For $a=0$ we group all legs at one point. Write $H(T)$ at scale one. For $s>0$ define
+\begin{equation}\label{zt}
+ Z_P(T;s)=\exp\!\left(\frac{s}{w}P(1/s;T)\right),\qquad Z_P(0;s)=0.
+\end{equation}
+
+\begin{proposition}\label{char}
+For each $s>0$, $Z_P(\cdot;s)$ is a monotone unital semiring homomorphism from $\calT_v(S)$ to $\Rp$. The same holds for $\phi(T)=\exp(H(T)/w)$, which also descends to the field restriction semiring.
+\end{proposition}
+\begin{proof}
+The direct-sum law at scale $1/s$ has parameter $w/s$. Multiplication by $s/w$ followed by exponentiation changes that law into ordinary addition. Additivity on products gives multiplicativity. Monotonicity gives equality on mutual restrictions and the rules fix $0$ and $1$. The proof for $H$ uses width $w$. Over $K$ the tensors $p$ and $1$ with trivial legs are mutually convertible, whereas $Z_P(p;s)=p^{-\lambda s/w}<1=Z_P(1;s)$. This also demonstrates why the intermediate character generally cannot descend to the field quotient.
+\end{proof}
+
+\subsection{Wires, folding and simultaneous motion}
+
+We give details of the convexity argument of \cite[\S4]{ded}, adapted from \cite[Lemma 3.2 and Proposition 3.3]{eu}. The reason for joint convexity is that dilating a tensor moves all its legs with a single parameter.
+
+\begin{lemma}\label{movement}
+For either functional $f=H,P$ the following inequalities hold on nonzero tensors, where zero terms in the sum may be omitted.
+\begin{align}
+ |f(T;x)-f(T;y)|&\le\sum_j|x_j-y_j|\log r_j,\label{move}\\
+ f\left(\sum_{i=1}^m T_i\right)&\le L_{W(S)}((f(T_i))_i)
+ \le\max_i f(T_i)+W(S)\log m .\label{fold}
+\end{align}
+At scale zero $H(0;T)=0$ and $P(0;T)=\lambda\log F_v(T)$, with $F_v(T)$ the largest coefficient norm.
+\end{lemma}
+\begin{proof}
+A wire between two points at distance $d$ is $\sum_{i=1}^r e_i\otimes e_i$ and has value $d\log r$. Tensor it with $T$ and contract the old leg with its end of the wire by the coordinate pairing. The resulting leg is at the other point. The pairing is integral, so moving one way costs at most $d\log r$. Reverse the move and sum over legs. Folding the direct sum by forgetting block indices at each site uses only entries zero and one and gives the ordinary sum. This proves \eqref{fold}. At one point extract a coefficient $c$ of largest norm. The integral column $T/c$ reconstructs $T$ from it. Over the field any nonzero entry suffices, giving both assertions at zero.
+\end{proof}
+
+\begin{lemma}[Joint convexity of placement]\label{convex}
+Under Definition~\ref{rules}, $f(T;x)$ is jointly convex in the list of positions of a fixed nonzero tensor, for $f=P$ or $H$.
+\end{lemma}
+\begin{proof}
+Continuity follows from \eqref{move}, so midpoint inequalities suffice.
+
+\emph{A single leg.}
+Move one leg of size $r>1$ from $x_0$ to $x_1$ a distance $d>0$, with endpoint values $f_0,f_1$. For the $n$th tensor power the leg has size $Q=r^n$. On the exterior algebra of $K^Q$ let $L_i$ denote multiplication by the $i$th basis vector on the left and $D_j$ contraction by the $j$th dual vector. The alternating rule
+$D_j(e_i\wedge u)=\delta_{ij}u-e_i\wedge D_j u$
+gives $D_jL_i+L_iD_j=\delta_{ij}I$. All matrices have entries in $\{0,1,-1\}$ in the ordered wedge basis.
+
+Fix $0<\ell<Q$ and put $R=\binom Q\ell$, $R_\pm=\binom Q{\ell\pm1}$. Tensor the power with an identity wire of size $R$ between the endpoints, with column at $x_0$ and row at $x_1$. If $U_j$ are the slices of the power along the leg, decompose the output into two arrays $A,B$ with slices
+\[
+ A_i=\sum_j U_j\otimes (D_j L_i)|_{\wedge^\ell},\qquad
+ B_i=\sum_j U_j\otimes (L_i D_j)|_{\wedge^\ell}.
+\]
+Their sum has slices $U_i\otimes I_R$. Put the new leg $i$ at the midpoint. For $A$ start with the old leg $j$ at $x_1$, connect $x_0$ to the midpoint by an $R$ wire and the midpoint to $x_1$ by an $R_+$ wire. At the midpoint apply the coefficients of $L_i$ and at $x_1$ those of $D_j$, summing over $j$. For $B$ put the old leg at $x_0$, use $D_j$ there and $L_i$ at the midpoint, with wire dimensions $R_-,R$ in that order. Thus
+\[
+ f(A)\le nf_1+\tfrac d2\log(RR_+),\qquad
+ f(B)\le nf_0+\tfrac d2\log(R_-R).
+\]
+
+For any $|c|\le d\log r$ choose $\ell$ so that
+\begin{equation}\label{level}
+ \frac dn\log(R_\pm/R)=\pm c+o(1).
+\end{equation}
+In fact the two ratios are $(Q-\ell)/(\ell+1)$ and $\ell/(Q-\ell+1)$. For $0<c\le d\log r$ take $\ell=\lfloor Q^{1-c/(d\log r)}\rfloor$. For $c<0$ take the complementary level for $-c$, and for $c=0$ a middle level. Substitution proves \eqref{level}, including the endpoint choices $\ell=1,Q-1$. Apply \eqref{fold} to $A+B$, whose value is $nf_{\rm mid}+d\log R$. Subtract the entire wire contribution before dividing by $n$. The extra folding cost tends to zero since the set of positions is fixed. We obtain
+\[
+ f_{\rm mid}\le\max\{f_1+c/2,\ f_0-c/2\}.
+\]
+By \eqref{move} the choice $c=f_0-f_1$ is allowed and gives midpoint convexity for one leg.
+
+\emph{A common interpolation parameter.}
+Induct on the number of moving legs. Ignore moves of zero length and trivial legs. Write $f_{ij}$ for the value with the first leg at endpoint $i$ and all remaining moving legs at their respective endpoints $j$. Averaging first in one leg and then in the others gives
+\begin{equation}\label{couple}
+ f_{\rm mid}\le \frac{f_{00}+f_{11}}2+t\Gamma,\qquad
+ \Gamma=f_{01}+f_{10}-f_{00}-f_{11},\quad t=\tfrac14 .
+\end{equation}
+We improve any universal bound of this form with $0<t\le1/4$ to one with $t/2$. For $\Gamma\le0$ the existing bound already implies the improvement. For $\Gamma>0$ make the same exterior decomposition on the first leg using
+\[
+ c=\tfrac12(f_{00}-f_{10}+f_{01}-f_{11}).
+\]
+This lies in the permitted interval by \eqref{move}. The added wire endpoints stay fixed. For each nonzero array $A$ or $B$ let $a_{ij}$ or $b_{ij}$ be its value at the four placements, minus $d\log R$, divided by $n$. Both are at most $f_{ij}$ because at either endpoint the two exterior operations may be performed at the same point using the original wire.
+
+There is an alternative realization when the new index lies at the endpoint opposite the old one. For $a_{01}$ take the input at $11$ with the $R_+$ wire over the whole distance. For $b_{10}$ take the input at $00$ with the $R_-$ wire. By \eqref{level},
+\[
+ a_{01}\le f_{11}+c+o(1)=f_{01}-\Gamma/2+o(1),\quad
+ b_{10}\le f_{00}-c+o(1)=f_{10}-\Gamma/2+o(1).
+\]
+Apply \eqref{couple} to each nonzero array before passing to the limit. The coefficients of the four entries are $1/2-t,t,t,1/2-t$ and sum to one. Each array thus saves $t\Gamma/2$ after normalization. Fold, subtract the common wire contribution and let $n$ tend to infinity as before. This gives \eqref{couple} with $t/2$. Iteration proves the desired midpoint inequality. Repeated bisection and continuity finish the proof.
+\end{proof}
+
+\section{The geometric endpoint and the residue endpoint}
+
+\subsection{The adelic hypothesis}
+
+For each place $u$ put $n_u=[K_u:\QQ_{u_0}]/[K:\QQ]$. Use the maximum coefficient norm at finite places and the Euclidean coefficient norm at infinity. For nonzero $T$ write
+\[
+ h_K(T)=\sum_u n_u\log F_u(T).
+\]
+Only finitely many terms are nonzero. It is nonnegative by comparison with a nonzero coefficient and the product formula. Moreover $h_K(T\otimes U)=h_K(T)+h_K(U)$ since both coefficient norms multiply on tensor products.
+
+\begin{inputthm}[Finite-place consequence of \cite{ad}, Theorem A.1]\label{assume}
+For a totally imaginary $K$ take a geometric $H$ and for each finite $v$ a probability law on functionals $P_v$ satisfying Definition~\ref{rules}. With evaluations measurable, suppose that for every nonzero placed $K$-tensor,
+\begin{align}
+ 0&\le H(T)+\lambda\log F_v(T)-P_v(T),\label{upper}\\
+ \sum_{v\nmid\infty} n_v\,\EE\big[H(T)+\lambda\log F_v(T)-P_v(T)\big]
+ &\le\lambda h_K(T).\label{height}
+\end{align}
+The pointwise bound holds on the support. These are the only global hypotheses in the derivative theorem.
+\end{inputthm}
+
+To obtain \eqref{height} from the quoted theorem, subtract the nonnegative adelic sum $\sum_u n_u(\EE P_u(T)-H(T))$ from $\lambda h_K(T)$, then drop the nonnegative infinite-place gaps. The local laws there live over completions. Restricting them to $K$ preserves every finite-place rule. In Section~\ref{weak} we derive \eqref{height} another way.
+
+\begin{theorem}[First derivative at a geometric character]\label{jet}
+Assume \eqref{upper}--\eqref{height}. Fix $S,v,\lambda,K$. For almost every $P_v$, simultaneously for every nonzero $K$-tensor on $S$, the finite limit
+\[
+ L_v(T)=\lim_{a\to\infty}\big(P_v(a;T)-a H(T)\big)
+\]
+exists. Put $D_v(0)=0$ and $D_v(T)=\phi(T)L_v(T)/w$ otherwise. Then
+\begin{equation}\label{expansion}
+ Z_{P_v}(T;s)=\phi(T)+sD_v(T)+o(s)\quad(s\downarrow0).
+\end{equation}
+On $\calT_v(S)$ the function $D_v$ is nonpositive and satisfies
+\begin{align}
+ D_v(X\oplus_S Y)&=D_v(X)+D_v(Y),\label{der1}\\
+ D_v(X\otimes Y)&=D_v(X)\phi(Y)+\phi(X)D_v(Y).\label{der2}
+\end{align}
+Finally, for each fixed nonzero $K$-tensor,
+\begin{equation}\label{jetbound}
+ 0\le \sum_{v\nmid\infty} n_v\,
+  \EE\left[\lambda\log F_v(T)-\frac{wD_v(T)}{\phi(T)}\right]
+ \le\lambda h_K(T).
+\end{equation}
+\end{theorem}
+\begin{proof}
+For fixed nonzero $T$ and a draw of the local functional, set
+\[
+ d_v(a)=aH(T)+\lambda\log F_v(T)-P_v(a;T).
+\]
+The gap at zero vanishes by Lemma~\ref{movement}. Homogeneity of $H$ and \eqref{upper} imply $d_v(a)\ge0$. Lemma~\ref{convex} makes $d_v$ concave on $[0,\infty)$. A nonnegative concave function there is nondecreasing. Indeed a negative secant slope would bound all later slopes from above by the same negative constant and eventually force a negative value. Thus $d_v(a)$ tends to a limit in $[0,\infty]$.
+
+Apply \eqref{height} to the same tensor with placement dilated by each positive integer $a$. The height is independent of the placement. Monotone convergence, both in the expectations and the countable sum, gives
+\[
+ \sum_{v\nmid\infty}n_v\,\EE d_v(\infty)\le\lambda h_K(T).
+\]
+Each $n_v$ is positive, hence $d_v(\infty)$ is finite almost surely at each $v$. Monotonicity gives the same limit for real $a\to\infty$. At fixed $S$ there are only countably many formats and arrays over $K$. Intersecting the full-measure sets over all of them gives one choice valid simultaneously. This countability argument makes no assertion about every real placement on one common event.
+
+Set $L_v(T)=\lambda\log F_v(T)-d_v(\infty)$. Substituting $a=1/s$ gives
+\[
+ \frac{s}{w}P_v(1/s;T)=\frac{H(T)}{w}+\frac{s}{w}L_v(T)+o(s).
+\]
+Exponentiating proves \eqref{expansion}. The character identities in Proposition~\ref{char} hold for each $s$ on the same tensors. Comparing their first-order terms gives \eqref{der1} and \eqref{der2}, including zero by definition. For integral $T$, $L_v(T)\le\lambda\log F_v(T)\le0$. The expectation bound already proved is \eqref{jetbound}.
+\end{proof}
+
+\begin{corollary}[The character over dual numbers]\label{dual}
+The map
+\[
+ T\longmapsto \phi(T)+\epsilon D_v(T)\quad\text{in }\RR[\epsilon]/(\epsilon^2)
+\]
+is a unital semiring homomorphism. If $X\preceq_v Y$ and $\phi(X)=\phi(Y)$, then $D_v(X)\le D_v(Y)$. For nonzero integral $T$ and $s>0$,
+\begin{equation}\label{tube}
+ \phi(T)\exp(sD_v(T)/\phi(T))
+ \le Z_{P_v}(T;s)\le
+ \phi(T) F_v(T)^{\lambda s/w}.
+\end{equation}
+\end{corollary}
+\begin{proof}
+The dual-number product is exactly \eqref{der2}, and $D_v(1)=0$. Subtract the equal endpoint values in the monotonicity inequality at $s>0$, divide by $s$ and take the limit. For \eqref{tube} substitute $0\le d_v(1/s)\le d_v(\infty)$ into \eqref{zt}.
+\end{proof}
+
+\subsection{The opposite limit}
+
+\begin{proposition}[Reduction, following \cite{ded}]\label{res}
+Assume only the finite local rules and \eqref{upper}. Every such $P$ induces a geometric functional $J$ on the residue field. For integral $T$,
+\[
+ \lim_{s\to\infty} Z_P(T;s)=\exp(J(\bar T)/w),\qquad
+ J(\bar T)\le P(1;T)\le H(T),
+\]
+where $J(0)=-\infty$. The limit character therefore factors through reduction, for each individual $P$.
+\end{proposition}
+\begin{proof}
+If $\bar T=0$ and $T\ne0$, then $F_v(T)<1$ and the upper estimate in \eqref{tube}, which needs only \eqref{upper}, tends to zero. For $\bar T\ne0$, $F_v(T)=1$ so $P(0;T)=0$. Convexity makes $P(a;T)/a$ nondecreasing in $a>0$, and \eqref{move} bounds it near zero. Define $J(\bar T)$ by the finite limit as $a\downarrow0$.
+
+For two distinct lifts $T,T'$ the tensor $T-T'$ has $P(0;T-T')=-b<0$. By continuity, for small $a$, both $P(a;T)$ and $P(a;T')$ are at least $-b/4$, while $P(a;T-T')\le-3b/4$. Fold the expressions $T=T'+(T-T')$ and $T'=T+(T'-T)$. The sign has norm one. The first bound in \eqref{fold} gives
+\[
+ |P(a;T)-P(a;T')|\le aw\log(1+\exp(-b/(2aw)))=o(a).
+\]
+For a single coincident site the maximum rule gives equality of the two values. Hence the limit depends only on the residue tensor.
+
+Products can be taken on the lifts. Division of the sum rule by $a$ uses $L_{aw}(x)/a=L_w(x/a)$. Zero blocks may use the zero lift. Lift a residue linear map entry by entry and apply it to a chosen lift. For a nonzero output, lift independence and monotonicity pass to the limit, and zero output is automatic. Rescaling $a$ gives homogeneity, and nonzero residue scalars lift to units. These facts give all the geometric rules. The two bounds follow from the secant monotonicity and \eqref{upper}. Finally put $a=1/s$.
+\end{proof}
+
+\begin{remark}
+For an integral nonzero lift $T$ with nonzero reduction, $P(a;T)/a$ is increasing in the weak sense. Consequently $Z_P(T;s)$ decreases weakly as $s$ increases. The same holds for any other nonzero integral $T$ by writing $T=cU$ with $c$ a maximal entry and $F_v(U)=1$. The extra factor $|c|_v^{\lambda s/w}$ also decreases weakly.
+\end{remark}
+
+\section{Recovering probability laws from a supremum}\label{weak}
+
+The comparison over all number fields in \cite[\S4]{ded} fixes a common $H$ over $\overline{\QQ}$ but selects a supremum separately for each tensor at each finite place. Such a supremum can fail to be a character. We show that its product inequality suffices for existence of probability laws. The argument uses tensor powers and separation as in the adelic comparison method of \cite{ad}.
+
+Fix one number field $K$, now allowing real places, and $\lambda>0$. Let $X_v$ be the nonempty set of all finite local functionals over $K$ satisfying \eqref{upper} on all $K$-tensors, with pointwise topology. Each $X_v$ is compact. In fact Lemma~\ref{movement} bounds each coordinate within $\sum_j|x_j|\log r_j$ of $\lambda\log F_v(T)$. All rules and bounds are closed in the product of those compact intervals. At zero use a fixed value. Define
+\[
+ \delta_v(P,T)=H(T)+\lambda\log F_v(T)-P(T),\qquad
+ B_v(T)=\max_{P\in X_v}P(T).
+\]
+
+\begin{theorem}[Simultaneous expected bounds]\label{laws}
+Suppose for every nonzero placed $K$-tensor
+\begin{equation}\label{weakineq}
+ \sum_{v\nmid\infty}n_v\min_{P\in X_v}\delta_v(P,T)\le\lambda h_K(T).
+\end{equation}
+There are probability laws on the $X_v$, the same laws for all tensors, for which \eqref{height} holds. Conversely \eqref{height} implies \eqref{weakineq}. In particular the first derivative theorem applies to these laws for each fixed number field and parameter.
+\end{theorem}
+\begin{proof}
+The converse follows by bounding a minimum by the expectation. For the forward implication take a finite set $A$ of finite places and a finite list $T_1,\ldots,T_m$ of nonzero tensors. Consider the compact subset of $\RR^m$ given by
+\[
+ C=\left\{\left(\sum_{v\in A}n_v\delta_v(P_v,T_j)\right)_{j=1}^m:
+                         (P_v)_{v\in A}\in\prod_{v\in A}X_v\right\},
+ \qquad b_j=\lambda h_K(T_j).
+\]
+For $k_j$ nonnegative integers form $U=\bigotimes_jT_j^{\otimes k_j}$, omitting zero exponents. Each $\delta_v(P,\cdot)$ is additive on products, including products of tensors at different placements with grouping. The same is true of $h_K$. Apply \eqref{weakineq} to $U$ and drop places outside $A$. Minimization over separate $P_v$ gives
+\[
+ \min_{x\in C} k\cdot x\le k\cdot b .
+\]
+This passes to nonnegative rational vectors by scaling and to nonnegative real vectors by continuity of the minimum over a compact set.
+
+The convex hull of $C$ is compact in finite dimension. If it missed the closed set $b-\Rp^m$, strict separation would give a vector $k$ with
+$\min_{x\in C} k\cdot x>\sup_{y\le b} k\cdot y$.
+Finiteness on the right requires $k\ge0$, contradicting the preceding inequality. A point of intersection is a finite convex combination of elements of $C$. Use its coefficients as probabilities on the corresponding tuples and take marginals. They solve every bound for the list and the set $A$.
+
+For each compact Hausdorff $X_v$, its Radon probability measures form a compact space in the weak star topology by the Riesz representation theorem and Banach--Alaoglu. In the product of these spaces impose every inequality for a single $T$ and a finite $A$. These conditions are closed since each gap is a continuous coordinate function. Any finite list is feasible by the preceding argument with the union of its place sets, since gaps are nonnegative. Compactness gives a simultaneous family. Increasing $A$ over all finite places proves \eqref{height}.
+\end{proof}
+
+Expanding the minimum in \eqref{weakineq} cancels the finite norm terms, only finitely many of which are nonzero. This gives the comparison of \cite{ded},
+\[
+ \sum_{v\nmid\infty}n_v(H(T)-B_v(T))\le\lambda\sum_{u\mid\infty}n_u\log F_u(T).
+\] The proof constructs measures on functionals over $K$. It asserts neither continuity on the entire completion nor a compatible choice of laws across all extensions of $K$. It also supplies no preferred maximizer for an individual tensor.
+
+
+\subsection{The entropy term at finite scale and at the derivative}\label{enhance3}
+
+There is an application of Theorem~\ref{laws} to the entropy correction in Paper II. It uses only the finite-place laws and the Euclidean norms at infinity. In particular it works for the common $H$ in \cite{ded} after fixing any number field. No archimedean tensor functional is needed.
+
+For $a>0$ denote the array at the dilated placement by $T_a$ and write
+\begin{align}
+ R_a(T)&=\lambda h_K(T)-
+       \sum_{v\nmid\infty}n_v\,\EE\delta_v(P_v,T_a),\label{finiteR}\\
+ R_\infty(T)&=\lambda h_K(T)-
+ \sum_{v\nmid\infty}n_v\,\EE\left[\lambda\log F_v(T)-
+                    \frac{wD_v(T)}{\phi(T)}\right].\label{infiniteR}
+\end{align}
+By the monotone convergence argument of Theorem~\ref{jet}, $R_a(T)$ decreases weakly to $R_\infty(T)\ge0$. The subscript $\infty$ in \eqref{infiniteR} refers to $a\to\infty$, hence to the derivative at $s=0$.
+
+\begin{theorem}[Entropy and the first derivative]\label{entropyjet}
+Suppose \eqref{upper}--\eqref{height} hold and $T=\bigoplus_{i,S}T_i$ is a direct sum of nonzero tensors with disjoint blocks at all sites. Use the same local draw on the parent and its blocks. Define probability vectors by
+\[
+ \mu_i=\frac{\phi(T_i)}{\phi(T)},\qquad
+ r_{ui}=\frac{F_u(T_i)^2}{F_u(T)^2}\quad(u\mid\infty),\qquad
+ q_{vi}(a)=\frac{Z_{P_v}(T_i;1/a)}{Z_{P_v}(T;1/a)}\quad(v\nmid\infty).
+\]
+Put $\calH(\mu)=-\sum_i\mu_i\log\mu_i$ and
+$\KL(\mu\Vert r)=\sum_i\mu_i\log(\mu_i/r_i)$. Then
+\begin{align}
+ C(T)&=\frac{\lambda}{2}\left(\calH(\mu)
+           +\sum_{u\mid\infty}n_u\KL(\mu\Vert r_u)\right),\label{correction}\\
+ R_a(T)&=\sum_i\mu_iR_a(T_i)+C(T)
+              +aw\sum_{v\nmid\infty} n_v\,\EE\KL(\mu\Vert q_v(a)),\label{entropyfinite}\\
+ R_\infty(T)&=\sum_i\mu_iR_\infty(T_i)+C(T).\label{entropyinfty}
+\end{align}
+In particular the entire weighted relative-entropy term on the right of \eqref{entropyfinite} tends to zero as $a\to\infty$, including its factor $aw$.
+\end{theorem}
+\begin{proof}
+The character identities and orthogonality of the coefficient blocks at infinity give the three normalizations. In \eqref{finiteR} cancel the finite norm terms, obtaining
+\[
+ R_a(T)=\lambda\sum_{u\mid\infty}n_u\log F_u(T)
+       +\sum_{v\nmid\infty}n_v(\EE P_v(a;T)-aH(T)).
+\]
+The second sum converges absolutely because the nonnegative expected gaps are summable and the finite norm terms vanish outside finitely many places. At infinity take the weighted sum of the identities $\log r_{ui}=2\log F_u(T_i)-2\log F_u(T)$. This gives
+\[
+ \log F_u(T)-\sum_i\mu_i\log F_u(T_i)
+      =\tfrac12\big(\calH(\mu)+\KL(\mu\Vert r_u)\big).
+\]
+At a finite place use $\log q_{vi}(a)=(P_v(a;T_i)-P_v(a;T))/(aw)$ and
+$\log\mu_i=(H(T_i)-H(T))/w$. Subtracting these logarithms and summing against $\mu_i$ gives
+\[
+ P_v(a;T)-aH(T)-\sum_i\mu_i(P_v(a;T_i)-aH(T_i))
+     =aw\KL(\mu\Vert q_v(a)).
+\]
+All divergences are nonnegative by $-\log x\ge1-x$. Summing proves \eqref{entropyfinite} since $\sum_{u\mid\infty}n_u=1$.
+
+After the same finite norm cancellation in \eqref{infiniteR}, the finite contribution at $v$ is $w\EE D_v(T)/\phi(T)$ before weighting by $n_v$. Additivity of the derivative now gives exactly
+\[
+ \frac{D_v(T)}{\phi(T)}=\sum_i\mu_i\frac{D_v(T_i)}{\phi(T_i)} .
+\]
+The terms are integrable by \eqref{jetbound}. This proves \eqref{entropyinfty}. Taking limits of the finitely many $R_a$ terms in \eqref{entropyfinite} proves the last assertion without interchanging a limit and the sum of relative entropies.
+\end{proof}
+
+\begin{corollary}\label{strength}
+Under \eqref{weakineq}, the same geometric functional $H$ satisfies
+\[
+ \sum_{v\nmid\infty}n_v\big(H(T)-B_v(T)\big)
+ \le\lambda\sum_{u\mid\infty}n_u\log F_u(T)-C(T)
+\]
+for each such presentation. Also the upper bound in \eqref{jetbound} can be decreased by $C(T)$ for the laws of Theorem~\ref{laws}.
+\end{corollary}
+\begin{proof}
+Use Theorem~\ref{laws}. At $a=1$ replace each $\EE P_v(T)$ by its upper bound $B_v(T)$ in the expression for $R_1(T)$. The right side increases and $R_1(T)\ge C(T)$ by \eqref{entropyfinite}. At $a=\infty$ use $R_\infty(T)\ge C(T)$ in \eqref{infiniteR}. The extra correction beyond the Shannon term vanishes precisely when $r_u=\mu$ at every infinite place, by the equality condition of $-\log x\ge1-x$.
+\end{proof}
+
+\begin{example}[A strict correction over the rationals]
+Let $T=\diag(1,p)$ over $\QQ$, with the two scalar blocks at distance $w$. Then $\mu=(1/2,1/2)$ and $r_\infty=(1,p^2)/(1+p^2)$. Formula \eqref{correction} gives
+\[
+ C(T)=\frac{\lambda}{2}\log\frac{1+p^2}{p}
+       >\frac{\lambda}{2}\log 2 .
+\]
+Each scalar block has zero residual by the product formula. Thus the bound at the derivative is exact. The height is $\frac12\log(1+p^2)$ and the limiting gap is $\frac{\lambda}{2}\log p$, also obtained from the determinant below. At finite $a$ the extra term in \eqref{entropyfinite} is
+$aw\log\cosh(\lambda\log p/(2aw))$, since the two normalized weights at $p$ are proportional to $1$ and $p^{-\lambda/(aw)}$. It tends to zero at rate $1/a$.
+\end{example}
+
+\section{Matrices and determinantal ideals}\label{matrices}
+
+\begin{theorem}\label{smith}
+Let $S$ consist of two points a distance $w>0$ apart. Let $A$ be a matrix integral at $v$ of rank $r>0$ over $K$, and let $d_1,\ldots,d_r$ be the nonzero invariant factors over $\calO_v$. Then every local functional gives
+\begin{align}
+ Z_P(A;s)&=\sum_{i=1}^r |d_i|_v^{\lambda s/w},&
+ Z_P(A;0)&=r,&
+ Z_P(A;\infty)&=\rk_{k_v}\bar A,\label{matrix}\\
+ D_v(A)&=\frac{\lambda}{w}\log\max_{|I|=|J|=r}|\det A_{I,J}|_v .\label{det}
+\end{align}
+The endpoint notation in \eqref{matrix} means a one-sided limit. No probability law is needed.
+\end{theorem}
+\begin{proof}
+Over the discrete valuation ring one may move an entry of smallest valuation to the top left. It divides every other entry. Clear its column and row by integral operations and repeat on the smaller matrix. All remaining entries are still divisible by the first pivot. This gives the diagonal Smith form by changes invertible over $\calO_v$. Padding and projection remove zero rows and columns. The diagonal is a direct sum over both sites, with scalar entries $d_i$. Proposition~\ref{char} proves the formula for $s>0$. Each unit entry contributes one to both limits, and each nonunit contributes one at zero and zero at infinity. The reversible changes reduce to invertible changes over $k_v$.
+
+Differentiation gives $(\lambda/w)\sum_i\log |d_i|_v$. By Cauchy--Binet the ideal of $r$-rowed minors can only shrink under integral multiplication on either side. Applying this to the changes and their inverses proves invariance. On the diagonal this ideal is generated by $\prod_i d_i$. Over a valuation ring the norm of a generator is the largest norm among a generating list. This proves \eqref{det}.
+\end{proof}
+
+For an integer matrix write $\Delta_r(A)$ for the positive gcd of its $r$-rowed minors. Thus
+\[
+ D_p(A)=-\frac{\lambda\log p}{w}\ord_p\Delta_r(A).
+\]
+For rank zero take $\Delta_0=1$ and $D_p(0)=0$. These formulas also define characters and derivatives directly on integer matrices. Indeed on a diagonal list direct sum concatenates entries and tensor product multiplies all pairs. Local changes preserve the ideals and the list of absolute values.
+
+\subsection{How much of the arithmetic is visible?}
+
+\begin{proposition}[All additive derivations at rank]\label{allD}
+Let $\mathcal M$ denote the semiring of rectangular integer matrices up to mutual integral restriction, including zero padding. Suppose $D\colon\mathcal M\to\RR$ is additive on direct sums and satisfies
+\[
+ D(A\otimes B)=\rk(A)D(B)+D(A)\rk(B).
+\]
+There are unique real constants $c_p$ indexed by primes for which
+\[
+ D(A)=\sum_p c_p\,\ord_p\Delta_r(A),\qquad r=\rk(A).
+\]
+Every such family defines a derivation. It is nonpositive on all matrices exactly when every $c_p\le0$.
+\end{proposition}
+\begin{proof}
+For the one-by-one matrix $(n)$ with $n\ge1$ put $g(n)=D((n))$. Multiplication of these matrices gives $g(mn)=g(m)+g(n)$, hence $g(1)=0$ and $g(n)=\sum_p\ord_p(n)g(p)$. Integer Smith form and additivity give $D(A)=\sum_i g(|d_i|)$. This proves necessity with $c_p=g(p)$.
+
+For sufficiency, mutual integral restriction preserves rank and the ideals of all minors by Cauchy--Binet in both directions. The displayed sum is finite for each matrix. Diagonal lists for $A,B$ give lists for the direct sum and tensor product, whether or not the entries have been reordered into Smith form. Their top determinantal ideals are generated by the products of the nonzero entries. Thus the valuations add for sums and obey the stated product rule for products. The zero matrix is immediate. Evaluation on $(p)$ gives uniqueness and the sign criterion.
+\end{proof}
+
+In particular the local derivatives span all such derivations in the sense of locally finite evaluation on each matrix. A single derivative omits lower determinantal ideals. The full sequence at positive integers recovers all of them.
+
+\begin{proposition}[Ghost coordinates]\label{ghost}
+Put $\alpha_i=|d_i|_v^{\lambda/w}$ and $g_m=Z_P(A;m)$ for positive integers $m$. In $\RR[[z]]$ one has
+\[
+ C_A(z):=\exp\left(\sum_{m\ge1}\frac{g_m}{m}z^m\right)
+     =\prod_{i=1}^r(1-\alpha_i z)^{-1}.
+\]
+The rank and $g_1,\ldots,g_r$ determine all the local invariant-factor valuations.
+\end{proposition}
+\begin{proof}
+Insert $g_m=\sum_i\alpha_i^m$ and use the formal logarithm. If $\prod_i(1-\alpha_i z)=\sum_{j=0}^r b_jz^j$, logarithmic differentiation gives
+$j b_j=-\sum_{m=1}^j b_{j-m}g_m$ with $b_0=1$. Recursion determines the polynomial and its roots with multiplicities. Each $\alpha_i>0$ determines $|d_i|_v$. Sorting by valuation recovers the Smith list. Conversely $zC'_A/C_A=\sum_{m\ge1}g_m z^m$, which gives the ghost coordinates in the reciprocal-polynomial convention of the big Witt ring.
+\end{proof}
+
+\begin{example}
+Write $x=p^{-\lambda s/w}$. The pair $\diag(p,p^3)$ and $\diag(p^2,p^2)$ gives $x+x^3$ and $2x^2$. Both ranks at zero are two, both residue ranks vanish and the derivatives at zero coincide. The difference $x(1-x)^2$ is strictly positive for every finite $s>0$. It vanishes to second order at zero, with second derivative $2(\lambda\log p/w)^2$.
+\end{example}
+
+\section{The rational part of the universal thickening}\label{rational}
+
+\subsection{Realizing the symbols}
+
+Consider the rational group algebra
+\[
+ \mathcal A=\QQ[\QQ_{>0}^{\times}]
+   =\QQ[X_q^{\pm1}:q\ \text{prime}],\qquad X_q=[q].
+\]
+The equality follows from unique factorization. The evaluation $\theta([x])=x$ is a ring homomorphism to $\QQ$. Put $I=\ker\theta$ and $\pi_q=[q]-q[1]$. The brackets denote a multiplicative symbol. In particular $[q]$ and $q[1]$ have the same augmentation at $\theta$ but are distinct in $\mathcal A$.
+
+Connes and Consani \cite[Theorem 3, (24)--(25)]{cc} consider
+\[
+ T_\ell([x])(z)=x\,\exp((z-1)\ell(x))
+\]
+for a homomorphism from positive reals under multiplication to reals under addition. For the rational restriction take $\ell_p(x)=(\lambda/w)\log|x|_p$ and $z=1+s$. This defines a homomorphism on the rational symbols without any extension choice. One can extend the logarithm algebraically by choosing a $\QQ$-basis of $\RR$ containing the independent numbers $\log q$ and prescribing values on its complement. Independence follows by clearing denominators and using unique factorization. No continuity or canonical choice for such an extension is assumed.
+
+\begin{proposition}\label{symbols}
+For every positive integer $n$ the tensor $A_n=n\Delta_S(n)$ has
+\[
+ Z_P(A_n;s)=n\,|n|_p^{\lambda s/w}
+          =T_{\ell_p}([n])(1+s)\quad(v\mid p).
+\]
+The formula extends by division on the nonvanishing values to positive rational symbols, and by linearity to $\mathcal A$. Its derivative $\partial_p$ at zero satisfies
+\begin{equation}\label{diagder}
+ \partial_p(\pi_q)=-\frac{\lambda}{w}q\log q\,\ind_{p=q}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+The diagonal is the sum of $n$ units, and multiplication by the scalar $n$ is tensoring with a one-dimensional tensor. Proposition~\ref{char} gives the formula. Lexicographic pairing of labels identifies $A_n\otimes A_m$ with $A_{nm}$ by permutation. Each value is nonzero, so the multiplicative map extends from positive integers to their group of fractions. The rational group algebra then acts by finite linear combinations of real functions. Differentiating $q|q|_p^{\lambda s/w}-q$ proves \eqref{diagder}. This construction uses the exterior scalar $n$ essentially. The diagonal alone has constant value $n$.
+\end{proof}
+
+\begin{corollary}\label{cotangent}
+In this rational group algebra the classes of $\pi_q$ form a $\QQ$-basis of $I/I^2$. Every finite-place derivative is a coordinate functional in this basis up to the factor in \eqref{diagder}.
+\end{corollary}
+\begin{proof}
+Subtracting evaluation at $X_q=q$ one variable at a time writes every element of $I$ in the ideal generated by $X_q-q$. For inverses use $X_q^{-1}-q^{-1}=-(X_q-q)/(qX_q)$. Modulo $I^2$ the coefficients can be evaluated at $\theta$, proving spanning. Each $\partial_p$ is a derivation at $\theta$, hence kills $I^2$. Formula \eqref{diagder} proves independence.
+\end{proof}
+
+The basis assertion concerns $\mathcal A$. For the full real thickening \cite{cc} proves independence of the prime classes. The rational calculation supplies no spanning assertion for that larger cotangent space.
+
+\subsection{The exact kernel across all primes}
+
+For $s>0$ let $\rho_p([x])(s)=x|x|_p^{\lambda s/w}$ and let $\rho=(\rho_p)_p$ take values in the product of function algebras. Put
+\[
+ \mathfrak a=(\pi_p\pi_q:p,q\text{ distinct primes})\ \subset\mathcal A .
+\]
+For a matrix realization, form the additive Grothendieck group of $\mathcal M$ with multiplication induced by tensor product, and extend coefficients to $\QQ$. Denote this ring by $\mathcal R$. Write $\langle A\rangle$ for an element represented by a matrix. Localize at the multiplicative system generated by the $\langle nI_n\rangle$, $n\ge1$, obtaining $\mathcal R'$. These elements have invertible images in the rings of functions under every matrix evaluation \eqref{matrix}. Thus this localization admits those evaluations.
+
+\begin{theorem}[Exact loss of mixed prime terms]\label{kernel}
+The multiplicative assignment $[n]\mapsto\langle nI_n\rangle$ gives a surjective homomorphism $\Psi\colon\mathcal A\to\mathcal R'$, and
+\begin{equation}\label{kernelid}
+ \ker\Psi=\ker\rho=\mathfrak a .
+\end{equation}
+In particular the induced map at first order is injective on the rational prime directions. In degree two every mixed product is lost, while each pure power $\pi_p^k$ for $k\ge1$ survives.
+\end{theorem}
+\begin{proof}
+\emph{The kernel of the functions.}
+At a fixed prime $p$, $\rho_p$ specializes $X_q$ to $q$ for $q\ne p$ and $X_p$ to $p\exp(-s\lambda\log p/w)$. This last value runs over $(0,p)$. Therefore each mixed product belongs to $\ker\rho$. Conversely suppose $f\in\ker\rho$. It involves finitely many variables. Multiply by a Laurent monomial unit to clear negative exponents and call the resulting polynomial $g$. Expand $g$ in $Y_q=X_q-q$. Restricting to the $p$th coordinate line sets all other $Y_q$ to zero. The resulting univariate polynomial vanishes on an interval and hence is identically zero. Running over the primes shows that the constant term and every pure power coefficient vanish. Each remaining monomial is divisible by $Y_pY_q$ for distinct primes. Dividing by the monomial unit proves $\ker\rho=\mathfrak a$.
+
+\emph{The matrix relation.}
+The tensor identity for $A_n$ gives the homomorphism after localization. In the additive group $\langle nI_n\rangle=n\langle(n)\rangle$. Consequently
+\[
+ \Psi(\pi_p\pi_q)=pq\big(
+ \langle(pq)\rangle-\langle(p)\rangle-\langle(q)\rangle+\langle(1)\rangle\big).
+\]
+For distinct primes, $\diag(p,q)$ has coprime entries and determinant $pq$, so its integer Smith form is $\diag(1,pq)$. This makes the displayed difference zero already in $\mathcal R$. Thus $\mathfrak a\subset\ker\Psi$. Every $\rho_p$ factors through $\Psi$ by the explicit matrix formula and the universal properties of group completion and localization. Hence $\ker\Psi\subset\ker\rho$ and \eqref{kernelid} follows.
+
+Finally every matrix class is a sum of scalar classes by Smith form, and $\langle(n)\rangle=\Psi([n])/n$. The inverses adjoined in the localization also have preimages. This proves surjectivity. Since $\mathfrak a\subset I^2$ the first-order assertion follows. Evaluation at $p$ detects every $\pi_p^k$ as the nonzero function $p^k(\exp(-s\lambda\log p/w)-1)^k$.
+\end{proof}
+
+For example, $\diag(2,3)$ and $\diag(1,6)$ give the same entire collection of local functions. This equality is explained by an actual integral equivalence. The relation for matrices uses two sites. For more sites Proposition~\ref{symbols} and the functional kernel still hold, but the Smith equivalence has no role in the proof for the functions. We make no corresponding presentation claim for the full semiring of higher-order tensors.
+
+
+\section{The Laplace transform question}
+
+\subsection{Changing the ambient set of sites}
+
+Let $\mathcal B$ be the algebra of functions on $s>0$ of the form
+\[
+ f(s)=\int_{[0,\infty)}\e^{-s\xi}\,d\mu(\xi)
+\]
+for a finite real signed Borel measure $\mu$. Products correspond to convolution by Fubini's theorem for finite total variation. This is the transform model of the Banach algebra studied in \cite[\S5.1]{cc}. We ask whether the full function on $s>0$ belongs to this algebra. The variable is inverse spatial scale at a finite place.
+
+Place a unit edge $E$ in a finite set $S$, and set $t=W(E)/W(S)=1/W(S)$. On the edge take the diagonal matrix with entries $p^{m_i}$, where $m_i\ge0$ are integers. Add a trivial leg at each remaining site. The value of $P$ has not changed but the denominator in \eqref{zt} has. Theorem~\ref{smith} on the edge gives
+\begin{equation}\label{fractional}
+ Q(X)=\sum_i X^{m_i},\qquad c=\lambda\log p,\qquad
+ Z_{P,S}(T;s)=Q(\e^{-cs})^t .
+\end{equation}
+This is the same width ratio that occurs in the characteristic-one addition of \cite{witt}. The diagonal sum here was formed on the edge. Forming it at every point of the enlarged set would give a different tensor.
+
+\begin{lemma}[Uniqueness of the measure]\label{uniq}
+If two finite signed measures on $[0,\infty)$ have the same transform for $s>0$, they coincide.
+\end{lemma}
+\begin{proof}
+Push the difference forward under $\xi\mapsto\e^{-\xi}$ to $(0,1]$ and extend by zero at $0$. All positive integer moments vanish. The constant moment also vanishes by dominated convergence at $s\downarrow0$. Uniform polynomial approximation on $[0,1]$ gives zero integral against every continuous function. The pushforward is zero, hence so is the original difference by the inverse map.
+\end{proof}
+
+\begin{theorem}[Finite signed measures]\label{signed}
+Let $c,t>0$ and let $Q$ have nonnegative real coefficients and $Q(0)>0$. For each distinct complex root $\alpha$ let $m_\alpha$ be its multiplicity. Then
+\[
+ Q(\e^{-cs})^t\in\mathcal B
+ \quad\Longleftrightarrow\quad
+ t m_\alpha\in\ZZ\quad\text{for all }\alpha\text{ with }|\alpha|<1.
+\]
+When this holds, if $Q(X)^t=\sum_{n\ge0}b_n X^n$ is the branch positive at zero, the representing measure is $\sum_{n\ge0} b_n\delta_{cn}$ with $\sum_n|b_n|<\infty$. It is positive exactly when all $b_n\ge0$.
+\end{theorem}
+\begin{proof}
+\emph{Necessity.}
+The transform of a finite signed measure is holomorphic on $\Re s>0$. On compact subsets differentiation is justified by boundedness of $\xi^j\e^{-\delta\xi}$ for $\delta>0$. Write $g(s)=Q(\e^{-cs})$ and let $f$ be the transform. On the positive real axis $g>0$ and $gf'=tf g'$. The identity theorem extends the latter equality to the entire half-plane. Each interior root is nonzero and has a preimage $s_0$ with $\Re s_0=-\log|\alpha|/c>0$. The exponential has nonzero derivative there, so $g$ vanishes to order $m_\alpha$. The identity $f'/f=tg'/g$ on a punctured neighborhood equates residues, and therefore $\ord_{s_0}f=tm_\alpha$. This is an integer.
+
+\emph{Sufficiency.}
+Near zero factor the designated branch as
+\[
+ Q(0)^t\prod_{\alpha}(1-X/\alpha)^{tm_\alpha}.
+\]
+Interior factors are polynomials by hypothesis. For $|\alpha|>1$ the factor is analytic in a disc of radius greater than one, giving summable coefficients by Cauchy's estimate. For $|\alpha|=1$ write $\beta=tm_\alpha>0$. Integral $\beta$ gives a polynomial. Otherwise the absolute coefficients $u_n=|\binom\beta n|$ satisfy, for $n>\beta$,
+\[
+ \frac{u_{n+1}}{u_n}=\frac{n-\beta}{n+1}
+     =1-\frac{1+\beta}{n+1}.
+\]
+Summing the logarithms and using $\log(1-x)\le-x$ proves $u_n=O(n^{-1-\beta})$, hence absolute summability. A finite convolution of summable sequences is summable. Reality follows by conjugation and uniqueness of the branch at zero. On $0\le X<1$ the polynomial has no zero and the branch stays positive, so substitution of $X=\e^{-cs}$ gives the specified transform. Lemma~\ref{uniq} gives uniqueness and the positivity criterion.
+\end{proof}
+
+If the minimum exponent in \eqref{fractional} is $m>0$, write $Q(X)=X^m Q_0(X)$. The factor $\exp(-ctms)$ translates the measure to the right by $ctm$. The necessity proof uses only nonzero roots and still applies. Thus the same test on $Q_0$ suffices in general.
+
+\begin{example}[A unit equilateral triangle]\label{triangle}
+For $S$ the three vertices of a unit equilateral triangle the width is $3/2$. Indeed, place its center at the origin. Each vertex at radius $1/\sqrt3$ maximizes the support function on a sector of angle $2\pi/3$. Thus $W=(3/(2\sqrt3))\int_{-\pi/3}^{\pi/3}\cos u\,du=3/2$. For the edge matrix $\diag(1,p,p)$, $Z=(1+2\e^{-cs})^{2/3}$. Its polynomial has a simple root $-1/2$. A direct contradiction to holomorphy is that $Z^3=(1+2\e^{-cs})^2$ would have a double zero at $(\log2+i\pi)/c$, impossible for a holomorphic cube.
+
+For the edge matrix $\diag(1,p)$ the root is $-1$, on the boundary. The signed representation exists, but its coefficient at $2c$ is $\binom{2/3}{2}=-1/9$. No positive representation exists. For $\diag(1,p,p,p^2)$ the polynomial is $(1+X)^2$. Choosing an ambient interval of width two instead gives $t=1/2$ and recovers the positive transform $1+\e^{-cs}$.
+\end{example}
+
+\begin{corollary}[Enlargement at every width]\label{positive}
+For \eqref{fractional}, a finite signed measure exists for every ambient enlargement of the edge if and only if $Q$ has no nonzero root in the open unit disc. A positive measure exists for every enlargement if and only if all $m_i$ coincide.
+\end{corollary}
+\begin{proof}
+A collinear extra point beyond one endpoint realizes any width $R>1$ and hence $t=1/R$. For an interior nonzero root choose $R>m_\alpha$. Theorem~\ref{signed} then excludes the transform. The converse follows from the same theorem after removing a monomial.
+
+For positivity write $\nu=\sum_i\delta_{cm_i}$. Choose an integer $N>1$ greater than the number of distinct exponents. At width $N$ a positive measure $\mu$ with the required transform would satisfy $\mu^{*N}=\nu$ by Lemma~\ref{uniq}. If $a<b$ are in the support of $\mu$, each $(N-j)a+jb$ for $0\le j\le N$ is in the support of the convolution. Indeed any neighborhood of each sum contains the sum of sufficiently small neighborhoods of the chosen points, each of positive mass. These $N+1$ sums are distinct, which is impossible. A one-point support for $\mu$ forces a one-point support for $\nu$. Conversely, if $Q=kX^m$ the measure $k^t\delta_{cmt}$ works.
+\end{proof}
+
+The obstruction concerns the full positive half-axis in this specific transform algebra. Every example above has a finite right derivative at zero. In fact each is real analytic in a neighborhood of zero in the scale variable. Agreement to first order with a character of a thickening cannot decide membership in $\mathcal B$.
+
+\section{Dependencies in the arithmetic applications}
+
+The results in this paper use only a portion of the December manuscripts. The following distinctions locate the comparison without importing the conclusions of the applications.
+
+\begin{enumerate}
+\item \labeltext{Geometry and simultaneous approximation.} The shared diagonal on a Euclidean flat is governed by mean width in \cite[Theorem 5.3]{eu}. The simultaneous approximation theorem of \cite[Theorem 1.1]{atg} has a numerical error and a dyadic divisibility error. The Leopoldt and Gross--Kuz'min manuscript \cite{leop} uses that two-error estimate. A calculation on exact matrix diagonals does not supply an approximation theorem.
+\item \labeltext{Adelic comparison.} Theorem A.1 of \cite{ad} supplies the product inequality behind \eqref{height}. It occurs also in the $p$-adic Schanuel, \emph{abc} and Vojta manuscripts \cite{padic,abc}. Section 4 of \cite{ded} uses a common $H$ and finite suprema. Theorem~\ref{laws} proves a reverse implication for the expected finite gaps over a fixed field. At infinity the direct-sum width is $aw+\lambda/2$, so multiplying the local value by $s/w$ at $a=1/s$ would no longer linearize direct sums.
+\item \labeltext{Filtrations and periods.} The passage from Theorem A.1 to Theorem H.1 in \cite{ad} needs additional arguments about filtrations. The monodromy work \cite{mono} uses comparison at two embeddings and order-of-vanishing filtrations. Its orbit estimates enter the manuscripts on complex Schanuel, Mumford--Tate and odd zeta values \cite{periods}. Effective Zilber--Pink \cite{zp} uses both adelic and period estimates. Recovering a determinantal ideal at one finite place does not recover the relative positions of filtrations.
+\end{enumerate}
+
+\section{Conclusions}
+
+A finite place provides a concrete derivative of a tensor character. The proof uses concavity of the gap on an unbounded interval and a uniform bound on its expectation. The product structure of tensors also explains how to pass from separately optimized inequalities to simultaneous laws.
+
+On a genuine direct sum the entropy calculation distinguishes two contributions. The relative entropies of the finite-place weights disappear at the derivative, even after summation over all finite places. The Shannon term and the relative entropies of the archimedean block norms persist. For the two-block matrix $\diag(1,p)$ the latter give a strictly stronger bound than the Shannon term alone.
+
+For matrices the derivative has an elementary meaning, the valuation of the top determinantal ideal. All derivations at rank are assembled from these valuations.
+
+The rational symbols of Connes and Consani have an explicit matrix realization after localization. Their first-order prime directions remain independent, whereas products of two distinct prime directions vanish by the Smith relation. The kernel computation specifies the quotient exactly. A separate analytic question concerns the full inverse-scale function. The root criterion shows that even a three-entry diagonal on an edge of a triangle can fail to give the Laplace transform of any finite signed measure.
+
+\clearpage
+\refstart
+\bibitem{str} V. Strassen. \webref{https://doi.org/10.1515/crll.1988.384.102}{The asymptotic spectrum of tensors}. J. Reine Angew. Math. \textbf{384} (1988), 102--152.
+\bibitem{eu} OpenAI. \Oref{379a}{Euclidean geometry in the asymptotic spectrum of tensors}. Lemma 3.2, Proposition 3.3 and Theorem 5.3. All OpenAI manuscript links use revision \revision.
+\bibitem{ad} OpenAI. \Oref{382b}{Adelic comparison for tensors and Hodge filtrations}. Theorems A.1 and H.1. See also the use of separation in Part A.
+\bibitem{ded} OpenAI. \Oref{384a}{The extended Riemann hypothesis for Dedekind zeta functions}. Section 4, especially the results on comparison over all fields, reduction at a finite place and joint convexity.
+\bibitem{cc} A. Connes and C. Consani. \webref{https://alainconnes.org/wp-content/uploads/Universal-thickening-of-the-field-of-real-numbers-2015.pdf}{The universal thickening of the field of real numbers}. Theorem 3 and equations (24)--(25), Section 5.1. In the \href{https://arxiv.org/abs/1202.4377}{arXiv version}, see Theorems 4.2 and 5.3.
+\bibitem{lb} A.-A. Le Blanc. \webref{https://hexagonmath.org/2612.01557v1}{The e\~ne product, the big Witt ring and the asymptotic spectrum of tensors}. Hexagon 2612.01557v1, 13 December 2026. Comparison based on the abstract's description of local Witt polynomials.
+\bibitem{divis} S. Albeverio, H. Gottschalk and J.-L. Wu. \ax{math/0501183}{Partly divisible probability distributions}. arXiv:math/0501183.
+\bibitem{vz} P. Vrana and J. Zuiddam. \ax{2611.34664}{The asymptotic spectrum of tensors is connected}. arXiv:2611.34664.
+\bibitem{witt} A. Connes. \ax{1009.1769}{The Witt construction in characteristic one and quantization}. Lemma 7.1. See also A. Connes and C. Consani, \ax{0911.3537}{Characteristic one, entropy and the absolute point}, Theorem 2.20.
+\bibitem{atg} OpenAI. \Oref{382a}{Arithmetic tensor geometry}. Theorem 1.1.
+\bibitem{leop} OpenAI. \Oref{382g}{The conjectures of Leopoldt and Gross--Kuz'min}.
+\bibitem{padic} OpenAI. \Oref{382h}{The $p$-adic Schanuel conjecture}.
+\bibitem{abc} OpenAI. \Oref{383a}{The abc conjecture} and \Oref{383b}{Vojta's conjecture and strong Bombieri--Lang}.
+\bibitem{mono} OpenAI. \Oref{382c}{Monodromy and algebraic relations among periods}.
+\bibitem{periods} OpenAI. \Oref{382d}{Schanuel's conjecture}, \Oref{382e}{The Mumford--Tate conjecture for abelian varieties}, and \Oref{382f}{Algebraic independence of odd zeta values}.
+\bibitem{zp} OpenAI. \Oref{383c}{Effective Zilber--Pink for mixed Shimura varieties}.
+\refend
+\end{document}

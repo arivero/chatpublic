@@ -1,0 +1,193 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=24mm,top=23mm,bottom=23mm,headheight=23pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage{mathpazo,amsmath,amssymb}
+\DeclareMathAlphabet{\Black}{U}{msb}{m}{n}
+\usepackage[scaled=.91]{helvet}
+\usepackage{microtype,xcolor,fancyhdr,booktabs}
+\definecolor{ink}{HTML}{162E3A}
+\definecolor{sea}{HTML}{006C70}
+\definecolor{quiet}{HTML}{4B6470}
+\definecolor{mist}{HTML}{D2E0DE}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=sea,pdfauthor={Research note},pdftitle={First-order arithmetic in tensor spectra}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\sffamily\bfseries\color{sea} ARITHMETIC TENSOR GEOMETRY}
+\rhead{\small\sffamily\color{quiet}14 December 2026}
+\lfoot{\small\sffamily\color{quiet}First-order arithmetic in tensor spectra}
+\rfoot{\small\sffamily\bfseries\color{sea}\thepage\quad/\quad4}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{mist}\leaders\hrule height .7pt\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{mist}\leaders\hrule height .7pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{1.7em}
+\newcommand{\hdr}[2]{\pdfbookmark[1]{#2}{pg#1}{\sffamily\bfseries\fontsize{20.5}{23.6}\selectfont\color{ink}#2\par}\vspace{2pt}}
+\newcommand{\subh}[1]{\par\addvspace{7pt}{\sffamily\bfseries\large\color{sea}#1\par}\nopagebreak}
+\newcommand{\key}[1]{\textbf{\color{sea}#1}}
+
+\expandafter\def\csname oaiz379a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf}
+\expandafter\def\csname oaiz382a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf}
+\expandafter\def\csname oaiz382b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf}
+\expandafter\def\csname oaiz382c\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf}
+\expandafter\def\csname oaiz382d\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf}
+\expandafter\def\csname oaiz382e\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf}
+\expandafter\def\csname oaiz382f\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf}
+\expandafter\def\csname oaiz382g\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf}
+\expandafter\def\csname oaiz382h\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf}
+\expandafter\def\csname oaiz383a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf}
+\expandafter\def\csname oaiz383b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf}
+\expandafter\def\csname oaiz383c\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf}
+\expandafter\def\csname oaiz384a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf}
+\expandafter\def\csname coz222\endcsname{https://alainconnes.org/wp-content/uploads/Wittcar1.pdf}
+\expandafter\def\csname coz224\endcsname{https://alainconnes.org/wp-content/uploads/char1absolutepoint.pdf}
+\expandafter\def\csname coz238\endcsname{https://alainconnes.org/wp-content/uploads/Universal-thickening-of-the-field-of-real-numbers-2015.pdf}
+
+\newcommand{\oa}[2]{\href{\csname oaiz#1\endcsname}{#2}}
+\newcommand{\cc}[2]{\href{\csname coz#1\endcsname}{#2}}
+\newcommand{\ed}[1]{{\sffamily\small\color{quiet}#1\par}\vspace{3pt}}
+\newcommand{\bottomline}[1]{\par\vfill{\color{mist}\hrule height .7pt}\vspace{4pt}{\small\color{quiet}#1\par}}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\val}{\operatorname{ord}}
+\newcommand{\Bb}{B_{\infty}^{b,+}}
+\newcommand{\Ht}{\mathrm{ht}}
+\begin{document}
+\color{ink}
+\raggedbottom
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+\hdr{1}{First-order arithmetic in tensor spectra}
+\ed{Connes--Consani prime classes and the finite places of arithmetic tensor geometry}
+
+What arithmetic remains when an integer matrix is replaced by its rank? At a finite place, the tensor functional gives a one-parameter family of characters. At one end its value is the rank in characteristic zero. The first derivative records a determinantal ideal. At the other end the value is the rank after reduction. For tensors of higher order the same construction gives a derivation at a geometric spectral point.
+
+\subh{One finite place and one scale variable}
+Let $K$ be a totally imaginary number field, $v\mid p$ a finite place with $|p|_v=p^{-1}$ and $S$ a finite set of points of positive mean width $w=W(S)$ in the plane. Fix $\lambda>0$ and a local functional $P_v$ from \oa{382b}{the adelic comparison theorem, A.1}. Write $P_v(a;T)$ for its value after multiplying all point coordinates by $a$. The coefficients stay fixed. For $s>0$ put
+\[
+ Z_{v,S}(T;s)=\exp\!\left(\frac{s}{w}P_v(1/s;T)\right),\qquad Z_{v,S}(0;s)=0 .
+\]
+The direct-sum rule has width $w/s$ at this placement. Exponentiating gives ordinary addition for direct sums with separate labels at every point of $S$. Tensor products give multiplication. The value depends on nonunit scalars. We identify tensors under mutual restriction by integral local maps, including zero padding. Page 2 treats the two limits for general tensors.
+
+\subh{Matrices give the determinantal ideal}
+Take two sites a distance $w$ apart. Let $A$ be a matrix of rank $r>0$ over $K$ with entries integral at $v$. Let $d_1,\ldots,d_r$ be the nonzero invariant factors over the valuation ring. Integral basis changes and their inverses are contractions, so Smith form and the scalar rule force
+\[
+ Z_{v,S}(A;s)=\sum_{j=1}^r |d_j|_v^{\lambda s/w},\qquad
+ Z_{v,S}(A;0)=r,\qquad
+ Z_{v,S}(A;\infty)=\operatorname{rank}(\bar A).
+\]
+Since $\prod_jd_j$ generates the ideal of $r$-minors locally, the right derivative is
+\[
+ \boxed{\displaystyle Z'_{v,S}(A;0+)=\frac{\lambda}{w}\log\max_{|I|=|J|=r}|\det A_{I,J}|_v .}
+\]
+For an integer matrix this is $-(\lambda/w)\val_p(D_r)\log p$, with $D_r$ the positive gcd of its maximal nonzero minors.
+
+\subh{A direct realization of the prime classes}
+In \cc{238}{Connes--Consani, Theorem 3, equation (24)}, the group-ring symbol $[n]$ has image $n\exp((z-1)\ell(n))$. On positive integers this is exactly $Z_{v,S}(n\Delta_S(n);s)$ for $z=1+s$ and $\ell(n)=(\lambda/w)\log|n|_v$, where $\Delta_S(n)$ is the sum of $n$ units. Indeed its value is $n\,|n|_v^{\lambda s/w}$. The scalar $n$ outside the diagonal is essential. Extending the values linearly to differences gives, for a rational prime $q$,
+\[
+ \left.\frac{d}{ds}\right|_{0+}\! Z([q]-q;s)
+ =-\frac{\lambda}{w}\,q\log q\,\mathbf 1_{q=p}.
+\]
+\bottomline{Only the positive rational subgroup is needed. The character there extends multiplicatively from integers by division. No canonical extension of $\ell$ to all positive reals is assumed. The signed difference is taken after group completion.}
+\newpage
+\hdr{2}{A derivation at the geometric character}
+\ed{An implication of adelic comparison and convexity at a finite place}
+
+Fix $K,\lambda,S,v$ as on p.~1. Use tensors with coefficients in $K$ integral at $v$ and bases at the sites of $S$, modulo mutual integral restriction as on p.~1. The coefficient norm $F_v$ is the maximum norm at a finite place and the Euclidean norm at infinity. Normalize $n_u=[K_u:\QQ_{u_0}]/[K:\QQ]$ and $\Ht(T)=\sum_u n_u\log F_u(T)$. All logarithms are natural.
+
+\key{Proposition.} Assume \oa{382b}{Theorem A.1}. For almost every $P_v$ in its distribution, simultaneously for these nonzero tensors on the fixed sites, there is a finite $L_v(T)$ with
+\[
+ P_v(a;T)=aH(T)+L_v(T)+o(1)\qquad(a\to\infty),
+\]
+where $H$ is the common geometric functional. Write $\phi_S(T)=\exp(H(T)/w)$. Then
+\[
+ Z_{v,S}(T;s)=\phi_S(T)+sD_v(T)+o(s),\qquad
+ D_v(T)=\frac{\phi_S(T)}{w}L_v(T).
+\]
+With $D_v(0)=0$, one has $D_v(X\oplus_S Y)=D_v(X)+D_v(Y)$ and
+\[
+ D_v(X\otimes Y)=\phi_S(X)D_v(Y)+D_v(X)\phi_S(Y).
+\]
+
+\subh{Proof}
+Fix a nonzero $T$. For each place $u$ put
+\[
+ d_u(a)=aH(T)+\lambda\log F_u(T)-P_u(a;T).
+\]
+Homogeneity of $H$ and A.1 give $d_u(a)\ge0$ and
+$\sum_u n_u\EE d_u(a)\le\lambda\Ht(T)$ for \emph{every} $a>0$. At the chosen finite place $P_v(a;T)$ is convex in $a$ by the joint-convexity lemma of \oa{384a}{the Dedekind zeta manuscript, \S4}. Its proof uses the finite-place rules and applies to the restriction of $P_v$ to $K$. At zero all sites coincide, so $P_v(0;T)=\lambda\log F_v(T)$.
+
+Thus $d_v$ is nonnegative and concave on an unbounded ray. Any negative secant slope would eventually force negative values. Consequently $d_v(a)$ increases to a limit. Monotone convergence gives
+\[
+ \EE d_v(\infty)\le\lambda\Ht(T)/n_v<\infty .
+\]
+Hence $L_v(T)=\lambda\log F_v(T)-d_v(\infty)$ is finite almost surely. A countable intersection suffices for all tensor formats and $K$-coefficients on $S$. Expansion of the exponential and the two character identities give the asserted derivation. In particular $D_v(T)\le0$ on integral tensors.
+
+In fact, summing over finite places before taking the limit gives a height bound for the derivatives themselves,
+\[
+ 0\le \sum_{v\nmid\infty} n_v\,\EE\left[\lambda\log F_v(T)-
+              \frac{wD_v(T)}{\phi_S(T)}\right]\le\lambda\Ht(T).
+\]
+Here the same $K$-tensor can be used at every place. The proof of the expansion also works for nonintegral entries since the coefficient norm is retained in $d_v$.
+
+\subh{The opposite limit}
+For $\bar T\ne0$, the residue construction in \oa{384a}{\S4, Reduction at a finite place} gives $J_v(\bar T)=\lim_{a\downarrow0}P_v(a;T)/a$, independent of the lift. Hence $Z(T;\infty)=\exp(J_v(\bar T)/w)$. If $\bar T=0$, the limit of $Z$ is zero by the local norm bound.
+
+\bottomline{The two characters act on the same integral semiring. At intermediate scales, nonunit scalar multiplication changes the value. The almost-sure assertion uses the distributions in A.1. A supremum over local functionals chosen separately for each tensor would require another argument.}
+\newpage
+\hdr{3}{Where a Laplace representation fails}
+\ed{The full function carries more information than its derivative}
+
+In \cc{238}{\emph{The universal thickening of the field of real numbers}, \S5.1}, Connes and Consani identify $\Bb$ with Laplace transforms of finite real signed Borel measures on $[0,\infty)$. We can ask whether $s\mapsto Z_{v,S}(T;s)$ lies in this algebra. The variable $s$ here is inverse spatial scale at a finite place. The comparison concerns this specific transform.
+
+\subh{Changing the set of sites}
+Take a unit edge $E$ in an ambient finite set $S$, and put $t=W(E)/W(S)=1/W(S)$. On the edge put a diagonal matrix with entries $p^{m_i}$, $m_i\ge0$, at least one $m_i=0$. Pad by one-dimensional legs elsewhere. The underlying value of $P_v$ is unchanged. Normalization by the ambient width gives
+\[
+ Q(X)=\sum_i X^{m_i},\qquad Z_{v,S}(T;s)=Q(e^{-cs})^t,\qquad c=\lambda\log p .
+\]
+This power is the same change of exponent as in the \cc{222}{characteristic-one Witt law}. A fractional power can exit the Laplace algebra.
+
+\key{Example.} Take $S$ to be an equilateral triangle of side one. Its width is $3/2$. For the edge matrix $\operatorname{diag}(1,p,p)$, one obtains
+\[
+ Z(s)=(1+2e^{-cs})^{2/3}.
+\]
+A finite signed measure would give a holomorphic transform $f$ for $\Re s>0$. By the identity theorem, $f^3=(1+2e^{-cs})^2$ there. The right side has a double zero at $s=(\log 2+i\pi)/c$. A holomorphic cube has zero orders divisible by three. Thus even a signed representation fails.
+
+\subh{An exact test on the diagonal sector}
+\key{Criterion.} For $Q$ as above and $t>0$, $Q(e^{-cs})^t\in\Bb$ if and only if every root $\alpha$ of $Q$ in $|\alpha|<1$ has multiplicity $m_\alpha$ with $tm_\alpha\in\ZZ$.
+
+For necessity let $g(s)=Q(e^{-cs})$. An extension $f$ satisfies $gf'=tf g'$ on the right half-plane. Comparing orders at a zero of $g$ forces the order of $f$ to be $tm_\alpha$. Every interior root is nonzero and has such a preimage. For sufficiency, factor
+\[
+ Q(X)^t=Q(0)^t\prod_{\alpha}(1-X/\alpha)^{tm_\alpha}
+\]
+using the branch at zero. Interior factors are polynomials. Exterior factors have exponentially summable Taylor coefficients. For boundary roots the coefficients are either eventually zero or $O(n^{-1-tm_\alpha})$. The product therefore has real, absolutely summable coefficients $b_n$. The measure $\sum_{n\ge0} b_n\delta_{cn}$ gives the claimed transform.
+
+\subh{Positivity for every ambient width}
+A positive representing measure exists for every enlargement of the edge exactly when all exponents $m_i$ coincide. Indeed, take a collinear third site giving width $N$ and hence $t=1/N$. A positive measure $\mu$ would satisfy $\mu^{*N}=\sum_i\delta_{cm_i}$ by uniqueness of the Laplace transform. If its support contains two points, its $N$-fold convolution has at least $N+1$ support points. Taking $N$ greater than the number of distinct exponents rules this out. A single exponent gives a single atom directly.
+
+\bottomline{For $\operatorname{diag}(1,p)$ the root lies on the boundary. Its fractional power has a signed representation, but the coefficient $\binom{t}{2}$ is negative for $0<t<1$. Uniqueness of the Laplace transform excludes a positive measure in that case. The obstruction concerns $\Bb$ specifically.}
+\newpage
+\hdr{4}{Which arguments use the common machinery?}
+\ed{A dependency map of the December manuscripts \quad / \quad Linked primary sources}
+
+The December papers use several different results from arithmetic tensor geometry. The distinction matters for identifying what a theorem about the local characters can reach.
+
+\subh{Geometry and simultaneous approximation}
+The November paper \oa{379a}{\emph{Euclidean geometry in the asymptotic spectrum of tensors}}, Theorem 5.3, identifies the value of a shared binary label on a Euclidean flat with mean width. The December paper \oa{382a}{\emph{Arithmetic tensor geometry}}, Theorem 1.1, controls a simultaneous approximation with a small numerical error and a dyadic divisibility error. The \oa{382g}{Leopoldt and Gross--Kuz'min} manuscript explicitly uses this two-error estimate. A calculation for exact diagonal tensors leaves that estimate to be proved.
+
+\subh{The adelic theorem}
+Theorem A.1 of \oa{382b}{\emph{Adelic comparison for tensors and Hodge filtrations}} provides the common geometric functional and local distributions used on pp.~1--2. The \oa{383a}{\emph{abc}} and \oa{383b}{\emph{Vojta}} manuscripts invoke parts (1)--(3). The \oa{384a}{\emph{Dedekind zeta}} paper, \S4, passes to a common geometric functional over all number fields and a supremum at each finite place. The \oa{382h}{$p$-adic Schanuel} paper also uses A.1 and the local rules.
+
+For direct sums the logarithmic law is $L_b(x)=b\log\sum_i e^{x_i/b}$. Its exponentiated form is \cc{222}{Connes's Witt addition, Lemma 7.1}, with an entropy description in \cc{224}{Connes--Consani, Theorem 2.20}. At a finite place $b=aw$. At infinity $b=aw+\lambda/2$. All formulas for derivatives in this note are for finite places. Applying them unchanged at infinity would miss the extra term.
+
+\subh{Filtrations and monodromy}
+A.1 is one input to the comparison of Hodge filtrations in Theorem H.1 of \oa{382b}{the adelic manuscript}. The \oa{382c}{monodromy and periods} paper uses that comparison for simultaneous tests at two embeddings, and extends the argument to filtrations by order of vanishing. Its orbit estimates feed into \oa{382d}{complex Schanuel}, \oa{382e}{Mumford--Tate} and \oa{382f}{odd zeta values}. The \oa{383c}{effective Zilber--Pink} paper uses both adelic estimates and the period machinery.
+
+\subh{Interpretation}
+At fixed sites the map $T\mapsto\phi_S(T)+\varepsilon D_v(T)$, $\varepsilon^2=0$, is a character with values in the dual numbers. On the rational symbols of p.~1 it is exactly the first-order part of the homomorphism in \cc{238}{Connes--Consani, Theorem 3}. This identifies the arithmetic information lost by retaining only $\phi_S$. The obstruction on p.~3 shows why this agreement at first order need not extend to an identification in the Banach algebra of measures.
+
+For context, \href{https://arxiv.org/abs/math/0501183}{Albeverio, Gottschalk and Wu} study partial divisibility of probability laws. Here the fractional exponent comes from the ratio of two Euclidean widths. A different interpolation problem appears in \href{https://arxiv.org/abs/2611.34664}{Vrana and Zuiddam} for spectral points over $\CC$. The paths on p.~2 use integral coefficients and compare characteristic zero with a residue field.
+
+\bottomline{OpenAI manuscript links use \href{https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1}{revision 0a7d702ba75d}. The statements on pp.~1--3 are deductions under the specified inputs. No claim is made about priority or independent verification of the full manuscripts.}
+\end{document}

@@ -1,0 +1,10 @@
+I: tested multiplicity vectors 6140
+I: numerical edge and triangle widths 0.9999999974615214 1.4999999961922819
+p=3, graph symmetries, actions, preservers, reversal count, index 2 128 4 0 9
+Adelic identity, 5000 tests, maximum absolute residual 5.329070518200751e-15
+Nonzero integral matrices checked 159
+III: exterior anticommutator evaluations 9722
+III: distinct-prime Smith relations 28
+III: local Witt polynomial reconstructions 12
+III: tested scale and entropy identities 1500 maximum absolute residual 2.3359092438113294e-13
+All finite checks passed.

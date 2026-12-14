@@ -1,0 +1,374 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=24mm,top=23mm,bottom=23mm,headheight=23pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage{mathpazo,amsmath,amssymb}
+\DeclareMathAlphabet{\Black}{U}{msb}{m}{n}
+\usepackage[scaled=.91]{helvet}
+\usepackage{microtype,xcolor,fancyhdr,booktabs}
+\definecolor{ink}{HTML}{162E3A}
+\definecolor{sea}{HTML}{006C70}
+\definecolor{quiet}{HTML}{4B6470}
+\definecolor{mist}{HTML}{D2E0DE}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=sea,pdfauthor={Research note},pdftitle={Alain Connes and current OpenAI research}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\small\sffamily\bfseries\color{sea} RESEARCH SURVEY \quad / \quad MATHEMATICS}
+\rhead{\small\sffamily\color{quiet}14 December 2026}
+\lfoot{\small\sffamily\color{quiet}Alain Connes and OpenAI}
+\rfoot{\small\sffamily\bfseries\color{sea}\thepage\quad/\quad7}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{mist}\leaders\hrule height .7pt\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{mist}\leaders\hrule height .7pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\linespread{1.055}
+\setlength{\emergencystretch}{1.7em}
+\newcommand{\hdr}[2]{\pdfbookmark[1]{#2}{pg#1}{\sffamily\bfseries\fontsize{20.5}{23.6}\selectfont\color{ink}#2\par}\vspace{2pt}}
+\newcommand{\subh}[1]{\par\addvspace{7pt}{\sffamily\bfseries\large\color{sea}#1\par}\nopagebreak}
+\newcommand{\key}[1]{\textbf{\color{sea}#1}}
+
+\expandafter\def\csname curl15\endcsname{https://mathscinet.ams.org/mathscinet-getitem?mr=0358375}
+\expandafter\def\csname curl20\endcsname{https://doi.org/10.2307/1970940}
+\expandafter\def\csname curl26\endcsname{https://doi.org/10.1112/blms/7.2.171}
+\expandafter\def\csname curl31\endcsname{https://doi.org/10.2307/1971057}
+\expandafter\def\csname curl36\endcsname{https://doi.org/10.1016/0022-1236(78)90085-x}
+\expandafter\def\csname curl37\endcsname{https://doi.org/10.1016/0022-1236(78)90088-5}
+\expandafter\def\csname curl43\endcsname{https://doi.org/10.1016/0022-1236(80)90002-6}
+\expandafter\def\csname curl44\endcsname{https://mathscinet.ams.org/mathscinet-getitem?mr=0562600}
+\expandafter\def\csname curl45\endcsname{https://alainconnes.org/wp-content/uploads/notetranslated.pdf}
+\expandafter\def\csname curl47\endcsname{https://mathscinet.ams.org/mathscinet-getitem?mr=0587372}
+\expandafter\def\csname curl52\endcsname{https://doi.org/10.1017/s014338570000136x}
+\expandafter\def\csname curl55\endcsname{https://mathscinet.ams.org/mathscinet-getitem?mr=0679497}
+\expandafter\def\csname curl62\endcsname{https://doi.org/10.1112/blms/17.1.57}
+\expandafter\def\csname curl63\endcsname{https://mathscinet.ams.org/mathscinet-getitem?mr=0789385}
+\expandafter\def\csname curl68\endcsname{https://alainconnes.org/wp-content/uploads/noncommutative_differential_geometry.pdf}
+\expandafter\def\csname curl70\endcsname{https://mathscinet.ams.org/mathscinet-getitem?mr=0837226}
+\expandafter\def\csname curl92\endcsname{https://alainconnes.org/wp-content/uploads/novikov-1.pdf}
+\expandafter\def\csname curl108\endcsname{https://doi.org/10.1007/BF01895513}
+\expandafter\def\csname curl113\endcsname{https://doi.org/10.1090/conm/167/1292018}
+\expandafter\def\csname curl116\endcsname{https://alainconnes.org/wp-content/uploads/book94bigpdf.pdf}
+\expandafter\def\csname curl118\endcsname{https://alainconnes.org/wp-content/uploads/localtrace95.ps_.pdf}
+\expandafter\def\csname curl140\endcsname{https://alainconnes.org/wp-content/uploads/CDS.pdf}
+\expandafter\def\csname curl146\endcsname{https://alainconnes.org/wp-content/uploads/selecta.ps-2.pdf}
+\expandafter\def\csname curl153\endcsname{https://alainconnes.org/wp-content/uploads/RH1.pdf}
+\expandafter\def\csname curl161\endcsname{https://doi.org/10.1007/PL00005547}
+\expandafter\def\csname curl179\endcsname{https://doi.org/10.1155/S1073792804143122}
+\expandafter\def\csname curl180\endcsname{https://alainconnes.org/wp-content/uploads/bourbaki-popa.pdf}
+\expandafter\def\csname curl183\endcsname{https://alainconnes.org/wp-content/uploads/betti.pdf}
+\expandafter\def\csname curl196\endcsname{https://alainconnes.org/wp-content/uploads/renfinalarxiv.pdf}
+\expandafter\def\csname curl222\endcsname{https://alainconnes.org/wp-content/uploads/Wittcar1.pdf}
+\expandafter\def\csname curl224\endcsname{https://alainconnes.org/wp-content/uploads/char1absolutepoint.pdf}
+\expandafter\def\csname curl232\endcsname{https://alainconnes.org/wp-content/uploads/Cyclic-homology-Serre-local-2014.pdf}
+\expandafter\def\csname curl244\endcsname{https://alainconnes.org/wp-content/uploads/Segalgammarings.pdf}
+\expandafter\def\csname curl264\endcsname{https://alainconnes.org/wp-content/uploads/withwalter.pdf}
+\expandafter\def\csname curl266\endcsname{https://alainconnes.org/wp-content/uploads/Selecta.pdf}
+\expandafter\def\csname curl270\endcsname{https://alainconnes.org/wp-content/uploads/2111.02903-2.pdf}
+\expandafter\def\csname curl287\endcsname{https://alainconnes.org/wp-content/uploads/JNcG2026-1.pdf}
+\expandafter\def\csname curl288\endcsname{https://alainconnes.org/wp-content/uploads/quadraticforms-1.pdf}
+\expandafter\def\csname ourl3a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf}
+\expandafter\def\csname ourl3b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf}
+\expandafter\def\csname ourl3c\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/paper.pdf}
+\expandafter\def\csname ourl197a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/A-Torsion-Free-Group-Algebra-That-Is-Not-Directly-Finite-October-4-2026/direct-finiteness.pdf}
+\expandafter\def\csname ourl197b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/A-Counterexample-to-Kaplanskys-Direct-Finiteness-Conjecture-in-Characteristic-Two-September-23-2026/paper.pdf}
+\expandafter\def\csname ourl197c\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/A-Counterexample-to-the-Group-Ring-Determinant-Conjecture-September-23-2026/paper.pdf}
+\expandafter\def\csname ourl207a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-l1-Bass-Conjecture-for-Discrete-Groups-October-5-2026/l1-bass-conjecture.pdf}
+\expandafter\def\csname ourl207b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Bass-trace-conjecture-for-complex-group-rings-September-24-2026/The-Bass-trace-conjecture-for-complex-group-rings-September-24-2026.pdf}
+\expandafter\def\csname ourl248a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Thompsons-group-F-is-nonamenable-September-23-2026/paper.pdf}
+\expandafter\def\csname ourl251a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Unitarizability-Implies-Amenability-for-Countable-Groups-September-23-2026/paper.pdf}
+\expandafter\def\csname ourl251b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Strong-Ulam-Stability-Characterizes-Amenability-October-5-2026/strong-ulam-stability.pdf}
+\expandafter\def\csname ourl253a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/An-Infinite-Finitely-Presented-Simple-Amenable-Group-September-23-2026/paper.pdf}
+\expandafter\def\csname ourl259a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/A-group-without-fixed-price-October-5-2026/unequal-costs-rank-100-amalgam.pdf}
+\expandafter\def\csname ourl270a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-unique-threshold-bound-state-of-the-SU-N-BFSS-model-September-24-2026/paper.pdf}
+\expandafter\def\csname ourl270b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Positive-eigenvalues-of-the-relative-SU-2-BFSS-Hamiltonian-October-5-2026/positive-eigenvalues-relative-su2-bfss.pdf}
+\expandafter\def\csname ourl280a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Strongly-rational-unitary-vertex-operator-algebras-and-conformal-nets-September-25-2026/paper.pdf}
+\expandafter\def\csname ourl282a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/main.pdf}
+\expandafter\def\csname ourl285a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/A-Torsion-Free-Counterexample-to-Reduced-Baum-Connes-Injectivity-September-23-2026/paper.pdf}
+\expandafter\def\csname ourl285b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/A-Torsion-Free-Counterexample-to-the-Kadison-Kaplansky-Projection-Conjecture-September-23-2026/paper.pdf}
+\expandafter\def\csname ourl285c\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/An-Irrational-Trace-Counterexample-to-Reduced-Baum-Connes-September-23-2026/paper.pdf}
+\expandafter\def\csname ourl286a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmeticity-of-twisted-finite-correspondences-for-lattices-over-local-fields-September-23-2026/paper.pdf}
+\expandafter\def\csname ourl286b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-arithmetic-category-and-stable-recovery-of-lattice-factors-September-23-2026/paper.pdf}
+\expandafter\def\csname ourl287a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/An-isomorphism-of-the-free-group-factors-September-23-2026/An-isomorphism-of-the-free-group-factors-September-23-2026.pdf}
+\expandafter\def\csname ourl289a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Universal-strong-Kadison-Kastler-stability-September-23-2026/paper.pdf}
+\expandafter\def\csname ourl289b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Near-Inclusions-of-von-Neumann-Algebras-Without-Small-Spatial-Embeddings-October-5-2026/near-inclusions.pdf}
+\expandafter\def\csname ourl289c\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Close-Separable-Cstar-Algebras-Without-Spatial-Conjugacy-October-5-2026/paper.pdf}
+\expandafter\def\csname ourl290a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Expected-amenable-subalgebras-preserving-core-commutants-September-23-2026/Expected-amenable-subalgebras-preserving-core-commutants-September-23-2026.pdf}
+\expandafter\def\csname ourl290b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Bounded-recovery-for-modular-spectral-averages-September-23-2026/Bounded-recovery-for-modular-spectral-averages-September-23-2026.pdf}
+\expandafter\def\csname ourl293a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Invariant-projection-counterexamples-for-every-irrational-rotation-September-27-2026/paper.pdf}
+\expandafter\def\csname ourl293b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Backward-intertwiners-and-a-transitive-commutant-September-27-2026/paper.pdf}
+\expandafter\def\csname ourl295a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vanishing-of-higher-bounded-Hochschild-cohomology-September-23-2026/paper.pdf}
+\expandafter\def\csname ourl301a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-trace-cone-classifies-Razak-Jacelon-stabilizations-September-25-2026/The-trace-cone-classifies-Razak-Jacelon-stabilizations-September-25-2026.pdf}
+\expandafter\def\csname ourl307a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Failure-of-rational-injectivity-for-maximal-coarse-assembly-October-5-2026/paper.pdf}
+\expandafter\def\csname ourl307b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/A-counterexample-to-the-coarse-Novikov-conjecture-September-23-2026/paper.pdf}
+\expandafter\def\csname ourl315a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Singer-conjecture-in-dimension-four-September-25-2026/paper.pdf}
+\expandafter\def\csname ourl379a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf}
+\expandafter\def\csname ourl379b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf}
+\expandafter\def\csname ourl379c\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf}
+\expandafter\def\csname ourl382a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf}
+\expandafter\def\csname ourl382b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf}
+\expandafter\def\csname ourl382c\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf}
+\expandafter\def\csname ourl383a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf}
+\expandafter\def\csname ourl383b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf}
+\expandafter\def\csname ourl383c\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf}
+\expandafter\def\csname ourl384a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf}
+\expandafter\def\csname lurl207\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/207.md}
+\expandafter\def\csname lurl287\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/287.md}
+\expandafter\def\csname lurl289\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/289.md}
+\expandafter\def\csname lurl290\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/290.md}
+\expandafter\def\csname lurl382\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md}
+\expandafter\def\csname lurl384\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md}
+\expandafter\def\csname ghmain\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/CONTENTS.md}
+\expandafter\def\csname ghbase\endcsname{https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1}
+
+\newcommand{\co}[1]{\href{\csname curl#1\endcsname}{\textsf{C#1}}}
+\newcommand{\op}[2][a]{\href{\csname ourl#2#1\endcsname}{\textsf{O#2#1}}}
+\newcommand{\lean}[1]{\href{\csname lurl#1\endcsname}{Lean scope #1}}
+\newcommand{\ot}[3][a]{\href{\csname ourl#2#1\endcsname}{#3}}
+\newcommand{\cc}[2]{\href{\csname curl#1\endcsname}{#2}}
+\newcommand{\ed}[1]{{\sffamily\small\color{quiet}#1\par}\vspace{3pt}}
+\newcommand{\bottomline}[1]{\par\vfill{\color{mist}\hrule height .7pt}\vspace{4pt}{\small\color{quiet}#1\par}}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\TT}{\mathbb T}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\oppo}{\mathrm{op}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\Ent}{\mathcal H}
+\newcommand{\KL}{\operatorname{KL}}
+\newcommand{\Ct}{C^*_r}
+\newcommand{\myrow}[3]{\par\noindent\begin{minipage}[t]{.063\linewidth}{\sffamily\bfseries\color{sea}#1}\end{minipage}\hfill\begin{minipage}[t]{.927\linewidth}\textbf{#2}\enspace #3\end{minipage}\par\vspace{2pt}}
+\begin{document}
+\color{ink}
+\raggedbottom
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+\hdr{1}{Alain Connes and current OpenAI research}
+\ed{Public mathematics, gauge theory and one question about machine learning}
+
+The closest connection is in Chapter V of \cc{116}{\emph{Noncommutative Geometry}}. In Appendix B.$\varepsilon$ Connes asks whether the group factor remembers a rigid group and what its fundamental group is. OpenAI's \ot[b]{286}{lattice-factor manuscript} explicitly takes up both problems. Its answer for a class of lattices also gives a way to revisit Connes's 1975 examples of factors that differ from their opposites.
+
+The strongest application to the December papers comes from characteristic one. The entropy law for Witt addition yields a quantitative refinement of the adelic comparison for tensors. It applies when a tensor is a genuine direct sum over every participating site.
+
+\subh{Three calculations developed here}
+\myrow{02}{A factor and its opposite.}{A six-vertex graph gives a scalar twist of a product of congruence groups. Under the stable recovery theorem in \op[b]{286}, the two factors remain distinct under amplification, although they share an irreducible subfactor of index nine.}
+\myrow{03}{An entropy term in adelic comparison.}{From \co{222}, \co{224} and the direct-sum rules in \op[b]{382}, the global surplus splits into child surpluses, Shannon entropy and relative entropies. The lower bound survives the passage to a common functional in \op{384}.}
+\myrow{04}{A quantitative limit on approximation.}{Combining \op{207} and \op[b]{285} forces a defect of at least $1/4$ in the $\ell^1$ norm for elements close in reduced norm to a particular projection. This locates a difficulty in extending cyclic pairings.}
+
+\subh{Other results and limits}
+Pages 5--7 cover modular theory, free group factors, prime windows, periods, gauge theory, noncommutative tori and finite attention windows. Several of these connections are checks on a proof or on its hypotheses. The report distinguishes these from new consequences of the stated results.
+
+\subh{Scope and evidence}
+I screened the \href{https://alainconnes.org/publications/}{288 numbered entries} from 1969 to 2026 against the \href{\ghmain}{748 manuscripts in 379 families} in the public OpenAI catalogue, using titles, available summaries and selected full texts. The companion index preserves separate versions. Its five assessments comprise 10 named inputs, 5 entries behind the calculations, 38 specific methods, 138 background entries and 97 entries with no concrete match identified.
+
+\subh{Where to start in the publications}
+For the factor problem read \co{47}, \co{62} and Chapter V of \co{116} together. For tensors the shortest route goes through \co{222} and \co{224}. For the completion problem the critical passage is the use of holomorphic functional calculus in \co{92}. The spectral triples enter elsewhere, principally in index calculations and the work on zeta zeros.
+
+\bottomline{C numbers follow the publication page. O numbers identify OpenAI families, with letters in catalogue order. The references are clickable. The \href{\ghbase}{snapshot 0a7d702ba75d} contains results at different stages of verification. All deductions here assume the cited inputs. This survey certifies neither the manuscripts nor priority for these consequences.}
+\newpage
+\hdr{2}{A common subfactor of index nine}
+\ed{Connes 1975 and the red book \quad / \quad \co{20}, \co{26}, \co{47}, \co{62}, \co{116} \quad / \quad \op{286}, \op[b]{286}}
+
+\key{Input.} The stable recovery theorem of \op[b]{286} assumes an ICC source group commensurable with a lattice in a specified product of property $(T)$ groups over local fields. It identifies the group, the scalar cocycle up to a cochain, and the amplification scale. This goes beyond countability of the fundamental group in \co{47} for that class. The generality of all ICC property $(T)$ groups remains outside the stated hypotheses.
+
+For $M=L_\omega(\Gamma)$, the unitaries $(u_g^*)^{\oppo}$ identify $M^{\oppo}$ with $L_{\bar\omega}(\Gamma)$. Thus for this lattice class and $s,t>0$ the theorem gives
+\[
+ M^s\simeq (M^{\oppo})^t\quad\Longleftrightarrow\quad
+ s=t\ \text{ and }\ [\omega]=\alpha^*[\bar\omega]\ \text{ for some }\alpha\in\operatorname{Aut}(\Gamma).
+\]
+
+\subh{A twist with no reversing automorphism}
+Let $p\equiv3\bmod 4$ be prime, $G=\ker(\mathrm{SL}_3(\ZZ)\to\mathrm{SL}_3(\FF_p))$ and $\Gamma=G^6$.
+The character $\chi(g)=g_{12}/p\bmod p$ is additive by multiplication modulo $p^2$ and onto by elementary matrices. Put $x_i(g)=\chi(g_i)$ and set
+\[
+ E=\{12,13,23,24,35,36\},\qquad
+ \omega(g,h)=\exp\!\left(\frac{2\pi i}{p}\sum_{ij\in E}x_i(g)x_j(h)\right).
+\]
+Bilinearity gives a normalized cocycle. Each copy of $G$ is Zariski dense in $\mathrm{SL}_3(\RR)$, since it contains the elementary root groups at all multiples of $p$. Every finite-index subgroup is dense for the same reason. Hence every nonidentity element has infinite conjugacy class. The group is in the required class.
+
+An automorphism permutes the six factors. Indeed the images of the source factors in each target coordinate are commuting normal subgroups generating $G$. Their Zariski closures are normal in the simple centerless real group, so precisely one image fills each coordinate. Injectivity forces a permutation.
+
+On two distinct coordinates the commutator phase $\omega(g,h)/\omega(h,g)$ survives a coboundary. Its nontrivial pairs recover the graph $E$. Degrees $2,3,4$ fix vertices $1,2,3$ individually. On each, preservation of the kernel of $\chi$ forces $\chi\circ\alpha_i=a_i\chi$ with $a_i\ne0$. Reversal on the triangle would require
+\[
+ a_1a_2=a_1a_3=a_2a_3=-1,\qquad\text{hence}\qquad a_1^2=-1,
+\]
+impossible in $\FF_p$. Yet $K=\ker x_2\cap\ker x_3$ has index $p^2$, and the twist restricts trivially to $K$. The coset decomposition gives index $p^2$ for the same $L(K)$ in both factors. Each inclusion is irreducible since nonidentity $K$-conjugacy orbits in $\Gamma$ are infinite.
+
+In fact the nonzero powers $\omega^b$ give exactly two stable classes, indexed by square class. The same triangle forces the ratio of exponents to be a square. Conversely, conjugating each copy by a lift of $\operatorname{diag}(u,1,u^{-1})$ in $\mathrm{SL}_3(\ZZ)$ scales $\chi$ by $u$, hence the exponent by $u^2$. Such lifts exist by elementary generation over $\FF_p$.
+
+\bottomline{At $p=3$, two graph symmetries and $2^6$ character rescalings give 128 cases, with zero reversals. The group argument above is essential. For earlier twisted examples and the finer question of virtual isomorphism see \href{https://arxiv.org/abs/2401.06053}{Donvil--Vaes}. Here the common subfactor supplies a bifinite correspondence.}
+\newpage
+\hdr{3}{An entropy gain in the adelic inequality}
+\ed{Connes and Consani \quad / \quad \co{222}, Lemma 7.1 and \co{224}, Theorem 2.20 \quad / \quad \op{379}, \op[b]{382}, \op{384}}
+
+Write $T=\bigoplus_S T_i$ with $k$ nonzero summands in disjoint blocks at \emph{every} point of the same finite $S$. Use natural logarithms and $w=W(S)>0$. The logarithm of the Witt addition of $e^{x_i}$ at temperature $a$ is
+\[
+ L_a(x)=a\log\sum_i e^{x_i/a}
+ =\max_{\rho\in\Delta_{k-1}}\{\rho\cdot x+a\Ent(\rho)\},
+ \qquad \Ent(\rho)=-\sum_i\rho_i\log\rho_i .
+\]
+This is an identity of scalar laws. It supplies neither the geometric functional nor the local ones. For those, assume \ot[b]{382}{\emph{Adelic comparison for tensors and Hodge filtrations}}, Theorem A.1, over a totally imaginary number field.
+
+\subh{Exact decomposition}
+Put $h_i=H(T_i)$, $p_{vi}=P_v(T_i)$ for a draw of the local functional, and $a_v=w+(\lambda/2)\mathbf1_{v\mid\infty}$. The theorem says $H(T)=L_w(h)$ and $P_v(T)=L_{a_v}(p_v)$. Define
+\[
+ \mu_i=e^{(h_i-H(T))/w},\quad q_{vi}=e^{(p_{vi}-P_v(T))/a_v},\quad
+ G(T)=\sum_v n_v\big(\EE P_v(T)-H(T)\big),
+\]
+where $n_v=[K_v:\mathbb Q_{v_0}]/[K:\mathbb Q]$. Both vectors are probability distributions. Substituting $\log q_{vi}$ into $\KL(\mu\Vert q_v)=\sum_i\mu_i\log(\mu_i/q_{vi})$ gives
+\[
+ P_v(T)-H(T)=\sum_i\mu_i(p_{vi}-h_i)+(a_v-w)\Ent(\mu)+a_v\KL(\mu\Vert q_v).
+\]
+Since $\sum_{v\mid\infty} n_v=1$, expectation and summation give the exact identity
+\[
+ \boxed{\displaystyle G(T)=\sum_i\mu_iG(T_i)+\frac{\lambda}{2}\Ent(\mu)
+          +\sum_v n_v a_v\,\EE\KL(\mu\Vert q_v).}
+\]
+Theorem A.1 ensures convergence of each surplus. The nonnegative last sum follows by taking finite partial sums. Thus $G(T)\ge(\lambda/2)\Ent(\mu)$, with equality precisely when all child surpluses vanish and $q_v=\mu$ almost surely at every place.
+
+\subh{What survives in the Dedekind zeta argument}
+In \op{384}, in the theorem on adelic comparison over all number fields, write $B_v$ for the finite-place supremum and $F_v$ for the coefficient norm. For integral $T$ one may choose a common $H$ satisfying the stronger bound
+\[
+ \boxed{\displaystyle
+ \sum_{v\nmid\infty} n_v\big(H(T)-B_v(T)\big)
+ \le\lambda\sum_{v\mid\infty}n_v\log F_v(T)-\frac{\lambda}{2}\Ent(\mu).}
+\]
+The passage through compactness is justified on p.~6. For $k$ identical unit summands the improvement is exactly $(\lambda/2)\log k$ and both sides of this last inequality are zero.
+
+\key{Relation to the original paper.} Section A10 of \op[b]{382} already obtains a $\log\sqrt d$ term by moving designated legs, with two losses. Section B1 contains an entropy correction for a limiting row volume. The identity above concerns the full adelic surplus at finite width. In the case of equally priced blocks the entropy is $\log k$ and there is no movement loss. The direct-sum hypothesis is stronger than merely specifying legs.
+
+\bottomline{The entropy term is forced by the archimedean shift of $\lambda/2$. If a decomposition is folded into overlapping coordinates, only an upper bound on the new value remains. Applying this gain then requires a separate argument.}
+\newpage
+\hdr{4}{A barrier between two completions}
+\ed{Cyclic cohomology and assembly \quad / \quad \co{68}, \co{92}, \co{108}, \co{113} \quad / \quad \op{207}, \op[b]{285}}
+
+The Connes--Moscovici proof for hyperbolic groups uses a dense algebra closed under holomorphic functional calculus. This is precisely where a change of completion matters. Two OpenAI manuscripts together imply an obstruction to doing the same thing \emph{inside} $\ell^1(\Gamma)$ for a particular torsion-free group.
+
+\subh{Integral trace in the smaller algebra}
+Assume the \ot{207}{$\ell^1$-Bass theorem}. If $\Gamma$ is torsion-free and $e\in M_n(\ell^1\Gamma)$ is idempotent, its Hattori--Stallings trace is supported only at the identity class. Summing over the classes gives the augmentation trace. Absolute summability permits the regrouping. For $\tau$ the canonical group trace and $\varepsilon$ the augmentation,
+\[
+ (\tr_n\otimes\tau)(e)=\tr_n(\varepsilon(e))\in\ZZ .
+\]
+Use the \emph{unnormalized} matrix trace. In particular every class from $K_0(\ell^1\Gamma)$ has integral trace in $K_0(\Ct\Gamma)$.
+
+Now take the group of the \ot[b]{285}{Kadison--Kaplansky manuscript}. It has a scalar projection $e_0\in\Ct\Gamma$ with $0<\tau(e_0)<1/2$. Its class is missed. Thus a dense unital subalgebra of $\Ct\Gamma$ contained in $\ell^1\Gamma$ cannot be closed under holomorphic functional calculus in $\Ct\Gamma$.
+
+\subh{An explicit estimate}
+Suppose $a\in\ell^1\Gamma$ and $\|a-e_0\|_r=\eta<1/2$. Then
+\[
+ \boxed{\ \|a^2-a\|_1\ge 1/4.\ }
+\]
+Indeed the reduced spectrum of $a$ lies in the two closed $\eta$-discs about $0$ and $1$, by the resolvent estimate for a normal projection. The whole segment from $e_0$ to $a$ has the same separation. The Riesz idempotent around $1$ therefore has the same trace as $e_0$ by homotopy invariance.
+
+If the $\ell^1$ spectrum avoided the line $\Re z=1/2$, a rectangle surrounding its right-hand part would produce this idempotent already in $\ell^1\Gamma$, contradicting integrality. Thus some $z=1/2+iy$ belongs to the $\ell^1$ spectrum. Spectral mapping gives $\|a^2-a\|_1\ge |z^2-z|=1/4+y^2$. The reduced resolvent at this very point has norm at most $(1/2-\eta)^{-1}$.
+
+This applies even to finite-support approximants, which exist by density. The numerical constant is sharp as a uniform bound when $\eta$ is allowed to approach $1/2$. Take $a=\tfrac{1-t}{2}\mathbf 1+t b$ with $b$ one such approximant and $t\downarrow0$.
+
+\subh{What this says about cyclic cohomology}
+The degree-zero pairing already detects the failure. If a dense unital algebra inside $\ell^1\Gamma$ were holomorphically closed, a close approximant from it would have its Riesz idempotent inside the same algebra. No estimate on higher cocycles could repair this. In the hyperbolic case of \co{92}, smoothness is defined by a different control on Fourier coefficients. The obstruction is specific to the group and the absolute summability requirement.
+
+\bottomline{O285 also has separate \ot{285}{injectivity} and \ot[c]{285}{irrational trace} examples. Neither is used. The \lean{207} describes the complex group-ring case. The step to $\ell^1$ here uses the October manuscript. Higher cyclic cocycles and smooth algebras outside $\ell^1$ are unaffected by this particular obstruction.}
+\newpage
+\hdr{5}{What the operator-algebra papers already use}
+\ed{Modular theory, free factors and amenability \quad / \quad Named inputs and independent checks}
+
+\subh{Changing a state in a continuous core}
+For an inclusion $N\subset M$ with separable preduals and a faithful normal conditional expectation, \op{290} seeks an expected amenable $P\subset N$ with
+\[
+ P'\cap c(M)=N'\cap c(M),\qquad c(M)=M\rtimes_{\sigma^\phi}\RR .
+\]
+It cites \co{55} and \co{63} for Connes's bicentralizer problem. For faithful normal states $\phi,\psi$, the cocycle derivative of \co{15} identifies the two cores by
+\[
+ x\longmapsto x\quad (x\in M),\qquad
+ \lambda_\psi(t)\longmapsto [D\psi:D\phi]_t\,\lambda_\phi(t).
+\]
+Since it fixes $M$, it transports both relative commutants at once. The same argument does not give equality of spectral windows for two modular operators on vectors. The implementing cocycle depends on $t$.
+
+This distinction is visible in the \href{\csname lurl290\endcsname}{formalization of O290}. The companion \op[b]{290} recovers bounded algebra elements from shrinking modular bands under a scalar-centralizer assumption, with a factor four in the widths. The documented formalization covers this recovery step. The general relative-commutant assertion is a separate manuscript result.
+
+For \op{289}, the published-input modules name \cc{36}{Connes--St{\o}rmer state homogeneity}, the cocycle derivative and \cc{44}{injectivity via increasing matrix algebras}. The relevant audit checks the hypotheses passed between these statements. The statement of a comparator by itself does not establish those hypotheses.
+
+\subh{The compression test on free factors}
+Connes--Shlyakhtenko, \co{183}, Theorem 2.4, gives for normalized corners
+\[
+ \beta_n^{(2)}(pMp)=\tau(p)^{-2}\beta_n^{(2)}(M).
+\]
+A half-trace corner of a free group factor is again an interpolated free group factor. Under \op{287} it is isomorphic to $M$. Hence each such invariant equals four times itself and lies in $\{0,\infty\}$. This rules out a finite positive rank detector on the whole factor. The group algebra has $\beta_1^{(2)}(\CC F_r)=r-1$ for finite $r\ge2$.
+
+\href{https://arxiv.org/abs/2611.32121}{Huang, Kudaybergenov, Sukochev and Yan} report infinity in degree one for the full factor. Thus compression gives a consistency check. It cannot decide between zero and infinity.
+
+\subh{Two elementary consequences of classification}
+If the group in \op{253} is infinite, simple and amenable, it is ICC by simplicity and has hyperfinite factor $R$ by \co{31}. Conversely \op{248} would exclude injectivity for $L(F)$ of Thompson's group. The trace-cone manuscript \op{301} explicitly cites \co{31}.
+
+\key{A further test.} In \op{259} a sequence of essentially free actions has costs tending to one. The cost inequality $\mathrm{cost}\ge1+\beta_1^{(2)}(\Gamma)$ then forces $\beta_1^{(2)}(\Gamma)=0$ for the group, even though its Bernoulli action has cost above one. The distinction between group and factor invariants is crucial here. See \co{180} for the measured equivalence relation background.
+
+\bottomline{Source files in O289 include \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Analysis/KadisonKastler/PublishedBicentralizerInputs.lean}{PublishedBicentralizerInputs} and \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Analysis/KadisonKastler/PublishedCoreIsomorphism.lean}{PublishedCoreIsomorphism}. See also \lean{289} and \lean{287}.}
+\newpage
+\hdr{6}{What reaches the zeta argument}
+\ed{Adelic comparison, the explicit formula and periods \quad / \quad \op[b]{382}, \op{384}}
+
+\subh{Why the stronger inequality holds over all number fields}
+For finitely many fields, parameters and direct-sum presentations, pass to a common totally imaginary extension $E$. Theorem A.1 of \op[b]{382} and p.~3 give
+\[
+ \tfrac{\lambda}{2}\Ent(\mu)
+ \ \le\ \sum_{u} n_u\big(\EE P_u(T)-H_E(T)\big).
+\]
+Keep a finite set $A$ of finite places containing all denominators. Omitted finite terms are nonpositive by the local norm bound. Bound the infinite terms by $\lambda\log F_u(T)$. For $v\in A$ choose a restriction worth at least the weighted mean above $v$. As $\sum_{u\mid v}n_u=n_v$,
+\[
+ \tfrac{\lambda}{2}\Ent(\mu)
+ \le\sum_{v\in A}n_v\big(\mathcal P_v(T)-H_E(T)\big)
+      +\lambda\sum_{v\mid\infty} n_v\log F_v(T).
+\]
+For fixed $w>0$ the entropy is continuous in the $H_E(T_i)$. Thus each strengthened condition is closed in the compact product of \op{384}. Finite satisfiability gives a simultaneous $H$. Replace the witnesses by $B_v(T)$ and exhaust the finite places. This avoids commuting a supremum through a direct sum.
+
+For a nonzero integer matrix $A$ of rank $r$, let $D_r$ be the gcd of the maximal nonzero minors. Smith form gives $B_p=w\log\sum_{i=1}^r |d_i|_p^{\lambda/w}$ for invariant factors $d_i$ and separation $w>0$. By AM--GM at each prime, then Cauchy--Binet and AM--GM on the singular values,
+\[
+ \sum_p (H(A)-B_p(A))\le\frac{\lambda}{r}\log D_r
+ \le\lambda\log\frac{\|A\|_{\rm F}}{\sqrt r}.
+\]
+The last bound recovers the entropy correction for $r$ diagonal entries.
+
+\subh{What the trace formula can test}
+In the one-interval criterion in \op{384}, a hypothetical off-line zero yields an excess of a weighted prime sum for one Frobenius class $C$, with the \emph{same} set $E$ for all dilations $s$ in an interval $I$. In the paper's notation the required inequality is
+\[
+ \inf_{s\in I}\sum_{\substack{p\ {\rm unramified}\\sp/X\in E}}
+ \frac{p-1}{p^2}\log p\,\frac{\mathbf1_C(\mathrm{Frob}_p)}{|C|}
+ \ \ge\ b/d+m^{-1+\xi},\qquad |E|_{\log}\le b.
+\]
+Here $d$ is the Galois group order, $\xi=\delta/1000$ and $m\asymp X^{1/2-\delta}$. Connes's \co{146} offers an independent check of the prime-power and archimedean terms. The single-place result in \co{266} supplies no such uniform lower bound. In \co{288} the zeros belong to the Fourier transform of an eigenfunction. An identification with the completed zeta function would be an extra theorem.
+
+\subh{A limitation of the period comparison}
+The determinant in \co{232} checks archimedean Hodge data. Two filtrations can have the same graded dimensions yet differ in position relative to a rational line. These dimensions cannot recover the simultaneous comparisons in \op[b]{382}. The rank-one tensor model of \co{287} has a useful scalar test in the product formula.
+
+\bottomline{The entropy gain is quantitative on separated blocks. I have not established a gain on the specific folded tensors used to exclude the prime excess, or a shorter proof of the \ot{384}{Dedekind zeta claim}.}
+\newpage
+\hdr{7}{Gauge theory, compactification and attention}
+\ed{Three settings in which the choice of algebra or regulator changes the conclusion}
+
+\subh{A perturbative check on the gauge-theory submissions}
+The \href{https://github.com/yang-mills-group/submissions}{public review materials} distinguish pure Yang--Mills, massive QCD and chiral $\mathrm{SU}(5)$. For renormalization the most useful references are the \cc{153}{Connes--Kreimer} \cc{161}{renormalization papers}.
+
+For a regularized graph character $\phi$ and subtraction projection $R$, the counterterm recursion on a connected divergent graph has the form
+\[
+ \phi_-(\Gamma)=-R\!\left[\phi(\Gamma)+
+ \sum_{\gamma\subsetneq\Gamma}\phi_-(\gamma)\,\phi(\Gamma/\gamma)\right].
+\]
+The sum includes disjoint unions of admissible proper divergent subgraphs. Matching one nested two-loop graph in the same subtraction scheme would test subdivergences and scale dependence. A bound on long-time Wilson correlations would require independent estimates.
+
+For the chiral theory, \co{118} offers an index-theoretic check of a local anomaly after identifying a suitable Dirac operator and smooth limit. The global phase of the fermion measure and reflection positivity are separate questions. For the BFSS model, \co{140} describes a torus compactification. It changes the spectral problem posed by \op{270}.
+
+\subh{A direct use of the red book in mathematical physics}
+The \ot{280}{comparison of vertex operator algebras and conformal nets} uses Connes fusion. Check that the functor sends the tensor unit to the vacuum and products to relative tensor products of bimodules with the specified braiding. This is the correspondence theory of \co{116}, Chapter V, Appendix B, also used in \op[b]{286}.
+
+\subh{Rotation algebras and regularity}
+The rotation operator in \op{293} uses a continuous weight with a unique zero and logarithmic integral $-\infty$. A nonzero analytic weight with an isolated zero of order $m$ has $\log |f(x)|=m\log|x-x_0|+O(1)$ there, which is locally integrable. Thus analytic weights cannot realize that mechanism. The smooth torus of \co{45} leaves room for a flat zero. The invariant-projection argument would need rechecking.
+
+\subh{An operator-system test for local attention}
+The \href{https://deploymentsafety.openai.com/gpt-oss/architecture}{gpt-oss architecture} alternates dense and banded attention. Connes--van Suijlekom's \co{264} and \co{270} suggest a precise test for a \emph{symmetric} local Gram kernel. On three sites the radius-one hard mask is
+\[
+ B=\begin{pmatrix}1&1&0\\1&1&1\\0&1&1\end{pmatrix},
+ \qquad \lambda_{\min}(B)=1-\sqrt2 .
+\]
+Entrywise multiplication by $B$ sends the all-ones Gram matrix to $B$, losing positivity. The taper $B_{ij}=(1-|i-j|/(r+1))_+$ is instead a Gram matrix of normalized interval indicators of length $r+1$. Its Schur multiplier is completely positive.
+
+\bottomline{This test concerns an optional symmetric kernel constraint. Ordinary causal attention uses a directed mask and row normalization. No performance gain or defect of deployed attention follows from the test.}
+\end{document}

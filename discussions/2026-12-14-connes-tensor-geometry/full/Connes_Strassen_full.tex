@@ -1,0 +1,468 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=25.3mm,top=24mm,bottom=24mm,headheight=23pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage{mathpazo,amsmath,amssymb,amsthm,mathtools}
+\DeclareMathAlphabet{\Black}{U}{msb}{m}{n}
+\usepackage[scaled=.91]{helvet}
+\usepackage{microtype,xcolor,booktabs,array,enumitem,fancyhdr,titlesec,lastpage}
+\definecolor{ink}{HTML}{142C37}
+\definecolor{teal}{HTML}{006964}
+\definecolor{quiet}{HTML}{4A6370}
+\definecolor{linecol}{HTML}{B6D1CD}
+\usepackage[unicode=true,bookmarksopen=true,bookmarksnumbered=true,colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal,pdftitle={Witt addition and convexity in the asymptotic spectrum of tensors},pdfauthor={}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\small\color{quiet}Witt addition and convexity in tensor spectra}
+\rhead{\sffamily\small\color{teal}14 December 2026}
+\lfoot{\small\sffamily\color{quiet}Tensor spectra and noncommutative geometry \enspace / \enspace I}
+\rfoot{\small\sffamily\color{teal}\thepage\ /\ \pageref*{LastPage}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{linecol}\leaders\hrule height .55pt\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{linecol}\leaders\hrule height .55pt\hfill}}
+\titleformat{\section}{\sffamily\Large\bfseries\color{ink}}{\color{teal}\thesection}{.68em}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{teal}}{\thesubsection}{.7em}{}
+\titlespacing*{\section}{0pt}{2.0ex plus .6ex minus .4ex}{.85ex}
+\titlespacing*{\subsection}{0pt}{1.7ex plus .5ex minus .35ex}{.5ex}
+\newtheoremstyle{study}{6pt plus 2pt minus 1pt}{5pt plus 1pt minus 1pt}{\normalfont}{}{\sffamily\bfseries\color{teal}}{.}{.45em}{}
+\theoremstyle{study}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{inputthm}[theorem]{External theorem}
+\newtheorem{remark}[theorem]{Remark}
+\renewcommand{\proofname}{\sffamily\bfseries Proof}
+\newcommand{\labeltext}[1]{\textbf{\color{teal}#1}}
+\numberwithin{equation}{section}
+\setlist{leftmargin=1.65em,topsep=3pt,itemsep=2.2pt,parsep=0pt}
+\setlength{\parskip}{3.7pt plus .8pt minus .4pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.65em}
+\linespread{1.04}
+\widowpenalty=10000 \clubpenalty=10000 \displaywidowpenalty=10000
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}
+\raggedbottom
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\TT}{\mathbb T}
+\newcommand{\NN}{\mathbb N}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\Rp}{\mathbb R_{\geq 0}}
+\newcommand{\Bb}{\Black B}
+\newcommand{\Sphere}{\Black S}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\calT}{\mathcal T}
+\newcommand{\calH}{\mathcal H}
+\newcommand{\calX}{\mathcal X}
+\newcommand{\calO}{\mathcal O}
+\newcommand{\wt}{\mathbin{+_{\!t}}}
+\newcommand{\KL}{\operatorname{KL}}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\spec}{\operatorname{sp}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\ct}{C^*_r}
+\newcommand{\Ht}{\operatorname{ht}}
+\newcommand{\e}{\mathrm e}
+\newcommand{\webref}[2]{\href{#1}{\emph{#2}}}
+\newcommand{\ax}[2]{\href{https://arxiv.org/abs/#1}{\emph{#2}}}
+\newcommand{\Oref}[2]{\href{\csname oai#1\endcsname}{\emph{#2}}}
+\newcommand{\revision}{\href{https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1}{\textsf{0a7d702ba75d}}}
+\newcommand{\refstart}{\section*{References}\pdfbookmark[1]{References}{references}\begingroup\small\setlength{\parskip}{4pt}\renewcommand{\section}[2]{}%
+\begin{thebibliography}{99}\setlength{\itemsep}{3.3pt}\setlength{\parskip}{0pt}}
+\newcommand{\refend}{\end{thebibliography}\endgroup}
+\expandafter\def\csname oai379a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf}
+\begin{document}
+\color{ink}
+\pdfbookmark[0]{Witt addition and convexity in the asymptotic spectrum of tensors}{title}
+{\sffamily\bfseries\color{teal}\small RESEARCH PAPER \enspace I \par}
+{\sffamily\bfseries\fontsize{22.8}{25.8}\selectfont\color{ink}Witt addition and convexity in the\\ asymptotic spectrum of tensors\par}
+\vspace{2pt}
+\begin{abstract}
+Let a spectral point on tensors with sites $J$ be evaluated on tensors supported on fewer sites $S$. We prove that the resulting evaluation has Connes's characteristic-one Witt addition, with temperature equal to the exponent of the shared diagonal on $S$. We give the tensor argument, identify the entropy term and show how the change of sites composes. We then represent monotone characters by a semiring of ordered differences. Passing to Boolean values in this semiring recovers convex-hull membership on Euclidean spectral flats. In a real plane these Boolean tests have precisely the invertible affine maps as symmetries, while the unreduced wire values determine the metric up to scale. The algebraic statements hold over every field. The geometric conclusions use the mean-width theorem for spectral flats.
+\end{abstract}
+
+\section{Introduction}
+
+A binary index duplicated at two sites of a tensor carries a different constraint from an index duplicated at three. The distinction is visible even in the expression $1+1$. If we first add at two sites and then supply a trivial third leg, the result is a two-site identity matrix with an unused leg. If we first supply the leg and then add at all three sites, the result is a three-site diagonal. Local maps can erase a copy of the label. They cannot in general create the missing copy.
+
+This observation poses two questions. What addition law does a fixed spectral point see after we change the sites at which addition is performed? What geometric information remains if an evaluation is reduced to a two-valued one? A direct Boolean evaluation of tensors would send every nonzero tensor to one. The second question therefore requires a choice of algebra on which to perform the reduction.
+
+Our answers use distinct constructions from the work of Connes and Consani. The first is a deformation of maximum by Shannon entropy. The second is the passage from a semiring to an algebra over the sphere in pointed functors. To connect the latter with tensor geometry, we first encode the restriction order by differences in a group completion. The order of these operations matters.
+
+\subsection{Previous work and scope}
+
+Strassen introduced the asymptotic spectrum of tensors as a family of monotone semiring homomorphisms \cite{strassen}. The subset normalization and binomial argument used below appear in the OpenAI manuscript \cite[\S2.2]{euclidean}. We give a proof for any finite number of summands, including a finite-power estimate. We use its Theorem~1.1 and the mean-width theorem for full flats as external geometric results. The proof of subset normalization does not require either theorem.
+
+Connes and Consani develop characteristic-one entropy addition in \cite[Lemma 2.19 and Theorem 2.20]{entropy}. Connes gives its real formula and the lifted Frobenius action in \cite[\S7]{witt}. Marcolli and Thorngren treat entropy operations in thermodynamic semirings \cite{thermo}. We identify the precise parameter and the character on the tensor side. This identifies a scalar operation. It supplies no construction of all tensor spectral points from entropy alone.
+
+There are several meanings of geometry over $\FF_1$ in this literature. The functorial and monoid approaches of \cite{fearly,fglue} use different input from idempotent addition. We give an explicit comparison with the contracted monoid ring in Section~\ref{sec:models}. The use of pointed sets follows \cite[Proposition 3.5]{gamma}. Our additional step is to specify the semiring to which that proposition applies. The resulting points are morphisms into a particular coefficient algebra. The affine site of an absolute algebra entails additional covering data \cite{affine}. We need no identification of these two notions of spectrum.
+
+\section{Tensors, sites and restriction}
+
+\begin{definition}
+Fix a field $k$ and a finite set $J$ with at least two elements. A $J$-tensor is an element $T$ of $\bigotimes_{j\in J} V_j$, with $V_j$ finite-dimensional over $k$. We take standard coordinate spaces as representatives. For $U\in\bigotimes W_j$ write $U\preceq T$ if linear maps $A_j:V_j\to W_j$ satisfy $U=(\bigotimes_j A_j)T$. Identify tensors related in both directions. Denote the resulting set by $\calT_J$.
+\end{definition}
+
+The product $UV$ is the tensor product with corresponding sites grouped. The sum $U\oplus_J V$ is the sum of the two images under the block inclusions at every site. Zero is represented by any zero tensor, and the unit is the scalar $1$ placed in one-dimensional factors. The canonical regroupings of bases give associativity and commutativity. Distributing a local tensor product over the two local blocks gives distributivity. Products of local maps and block diagonal maps preserve restrictions. Thus $\calT_J$ is an ordered commutative semiring.
+
+Write
+\[
+ \Delta_J(q)=\sum_{b=1}^{q}\bigotimes_{j\in J} e_b,\qquad
+ \Delta_J(0)=0.
+\]
+It is the sum of $q$ copies of the unit. It shares a single label $b$ at all sites. A spectral point is a monotone unital semiring map
+\[
+ F_J:\calT_J\longrightarrow\Rp
+\]
+where the target has ordinary addition and multiplication. Write $\calX_J$ for their set, equipped with pointwise convergence.
+
+\begin{lemma}\label{lem:rank}
+Every nonzero $T$ satisfies $1\preceq T\preceq\Delta_J(r)$ for some integer $r$. Consequently $F_J(\Delta_J(q))=q$ and $1\le F_J(T)\le r$. For tensors $T_b$ in the same ambient format,
+\[
+ \sum_b T_b\preceq\bigoplus_{b,J}T_b .
+\]
+\end{lemma}
+\begin{proof}
+Pick a nonzero coordinate and take the corresponding coordinate functionals, rescaling one by its inverse value. This gives the first restriction. Write $T$ as a sum of $r$ pure tensors. At each site send the $b$th vector of the coordinate basis to the local vector of the $b$th term. This gives the second restriction. The inequalities follow since a character sends a sum of units to the corresponding integer. Finally the map from the direct sum of the local spaces to one copy that is the identity on every summand folds the blocks. Applying this independently at all sites gives the ordinary sum.
+\end{proof}
+
+For $S\subseteq J$, $|S|\ge2$, write $i_{SJ}$ for adjoining unit factors at all missing sites. This operation preserves zero, unit, multiplication and restrictions. It need not preserve addition. In a padded sum a missing site has dimension one. In a sum of padded tensors it carries the block label as well.
+
+\begin{example}[A spectral point that detects the missing label]
+Let $J=\{1,2,3\}$ and $S=\{1,2\}$. The rank of the flattening $3\mid 12$ is a spectral point. Indeed local linear maps act by pre- and post-composition, the direct sum is block diagonal up to unused rows and columns, and the tensor product gives the Kronecker product. The flattening of $i_{SJ}\Delta_S(2)$ has rank one, whereas that of $\Delta_J(2)$ has rank two. This example also realizes the zero-temperature case below.
+\end{example}
+
+\section{The induced addition law}
+
+Fix $F_J\in\calX_J$ and put $G=F_J\circ i_{SJ}$. For $t>0$ define
+\[
+ a+_t b=(a^{1/t}+b^{1/t})^t,\qquad a+_0 b=\max(a,b)
+ \quad(a,b\in\Rp).
+\]
+We use the same notation for finite sums with the indicated operation.
+
+\begin{lemma}[Diagonal exponent]\label{lem:diag}
+There is a unique $t\in[0,1]$ such that $G(\Delta_S(q))=q^t$ for all positive integers $q$. It equals $\log_2 G(\Delta_S(2))$.
+\end{lemma}
+\begin{proof}
+Let $g(q)=G(\Delta_S(q))$. Pairing the two labels gives $g(qr)=g(q)g(r)$. Projecting onto initial coordinate blocks gives monotonicity. Erase the labels on $J\setminus S$ by mapping every basis vector there to one. Hence $1\le g(q)\le q$. For $m=\lfloor n\log_2 q\rfloor$ one has
+\[
+ g(2)^m\le g(q)^n\le g(2)^{m+1}.
+\]
+Taking $n$th roots and passing to the limit proves the assertion, including $g(2)=1$.
+\end{proof}
+
+\begin{theorem}[Change of sites]\label{thm:padding}
+For $U_1,\ldots,U_m\in\calT_S$ the evaluation of their padded sum is
+\begin{equation}\label{eq:sum}
+ G\left(\bigoplus_{i,S}U_i\right)=
+ \begin{cases}
+  \left(\sum_iG(U_i)^{1/t}\right)^t,&t>0,\\
+  \max_i G(U_i),&t=0 .
+ \end{cases}
+\end{equation}
+For $t>0$, $F_S=G^{1/t}$ is a spectral point on $S$. For $t=0$, $G$ is one on every nonzero tensor.
+\end{theorem}
+
+\begin{proof}
+Discard zero summands. For an empty list the sum has value zero, with the empty maximum in $\Rp$ defined as zero. If $t=0$, apply Lemmas~\ref{lem:rank} and \ref{lem:diag} to bound $G(U)$ on a nonzero tensor by one from both sides.
+
+Suppose $t>0$, put $a_i=G(U_i)>0$ and $B=\bigoplus_{i,S} U_i$. Expand $B^{\otimes n}$ by words in the alphabet $\{1,\ldots,m\}$. At every site the words occupy separate local blocks. For $\nu=(\nu_1,\ldots,\nu_m)$ with $\sum_i\nu_i=n$, the number of words with these multiplicities is
+\[
+ c_\nu=\frac{n!}{\prod_i\nu_i!}.
+\]
+Their joint block, after permuting the copies at each site in the same order, is
+\[
+ B_\nu\simeq \Delta_S(c_\nu)\prod_i U_i^{\otimes\nu_i}.
+\]
+One local permutation per site suffices because the label of the whole word is available there. This is the one step in which the full set of summation sites is used.
+
+Each $B_\nu$ is a restriction of $B^{\otimes n}$. Conversely include its padded image with zeros in the ambient format of the powered sum. These inclusions have local left inverses on their images. Their ordinary sum is the padded $B^{\otimes n}$, and by Lemma~\ref{lem:rank} it is a restriction of their direct sum on $J$. This avoids any assumption that $G$ is additive. Put $N_n=\binom{n+m-1}{m-1}$ and $M_n=\max_\nu c_\nu^t\prod_i a_i^{\nu_i}$. We obtain
+\begin{equation}\label{eq:types}
+ M_n\le G(B)^n\le N_n M_n .
+\end{equation}
+On the other hand the ordinary multinomial theorem gives
+\[
+ M_n^{1/t}\ \le\ \left(\sum_i a_i^{1/t}\right)^n
+ \ \le\ N_n M_n^{1/t}.
+\]
+Comparing the two estimates shows that the ratio of $G(B)$ to the proposed value lies between $N_n^{-t/n}$ and $N_n^{1/n}$. Both tend to one for fixed $m$. Raising \eqref{eq:sum} to the power $1/t$ supplies additivity of $F_S$. The remaining axioms follow directly from the properties of padding.
+\end{proof}
+
+\subsection{Where the entropy enters}
+
+For a probability vector $\rho$ put $\calH(\rho)=-\sum_i\rho_i\log\rho_i$ with $0\log0=0$. Unless a base is indicated, logarithms are natural. For positive $a_i$ set $x_i=\log a_i$. Define
+\[
+ L_t(x)=t\log\sum_i\e^{x_i/t}\quad(t>0),\qquad L_0(x)=\max_i x_i .
+\]
+
+\begin{proposition}[Entropy formula and remainder]\label{prop:entropy}
+With $\pi_i=\exp((x_i-L_t(x))/t)$ and $t>0$,
+\begin{equation}\label{eq:var}
+ L_t(x)=\sum_i\rho_i x_i+t\calH(\rho)+t\KL(\rho\Vert\pi),
+ \qquad \KL(\rho\Vert\pi)=\sum_{\rho_i>0}\rho_i\log\frac{\rho_i}{\pi_i}.
+\end{equation}
+Consequently \eqref{eq:sum} is exactly the entropy deformation of maximum in \cite{entropy,witt}, evaluated on real nonnegative scalars. The maximizer in the variational formula is unique.
+\end{proposition}
+\begin{proof}
+Insert $\log\pi_i=(x_i-L_t(x))/t$ in the last expression. The terms rearrange to \eqref{eq:var}. The inequality $-\log y\ge1-y$ on positive arguments gives
+$\KL(\rho\Vert\pi)\ge\sum_{\rho_i>0}(\rho_i-\pi_i)\ge0$. Equality requires $\rho=\pi$. Thus
+\[
+ \exp L_t(x)=\max_\rho \exp(t\calH(\rho))\prod_i a_i^{\rho_i}.
+\]
+For two inputs the weight at $u$ is $u^{-tu}(1-u)^{-t(1-u)}$ with its continuous endpoint values. This is the real specialization of the Witt weight. Restricting to rational $u$ gives the same supremum by continuity.
+\end{proof}
+
+The entropy can also be read off before taking limits. For $\rho_i=\nu_i/n$ the multinomial probability $c_\nu\prod_i\rho_i^{\nu_i}$ is maximal among the types under the distribution $\rho$. To see this, compare any type $\eta$ with $\nu$. For each increased coordinate the corresponding ratio contains factors $\nu_i/(\nu_i+j)\le1$. For a decreased coordinate the factors are $(\nu_i-j)/\nu_i\le1$, starting at $j=0$. Types using a zero-probability coordinate have probability zero. The maximum is therefore between $1/N_n$ and one. Taking logarithms gives
+\[
+ n\calH(\nu/n)-\log N_n\le\log c_\nu\le n\calH(\nu/n).
+\]
+Thus the multiplier of the Shannon term is exactly the exponent seen by the padded diagonal.
+
+\section{Compatibility, temperature and mean width}
+
+\begin{proposition}[Successive restrictions]\label{prop:chain}
+Let $S\subseteq I\subseteq J$ with $|S|\ge2$. If the exponent $t_{I,J}$ of $I$ in $J$ is positive, normalize the restriction to obtain $F_I$. Then
+\[
+ t_{S,J}=t_{S,I}\,t_{I,J}.
+\]
+Normalizing along either route gives the same character on $S$ whenever $t_{S,J}>0$. If $t_{I,J}=0$, the whole restriction to nonzero tensors on $S$ is one.
+\end{proposition}
+\begin{proof}
+Evaluate $F_J\circ i_{IJ}\circ i_{SI}$ first on $\Delta_S(2)$ and then on an arbitrary nonzero tensor, using Theorem~\ref{thm:padding} twice. When $t_{I,J}=0$ the first restriction already loses every distinction between nonzero tensors.
+\end{proof}
+
+For a concrete check, a power of an ordinary spectral point on the full set of sites satisfies $F_J(U\oplus_J V)^t=(F_J(U)+F_J(V))^t$. It fails ordinary additivity for $0<t<1$ already on two units. In contrast, the power $1/t$ in Theorem~\ref{thm:padding} exactly compensates the effect of padding.
+
+For $t>0$ the map $a\mapsto a^{1/t}$ identifies $(\Rp,+_t,\cdot)$ with the ordinary nonnegative semiring. This proves associativity and distributivity. At $t=0$ they follow from the order on $\Rp$. The identity
+\begin{equation}\label{eq:frob}
+ (a+_t b)^\lambda=a^\lambda+_{\lambda t} b^\lambda\qquad(\lambda>0)
+\end{equation}
+follows by substitution, also at $t=0$. Thus the ratios in Proposition~\ref{prop:chain} act by the change of temperature in the lifted Frobenius law.
+
+\subsection{The geometric input}
+
+A compatible price system on a metric space assigns a real value $H(T;x)$ to a nonzero tensor with legs placed at points $x_j$. Legs at the same site are grouped. Inserting a one-dimensional leg has no effect, tensor products add prices, and a binary wire between distinct sites has price their distance. On a finite set $J$ of positive diameter, the normalization in \cite{euclidean} is
+\[
+ H(U;x)=\delta(J)\log_2 F_J(U),\qquad
+ \delta(J)=H(\Delta_J(2);x).
+\]
+A spectral flat is a full $\RR^d$ with such prices on all finite placements. At one site every nonzero tensor is equivalent to a scalar and has price zero.
+
+\begin{inputthm}[Euclidean spectral prices {\cite[Theorems 1.1 and 5.3]{euclidean}}]\label{in:mean}
+On a full Euclidean spectral flat the scale on each nonempty finite set $A$ is
+\[
+ W(A)=\sqrt{2\pi}\,\EE\max_{x\in A}\langle g,x\rangle ,
+\]
+where $g$ is a standard Gaussian vector in a finite-dimensional subspace containing $A$. For any field there is a compatible choice on a real Hilbert space, homogeneous under common dilations and invariant under isometries.
+\end{inputthm}
+
+We use the conclusion about the diagonal only where the full-flat hypothesis holds. The existence of a single spectral point on a finite set, taken alone, does not impose this scale.
+
+\begin{corollary}\label{cor:width}
+For $S\subseteq J$ of positive width in such a flat,
+\[
+ t_{S,J}=\frac{W(S)}{W(J)},\qquad
+ F_J(i_{SJ}U)=F_S(U)^{W(S)/W(J)} .
+\]
+This evaluation preserves ordinary addition on $S$ precisely when $\conv S=\conv J$.
+\end{corollary}
+\begin{proof}
+Price compatibility on $\Delta_S(2)$ and on $U$ gives the formulas. Ordinary additivity on two units forces $2^t=2$, and conversely $t=1$ suffices. For a finite set $A$ the function $h_A(u)=\max_{x\in A}\langle u,x\rangle$ equals the support function of its convex hull. If $z\in J\setminus\conv S$, let $x_0$ be a nearest point of $\conv S$ to $z$. Minimizing along each segment from $x_0$ in the hull gives $\langle z-x_0,x-x_0\rangle\le0$ for all $x\in\conv S$. Hence $h_J>h_S$ in direction $z-x_0$ and, by continuity, in a nonempty open set. Everywhere else $h_J\ge h_S$. The Gaussian measure gives positive mass to that open set. The converse follows from equality of support functions.
+\end{proof}
+
+\subsection{The normalization on a line and in a plane}
+
+Translation changes the Gaussian maximum by a centered linear form. Thus $W$ is translation invariant. For a segment based at zero the maximum is the positive part of a centered normal variable of standard deviation equal to its length. Its mean is the length divided by $\sqrt{2\pi}$. This proves the claimed distance normalization.
+
+In a plane write $g=R u(\theta)$ with direction uniform and $\EE R=\sqrt{\pi/2}$. Then
+\[
+ W(A)=\tfrac12\int_0^{2\pi}h_A(u(\theta))\,d\theta.
+\]
+For a convex polygon $K$ with cyclic edge vectors $e_j$, projection of its boundary onto the line of direction $u$ traverses the projected interval twice. Hence
+$2(h_K(u)+h_K(-u))=\sum_j|\langle e_j,u\rangle|$.
+Integration over a half-turn, using $\int_0^\pi|\langle e,u(\theta)\rangle|d\theta=2\|e\|$, proves $W(K)=\operatorname{perimeter}(K)/2$.
+
+For an equilateral unit triangle $J$ and an edge $S$ the ratio is $2/3$. A matrix of rank $r$ on the edge is equivalent by row and column operations to $\Delta_S(r)$ with possible unused coordinates. Its padded value is $r^{2/3}$. Two rank-one summands therefore give $2^{2/3}$ when summed on the edge and $2$ when summed on the triangle. More generally every $0<t<1$ is realized by $S=\{0,1\}$ and $J=\{0,1,1/t\}$ on a line. The case $t=1$ is obtained by adding a point inside the segment.
+
+\section{Spatial dilation and the fixed functions}
+
+A change of the active sites and a dilation of all positions both change a parameter in the same scalar formula. They act on different data. For a fixed placement of width one in the homogeneous system of Theorem~\ref{in:mean} let
+\[
+ f_U(r)=2^{H(U;rx)}\quad(r>0), \qquad f_U(0)=1
+\]
+for nonzero $U$, and set $f_0=0$ identically. On functions of $r$ take pointwise multiplication and the addition $+_r$ at each $r$. Connes's lifted action \cite[Propositions 7.3--7.5]{witt} is
+\[
+ (\alpha_\lambda f)(r)=f(r/\lambda)^\lambda .
+\]
+
+\begin{proposition}\label{prop:fixed}
+The map $U\mapsto f_U$ is a semiring homomorphism for addition on the full fixed set of sites. Its image is fixed by $\alpha_\lambda$ for every $\lambda>0$. Among continuous strictly positive functions, the common fixed functions are exactly $r\mapsto b^r$ for $b>0$. In particular the logarithmic right derivative at zero recovers the price.
+\end{proposition}
+\begin{proof}
+Homogeneity gives $f_U(r)=F_J(U)^r$ because the reference width is one. Formula \eqref{eq:frob} transports ordinary addition to $+_r$, and ordinary multiplication commutes with powers. At zero nonzero sums and products remain nonzero. The fixed-function identity follows by substitution. Conversely in $f(r)=f(r/\lambda)^\lambda$ take $\lambda=r>0$ and use continuity at zero. Finally
+\[
+ \left.\frac{d}{dr}\right|_{0+}\log_2 f_U(r)=\log_2 F_J(U)=H(U;x).
+\]
+\end{proof}
+
+The derivative carries information that the value at zero forgets. If $u=H(U;x)$ and $v=H(V;x)$, then
+\[
+ \left.\frac{d}{dr}\right|_{0+}\log_2(f_U(r)+_r f_V(r))
+ =\log_2(2^u+2^v).
+\]
+Replacing $+_r$ by $\max$ first gives $\max(u,v)$ and loses one bit when $u=v$. This distinction also follows directly from
+$\max(a,b)\le a+_r b\le 2^r\max(a,b)$ on \emph{fixed} nonnegative inputs. The error in the logarithm is of order $r$, precisely the order measured by the derivative.
+
+\section{A semiring that remembers restrictions}
+
+Let $K_J$ be the Grothendieck ring of the additive monoid of $\calT_J$, with multiplication extended by distributivity. Explicitly one takes pairs $(A,B)$ representing a formal difference. The equality $(A,B)\sim(C,D)$ means $A\oplus D\oplus E=B\oplus C\oplus E$ in $\calT_J$ for some $E$. Write $[A]$ for the image of $(A,0)$. We make no cancellation hypothesis. Define the unital subsemiring
+\begin{equation}\label{eq:positive}
+ P_J=\NN\big[\, [V]-[U]\ \big|\ U\preceq V\,\big]\ \subseteq K_J
+\end{equation}
+with $0\in\NN$. All $[U]$ belong to $P_J$ because $0\preceq U$.
+
+\begin{theorem}[Ordered characters]\label{thm:positive}
+Evaluation induces a natural homeomorphism
+\[
+ \calX_J\simeq \Hom_{\mathrm{SR}}(P_J,\Rp)
+\]
+for the topologies of pointwise convergence. Here morphisms of semirings preserve both zero and one.
+\end{theorem}
+\begin{proof}
+For $F\in\calX_J$ define $\widehat F(A,B)=F(A)-F(B)$. The defining equivalence of pairs shows that this is well-defined. It is the unique ring map $K_J\to\RR$ extending $F$, and it is nonnegative on the generators of \eqref{eq:positive}. Sums and products preserve nonnegativity. Restriction therefore gives a semiring morphism $\psi_F$.
+
+Conversely, from a morphism $\psi$ put $F(U)=\psi([U])$. This is a unital semiring map. For $U\preceq V$ the identity
+\[
+ [U]+([V]-[U])=[V]\qquad\text{in }P_J
+\]
+gives $F(V)-F(U)=\psi([V]-[U])\ge0$. This recovers $\psi$ on the entire generating set, proving both inverse identities. Each coordinate of $\psi_F$ is a polynomial in finitely many differences of evaluations. Each inverse coordinate evaluates a single element $[U]$. Both maps are continuous. In particular possible identifications under group completion cannot remove any real-valued character.
+\end{proof}
+
+\subsection{Passage to pointed sets}
+
+We give the portion of the $\Sphere$-algebra construction needed here. Let $X$ be a finite pointed set with basepoint $*$. For a commutative semiring $R$ define
+$\mathbf H R(X)=R^{X\setminus\{*\}}$ pointed by the zero function. A pointed map $u:X\to Y$ acts by
+\[
+ (u_*f)(y)=\sum_{x\in u^{-1}(y)} f(x),\qquad y\ne *.
+\]
+Empty fibres contribute zero. For $X\wedge Y$, the smash product in which pairs containing a basepoint are collapsed, multiplication sends $(f,g)$ to $(x,y)\mapsto f(x)g(y)$. The unit sends a nonbasepoint to its delta function. Finite summation and distributivity give functoriality and compatibility with multiplication. In this model a morphism is a pointed natural transformation respecting these pairings and the unit.
+
+\begin{proposition}[Connes--Consani full faithfulness in this model]\label{prop:full}
+There is a canonical bijection
+\[
+ \Hom_{\mathrm{SR}}(R,B)\simeq
+ \Hom_{\Sphere\text{-}\mathrm{Alg}}(\mathbf H R,\mathbf H B).
+\]
+In particular $\calX_J$ is the space of $\mathbf H(\Rp)$-valued points of $\mathbf H(P_J)$ in this sense.
+\end{proposition}
+\begin{proof}
+An ordinary morphism acts on each coordinate and respects fibre sums and products. Conversely let a natural transformation have value $f$ on $1_+=\{*,1\}$. The maps $X\to1_+$ that retain a single coordinate force its component at $X$ to apply $f$ coordinatewise. The folding map $\{*,1,2\}\to1_+$ gives $f(a+b)=f(a)+f(b)$. Pointedness gives zero, the unit gives one, and the pairing on $1_+\wedge1_+$ gives multiplication. This proves the bijection of \cite[Proposition 3.5]{gamma}. Apply Theorem~\ref{thm:positive}. Coordinatewise convergence is unchanged by replacing one coordinate by finitely many.
+\end{proof}
+
+
+\section{Boolean reduction and affine geometry}
+
+Let $\Bb=\{0,1\}$ with addition $\max$ and ordinary multiplication. The map $\beta:\Rp\to\Bb$ given by $\beta(a)=\ind_{\{a>0\}}$ preserves both operations. By Lemma~\ref{lem:rank}, $\beta\circ F$ distinguishes only zero from nonzero tensors. On $P_J$ there is an additional family of tests. Set $\bar F=\beta\circ\psi_F$. Then
+\begin{equation}\label{eq:test}
+ \bar F([V]-[U])=0\quad\Longleftrightarrow\quad F(U)=F(V)
+ \qquad(U\preceq V).
+\end{equation}
+This follows by computing the difference over $\RR$ before applying $\beta$. No Boolean subtraction is used.
+
+\begin{theorem}[Hull test]\label{thm:hull}
+Suppose $J$ lies in a Euclidean spectral flat and $W(J)>0$. For a nonempty $A\subseteq J$, let $D_A$ denote the binary diagonal on $A$ padded to $J$. For each $z\in J$,
+\[
+ \boxed{\quad\bar F_J([D_{A\cup\{z\}}]-[D_A])=0
+       \quad\Longleftrightarrow\quad z\in\conv A .\quad}
+\]
+\end{theorem}
+\begin{proof}
+If $z\notin A$, contract the $z$-leg by the functional that sends both basis vectors to one. This gives $D_A\preceq D_{A\cup\{z\}}$, so the element to be tested belongs to $P_J$. For $z\in A$ the difference is zero. By Theorem~\ref{in:mean},
+$F_J(D_A)=2^{W(A)/W(J)}$, including singleton $A$, for which the value is one. Apply \eqref{eq:test}. Equality of the widths is equivalent to membership in the hull by the separating-direction argument in Corollary~\ref{cor:width}.
+\end{proof}
+
+For $A=\{x,y\}$ this is the three-point relation $z\in[x,y]$. With probes available throughout a plane the relation determines exactly the following geometry.
+
+\begin{theorem}[Symmetry group of the hull tests]\label{thm:aff}
+On a complete Euclidean plane equipped with the data of Theorem~\ref{thm:hull} for all finite configurations, the bijections preserving all these particular Boolean tests in both directions are the invertible real affine maps. The bijections preserving all the normalized numerical binary wire evaluations are exactly the similarities.
+\end{theorem}
+\begin{proof}
+Any affine bijection preserves finite convex hulls. Conversely, preserving the three-point tests in both directions preserves segments. Three distinct collinear points are characterized by one lying in the segment joining the other two. Thus lines go onto lines. Disjoint lines in a plane are parallel, so parallelism is preserved.
+
+Compose with an affine bijection so that the resulting map fixes $0,e_1,e_2$. It preserves both coordinate axes and their parallels, hence is $(x,y)\mapsto(f(x),g(y))$ by intersecting a horizontal and a vertical line. It fixes $(1,1)$, so preservation of the diagonal gives $f=g$. The parallel to the diagonal through $(0,b)$ gives $f(x+b)=f(x)+f(b)$. Since betweenness is preserved and $0,1$ are fixed, $f$ is increasing. Additivity and $f(1)=1$ fix the rationals. Monotonicity then fixes every real. Undoing the normalization proves the first assertion.
+
+For the second, the logarithm to base two of the normalized wire between $x$ and $y$ in $J$ is $\|x-y\|/W(J)$. Any two pairs can be compared in the union of their endpoint sets. The quotient of those logarithms gives the ratio of the two distances. Fixing a reference pair shows that a preserving bijection scales every distance by a single factor. Conversely translations, orthogonal maps and positive dilations preserve the ratios by the Gaussian formula. A distance-preserving bijection after removal of the scale is an affine isometry, as also follows from the first assertion and preservation of lengths.
+\end{proof}
+
+Only the tests displayed in Theorem~\ref{thm:hull} enter the first assertion. We make no classification of the symmetries of all Boolean evaluations on $P_J$. Nor does the result characterize permutations of an isolated finite configuration.
+
+\section{Comparisons with other constructions over the field with one element}\label{sec:models}
+
+\subsection{Base extension of the multiplicative monoid}
+
+Forget addition and order in $\calT_J$ and retain the multiplicative monoid $M_J$ with absorbing zero. One operation used in the monoid approach to $\FF_1$ in \cite{fglue} is extension to a ring. Here it yields the contracted monoid ring $\ZZ_0[M_J]$, freely generated additively by symbols $e_T$ for nonzero classes, with $e_0=0$ and $e_T e_U=e_{TU}$.
+
+\begin{proposition}
+The canonical map $\ZZ_0[M_J]\to K_J$ is surjective, with kernel the ideal generated by $e_{U\oplus_J V}-e_U-e_V$. This ideal is nonzero for every $|J|\ge2$.
+\end{proposition}
+\begin{proof}
+The rule $e_T\mapsto[T]$ preserves products, respects zero and kills the stated generators. It is onto because each element of $K_J$ is a difference. In the quotient by the displayed relations the map sending $T$ to the class of $e_T$ is additive as well as multiplicative. It therefore extends by differences to a ring map out of $K_J$. The two composites fix the generating classes in each ring, giving the kernel assertion. Finally $e_{\Delta_J(2)}-2e_1$ is a nonzero element of the free additive group. The two basis elements are distinct since any flattening across a nontrivial cut has rank two on $\Delta_J(2)$ and rank one on the unit.
+\end{proof}
+
+There is a second loss if one stops at $K_J$. A unital map out of the ring sends differences to differences, with no prescribed sign. Theorem~\ref{thm:positive} singles out the necessary nonnegativity conditions. The Boolean semiring $\Bb$ then records vanishing in this positive subsemiring. In the pointed functor description the sphere $\Sphere$ supplies the unit for smash product. For instance on $\{*,1,2\}$ that unit has three elements, while $\mathbf H\Bb$ has four. Thus they already differ on a three-element test object. See \cite{metaph} for the distinction between the Boolean and spherical approaches.
+
+
+\subsection{Support functions and convex semirings}
+For compact convex polytopes let $K\vee L=\conv(K\cup L)$ and use Minkowski addition as multiplication. Adjoin the empty set as zero. For each direction $u$,
+\[
+ h_{K\vee L}(u)=\max\{h_K(u),h_L(u)\},\qquad h_{K+L}(u)=h_K(u)+h_L(u).
+\]
+The first follows by linearity on convex combinations, the second by independent maximization. Directional support functions are therefore characters to the max-plus semiring. They separate distinct compact convex sets by the same nearest-point argument as before. The operations parallel those for the Newton polygons of the arithmetic site \cite[Lemma 6.18]{site}, where a prescribed recession cone also enters.
+
+Integrating the second identity shows that $W$ is additive for Minkowski addition. Two distinct singletons have width zero and their join has positive width. Thus the average does not preserve $\vee$. The hull test works because it compares \emph{nested} sets, for which the difference of support functions has a known sign.
+
+\subsection{The big Witt ring}
+A separate construction attaches a big Witt series to a sequence of spectral points \cite{leblanc}. Over $\RR$ the ghost sequence $g_n(T)=F_n(T)$ determines
+\[
+ B_T(z)=\exp\!\left(\sum_{n\ge1}g_n(T)\frac{z^n}{n}\right)
+ \quad\text{in }1+z\RR[[z]] .
+\]
+Indeed the coefficients of $zB_T'(z)/B_T(z)$ are $g_n(T)$. Direct sum on all sites becomes ordinary multiplication of the series. Tensor product multiplies the corresponding ghost coordinates. This is the defining product of the big Witt ring in characteristic zero.
+
+Take the constant sequence $F_n=F_J$. Then $B_T(z)=(1-z)^{-F_J(T)}$. This is rational exactly when $F_J(T)$ is an integer. To prove necessity note that the logarithmic derivative of a nonzero rational function has integer residues, since a zero or pole contributes its signed order. Here the residue at $z=1$ is $-F_J(T)$. Sufficiency is immediate. The padded edge diagonal on the unit triangle gives the noninteger exponent $2^{2/3}$. Its characteristic-one addition in Theorem~\ref{thm:padding} is well defined even though its constant-ghost series is nonrational. The endomorphism construction of \cite{global} and the deformation in \cite{witt} answer different algebraic questions.
+
+\section{Conclusions}
+
+The shared diagonal is sufficient to determine the law of partial direct sums. The tensor power proof explains the temperature as the weight of the combinatorial multiplicity. On a Euclidean spectral flat the ratio of widths evaluates this weight, and the lifted Frobenius fixes the homogeneous functions obtained by spatial dilation.
+
+The ordered differences in $P_J$ provide the second link. They make it possible to reduce equality of ordered real evaluations to a Boolean test. For diagonals this tests convex-hull membership. On the full plane the hull tests determine affine geometry, while the unreduced wire values determine distance ratios. These claims concern explicitly constructed characters and explicitly stated symmetries. The existence and rigidity of Euclidean spectral flats remain the geometric inputs.
+
+\refstart
+\bibitem{strassen} V. Strassen. \webref{https://doi.org/10.1515/crll.1988.384.102}{The asymptotic spectrum of tensors}. \emph{J. Reine Angew. Math.} \textbf{384} (1988), 102--152.
+\bibitem{euclidean} OpenAI. \Oref{379a}{Euclidean geometry in the asymptotic spectrum of tensors}. 24 November 2026, revision \revision. See \S2.2, Theorems 1.1 and 5.3.
+\bibitem{entropy} A. Connes and C. Consani. \ax{0911.3537}{Characteristic one, entropy and the absolute point}. arXiv:0911.3537. Lemma 2.19 and Theorem 2.20.
+\bibitem{witt} A. Connes. \ax{1009.1769}{The Witt construction in characteristic one and quantization}. arXiv:1009.1769. Lemma 7.1, Propositions 7.3--7.5.
+\bibitem{thermo} M. Marcolli and R. Thorngren. \ax{1108.2874}{Thermodynamic semirings}. arXiv:1108.2874.
+\bibitem{fearly} A. Connes and C. Consani. \ax{0809.2926}{On the notion of geometry over $\FF_1$}. arXiv:0809.2926.
+\bibitem{fglue} A. Connes and C. Consani. \ax{0903.2024}{Schemes over $\FF_1$ and zeta functions}. arXiv:0903.2024, Section 4.
+\bibitem{gamma} A. Connes and C. Consani. \ax{1502.05585}{Absolute algebra and Segal's Gamma sets}. arXiv:1502.05585. Lemma 3.4 and Proposition 3.5.
+\bibitem{affine} A. Connes and C. Consani. \ax{1909.09796}{On absolute algebraic geometry, the affine case}. arXiv:1909.09796.
+\bibitem{metaph} A. Connes and C. Consani. \ax{2307.06748}{On the metaphysics of $\FF_1$}. arXiv:2307.06748.
+\bibitem{site} A. Connes and C. Consani. \ax{1502.05580}{Geometry of the arithmetic site}. arXiv:1502.05580. Section 6, in particular Lemma 6.18.
+\bibitem{leblanc} A.-A. Le Blanc. \webref{https://hexagonmath.org/2612.01557v1}{The e\~ne product, the big Witt ring and the asymptotic spectrum of tensors}. Hexagon 2612.01557v1, 13 December 2026. Comparison with the ghost construction only.
+\bibitem{global} A. Connes and C. Consani. \ax{2004.08879}{Segal's Gamma rings and universal arithmetic}. arXiv:2004.08879.
+\refend
+\end{document}

@@ -1,0 +1,599 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{tikz}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=25.3mm,top=24mm,bottom=24mm,headheight=23pt,headsep=13pt,footskip=29pt]{geometry}
+\usepackage{mathpazo,amsmath,amssymb,amsthm,mathtools}
+\DeclareMathAlphabet{\Black}{U}{msb}{m}{n}
+\usepackage[scaled=.91]{helvet}
+\usepackage{microtype,xcolor,booktabs,array,enumitem,fancyhdr,titlesec,lastpage}
+\definecolor{ink}{HTML}{142C37}
+\definecolor{teal}{HTML}{006964}
+\definecolor{quiet}{HTML}{4A6370}
+\definecolor{linecol}{HTML}{B6D1CD}
+\usepackage[unicode=true,bookmarksopen=true,bookmarksnumbered=true,colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal,pdftitle={Three applications of the work of Alain Connes to recent OpenAI manuscripts},pdfauthor={}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\small\color{quiet}Three applications of the work of Alain Connes}
+\rhead{\sffamily\small\color{teal}14 December 2026}
+\lfoot{\small\sffamily\color{quiet}Tensor spectra and noncommutative geometry \enspace / \enspace II}
+\rfoot{\small\sffamily\color{teal}\thepage\ /\ \pageref*{LastPage}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{linecol}\leaders\hrule height .55pt\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{linecol}\leaders\hrule height .55pt\hfill}}
+\titleformat{\section}{\sffamily\Large\bfseries\color{ink}}{\color{teal}\thesection}{.68em}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{teal}}{\thesubsection}{.7em}{}
+\titlespacing*{\section}{0pt}{2.0ex plus .6ex minus .4ex}{.85ex}
+\titlespacing*{\subsection}{0pt}{1.7ex plus .5ex minus .35ex}{.5ex}
+\newtheoremstyle{study}{6pt plus 2pt minus 1pt}{5pt plus 1pt minus 1pt}{\normalfont}{}{\sffamily\bfseries\color{teal}}{.}{.45em}{}
+\theoremstyle{study}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{inputthm}[theorem]{External theorem}
+\newtheorem{remark}[theorem]{Remark}
+\renewcommand{\proofname}{\sffamily\bfseries Proof}
+\newcommand{\labeltext}[1]{\textbf{\color{teal}#1}}
+\numberwithin{equation}{section}
+\setlist{leftmargin=1.65em,topsep=3pt,itemsep=2.2pt,parsep=0pt}
+\setlength{\parskip}{3.7pt plus .8pt minus .4pt}\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.65em}
+\linespread{1.04}
+\widowpenalty=10000 \clubpenalty=10000 \displaywidowpenalty=10000
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{3pt}
+\raggedbottom
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\TT}{\mathbb T}
+\newcommand{\NN}{\mathbb N}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\Rp}{\mathbb R_{\geq 0}}
+\newcommand{\Bb}{\Black B}
+\newcommand{\Sphere}{\Black S}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\calT}{\mathcal T}
+\newcommand{\calH}{\mathcal H}
+\newcommand{\calX}{\mathcal X}
+\newcommand{\calO}{\mathcal O}
+\newcommand{\wt}{\mathbin{+_{\!t}}}
+\newcommand{\KL}{\operatorname{KL}}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\spec}{\operatorname{sp}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\ct}{C^*_r}
+\newcommand{\Ht}{\operatorname{ht}}
+\newcommand{\e}{\mathrm e}
+\newcommand{\webref}[2]{\href{#1}{\emph{#2}}}
+\newcommand{\ax}[2]{\href{https://arxiv.org/abs/#1}{\emph{#2}}}
+\newcommand{\Oref}[2]{\href{\csname oai#1\endcsname}{\emph{#2}}}
+\newcommand{\revision}{\href{https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1}{\textsf{0a7d702ba75d}}}
+\newcommand{\refstart}{\section*{References}\pdfbookmark[1]{References}{references}\begingroup\small\setlength{\parskip}{4pt}\renewcommand{\section}[2]{}%
+\begin{thebibliography}{99}\setlength{\itemsep}{3.3pt}\setlength{\parskip}{0pt}}
+\newcommand{\refend}{\end{thebibliography}\endgroup}
+\expandafter\def\csname oai207a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-l1-Bass-Conjecture-for-Discrete-Groups-October-5-2026/l1-bass-conjecture.pdf}
+\expandafter\def\csname oai207b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Bass-trace-conjecture-for-complex-group-rings-September-24-2026/The-Bass-trace-conjecture-for-complex-group-rings-September-24-2026.pdf}
+\expandafter\def\csname oai248a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Thompsons-group-F-is-nonamenable-September-23-2026/paper.pdf}
+\expandafter\def\csname oai253a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/An-Infinite-Finitely-Presented-Simple-Amenable-Group-September-23-2026/paper.pdf}
+\expandafter\def\csname oai259a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/A-group-without-fixed-price-October-5-2026/unequal-costs-rank-100-amalgam.pdf}
+\expandafter\def\csname oai270a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-unique-threshold-bound-state-of-the-SU-N-BFSS-model-September-24-2026/paper.pdf}
+\expandafter\def\csname oai280a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Strongly-rational-unitary-vertex-operator-algebras-and-conformal-nets-September-25-2026/paper.pdf}
+\expandafter\def\csname oai285a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/A-Torsion-Free-Counterexample-to-Reduced-Baum-Connes-Injectivity-September-23-2026/paper.pdf}
+\expandafter\def\csname oai285b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/A-Torsion-Free-Counterexample-to-the-Kadison-Kaplansky-Projection-Conjecture-September-23-2026/paper.pdf}
+\expandafter\def\csname oai285c\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/An-Irrational-Trace-Counterexample-to-Reduced-Baum-Connes-September-23-2026/paper.pdf}
+\expandafter\def\csname oai286a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmeticity-of-twisted-finite-correspondences-for-lattices-over-local-fields-September-23-2026/paper.pdf}
+\expandafter\def\csname oai286b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-arithmetic-category-and-stable-recovery-of-lattice-factors-September-23-2026/paper.pdf}
+\expandafter\def\csname oai287a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/An-isomorphism-of-the-free-group-factors-September-23-2026/An-isomorphism-of-the-free-group-factors-September-23-2026.pdf}
+\expandafter\def\csname oai289a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Universal-strong-Kadison-Kastler-stability-September-23-2026/paper.pdf}
+\expandafter\def\csname oai290a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Expected-amenable-subalgebras-preserving-core-commutants-September-23-2026/Expected-amenable-subalgebras-preserving-core-commutants-September-23-2026.pdf}
+\expandafter\def\csname oai290b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Bounded-recovery-for-modular-spectral-averages-September-23-2026/Bounded-recovery-for-modular-spectral-averages-September-23-2026.pdf}
+\expandafter\def\csname oai293a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Invariant-projection-counterexamples-for-every-irrational-rotation-September-27-2026/paper.pdf}
+\expandafter\def\csname oai301a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-trace-cone-classifies-Razak-Jacelon-stabilizations-September-25-2026/The-trace-cone-classifies-Razak-Jacelon-stabilizations-September-25-2026.pdf}
+\expandafter\def\csname oai382b\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf}
+\expandafter\def\csname oai384a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf}
+\expandafter\def\csname oai379a\endcsname{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf}
+\begin{document}
+\color{ink}
+\pdfbookmark[0]{Three applications of the work of Alain Connes to recent OpenAI manuscripts}{title}
+{\sffamily\bfseries\color{teal}\small RESEARCH PAPER \enspace II \par}
+{\sffamily\bfseries\fontsize{22.8}{25.8}\selectfont\color{ink}Three applications of the work of Alain Connes\\ to recent OpenAI manuscripts\par}
+\vspace{2pt}
+\begin{abstract}
+We derive three consequences of recent manuscripts, specifying the external results on which each depends. First, the difference between finite and infinite places in a tensor direct sum gives an exact decomposition of the adelic surplus into child surpluses, Shannon entropy and relative entropies. The entropy term persists for a single geometric functional over all number fields. Second, we construct twists of a product of six congruence groups and classify their nonzero powers up to pullback by automorphisms. Stable recovery then gives opposite factors with a common irreducible subfactor of index nine at the prime three. Third, the $\ell^1$-Bass and projection statements together force a sharp lower bound of $1/4$ on the $\ell^1$ idempotency defect of certain reduced-norm approximants. We also examine how much can be deduced from several other proposed connections.
+\end{abstract}
+
+\section{Introduction}
+
+When can a construction of Connes actually be used in a proof about a different subject? Three examples give different answers. The entropy deformation of addition supplies a scalar identity in arithmetic tensor geometry. The questions in Chapter V of \emph{Noncommutative Geometry} lead to an explicit group-cohomology problem. The use of smooth algebras in cyclic cohomology makes it possible to isolate an obstruction in degree zero.
+
+These examples arose in a comparison of the \href{https://alainconnes.org/publications/}{numbered bibliography of Alain Connes} with the public OpenAI mathematics collection at revision \revision. The accompanying catalogue screened 288 entries against 748 manuscripts in 379 families, counting separate versions. That screening used titles, abstracts and selected texts. The proofs below have a much smaller set of dependencies, identified individually. The results ascribed to the recent manuscripts are hypotheses here. Their use does not certify their proofs or establish priority for the corollaries.
+
+\subsection{Previous work and main results}
+
+Connes and Consani relate entropy to characteristic-one addition \cite{cc,aw}. For placed tensors the required direct-sum laws occur in the adelic comparison theorem \cite{ad}, building on the geometry of the asymptotic spectrum \cite{eu}. Section A10 of \cite{ad} already extracts a square-root saving by moving selected legs, and Section B1 contains an entropy term for a limiting row volume. We consider the full surplus at a fixed placement. Theorem~\ref{surplus} gives the exact remainder and Theorem~\ref{common} carries the saving through the compactness argument of \cite{ded}. The hypotheses here require disjoint blocks at all sites. A calculation for matrices checks both the constant and the normalization.
+
+Connes constructed a factor distinct from its opposite \cite{anti} and established countability of the fundamental group in the rigid setting \cite{count,t}. The subsequent questions concern recovery of the group and the possible amplification scales \cite[Ch.~V, Appendix B.$\varepsilon$]{book}. The lattice manuscripts \cite{lattice} supply precisely the implication needed to convert our cohomological calculation into a classification of factors. Donvil and Vaes \cite{dv} also study twisted factors under the finer distinctions involving finite correspondences. Theorem~\ref{twists} separates two operations in a single explicit family, namely amplification and passage to a finite-index subfactor.
+
+Finally, the Connes--Moscovici proof of the Novikov conjecture for hyperbolic groups uses a dense algebra stable under holomorphic functional calculus \cite{cyclic,cm}. We ask if such an algebra can always be required to lie in the absolutely summable group algebra. Theorem~\ref{barrier} gives a quantitative obstruction assuming two specific inputs from \cite{bass,kk}. The shorter results at the end assess further connections, including some for which the desired inference fails.
+
+\section{The adelic surplus of a direct sum}
+
+\subsection{Definitions and the comparison hypothesis}
+
+A placed tensor has finitely many based legs at points of $\RR^2$. At each point group the legs by tensor product, allowing insertion of a one-dimensional unit. A restriction applies a linear map to each grouped space. In $T=\bigoplus_S T_i$, each summand has its own block at \emph{each} site of a common finite set $S$, including sites where it originally had only a unit. Thus a sum of $k$ units is $D_S(k)=\sum_{j=1}^k\bigotimes_{x\in S}e_j$. Write
+\[
+ W(S)=\frac12\int_0^{2\pi}\max_{x\in S}
+  \langle x,(\cos\theta,\sin\theta)\rangle\,d\theta,\quad
+ L_a(x)=a\log\sum_i \e^{x_i/a}\quad(a>0).
+\]
+Set $L_0(x)=\max_i x_i$. The integral equals the distance for two points by integrating the positive part of a cosine. In Gaussian notation it is $\sqrt{2\pi}\,\EE\max_{x\in S}\langle x,g\rangle$ since the mean standard Gaussian radius is $\sqrt{\pi/2}$. All logarithms are natural. We use $w=W(S)>0$ for the entropy statements.
+
+For a number field $K$, let $n_v=[K_v:\QQ_{v_0}]/[K:\QQ]$ and normalize absolute values by extension from the rational place $v_0$. Write $F_v$ for the Euclidean coefficient norm at infinity and the maximum coefficient norm elsewhere. The sum of the $n_v$ over the infinite places is one. Put $h_K(T)=\sum_v n_v\log F_v(T)$ for nonzero $T$. Comparing with a nonzero entry and applying the product formula gives $h_K(T)\ge0$.
+
+\begin{inputthm}[Part of Theorem A.1 of \cite{ad}]\label{Aone}
+For totally imaginary $K$ take a geometric functional $H$ and, for each $\lambda>0$, laws of functionals $P_v$ at the places of $K$. They are finite on nonzero tensors, have value $-\infty$ at zero, add on products and vary by at most $\sum_j|x_j-y_j|\log r_j$ on moving legs of dimensions $r_j$. The following properties are assumed.
+\begin{enumerate}
+\item $H$ is homogeneous of degree one in the placement and decreases weakly under restrictions. $P_v(c)=\lambda\log |c|_v$ on scalars and $P_v$ decreases weakly under contractions at one site.
+\item On a direct sum over $S$, the combination rule for $H$ is $L_w$. For $P_v$ it is $L_{a_v}$, with $a_v=w+\frac{\lambda}{2}\ind_{v\mid\infty}$.
+\item On nonzero tensors over $K$ we have
+\begin{equation}\label{input}
+ P_v(T)\le H(T)+\lambda\log F_v(T),\qquad
+ G_K(T):=\sum_v n_v\big(\EE P_v(T)-H(T)\big)\ge0 .
+\end{equation}
+\end{enumerate}
+The individual rules hold on the supports of the laws. One $H$ serves all $\lambda$.
+\end{inputthm}
+
+For fixed $T$, the terms in the sum are nonpositive outside a finite set. Thus the assumed lower bound includes convergence. Equivalently, the nonnegative gaps $H+\lambda\log F_v-P_v$ have total weighted expectation at most $\lambda h_K(T)$. Each local value is integrable, since moving all legs to the origin bounds its difference from the prescribed value there. No independence across places is needed.
+
+\subsection{From the Witt law to an equality with remainder}
+
+In logarithmic coordinates the characteristic-one addition of \cite{cc,aw} is $L_a$. Here is the full variational computation. For a probability vector $\rho$ put $\calH(\rho)=-\sum_i\rho_i\log\rho_i$, with $0\log0=0$. For a strictly positive probability vector $q$ write $\KL(\rho\Vert q)=\sum_{\rho_i>0}\rho_i\log(\rho_i/q_i)$.
+
+\begin{lemma}\label{var}
+If $q_i=\exp((x_i-L_a(x))/a)$ with $a>0$, then
+\[
+ L_a(x)=\rho\cdot x+a\calH(\rho)+a\KL(\rho\Vert q).
+\]
+The maximum of the first two terms over $\rho$ is attained uniquely at $q$.
+\end{lemma}
+\begin{proof}
+Normalization is immediate on summing the exponentials. Substitution of $\log q_i$ gives the identity. Applying $-\log u\ge1-u$ to $u=q_i/\rho_i$ on the support of $\rho$ gives $\KL\ge1-\sum_{\rho_i>0}q_i\ge0$. Both equalities require $\rho=q$.
+\end{proof}
+
+Exponentiation at $k=2$ gives the maximum of
+$\e^{a\calH(t,1-t)}X^tY^{1-t}$ over $0\le t\le1$ for $X=\e^{x_1},Y=\e^{x_2}$. This identifies which part of the proof comes from the Witt law. The placement and its arithmetic normalization enter separately through External theorem~\ref{Aone}.
+
+\begin{theorem}[Exact surplus]\label{surplus}
+Suppose $T=\bigoplus_S T_i$ with $k$ nonzero summands. Put $h_i=H(T_i)$, $p_{vi}=P_v(T_i)$ for the same draw of the local functional, and
+\[
+ \mu_i=\exp\frac{h_i-H(T)}{w},\qquad q_{vi}=\exp\frac{p_{vi}-P_v(T)}{a_v}.
+\]
+Then, writing $G=G_K$,
+\begin{equation}\label{eqG}
+ G(T)=\sum_i\mu_iG(T_i)+\frac{\lambda}{2}\calH(\mu)
+       +\sum_v n_va_v\,\EE\KL(\mu\Vert q_v).
+\end{equation}
+Consequently $G(T)\ge(\lambda/2)\calH(\mu)$. Equality holds exactly when each $G(T_i)=0$ and $q_v=\mu$ almost surely at each place.
+\end{theorem}
+\begin{proof}
+The direct-sum rules make both vectors probability vectors. Lemma~\ref{var} evaluated at $\rho=\mu$ gives
+\[
+ P_v(T)-H(T)=\sum_i\mu_i(p_{vi}-h_i)
+       +(a_v-w)\calH(\mu)+a_v\KL(\mu\Vert q_v).
+\]
+Take expectations and sum with weights $n_v$ over finite sets containing the infinite places. The first two surplus expressions converge by \eqref{input}. The entropy term has coefficient $\lambda/2$ because the infinite weights sum to one. The last sum increases and the identity gives its finite limit. Each $\mu_i$ is positive, so vanishing of the excess is equivalent to the two stated conditions.
+\end{proof}
+
+\begin{corollary}[Stability]\label{stab}
+For $R=G(T)-(\lambda/2)\calH(\mu)$ one has
+\[
+ \sum_v n_va_v\,\EE\|q_v-\mu\|_1^2\le2R,\qquad
+ G(T_i)\le R/\mu_i.
+\]
+\end{corollary}
+\begin{proof}
+For probability vectors $p,q$, group the indices into $A=\{i:p_i>q_i\}$ and its complement. Expanding each summand into the logarithm of a block mass ratio and the logarithm of a conditional ratio shows that the divergence drops by a sum of nonnegative conditional divergences. For $p\ne q$ put $x=p(A),y=q(A)$. The binary divergence as a function of $x$ vanishes with its first derivative at $y$, and has second derivative $1/x+1/(1-x)\ge4$. Hence it is at least $2(x-y)^2=\|p-q\|_1^2/2$, including the endpoints by limits. Apply this bound in \eqref{eqG} and retain the individual nonnegative summands.
+\end{proof}
+
+\begin{example}[Sharpness and failure under folding]
+For $D_S(k)$ all summands have value zero. Thus $q_v=\mu$ is uniform and $G(D_S(k))=(\lambda/2)\log k$. If the blocks can overlap, take three scalar entries $1,-1,1$ at the same sites, with trivial legs, and add in the same spaces. The result is a unit with surplus zero. Applying the direct-sum conclusion to the three inputs would give a positive lower bound. The folding maps have lost the common label.
+\end{example}
+
+\section{One geometric functional over all number fields}
+
+\begin{definition}
+For a geometric $H$ over $\overline{\QQ}$, a finite place $v$ of $F\subset\overline{\QQ}$ and a real $\lambda>0$, let $\calX_v(H,\lambda)$ be the set of real-valued functionals on nonzero placed tensors over $F$ satisfying the product, movement, scalar, integral restriction and finite direct-sum rules of External theorem~\ref{Aone}, and the upper bound in \eqref{input} for every such tensor. Set
+\[
+ B_v(T)=\sup_{P\in\calX_v(H,\lambda)} P(T).
+\]
+Integral restriction means that the entries of each map have $v$-absolute value at most one. These are precisely the contractions for the maximum norm, by testing the coordinate vectors and applying the ultrametric inequality.
+\end{definition}
+
+The definition includes the maximum rule for a single point. Joint convexity, when included in the definition as in \cite[\S4]{ded}, follows from the rules by the exterior-power argument given also in Paper III of this series. Alternatively impose the closed convexity inequalities throughout the proof below, using the joint placement lemma of \cite{ded} on the initial witnesses.
+
+\begin{theorem}[Uniform entropy correction]\label{common}
+Assume External theorem~\ref{Aone} over every totally imaginary number field. There is a single geometric $H$ over $\overline{\QQ}$ for which every $\calX_v(H,\lambda)$ is nonempty and the following bound holds for every $F,\lambda$ and every direct-sum presentation over $F$ as in Theorem~\ref{surplus}. In this notation,
+\begin{equation}\label{enhance}
+ \sum_{v\nmid\infty} n_v\big(H(T)-B_v(T)\big)
+ \le \lambda\sum_{v\mid\infty}n_v\log F_v(T)-\frac{\lambda}{2}\calH(\mu).
+\end{equation}
+Only finitely many terms on the left can be negative. For an integral array all are nonnegative. Taking one block gives the uncorrected estimate for any nonzero tensor, allowing an extra trivial leg if necessary.
+\end{theorem}
+\begin{proof}
+\emph{Finite constraints.}
+Fix $F,\lambda,T$, a presentation, and a finite set $A$ of finite places containing those where $F_v(T)>1$. We will impose, with a separate witness $P_v$ for each such constraint and $v\in A$,
+\begin{equation}\label{finite}
+ \frac{\lambda}{2}\calH(\mu)\le
+ \sum_{v\in A}n_v(P_v(T)-H(T))
+       +\lambda\sum_{v\mid\infty} n_v\log F_v(T).
+\end{equation}
+The witnesses must satisfy all the defining rules of $\calX_v(H,\lambda)$, including upper bounds on tensors other than $T$.
+
+\emph{Restriction from a larger field.}
+For a finite list choose a common totally imaginary extension $E$ by taking the compositum and adjoining $\sqrt{-1}$. On tensors over $F$ use $H_E$ and the local laws over $E$. The entropy is computed from the same $H_E$ on the parent and its blocks. If $u\mid v$, then $F_u(T)=F_v(T)$ and $\sum_{u\mid v} n_u=n_v$ by the local degree formula. Integral maps over $F$ at $v$ stay integral at $u$. Each local functional at finite $u$ therefore restricts to an admissible witness relative to $H_E|_F$. For each $v\in A$ choose one restriction with value at $T$ at least $\sum_{u\mid v}(n_u/n_v)\EE P_u(T)$. A bounded random variable cannot lie strictly below its mean everywhere on its support. Apply Theorem~\ref{surplus} over $E$, drop the nonpositive terms outside $A$ at finite places and use the norm bound at infinity. This gives \eqref{finite} for the whole list with these choices. It is important that different constraints can have different witnesses.
+
+\emph{Compactness.}
+Take coordinates for the values of $H$ on all nonzero placed tensors over $\overline{\QQ}$ and for the values of each witness on all nonzero tensors in its field. At coincident sites $H=0$ since one may extract and reconstruct from a nonzero entry by arbitrary linear maps. For a finite local witness, extracting an entry $c$ of maximal norm and reconstructing by the integral column $T/c$ gives the value $\lambda\log F_v$. Moving all legs to the origin gives a closed interval for each coordinate of radius $\sum_j|x_j|\log r_j$ about this prescribed value. Fix the value at zero separately.
+
+The product of these intervals is compact. Every functional rule is a closed constraint on finitely many coordinates, as is each bound in \eqref{finite}, since the width in the entropy expression is fixed and positive. For any finite list of constraints include in $E$ all additional algebraic coefficients of tensors and maps occurring in the list. The restriction argument then satisfies that list. Unmentioned coordinates can be filled from their intervals. The finite intersection property gives the simultaneous $H$ and witnesses. We can include any prescribed $v$ in $A$, which proves nonemptiness. The same compactness argument for fixed $H$ shows that the supremum in $B_v$ is attained.
+
+\emph{Exhaustion.}
+Replace each witness value in \eqref{finite} by its supremum and rearrange. Outside the initial denominator set each added term on the left of \eqref{enhance} is nonnegative by the upper bound. The partial sums are bounded above by its right side, proving convergence and the claim. We never need to assert that a pointwise supremum satisfies a direct-sum rule.
+\end{proof}
+
+\subsection{An independent calculation on matrices}
+
+\begin{proposition}\label{smith}
+Let $A$ be an integer matrix of rank $r>0$ at two sites of distance $w>0$. Let $d_1,\ldots,d_r$ be the nonzero invariant factors, and $D_r$ the positive gcd of its $r$-rowed minors. Then
+\[
+ H(A)=w\log r,\qquad B_p(A)=w\log\sum_{i=1}^r |d_i|_p^{\lambda/w},
+\]
+\[
+ \sum_p (H(A)-B_p(A))\le \frac{\lambda}{r}\log D_r
+ \le\lambda\log\frac{\|A\|_{\rm F}}{\sqrt r}.
+\]
+\end{proposition}
+\begin{proof}
+Unimodular changes are integral both ways. Remove zero rows and columns by projection and padding. Every local functional has the stated value on the remaining diagonal by the scalar and sum rules. Over the field each nonzero diagonal entry can be scaled to one. The arithmetic-geometric mean inequality for the $r$ summands gives $H(A)-B_p(A)\le-(\lambda/r)\sum_i\log |d_i|_p$. Sum over $p$. Unimodular operations preserve the ideal of minors by Cauchy--Binet in both directions. The diagonal yields $D_r=\prod_i|d_i|$. If $\sigma_i$ are the nonzero singular values, the sum of squares of all $r$-rowed minors equals $\prod_i\sigma_i^2$, by applying the Hilbert--Schmidt norm to $\bigwedge^r A$. It is at least $D_r^2$ since there is a nonzero minor. Finally $\prod_i\sigma_i\le(\|A\|_{\rm F}^2/r)^{r/2}$.
+\end{proof}
+
+For the identity matrix both bounds and \eqref{enhance} are equalities. A general change to Smith form can change the archimedean norm. The proof using minors explains why the same numerical correction holds for the original matrix even when its displayed coordinates do not exhibit disjoint blocks.
+
+\begin{remark}[A stronger form]
+Paper III, Section 4, gives a second argument starting from the uncorrected supremum inequality. It constructs probability laws by separation. For a separated presentation the resulting bound improves the right side of \eqref{enhance} by subtracting an additional
+$\frac{\lambda}{2}\sum_{u\mid\infty}n_u\KL(\mu\Vert r_u)$, where $r_{ui}=F_u(T_i)^2/F_u(T)^2$. This extra term can be strict even for $\diag(1,p)$.
+\end{remark}
+
+\section{Twists, opposites and a common subfactor}
+
+\subsection{Definitions and stable recovery}
+
+For a countably infinite group $\Gamma$, a normalized scalar cocycle is a map $\omega\colon\Gamma^2\to\TT$ satisfying
+\[
+ \omega(g,h)\omega(gh,k)=\omega(h,k)\omega(g,hk),\qquad
+ \omega(g,1)=\omega(1,g)=1.
+\]
+A coboundary has the form $b(g)b(h)/b(gh)$ for $b\colon\Gamma\to\TT$. Classes modulo coboundaries are denoted by $[\omega]$. The twisted group von Neumann algebra $M=L_\omega(\Gamma)$ is generated on $\ell^2\Gamma$ by $u_g\delta_h=\omega(g,h)\delta_{gh}$. The cocycle law gives $u_gu_h=\omega(g,h)u_{gh}$.
+
+The vector state of $\delta_1$ is tracial because $\omega(g,g^{-1})=\omega(g^{-1},g)$. Right multiplication by each basis element is unitary and commutes with the left action by associativity. The right orbit spans a dense subspace, proving that $\delta_1$ separates $M$ and that the trace is faithful. The $u_g$ form an orthonormal basis of $L^2(M)$. If $\Gamma$ is ICC, meaning that all nonidentity conjugacy classes are infinite, $M$ is a $\mathrm{II}_1$ factor. Indeed conjugation by $u_h$ permutes the basis up to phases, so any central element has Fourier coefficients of constant modulus on conjugacy classes. Square summability kills every coefficient except the identity. Infinite dimension excludes a finite matrix algebra.
+
+For $s>0$, let $M^s$ be a corner of $M\overline\otimes B(\ell^2)$ cut out by a projection of trace $s$ for $\tau\otimes\Tr$. Its isomorphism class is independent of the projection. The fundamental group is $\{s>0:M^s\simeq M\}$. In $M^\op$ the product is reversed, with the complex vector space unchanged.
+
+\begin{inputthm}[Stable recovery, \cite{lattice}]\label{rec}
+Take an ICC source group $\Gamma$ commensurable with a lattice in a finite nonempty product of noncompact property $(T)$ groups $\mathbf H_i(k_i)^+$. Here $k_i$ is real, complex or a finite extension of $\QQ_p$, $\mathbf H_i$ is connected, adjoint and absolutely simple, and $+$ denotes generation by the unipotent radicals of proper parabolics. For a countably infinite ICC comparison group $\Lambda$ the input is
+\[
+ L_\omega(\Gamma)^s\simeq L_\nu(\Lambda)^t
+ \quad\Longleftrightarrow\quad
+ s=t\ \text{and}\ [\omega]=\alpha^*[\nu]
+ \ \text{for an isomorphism }\alpha\colon\Gamma\to\Lambda .
+\]
+\end{inputthm}
+
+\begin{lemma}\label{opposite}
+For every such twisted algebra, $M^\op\simeq L_{\bar\omega}(\Gamma)$. Under External theorem~\ref{rec}, stable isomorphism with the opposite is equivalent to reversal of the class by a group automorphism, and the scales must coincide.
+\end{lemma}
+\begin{proof}
+Set $v_g=(u_g^*)^\op$. Then $v_gv_h=((u_gu_h)^*)^\op=\overline{\omega(g,h)}v_{gh}$. These generators have canonical trace and their vectors form an orthonormal basis in the opposite trace space. The unitary $\delta_g\mapsto v_g$ intertwines the twisted regular left action with their left action, hence identifies the von Neumann algebras. Apply External theorem~\ref{rec}.
+\end{proof}
+
+
+\subsection{A group-cohomology calculation}
+
+Let $p$ be an odd prime, $G=\ker(\mathrm{SL}_3(\ZZ)\to\mathrm{SL}_3(\FF_p))$ and $\Gamma=G^6$. Put $\chi(g)=g_{12}/p\bmod p$. Indeed if $g=I+pA$ and $h=I+pB$, then $(gh-I)/p=A+B+pAB$. Thus $\chi$ is an additive character onto $\FF_p$, since $I+pmE_{12}$ has value $m$. Define $x_i(g)=\chi(g_i)$ and
+\[
+ E=\{12,13,23,24,35,36\},\qquad
+ \omega(g,h)=\zeta_p^{\sum_{ij\in E} x_i(g)x_j(h)},\qquad
+ \zeta_p=\e^{2\pi i/p}.
+\]
+Orient every edge from the smaller endpoint to the larger. Bilinearity of the exponent gives the cocycle identity by expanding both sides into the same three terms.
+
+\begin{center}
+\begin{minipage}{.49\linewidth}
+\centering
+\begin{tikzpicture}[x=1.2cm,y=1cm,vertex/.style={circle,draw=teal,thick,fill=white,minimum size=18pt,inner sep=0pt,font=\sffamily\bfseries},selected/.style={vertex,fill=teal,text=white}]
+\node[vertex] (one) at (0,1.22) {1};
+\node[selected] (two) at (-1.09,0) {2};
+\node[selected] (three) at (1.09,0) {3};
+\node[vertex] (four) at (-2.32,0) {4};
+\node[vertex] (five) at (2.32,.82) {5};
+\node[vertex] (six) at (2.32,-.82) {6};
+\draw[thick,ink] (one)--(two)--(three)--(one) (two)--(four) (three)--(five) (three)--(six);
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}{.47\linewidth}
+\small\labeltext{Figure 1.} In the graph of the commutator phases, the triangle vertices have distinct degrees. The two shaded vertices meet every edge. These two properties will control the automorphisms and the index, respectively.
+\end{minipage}
+\end{center}
+
+\begin{lemma}\label{perm}
+The group $\Gamma$ satisfies the source hypotheses of External theorem~\ref{rec}. Every automorphism of $\Gamma$ permutes the six copies of $G$ and acts by isomorphisms on the permuted factors.
+\end{lemma}
+\begin{proof}
+We use the classical lattice theorem for $\mathrm{SL}_3(\ZZ)$ and Kazhdan's property $(T)$ for $\mathrm{SL}_3(\RR)$ \cite{bhv,lattice}. Over $\RR$ each invertible $3$-by-$3$ matrix has a unique determinant-one scalar multiple. Thus $\mathrm{SL}_3(\RR)=\mathrm{PGL}_3(\RR)^+$, since elementary matrices generate and are in the indicated unipotent radicals. The congruence kernel has finite index in the lattice. Products give the required lattice in the product of six groups.
+
+Every finite-index subgroup of $G$ contains $I+mpd_{ij}E_{ij}$ for all integers $m$ and a positive $d_{ij}$ for each $i\ne j$, by intersecting with the infinite cyclic root subgroups. A polynomial vanishing there vanishes on the entire real root line. These lines generate $\mathrm{SL}_3(\RR)$, proving Zariski density. If an element of $G$ had a finite conjugacy orbit, its centralizer would have finite index. It would commute with a Zariski dense set and hence with the entire real group. The real center is trivial. This proves ICC for $G$ and then for $\Gamma$.
+
+Project the images of the source factors under an automorphism onto a fixed target factor. These images are normal in $G$, commute pairwise and generate $G$. Their Zariski closures are normal in the real group by density, since normalization of a closed algebraic subgroup is Zariski closed. A nontrivial closure is the entire group, by simplicity of the Lie algebra and triviality of the center (a discrete normal subgroup of a connected group is central). The other images centralize a dense subgroup and so are trivial. Thus each target receives exactly one source. Every source occurs, by injectivity, and the counts agree. Surjectivity and injectivity give the asserted component isomorphisms.
+\end{proof}
+
+\begin{proposition}\label{squares}
+For $b,b'\in\FF_p^\times$, $[\omega^b]=\alpha^*[\omega^{b'}]$ for some $\alpha\in\Aut(\Gamma)$ if and only if $b/b'$ is a square in $\FF_p^\times$.
+\end{proposition}
+\begin{proof}
+On commuting elements $g,h$ the phase $\omega(g,h)/\omega(h,g)$ is unchanged by a coboundary, since its numerator and denominator receive the same multiplier. For elements supported on distinct factors $i<j$, the phase for $\omega^b$ is identically one for a nonedge, and is $\zeta_p^{b\chi(g_i)\chi(h_j)}$ on an edge. In particular it detects the undirected graph. By Lemma~\ref{perm} the induced permutation is a graph automorphism. The degrees $2,3,4$ occur exactly once each and fix $1,2,3$ individually.
+
+For each of those three vertices the kernel of $\chi$ consists exactly of elements whose phase against the entire adjacent factor is trivial. Hence $\chi\circ\alpha_i$ and $\chi$ have the same kernel and are surjective to $\FF_p$. They differ by multiplication by $a_i\in\FF_p^\times$. The fixed triangle preserves the orientations, giving
+\[
+ a_1a_2=a_1a_3=a_2a_3=b/b'.
+\]
+Cancellation forces $a_1=a_2=a_3$, so the ratio is a square.
+
+Conversely, if $b/b'=u^2$, lift $\diag(u,1,u^{-1})$ to $D\in\mathrm{SL}_3(\ZZ)$. Such a lift exists by elementary row reduction over $\FF_p$ and lifting each elementary matrix. In detail the determinant-one diagonal operations are also elementary products since
+$\left(\begin{smallmatrix}0&u\\-u^{-1}&0\end{smallmatrix}\right)
+=(I+uE_{12})(I-u^{-1}E_{21})(I+uE_{12})$
+in two coordinates, and multiplication by the analogous matrix with parameter $-1$ gives $\diag(u,u^{-1})$.
+Conjugation by $D$ preserves $G$ and sends $(g-I)/p$ to its conjugate by $D$. Reduction modulo $p$ scales the $(1,2)$ entry by $u$. Conjugate on all six copies. The cocycles agree after pullback, already before passing to classes.
+\end{proof}
+
+\begin{theorem}[Two stable classes and one common subfactor]\label{twists}
+Assume External theorem~\ref{rec}. Write $M_b=L_{\omega^b}(\Gamma)$ for $b\ne0$. Then $M_b^s\simeq M_{b'}^t$ exactly when $s=t$ and $b/b'$ is a square. Each fundamental group is trivial. If $p\equiv3\bmod4$, taking opposites interchanges the two stable classes. Independently of recovery, all the factors contain copies of a common irreducible subfactor of index $p^2$.
+\end{theorem}
+\begin{proof}
+The first assertions follow from Lemma~\ref{perm}, Proposition~\ref{squares} and External theorem~\ref{rec}. The squaring map on the multiplicative group has kernel $\{\pm1\}$, so there are two classes. By Lemma~\ref{opposite} taking opposites changes $b$ to $-b$. A square root of $-1$ would have order four, impossible when $4\nmid p-1$.
+
+Take $K=\ker x_2\cap\ker x_3$. The two characters are independently surjective, so $[\Gamma:K]=p^2$. Every edge meets vertex $2$ or $3$, and hence $\omega|_{K\times K}=1$. The unitaries of $K$ generate a copy of $L(K)$ with its trace. For any nonidentity $g\in\Gamma$, a finite $K$-conjugacy orbit would give a centralizer of finite index in $K$, and therefore in $\Gamma$, contradicting ICC. The Fourier modulus argument now gives $L(K)'\cap M_b=\CC$ and also factoriality of $L(K)$. For representatives of the cosets $gK$ there is an orthogonal right-module decomposition
+\[
+ L^2(M_b)=\bigoplus_{gK\in\Gamma/K}u_g L^2(L(K)).
+\]
+Indeed each summand has as basis the corresponding coset, up to phases. Its right dimension is one by unitary left multiplication. Thus the Jones index, the dimension over $L(K)$, is $p^2$.
+\end{proof}
+
+At $p=3$ this gives index nine. The relative tensor product $L^2(M_1)\otimes_{L(K)} L^2(M_{-1})$ is a bifinite correspondence. As a right module it is nine copies of the standard right module by the displayed decomposition, and the left calculation uses left modules in the other factor. Thus stable nonisomorphism here coexists with finite correspondences. No recovery theorem for all ICC property $(T)$ groups follows.
+
+\section{Absolute summability and spectral separation}
+
+\subsection{Two external assumptions}
+
+For a discrete group $\Gamma$ put $A=\ell^1(\Gamma)$ with convolution and $f^*(g)=\overline{f(g^{-1})}$. Left convolution gives a unital inclusion in $B=\ct(\Gamma)$, the reduced operator-norm closure of the finite sums of left translations. Indeed $\|\lambda(f)\|_r\le\|f\|_1$ by the triangle inequality and $\lambda(f)\delta_1=f$ shows injectivity. Write $\tau(f)=f(1)$ for the canonical trace and $\varepsilon(f)=\sum_g f(g)$ for the augmentation on $A$. The latter is a character by absolute summability. The former extends to a faithful trace on $B$, as is seen using right translations.
+
+\begin{inputthm}[The assumptions used in this section]\label{inputsB}
+\begin{enumerate}
+\item By the $\ell^1$-Bass statement of \cite{bass}, for $e^2=e\in M_n(A)$ the Hattori--Stallings class sum
+$\sum_{g\in C}\sum_i e_{ii}(g)$ vanishes for every conjugacy class $C$ of infinite-order elements.
+\item The projection manuscript of \cite{kk} supplies a torsion-free discrete group $\Gamma$ and a scalar projection $p\in B$ satisfying $0<\tau(p)<1/2$.
+\end{enumerate}
+\end{inputthm}
+
+Only the full Banach algebra statement in part 1 suffices for the argument below. Its algebraic group-ring analogue alone would leave the Riesz idempotent untreated. Part 2 is a separate assertion from injectivity of assembly and from the existence of an irrational matrix trace.
+
+\begin{lemma}[Trace obstruction]\label{trace}
+Under part 1, for torsion-free $\Gamma$ every idempotent $e\in M_n(A)$ satisfies
+\[
+ (\Tr_n\otimes\tau)(e)=\Tr_n(\varepsilon(e))\in\ZZ.
+\]
+Here $\Tr_n$ is unnormalized. Consequently the image of $K_0(A)\to K_0(B)$ pairs integrally with $\tau$.
+\end{lemma}
+\begin{proof}
+Absolute summability permits grouping the augmentation trace by conjugacy classes. All classes except the identity class vanish by part 1. This leaves the coefficient trace. The complex idempotent $\varepsilon(e)$ is diagonalizable with eigenvalues zero and one, so its trace is its rank. The trace is additive on block sums and invariant under stable equivalence by cyclicity. Taking differences proves the $K_0$ assertion.
+\end{proof}
+
+\begin{proposition}
+Under the same assumptions, every $a\in A$ has connected spectrum in $A$.
+\end{proposition}
+\begin{proof}
+First let $e\in A$ be a scalar idempotent. In a faithful representation of $B$ its range is closed. In the decomposition into the range and its orthogonal complement the block form is $\left(\begin{smallmatrix}1&b\\0&0\end{smallmatrix}\right)$. Hence $ee^*$ has spectrum in $\{0\}\cup[1,\infty)$ and its range projection $q$ belongs to $B$ by continuous functional calculus. Since $qe=e$ and $eq=q$, traciality gives $\tau(q)=\tau(e)$. The integer trace and faithfulness imply $q=0$ or $1$, forcing $e=0$ or $1$. A disconnected compact spectrum has a partition into two nonempty relatively clopen sets. The function equal to one near one piece and zero near the other is holomorphic on their disjoint neighborhoods. Functional calculus in $A$ and spectral mapping would give an idempotent having both spectral values, a contradiction.
+\end{proof}
+
+\begin{theorem}[Sharp uniform defect]\label{barrier}
+Use both assumptions in External theorem~\ref{inputsB}. For every $a\in A$ with $\eta=\|a-p\|_r<1/2$, there is $y\in\RR$ such that $z=1/2+iy$ belongs to $\spec_A(a)$ and
+\[
+ \|(z-a)^{-1}\|_r\le(1/2-\eta)^{-1},\qquad
+ \|a^2-a\|_1\ge 1/4+y^2 .
+\]
+This holds without self-adjointness of $a$. The constant $1/4$ is the infimum of the defect, even on finite sums, when $\eta$ can vary below $1/2$.
+\end{theorem}
+\begin{proof}
+For $a_t=p+t(a-p)$ and $z\notin\{0,1\}$ one has
+\[
+ (z-p)^{-1}=z^{-1}(1-p)+(z-1)^{-1}p .
+\]
+Its norm is the reciprocal of the distance to $\{0,1\}$. Factoring $z-a_t$ and using the Neumann series places the reduced spectrum in the two closed discs of radius $t\eta$ and gives the stated inverse bound on the separating line. A fixed rectangle to the right of that line enclosing the right disc with its left edge on the line defines a norm-continuous Riesz idempotent
+\[
+ e_t=\frac{1}{2\pi i}\int_{\partial R}(z-a_t)^{-1}\,dz\ \in B,\qquad e_0=p .
+\]
+Nearby idempotents $e,f$ are similar by $u=fe+(1-f)(1-e)$, since $ue=fu$ and $u$ tends to $1$ as $f\to e$. Thus the trace is locally constant and $\tau(e_1)=\tau(p)$.
+
+If the $A$-spectrum of $a$ missed the separating line, enlarge the other sides of the rectangle beyond $\|a\|_1+2$. The same contour integral then belongs to $A$ and maps to $e_1$ in $B$ by compatibility of inverses and continuity of the inclusion. Lemma~\ref{trace} contradicts its trace. Hence some $z=1/2+iy$ lies in the $A$-spectrum. Polynomial spectral mapping gives $\|a^2-a\|_1\ge |z^2-z|=1/4+y^2$.
+
+Finally take a finite sum $b$ with $\|b-p\|_r<1/2$, using density. For $0<t<1$ put $c_t=(1-t)1/2+tb$, where $1$ denotes the identity. Then
+$\|c_t-p\|_r\le(1-t)/2+t\|b-p\|_r<1/2$.
+In $A$, $c_t^2-c_t\to-1/4$ times the identity, proving the infimum assertion.
+\end{proof}
+
+\begin{corollary}
+Under the two assumptions, $[p]$ is missed by $K_0(A)\to K_0(B)$. No reduced-norm dense unital subalgebra of $B$ contained in $A$ is stable under holomorphic functional calculus in $B$.
+\end{corollary}
+\begin{proof}
+The trace excludes $[p]$ by Lemma~\ref{trace}. In such a subalgebra choose a close approximant to $p$. The function constant on each of the two separated spectral neighborhoods, with values zero and one respectively, would produce $e_1$ in that subalgebra, again contradicting its trace.
+\end{proof}
+
+The obstruction is already a degree-zero cyclic pairing. It concerns a specific containment in $\ell^1(\Gamma)$. Smooth algebras with other Fourier decay conditions remain possible. In particular the argument has no implication against the hyperbolic-group theorem of \cite{cm}.
+
+
+\section{Further consequences in operator algebras}
+
+\subsection{The choice of state in a continuous core}
+
+Let $N\subset M$ be an inclusion of von Neumann algebras with separable preduals, and $\phi,\psi$ faithful normal states on $M$. The continuous core for $\phi$ is $c_\phi(M)=M\rtimes_{\sigma^\phi}\RR$. In the expected-inclusion problem of \cite{core}, one seeks an expected amenable $P\subset N$ with
+\begin{equation}\label{cores}
+ P'\cap c_\phi(M)=N'\cap c_\phi(M).
+\end{equation}
+An expected subalgebra here has a faithful normal conditional expectation onto it. The proposition addresses the dependence on the state, leaving the existence of $P$ to that manuscript.
+
+\begin{proposition}
+For fixed $P\subset N\subset M$, condition \eqref{cores} is independent of the faithful normal state used to form the core.
+\end{proposition}
+\begin{proof}
+Use Connes's Radon--Nikodym theorem \cite{radon} with $u_t=[D\psi:D\phi]_t$. It gives $u_{s+t}=u_s\sigma_s^\phi(u_t)$ and $\sigma_t^\psi=\Ad u_t\circ\sigma_t^\phi$. In the regular representation on $L^2(\RR,\calH)$, with $M$ acting faithfully and normally on $\calH$, let
+\[
+ (\pi_\phi(x)\xi)(s)=\sigma^\phi_{-s}(x)\xi(s),\qquad
+ (\lambda_\phi(t)\xi)(s)=\xi(s-t).
+\]
+Use the analogous representation for $\psi$. Multiplication by $u_{-s}^*$ is a unitary $U$ carrying $\pi_\psi(x)$ to $\pi_\phi(x)$ under conjugation. On translations the multiplier in $U\lambda_\psi(t)U^*$ is
+$u_{-s}^*u_{t-s}=\sigma_{-s}^\phi(u_t)$.
+Thus the image is $\pi_\phi(u_t)\lambda_\phi(t)$. These elements together with $\pi_\phi(M)$ generate the target core. Conjugation fixes the embedded $M$ pointwise under this identification, hence carries both relative commutants onto their counterparts.
+\end{proof}
+
+A corresponding assertion for modular frequency bands would be false. In $M_2(\CC)$ the trace modular action is trivial, whereas for density $\diag(2/3,1/3)$ it sends $E_{12}$ to $\e^{it\log 2}E_{12}$. A band of radius less than $\log 2$ about zero includes this vector only for the first action. This explains the need for separate estimates in bounded recovery from shrinking bands \cite{core}. The state-change calculation also isolates one input in the stability questions of \cite{more}.
+
+\subsection{Corners, group algebras and actions}
+
+\begin{proposition}
+Assume the isomorphism of the finite-rank nonabelian free group factors asserted in \cite{free}. For $M=L(F_r)$ with $F_r$ free on $2\le r<\infty$ generators, each Connes--Shlyakhtenko number $\beta_n^{(2)}(M)$ is zero or infinite.
+\end{proposition}
+\begin{proof}
+For a projection $q$ of trace $1/2$, the interpolated free group factor compression formula \cite{dyk} identifies $qMq$ with $L(F_{1+4(r-1)})$ in the normalized trace. The assumed isomorphism identifies this with $M$. The compression theorem of \cite[Theorem 2.4]{cs} now yields $\beta_n^{(2)}(M)=4\beta_n^{(2)}(M)$ in the extended nonnegative reals.
+\end{proof}
+
+This leaves two possible values. The preprint \cite{huang} reports infinity in degree one by a separate derivation argument. The group algebra calculation in \cite{cs} gives $\beta_1^{(2)}(\CC F_r)=r-1$. Indeed the Cayley tree has $r$ edge orbits, one vertex orbit, no higher cells and zero zeroth $\ell^2$-Betti number for the infinite group. The passage to the whole factor matters.
+
+Two other checks use the distinction between an action and an algebra. An infinite simple group is ICC. A finite conjugacy orbit would give a homomorphism to a finite symmetric group, necessarily trivial by simplicity and infinitude. The element would then be central, impossible for a nonidentity element since an infinite simple group is nonabelian. Hence the amenable group in \cite{groups}, if constructed as stated, has hyperfinite $\mathrm{II}_1$ factor by amenability and Connes's classification \cite{inj}. Conversely, nonamenability of Thompson's group $F$ would preclude injectivity of $L(F)$. Indeed an expectation from $B(\ell^2 F)$ onto $L(F)$, followed by its trace and restricted to diagonal operators, gives an invariant mean by bimodularity.
+
+For an infinite countable group acting essentially freely and preserving probability, Gaboriau's inequality \cite{gab} gives $\mathrm{cost}\ge1+\beta_1^{(2)}(\Gamma)$. Applied to a sequence of such actions with costs tending to one as in \cite{groups}, it forces $\beta_1^{(2)}(\Gamma)=0$ even if a different action has larger cost.
+
+\section{What the remaining comparisons determine}
+
+\subsection{Archimedean factors, Fourier zeros and a uniform prime test}
+
+The local factors treated in \cite{hodge} encode dimensions of Hodge pieces and the relevant real action. There is a simple obstruction to recovering the relative position of a filtration from such dimensions. On $\QQ^2$ set $F^1_z=\CC(1,z)$, $F^0_z=\CC^2$, $F^2_z=0$ for $\Im z>0$. The lines $F^1_z$ and $\overline{F^1_z}$ are complementary, giving weight-one Hodge structures of type $(1,0)+(0,1)$. The cases $z=i$ and $z=i\sqrt2$ have identical Hodge numbers. A rational basis change sends $i$ to $(c+di)/(a+bi)\in\QQ(i)$, which cannot equal $i\sqrt2$. Thus the dimension data alone cannot supply simultaneous rational comparisons of filtrations as in \cite{ad}.
+
+The trace formula \cite{tracef} and archimedean positivity \cite{arch} likewise concern different data from the prime test of \cite{ded}. In its one-interval criterion the same measurable set $E$ of bounded logarithmic measure is required for every dilation $s$ in an interval $I$. In the notation there the target has the form
+\[
+ \inf_{s\in I}\sum_{\substack{p\ \mathrm{unramified}\\sp/X\in E}}
+ \frac{p-1}{p^2}\log p\,
+ \frac{\ind_C(\mathrm{Frob}_p)}{|C|}
+ \ \ge\ b/d+m^{-1+\xi},\qquad \int_E\frac{du}{u}\le b ,
+\]
+where $C$ is a conjugacy class and $d$ the Galois group order. Pointwise optimization over $E$ would change the quantifiers. Even for a single atom and $I=[1,2]$, each dilation can be covered by a singleton of log measure zero, while a common set containing all dilates must have log measure at least $\log 2$.
+
+The eigenfunction theorem of \cite{four} concerns Fourier transforms. For example, on $[-L/2,L/2]$ the constant kernel $-1$ gives $Af=-\int f$, with a simple lowest eigenvalue $-L$ and constant eigenfunction. Its transform in the $\e^{-izx}$ convention is $2\sin(Lz/2)/z$ up to normalization, with real zeros and arbitrary spacing $2\pi/L$. This satisfies the basic spectral hypotheses while varying the zero set. An identification with a particular completed zeta function would require additional information. Similarly, Theorem~\ref{common} gives a saving at a separated presentation. Its use after folding in a prime argument would require a further estimate, as the unit example shows.
+
+\subsection{Perturbative renormalization and a local anomaly}
+
+The \href{https://github.com/yang-mills-group/submissions}{public gauge-theory submissions} distinguish pure Yang--Mills, QCD and a chiral $\mathrm{SU}(5)$ matter content. Two checks can be stated independently of a construction of their continuum measures.
+
+\begin{proposition}[One subdivergence]
+In a connected graded graph Hopf algebra, let $\gamma$ be primitive and let a graph $\Gamma$ have reduced coproduct $\gamma\otimes\Gamma/\gamma$. Let $\phi$ be a character with Laurent-series values and $R$ projection onto strictly negative powers. In minimal subtraction the counterterm and regular value are
+\[
+ \phi_-(\Gamma)=-R(B),\qquad
+ \phi_+(\Gamma)=(1-R)B,\qquad
+ B=\phi(\Gamma)-R(\phi(\gamma))\phi(\Gamma/\gamma).
+\]
+\end{proposition}
+\begin{proof}
+The Birkhoff factorization in \cite{ck} gives $\phi_+=\phi_-*\phi$. On the primitive element the convolution is $\phi_-(\gamma)+\phi(\gamma)$. Requiring its polar part to vanish and $\phi_-(\gamma)$ to be polar gives $-R\phi(\gamma)$. On $\Gamma$ there is exactly one more term in the convolution, $\phi_-(\gamma)\phi(\Gamma/\gamma)$. Substituting and splitting polar and regular powers proves the formulas.
+\end{proof}
+
+For the cubic invariant of the chiral matter representation $\bigwedge^2\mathbf5\oplus\overline{\mathbf5}$, take a diagonal traceless generator with entries $x_i$. The antisymmetric weights are $x_i+x_j$ for $i<j$. Thus, in dimension $N$,
+\[
+ \sum_{i<j}(x_i+x_j)^3=(N-1)\sum_i x_i^3+
+ 3\sum_i x_i^2\sum_{j\ne i}x_j=(N-4)\sum_i x_i^3 .
+\]
+At $N=5$ the conjugate fundamental contributes $-\sum_i x_i^3$ and the sum vanishes. Diagonalization and polarization give vanishing of the symmetric cubic tensor. This checks the representation coefficient entering the perturbative local anomaly. A local index argument \cite{index} would still require an operator satisfying its analytic hypotheses. Global phases of a measure, reflection positivity and long-time decay are separate issues.
+
+Torus compactification in \cite{torus} introduces extra relations absent from the uncompactified Hamiltonian in \cite{models}. For example the finite-matrix equation $UXU^*=X+cI$ forces $c=0$ upon taking traces. A nonzero translation therefore demands a different representation. In the comparison of conformal nets and vertex algebras in \cite{models} there is instead a direct use of Connes fusion. The unit test is $L^2(M)\otimes_M\calH\simeq\calH$ in standard form. In the finite tracial case $x\otimes\xi\mapsto x\xi$ preserves the defining inner product $\langle\xi,x^*y\eta\rangle$ and has dense range since $1$ acts as the identity. Braiding compatibility requires more than this unit calculation.
+
+\subsection{Regularity and positive masks}
+
+The rotation construction in \cite{more} involves a continuous weight with a unique zero and logarithmic integral $-\infty$. A nonzero real analytic periodic function has finitely many zeros, and near each zero it factors as $(x-x_0)^m g(x)$ with $g(x_0)\ne0$. Thus the logarithm of its modulus is locally integrable. In the smooth rotation algebra of \cite{rot} one can instead take the periodic function $\exp(-1/\sin^2(\pi x))$ with value zero at integers. Its derivatives vanish there because the exponential dominates every inverse power. Its logarithmic integral diverges to $-\infty$ by comparison with $-1/(\pi^2 x^2)$. This verifies the regularity condition alone.
+
+\begin{proposition}[A finite tolerance relation]\label{mask}
+Let $B$ be the zero-one matrix of a reflexive symmetric relation on a finite set. The map $M_B(X)=B\circ X$ given by entrywise multiplication is positive if and only if the relation is transitive. In that case it is completely positive.
+\end{proposition}
+\begin{proof}
+Positivity applied to the all-ones matrix requires $B\ge0$. Failure of transitivity gives a principal block
+$\left(\begin{smallmatrix}1&1&0\\1&1&1\\0&1&1\end{smallmatrix}\right)$.
+The characteristic polynomial is $(x-1)((x-1)^2-2)$, with a negative root. Conversely, for an equivalence relation, $M_B(X)=\sum_C P_C X P_C$ with $P_C$ the diagonal projection onto a class. This representation preserves positivity at every matrix level.
+\end{proof}
+
+For a line of sites the alternative kernel $B_{ij}=(1-|i-j|/(r+1))_+$ is the Gram matrix of normalized indicators of the integer intervals $[i,i+r]$. For any Gram representation, expanding in orthonormal coordinates writes the Schur map as $\sum_\ell D_\ell^*XD_\ell$ with diagonal $D_\ell$, proving complete positivity. The motivation comes from tolerance relations \cite{tolerance} and the use of local windows in \href{https://deploymentsafety.openai.com/gpt-oss/architecture}{gpt-oss}. The proposition tests a symmetric Gram constraint. A directed causal mask with row normalization has different requirements.
+
+\section{Conclusions}
+
+The three main results use different mathematical inputs. The exact surplus needs only the two direct-sum parameters and the product inequality. Its extension to all number fields uses compatible restrictions and compactness. The graph calculation and common subfactor are unconditional, whereas the stable classification of the factors uses recovery. The defect estimate depends on the simultaneous validity of the two group-algebra statements, with the obstruction already visible in the ordinary trace.
+
+These distinctions also fix the scope of the shorter comparisons. The cocycle argument transports relative commutants, the compression calculation excludes finite positive values, and the cubic calculation cancels a local coefficient. None by itself supplies the analytic existence result that motivated it.
+
+
+\refstart
+\bibitem{cc} A. Connes and C. Consani. \ax{0911.3537}{Characteristic one, entropy and the absolute point}. Lemma 2.19 and Theorem 2.20.
+\bibitem{aw} A. Connes. \ax{1009.1769}{The Witt construction in characteristic one and quantization}. Lemma 7.1.
+\bibitem{ad} OpenAI. \Oref{382b}{Adelic comparison for tensors and Hodge filtrations}. Theorems A.1 and H.1, Sections A10 and B1. All OpenAI manuscript links in this bibliography use revision \revision.
+\bibitem{eu} OpenAI. \Oref{379a}{Euclidean geometry in the asymptotic spectrum of tensors}. Theorem 5.3.
+\bibitem{ded} OpenAI. \Oref{384a}{The extended Riemann hypothesis for Dedekind zeta functions}. Section 4, adelic comparison over all number fields, and the one-interval criterion.
+\bibitem{anti} A. Connes. \webref{https://doi.org/10.2307/1970940}{A factor not anti-isomorphic to itself}. Ann. of Math. \textbf{101} (1975), 536--554.
+\bibitem{count} A. Connes. \webref{https://jot.theta.ro/jot/archive/1980-004-001/1980-004-001-008.pdf}{A factor of type $\mathrm{II}_1$ with countable fundamental group}. J. Operator Theory \textbf{4} (1980), 151--153.
+\bibitem{t} A. Connes and V. Jones. \webref{https://doi.org/10.1112/blms/17.1.57}{Property T for von Neumann algebras}. Bull. London Math. Soc. \textbf{17} (1985), 57--62.
+\bibitem{book} A. Connes. \webref{https://alainconnes.org/wp-content/uploads/book94bigpdf.pdf}{Noncommutative Geometry}. Academic Press, 1994. Chapter V, Appendix B, especially B.$\varepsilon$, Problems 1 and 2.
+\bibitem{lattice} OpenAI. \Oref{286a}{Arithmeticity of twisted finite correspondences for lattices over local fields} and \Oref{286b}{The arithmetic category and stable recovery of lattice factors}. See the latter's opening definition and theorem on presentation equivalence and stable canonical recovery.
+\bibitem{dv} M. Donvil and S. Vaes. \ax{2401.06053}{$W^*$-superrigidity for cocycle twisted group von Neumann algebras}. arXiv:2401.06053.
+\bibitem{cyclic} A. Connes. \webref{https://alainconnes.org/wp-content/uploads/noncommutative_differential_geometry.pdf}{Noncommutative differential geometry}. Publ. Math. IHES \textbf{62} (1985), 41--144.
+\bibitem{cm} A. Connes and H. Moscovici. \webref{https://alainconnes.org/wp-content/uploads/novikov-1.pdf}{Cyclic cohomology, the Novikov conjecture and hyperbolic groups}. Topology \textbf{29} (1990), 345--388.
+\bibitem{bass} OpenAI. \Oref{207a}{The $\ell^1$-Bass conjecture for discrete groups}. Compare the different scope of \Oref{207b}{The Bass trace conjecture and the characteristic-zero Kaplansky idempotent conjecture}.
+\bibitem{kk} OpenAI. \Oref{285b}{A torsion-free counterexample to the Kadison--Kaplansky projection conjecture}. Distinct manuscripts in the family concern \Oref{285a}{reduced Baum--Connes injectivity} and \Oref{285c}{an irrational trace}.
+\bibitem{bhv} B. Bekka, P. de la Harpe and A. Valette. \emph{Kazhdan's Property (T)}. Cambridge University Press, 2008. See also A. Borel and Harish-Chandra, Arithmetic subgroups of algebraic groups, Ann. of Math. \textbf{75} (1962), 485--535.
+\bibitem{core} OpenAI. \Oref{290a}{Expected amenable subalgebras preserving core commutants} and \Oref{290b}{Bounded recovery for modular spectral averages}.
+\bibitem{radon} A. Connes. Sur le th\'eor\`eme de Radon--Nikodym pour les poids normaux fid\`eles semi-finis. Bull. Sci. Math. \textbf{97} (1973), 253--258.
+\bibitem{more} OpenAI. \Oref{289a}{Universal strong Kadison--Kastler stability}, \Oref{293a}{Invariant-projection counterexamples for every irrational rotation}, and \Oref{301a}{The trace cone classifies Razak--Jacelon stabilizations}.
+\bibitem{free} OpenAI. \Oref{287a}{An isomorphism of the free group factors}.
+\bibitem{dyk} K. Dykema. \ax{funct-an/9211012}{Interpolated free group factors}. Pacific J. Math. \textbf{163} (1994), 123--135.
+\bibitem{cs} A. Connes and D. Shlyakhtenko. \ax{math/0309343}{$L^2$-homology for von Neumann algebras}. J. Reine Angew. Math. \textbf{586} (2005), 125--168.
+\bibitem{huang} Huang, Kudaybergenov, Sukochev and Yan. \ax{2611.32121}{Algebraic derivations and the first $L^2$-cohomology of free group factors}. arXiv:2611.32121, abstract.
+\bibitem{groups} OpenAI. \Oref{253a}{An infinite finitely presented simple amenable group}, \Oref{248a}{Thompson's group F is nonamenable}, and \Oref{259a}{A group without fixed price}.
+\bibitem{inj} A. Connes. Classification of injective factors. Cases $\mathrm{II}_1$, $\mathrm{II}_\infty$, $\mathrm{III}_\lambda$, $\lambda\ne1$. Ann. of Math. \textbf{104} (1976), 73--115.
+\bibitem{gab} D. Gaboriau. Invariants $\ell^2$ de relations d'\'equivalence et de groupes. Publ. Math. IHES \textbf{95} (2002), 93--150. Corollary 3.23.
+\bibitem{hodge} A. Connes and C. Consani. \webref{https://alainconnes.org/wp-content/uploads/Cyclic-homology-Serre-local-2014.pdf}{Cyclic homology, Serre's local factors and $\lambda$-operations} (2014).
+\bibitem{tracef} A. Connes. \webref{https://alainconnes.org/wp-content/uploads/selecta.ps-2.pdf}{Trace formula in noncommutative geometry and the zeros of the Riemann zeta function} (1999).
+\bibitem{arch} A. Connes and C. Consani. \webref{https://alainconnes.org/wp-content/uploads/Selecta.pdf}{Weil positivity and trace formula, the archimedean place}.
+\bibitem{four} A. Connes and W. D. van Suijlekom. \webref{https://alainconnes.org/wp-content/uploads/quadraticforms-1.pdf}{Quadratic forms, real zeros and echoes of the spectral action} (2026).
+\bibitem{ck} A. Connes and D. Kreimer. Renormalization in quantum field theory and the Riemann--Hilbert problem. \webref{https://alainconnes.org/wp-content/uploads/RH1.pdf}{Part I}, Comm. Math. Phys. \textbf{210} (2000), 249--273, and Part II, \textbf{216} (2001), 215--241.
+\bibitem{index} A. Connes and H. Moscovici. \webref{https://alainconnes.org/wp-content/uploads/localtrace95.ps_.pdf}{The local index formula in noncommutative geometry} (1995).
+\bibitem{torus} A. Connes, M. R. Douglas and A. Schwarz. \webref{https://alainconnes.org/wp-content/uploads/CDS.pdf}{Noncommutative geometry and matrix theory, compactification on tori} (1998).
+\bibitem{models} OpenAI. \Oref{270a}{The unique threshold bound state of the SU(N) BFSS model} and \Oref{280a}{Strongly rational unitary vertex operator algebras and conformal nets}.
+\bibitem{rot} A. Connes. \webref{https://alainconnes.org/wp-content/uploads/notetranslated.pdf}{$C^*$-algebras and differential geometry} (1980).
+\bibitem{tolerance} A. Connes and W. D. van Suijlekom. \webref{https://alainconnes.org/wp-content/uploads/withwalter.pdf}{Spectral truncation in noncommutative geometry and operator systems}, and \webref{https://alainconnes.org/wp-content/uploads/2111.02903-2.pdf}{Tolerance relations and operator systems}.
+\refend
+\end{document}

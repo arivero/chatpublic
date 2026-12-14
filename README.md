@@ -9,6 +9,8 @@ This archive collects AI conversations, research notes and reproducible calculat
 
 ## Discussions
 
+- [Connes and arithmetic tensor geometry](discussions/2026-12-14-connes-tensor-geometry/README.md) collects three papers in their initial and full editions on Witt addition, adelic entropy and the arithmetic of tensor characters, with proofs and reproducible checks.
+
 - [Feynman’s path integral by time-slice decimation](discussions/2026-12-14-feynman-decimation/README.md) revisits the 1998 note, constructs the fixed-endpoint integral and tests when strong convergence requires a positive action scale.
 
 [December review and follow-ups](discussions/2026-12-12-review/README.md) connects composite fermion transitions and the critical Coulomb boundary to the next calculations.
