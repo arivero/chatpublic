@@ -1,0 +1,943 @@
+% Standalone source. Compile twice with pdfLaTeX. Vector graphics are embedded.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=23.5mm,bottom=24mm,headheight=22pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathpazo,microtype,graphicx,booktabs,tabularx,xcolor,fancyhdr}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{183348}
+\definecolor{teal}{HTML}{006C68}
+\definecolor{rust}{HTML}{A74324}
+\definecolor{muted}{HTML}{4F6574}
+\definecolor{light}{HTML}{DFEBEB}
+\definecolor{pale}{HTML}{F0F6F5}
+
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Feynman's path integral by time-slice decimation},pdfauthor={Alejandro Rivero},pdfsubject={Existence, regularity and the action scale}}
+
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\bfseries\color{teal}ALEJANDRO RIVERO}
+\fancyhead[R]{\footnotesize\sffamily\color{muted}MATHEMATICAL PHYSICS\quad / \quad 14 DECEMBER 2026}
+\fancyfoot[L]{\footnotesize\sffamily\color{muted}FEYNMAN'S PATH INTEGRAL BY TIME-SLICE DECIMATION}
+\fancyfoot[R]{\small\sffamily\bfseries\color{teal}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{light}\leaders\hrule height 0.9pt\hfill}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6.3pt plus 0.4pt minus 0.3pt}
+\linespread{1.115}\raggedbottom
+\newcommand{\pagehead}[2]{\clearpage\pdfbookmark[1]{#2}{pg#1}{\sffamily\bfseries\color{teal}\small #1\hspace{9pt}}\hspace{1pt}{\sffamily\bfseries\color{ink}\fontsize{19.4}{22}\selectfont #2}\par\vspace{2pt}}
+\newcommand{\Lip}{\operatorname{Lip}}
+\newcommand{\RR}{\mathcal R}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\bbZ}{\mathbb Z}
+\newcommand{\epsa}{\widetilde\epsilon}
+\newcommand{\st}{\xrightarrow{\mathrm{s}}}
+
+\newcommand{\sub}[1]{\par\addvspace{7pt}{\sffamily\bfseries\large\color{teal}#1}\par\nopagebreak}
+\newcommand{\lab}[1]{\textbf{\textcolor{ink}{#1}}}
+\newcommand{\boxnote}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\par\endgroup}
+\newcommand{\R}{\mathbb R}
+\newcommand{\dd}{\,d}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\refitem}[2]{\par\hypertarget{cite.#1}{}\hangindent=2.8em\hangafter=1\makebox[2.8em][l]{\sffamily\bfseries\color{teal}#1}#2\par}
+\begin{document}
+\color{black!91}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\tv}{\mathrm{TV}}
+\newcommand{\la}{\langle}
+\newcommand{\ra}{\rangle}
+\pdfbookmark[1]{Results}{start}
+
+{\sffamily\bfseries\fontsize{25.5}{30}\selectfont\color{ink}Feynman's path integral\\[2pt]by time-slice decimation\par}
+{\sffamily\Large\color{teal}Existence, regularity and the action scale\par}
+\medskip
+{\large Alejandro Rivero}\hfill{\small\color{muted}Manuscript \quad 14 December 2026}
+\par\smallskip
+\lab{Abstract.} What must be held fixed when alternate positions are integrated out of a discretized mechanical action? We revisit the two parameters of the 1998 note [\hyperlink{cite.R}{R}] for a particle on the line. On a time grid of spacing \(a\), the phase of the rescaled action \(aS_N\) has denominator \(\epsa\). Write \(h=\epsa/a\). Free decimation preserves \(h\) exactly. With a potential, comparison of subdivisions gives a real-time path integral at fixed endpoints, including a class of path observables. We then ask when strong convergence forces the action scale to approach a positive finite value.
+
+For nonconstant bounded potentials with Lipschitz derivative, one prescribed time suffices. For bounded Lipschitz potentials, convergence throughout a time interval to a strongly continuous family suffices. When \(a/h\to0\), the interval result needs only bounded measurability. Two examples isolate the limitations. Periodically joined harmonic wells give reflection at a single time as \(h\to0\). A continuous singular function, H\"older of every order below one, gives a nonconstant unitary multiplication group throughout an interval when the grid misses rapid phase oscillations.
+
+\sub{Which limit is required?}
+Fix \(m>0\). All potentials below are real, time independent and bounded on \(\R\). In the table, necessity means that strong convergence on \(L^2(\R)\), even up to scalar phases, forces \(h_k\to h\in(0,\infty)\). The last three rows assume a nonconstant potential and the interval criteria require a strongly continuous limit.
+\par\smallskip
+{\small\renewcommand{\arraystretch}{1.32}
+\begin{tabularx}{\linewidth}{@{}lXr@{}}
+\toprule
+\lab{Potential} &\lab{Conclusion as the time mesh vanishes}&\lab{Section}\\
+\midrule
+\(L^\infty\) & Strong existence for \(h_k\to h>0\) & 3\\
+\(C_b^{1,1}\) & Locally uniform kernel convergence for \(h_k\to h>0\) & 4--6\\
+\(C_b^{1,1}\) & Necessity at any one fixed \(T>0\) & 7--8\\
+\(W^{1,\infty}\) & Necessity on an interval with a common time grid & 9\\
+\(L^\infty\) & Necessity on that grid if \(a_k/h_k\to0\) & 11--12\\
+\bottomrule
+\end{tabularx}\par}
+\smallskip
+Here \(C_b^{1,1}\) means bounded \(C^1\) functions with bounded Lipschitz derivative. In one dimension these are the canonical representatives of \(W^{2,\infty}\). We use \(h\) in the convention of \(\hbar\).
+\boxnote{\lab{Scope.} The criterion selects a scaling law within a specified family of normalized oscillatory products. Every positive limiting action scale works. The value of Planck's constant remains physical input.}
+\pagehead{01}{From stationary points to a phase}
+The question in [\hyperlink{cite.R}{R}] reverses a familiar construction. Multiplying an amplitude by its conjugate exposes the equations of motion through a difference of actions [\hyperlink{cite.M87}{M87}, \hyperlink{cite.M95}{M95}]. How much of the amplitude can be recovered from stationarity? Consider first a real smooth function \(f\) and a test function \(O\in C_c^\infty(\R)\). For simple roots \(x_j\) of \(f'(x)=p\) on the support, the density of the pushforward of \(|O|^2\,dx\) by \(f'\) is
+\[
+ \int |O(x)|^2\,\delta(f'(x)-p)\,dx
+   =\sum_j \frac{|O(x_j)|^2}{|f''(x_j)|}.
+\]
+It counts stationary points of \(f(x)-px\) with an inverse Hessian weight. Equal counting would require an additional factor \(|f''|\).
+\sub{An exact identity and a weak limit}
+Define \(A_\epsilon(p)=(2\pi\epsilon)^{-1/2}\int O(x)e^{\ii(f(x)-px)/\epsilon}\,dx\). Plancherel and translation give
+\[
+\begin{aligned}
+ \int e^{\ii zp}|A_\epsilon(p)|^2\,dp
+ &=\int O(x+\epsilon z)\overline{O(x)}
+       e^{\ii[f(x+\epsilon z)-f(x)]/\epsilon}\,dx\\
+ &\longrightarrow\int |O(x)|^2 e^{\ii z f'(x)}\,dx .
+\end{aligned}
+\]
+The integrals are bounded by \(\|O\|_2^2\). Fourier inversion against test functions proves the pushforward limit, even at degenerate points in this weak formulation [\hyperlink{cite.LP}{LP}, \hyperlink{cite.GRC}{GRC}]. For a single nondegenerate saddle \(x_*\), stationary phase gives
+\[
+ A_\epsilon(p)=
+ \frac{O(x_*)}{\sqrt{|f''(x_*)|}}\,
+ e^{\ii(f(x_*)-p x_*)/\epsilon+\ii\pi\,\operatorname{sgn}(f''(x_*))/4}
+ +\mathcal O(\epsilon).
+\]
+Its squared modulus gives the density pointwise. With several saddles, the squared amplitude has cross terms. Distinct critical values can produce oscillations and equal values can give persistent interference. There is no general pointwise factorization of the density.
+
+The distinction persists for finitely many path coordinates. The phase \(f=S_N\) gives the doubled expression \(S_N(q^+)-S_N(q^-)\). At fixed \(N\), setting \(q^+=q^-+\epsilon v\) recovers the first variation in the limit. Increasing \(N\) changes the dimension, so this observation alone gives no control over subdivision.
+
+\sub{What the tangent groupoid fixes}
+In a chart \(y=x+\epsilon v\) of the tangent groupoid [\hyperlink{cite.TG}{TG}], the character
+\(C_\epsilon(x,y)=e^{\ii(f(y)-f(x))/\epsilon}\) tends to \(e^{\ii df_x(v)}\). Multiplying by \(e^{\ii(g(y)-g(x))}\) for smooth \(g\) preserves the boundary value and the cocycle law \(C(x,y)C(y,z)=C(x,z)\).
+
+\lab{A conditional uniqueness statement.} Impose in addition \(C_{\epsilon/2}(x,y)=C_\epsilon(x,y)^2\) at fixed \(x,y\), and assume \(C^1\) convergence in \(v\) near zero in the chart. The covector \(\alpha_\epsilon=(\epsilon/\ii)d_yC_\epsilon(x,y)|_{y=x}\) is then unchanged by halving and tends to \(df_x\). Hence it equals \(df_x\) at every scale. Differentiating the cocycle law gives \(d_y C_\epsilon=(\ii/\epsilon) C_\epsilon\,df_y\), which recovers the character above since \(C_\epsilon(x,x)=1\). This additional condition concerns phase resolution at fixed arguments. Time decimation instead integrates over a shared intermediate position.
+\pagehead{02}{Two parameters and one decimation}
+Let \(q_0=y,\ q_N=x,\ a=T/N\). For \(L=m\dot q^2/2-V(q)\), rescale the symmetric discrete action to
+\[
+ a S_N(q)=\sum_{j=1}^N\left[
+ \frac m2(q_j-q_{j-1})^2-\frac{a^2}{2}\big(V(q_j)+V(q_{j-1})\big)\right].
+\]
+The stationary points are unchanged. Where \(V''\) exists the diagonal entries of the interior Hessian become \(2m-a^2 V''(q_j)\). The least eigenvalue of the free Hessian still tends to zero as \(N^{-2}\), so finite-dimensional stationary phase alone gives no uniform proof.
+
+Use the phase \(aS_N/\epsa=S_N/h\), with \(h=\epsa/a\). In the notation of [\hyperlink{cite.R}{R}], \(a=\epsilon'\). The parameter \(\epsa\) has dimensions of action times time. Equation (5) of [\hyperlink{cite.R}{R}] used \(S_N/\epsilon\). The rescaling changes the numerator too. With the free propagator normalization [\hyperlink{cite.D}{D}, \hyperlink{cite.F}{F}], one link is
+\begin{equation}\label{eq:link}
+S_h(a;x,y)=\left(\frac{m}{2\pi\ii ha}\right)^{1/2}
+ \exp\!\left\{\frac{\ii}{h}\left[\frac{m(x-y)^2}{2a}
+                   -\frac a2\big(V(x)+V(y)\big)\right]\right\}.
+\end{equation}
+The root has phase \(-\pi/4\). There is one factor per link. The free interior tridiagonal matrix with diagonal \(2\) and neighbors \(-1\) has determinant \(N\) by its two-term recurrence. The \(N-1\) Gaussian integrations therefore leave the single free factor for duration \(T\).
+
+\par\smallskip\begingroup\centering
+\setlength{\unitlength}{1bp}\footnotesize\sffamily\color{muted}
+\begin{picture}(458,88)
+% Begin graphic decimation
+\put(0,0){\pdfliteral{q
+1 J
+1 j
+.737255 .831373 .839216 RG
+.6 w
+n 10 7 m 192 7 l S
+n 10 7 m 10 20 l S
+n 55 7 m 55 62 l S
+n 100 7 m 100 40 l S
+n 145 7 m 145 16 l S
+n 190 7 m 190 56 l S
+0 .423529 .407843 RG
+1.6 w
+n 10 20 m 55 62 l S
+n 55 62 m 100 40 l S
+n 100 40 m 145 16 l S
+n 145 16 m 190 56 l S
+.094118 .2 .282353 rg
+n
+13 20 m
+13 21.65685 11.65685 23 10 23 c
+8.343146 23 7 21.65685 7 20 c
+7 18.34315 8.343146 17 10 17 c
+11.65685 17 13 18.34315 13 20 c
+f*
+.654902 .262745 .141176 rg
+n
+58 62 m
+58 63.65685 56.65685 65 55 65 c
+53.34315 65 52 63.65685 52 62 c
+52 60.34315 53.34315 59 55 59 c
+56.65685 59 58 60.34315 58 62 c
+f*
+.094118 .2 .282353 rg
+n
+103 40 m
+103 41.65685 101.6569 43 100 43 c
+98.34315 43 97 41.65685 97 40 c
+97 38.34315 98.34315 37 100 37 c
+101.6569 37 103 38.34315 103 40 c
+f*
+.654902 .262745 .141176 rg
+n
+148 16 m
+148 17.65685 146.6569 19 145 19 c
+143.3431 19 142 17.65685 142 16 c
+142 14.34315 143.3431 13 145 13 c
+146.6569 13 148 14.34315 148 16 c
+f*
+.094118 .2 .282353 rg
+n
+193 56 m
+193 57.65685 191.6569 59 190 59 c
+188.3431 59 187 57.65685 187 56 c
+187 54.34315 188.3431 53 190 53 c
+191.6569 53 193 54.34315 193 56 c
+f*
+.737255 .831373 .839216 RG
+.6 w
+n 268 7 m 450 7 l S
+n 268 7 m 268 20 l S
+n 358 7 m 358 40 l S
+n 448 7 m 448 56 l S
+0 .423529 .407843 RG
+1.6 w
+n 268 20 m 358 40 l S
+n 358 40 m 448 56 l S
+.094118 .2 .282353 rg
+n
+271 20 m
+271 21.65685 269.6569 23 268 23 c
+266.3431 23 265 21.65685 265 20 c
+265 18.34315 266.3431 17 268 17 c
+269.6569 17 271 18.34315 271 20 c
+f*
+.094118 .2 .282353 rg
+n
+361 40 m
+361 41.65685 359.6569 43 358 43 c
+356.3431 43 355 41.65685 355 40 c
+355 38.34315 356.3431 37 358 37 c
+359.6569 37 361 38.34315 361 40 c
+f*
+.094118 .2 .282353 rg
+n
+451 56 m
+451 57.65685 449.6569 59 448 59 c
+446.3431 59 445 57.65685 445 56 c
+445 54.34315 446.3431 53 448 53 c
+449.6569 53 451 54.34315 451 56 c
+f*
+.309804 .396078 .454902 RG
+1.25 w
+n 206 35 m 252 35 l S
+n 252 35 m 248 32.6 l S
+n 252 35 m 248 37.4 l S
+Q}}
+% End graphic decimation
+\put(100,81){\makebox(0,0){Four links of duration \(a/2\)}}
+\put(358,81){\makebox(0,0){Two links of duration \(a\)}}
+\put(55,71){\makebox(0,0){\(q_1\)}}
+\put(145,26){\makebox(0,0){\(q_3\)}}
+\put(229,48){\makebox(0,0){\(\int dq_1\,dq_3\)}}
+\end{picture}\par\endgroup
+{\small\color{muted}\lab{Figure 1.} Each eliminated position (rust) couples its two neighbors. Repeating the operation on the retained positions (blue) gives the successive dyadic levels.\par}
+
+\sub{Eliminating the middle position}
+Write \(b=\epsa_{a/2}\). Two fine links give the oscillatory integral
+\[
+ \frac{m}{2\pi\ii b}\int_{\R}\exp\!\left\{\frac{\ii}{b}
+ \left[\frac m2\big((x-u)^2+(u-y)^2\big)
+       -\frac{a^2}{8}\big(V(x)+2V(u)+V(y)\big)\right]\right\}\,du .
+\]
+For \(V=0\), completing the square gives \((m/(4\pi\ii b))^{1/2}e^{\ii m(x-y)^2/(4b)}\).
+Thus exact free matching requires \(\epsa_a=2b\), or \(h_a=h_{a/2}\). For general \(V\), integration retains dependence on \(V(u)\). The error made by replacing this integral by one coarse link is the object to estimate.
+
+Groupoid convolution composes arrows in one fiber. Doubling a time interval and matching its free coefficient is a separate operation. The renormalization question [\hyperlink{cite.WK}{WK}] is whether repeated elimination admits a limit when \(h\) may vary between levels. For the left rule the uniform-grid product differs from the symmetric one by the endpoint phase \(e^{\ii a(V(x)-V(y))/(2h)}\). This phase need not be small when \(h\) vanishes.
+
+\pagehead{03}{An operator limit at positive scale}
+Let \(X\) denote multiplication by position, \(P_h=-\ii h\partial_x\), and set
+\[
+ D_h(t)=e^{\ii ht\partial_x^2/(2m)},\qquad M_h(t)=e^{-\ii tV(X)/h},\qquad
+ S_h(t)=M_h(t/2)D_h(t)M_h(t/2).
+\]
+Fourier transformation gives the free multiplier \(e^{-\ii ht\xi^2/(2m)}\) and the kernel \eqref{eq:link}. Both factors are unitary. Let \(\Delta=\{0=t_0<\cdots<t_N=T\}\), \(a_j=t_j-t_{j-1}\), and \(\eta=\max a_j\). Write \(U_{\Delta,h}=S_h(a_N)\cdots S_h(a_1)\). Throughout, \(h\) may change when the partition changes.
+
+\lab{Theorem 1.} For real \(V\in L^\infty(\R)\), \(\eta_k\to0\) and \(h_k\to h\in(0,\infty)\),
+\begin{equation}\label{eq:strong}
+U_{\Delta_k,h_k} f \longrightarrow U_h(T)f,
+ \qquad U_h(T)=e^{-\ii TH_h/h},\qquad H_h=\frac{P_h^2}{2m}+V(X)
+\end{equation}
+in \(L^2\) for every \(f\in L^2\). The left rule \(D_h(a)M_h(a)\) has the same limit.
+
+\sub{Proof by the interaction picture}
+The bounded real perturbation gives a self-adjoint \(H_h\) on \(H^2\). Put
+\[
+ B_h(t)=D_h(-t)\frac{V(X)}{h}D_h(t),\qquad W_h(t)=D_h(-t)U_h(t).
+\]
+Then \(\ii W_h'=B_h W_h\) in the strong sense, first on \(H^2\) and then by the integral equation on \(L^2\). The generator is bounded uniformly for \(h\) in a compact subinterval of \((0,\infty)\). Joint strong continuity in \((h,t)\) follows directly from the free multiplier.
+
+In the interaction picture the product is the exact evolution for the piecewise constant generator \(B_{h_k}(\sigma_k(t))\). On each link, \(\sigma_k\) takes the left node on the first half and the right node on the second half. Moving the free factors to the left verifies this identity. The left rule uses the left node on the full link. In both cases \(|\sigma_k(t)-t|\le\eta_k\).
+
+Duhamel's formula and unitarity bound the norm of the interaction-picture error on \(f\) by
+\[
+ \int_0^T\!\norm{\big[B_{h_k}(\sigma_k(t))-B_h(t)\big]W_h(t)f}_2\dd t.
+\]
+
+The same integral on \([0,T]\) bounds the error at every grid point. Dominated convergence and strong continuity of \(D_h\), uniform on compact sets of times and vectors, prove \eqref{eq:strong} and convergence uniformly at the nodes. The piecewise constant interpolation also converges uniformly in time on each vector. \(\square\)
+
+\boxnote{Fixed-parameter convergence is classical [\hyperlink{cite.N}{N}, \hyperlink{cite.C}{C}]. The interaction picture allows the parameter to change between grids. A point source lies outside \(L^2\), so strong convergence alone leaves the fixed-endpoint question open.}
+Any finite list of fixed bounded multiplication operators can be inserted at specified grid times. Retain the times in the partitions and telescope the products on the intervening blocks. The next construction allows observations distributed over time.
+
+\pagehead{04}{A direct construction by refinement}
+Assume \(V\in C_b^{1,1}(\R)\), using weak second derivatives, and \(h\) in a compact interval \(J\subset(0,\infty)\). For the polygonal interpolation \(q_\Delta\) of the positions and a finite signed real measure \(\lambda\) on \([0,T]\) with \(\|\lambda\|_{\tv}\le L\), insert
+
+\begin{equation}\label{eq:source}
+F_\lambda(q_\Delta)=\exp\!\left(\ii\int_0^T q_\Delta(t)\,d\lambda(t)\right)
+        =\prod_{j=0}^N e^{\ii c_j q_j},\qquad c_j=\int_0^T \ell_j(t)\,d\lambda(t),
+\end{equation}
+where \(\ell_j\) are the linear nodal hat functions. Thus \(\sum|c_j|\le L\). Write \(U_{\Delta,h}^{\lambda}\) for the corresponding product with multipliers \(e^{\ii c_j X}\) at the nodes, including both endpoints.
+
+\lab{Lemma 2.} For two arbitrary partitions and two scales in \(J\), with constants depending on \(T,m,V,J,L\), the products satisfy
+\begin{equation}\label{eq:refine}
+\begin{aligned}
+ \|(U_{\Delta,h}^{\lambda}-U_{\Delta',h}^{\lambda})f\|_2
+   &\le C(\eta+\eta')\|f\|_{H^1},\\
+ \|(U_{\Delta,h}^{\lambda}-U_{\Delta,h'}^{\lambda})f\|_2
+   &\le C|h-h'|\|f\|_{H^2}.
+\end{aligned}
+\end{equation}
+\lab{Proof.} Products and partial products are bounded uniformly on \(H^1,H^2\). Free factors preserve these norms. For a multiplier \(Q=e^{-\ii b V/h+\ii cX}\), differentiation gives a bound \(1+C r+C r^2\) on either space, \(r=|b|+|c|\). The sum of the \(r\)'s is at most \(T+L\). Moreover
+\begin{equation}\label{eq:commutator}
+\|[D_h(s),Q]f\|_2\le C|s|r\|f\|_{H^1}.
+\end{equation}
+Indeed integrate the commutator with the free generator, using \([\partial_x^2,Q]=2Q'\partial_x+Q''\) and \(r\le T+L\). Density removes the initial smoothness restriction.
+
+Compare a subdivision of one coarse link of length \(a\) with the coarse product. Allocate the source on the link by restricting \(\lambda\) to disjoint half-open cells, assigning the final atom to the last cell. On either grid its total coefficient on this link is the mass of that cell, and all its factors are supported at nodes of the closed link. Move all multipliers to the initial end. The resulting products agree exactly since each has total potential duration \(a\), the same total source and free duration \(a\). By \eqref{eq:commutator} the cost is at most \(Ca(a+|\lambda|(\text{cell}))\|f\|_{H^1}\), since each multiplier crosses at most \(a\) of free evolution. Sum over links and compare through a common refinement. This proves the first bound.
+
+For the second, telescope the individual factors. The free multiplier difference is bounded by \(a|h-h'|\xi^2/(2m)\), and the potential difference in operator norm by \(C|b|\,|h-h'|\). Uniform \(H^2\) stability gives the claim. \(\square\)
+\boxnote{\lab{What dyadic decimation proves.} With no source and fixed \(h\), the one-link comparison costs \(Ca^2\) from \(H^1\) to \(L^2\). For \(N=2^k\) equal links, the cost of the next bisection is at most \(C T^2 2^{-k}\|f\|_{H^1}\). Summability proves existence directly. If \(h_k\to h>0\), compare each whole product at \(h_k\) with the one at \(h\) by the second bound in \eqref{eq:refine}, then use density. Summability of \(|h_{k+1}-h_k|\) is unnecessary.}
+
+\pagehead{05}{From packets to a point source}
+By \eqref{eq:refine}, unitarity and density, \(U_{\Delta_k,h_k}^{\lambda}\) converges strongly when \(\eta_k\to0\) and \(h_k\to h>0\). We now construct its kernel. The central estimate is integrability in the incoming wave number, uniformly over all subdivisions.
+
+\lab{Lemma 3.} Fix \(g\in C_c^\infty(\R)\), \(g(0)=1\), and let \(g_{p,y}(z)=e^{\ii p(z-y)}g(z-y)\). For \(h\in J\), \(\|\lambda\|_{\tv}\le L\), there is a constant independent of \(\Delta,p,x,y\) such that
+\begin{equation}\label{eq:packet}
+|(U_{\Delta,h}^{\lambda}g_{p,y})(x)|
+       \le C\la x-y-hTp/m\ra^{-3/2},\qquad \la u\ra=(1+u^2)^{1/2}.
+\end{equation}
+\lab{Proof.} Remove the plane wave and translate to the free center \(y+htp/m\) at elapsed time \(t\). The free operator then acts on the envelope as \(D_h\), up to a constant phase. This follows by shifting its Fourier multiplier. A nodal multiplier becomes \(Q\) of Lemma 2 evaluated at a translated argument. All derivative bounds are unchanged.
+
+Use \(Z\) for multiplication by the translated coordinate and \(P=-\ii\partial_z\). The envelope \(u\) stays bounded in the weighted norm
+\[
+         \sum_{r+s\le2}\|Z^r P^s u\|_2 .
+\]
+Indeed \(D_h(-a) Z D_h(a)=Z+haP/m\), and \(P\) commutes with \(D_h\). Squaring and using \([P,Z]=-\ii\) gives a factor at most \(1+Ca+Ca^2\) in this norm. A translated multiplier commutes with \(Z\) and costs at most \(1+Cr+Cr^2\) with the multiplier size \(r\) of Lemma 2. Multiply the bounds and use the fixed totals. For example, the mixed term is controlled using \(PZ=ZP-\ii\), and the differentiated multiplier terms use only \(Q\), \(Q'\) and \(Q''\). This argument also bounds the ordinary \(H^2\) norm after removing only the plane wave, since translation preserves that norm.
+
+Localize \(u\) by a smooth cutoff of fixed width equal to one at coordinate \(z\). The resulting function \(v\) satisfies \(\|v\|_2\le C\la z\ra^{-2}\) and \(\|v''\|_2\le C\). The one-dimensional interpolation bound
+\begin{equation}\label{eq:interpolation}
+\|v\|_\infty\le C\|v\|_2^{3/4}\|v''\|_2^{1/4}
+\end{equation}
+follows by splitting the Fourier integral at frequency \(R\), with terms bounded by \(C R^{1/2}\|v\|_2\) and \(C R^{-3/2}\|v''\|_2\), and optimizing. This proves \eqref{eq:packet}. \(\square\)
+
+\sub{Kernel reconstruction}
+For \(A=U_{\Delta,h}^{\lambda}\), define
+\begin{equation}\label{eq:kernel}
+K_A(x,y)=\frac1{2\pi}\int_\R (A g_{p,y})(x)\dd p.
+\end{equation}
+The integral converges absolutely by \eqref{eq:packet}. Continuity of \(y\mapsto g_{p,y}\) in \(H^2\), boundedness of \(A\) there and Sobolev embedding give continuity of the integrand in both endpoints. Dominated convergence applies on compact sets. For a test function \(f\), the vector \(\int g_{p,y} f(y)\,dy\) decays rapidly in \(L^2\) as \(|p|\to\infty\) by integration by parts. Its integral in \(dp/(2\pi)\) equals \(f\) by Fourier inversion. Pairing with another test function and using \eqref{eq:packet} shows that \eqref{eq:kernel} is the distribution kernel of \(A\), independent of \(g\).
+\pagehead{06}{Existence with prescribed endpoints}
+\lab{Theorem 4.} For \(V\in C_b^{1,1}(\R)\) real and the insertions \eqref{eq:source}, the kernels converge to a continuous function \(K_h^\lambda(T;x,y)\). On each compact endpoint set \(E\), uniformly for \(\|\lambda\|_{\tv}\le L\) and \(h,h'\in J\), one has the nonoptimal bound
+\begin{equation}\label{eq:rate}
+\sup_E|K_{U_{\Delta,h'}^\lambda}-K_h^\lambda|
+             \le C_E\left(\eta^{1/6}+|h'-h|^{1/8}\right).
+\end{equation}
+For \(\lambda=0\) this is the Schr\"odinger kernel in \eqref{eq:strong}. All statements apply to the left rule too, with the same limits.
+
+\lab{Proof.} Compare two kernels by \eqref{eq:kernel}, first varying the partition and then varying \(h\). The part \(|p|>R\) is bounded by \(C_E R^{-1/2}\) from \eqref{eq:packet} for sufficiently large \(R\). In the remaining part, demodulate both outputs by the same plane wave. Their difference has bounded \(H^2\) norm by Lemma 3. Its \(L^2\) norm is at most \(C(\eta+\eta')\la p\ra\) for the first comparison and \(C|h-h'|\la p\ra^2\) for the second by \eqref{eq:refine}. Apply \eqref{eq:interpolation} and integrate in \(p\). The interior errors are at most
+\[
+            C(\eta+\eta')^{3/4} R^{7/4},\qquad C|h-h'|^{3/4} R^{5/2}.
+\]
+Choose \(R=(\eta+\eta')^{-1/3}\) and \(R=|h-h'|^{-1/4}\) in the respective bounds for small parameters. The Cauchy criterion proves local uniform convergence and \eqref{eq:rate}. Testing against products of smooth functions identifies the strong operator limit. The comparison in Lemma 2 also compares left and symmetric factors directly, since their collapsed multipliers agree. \(\square\)
+
+\sub{Why this is an oscillatory path integral}
+With \(q_0=y,\ q_N=x\), the result gives the following ordered limit.
+\[
+ K_h^\lambda(T;x,y)=
+ \lim_{\substack{\eta\to0\\ h'\to h}}\lim_{\rho\downarrow0}
+ \int_{\R^{N-1}} F_\lambda(q_\Delta)
+ \prod_{j=1}^N S_{h'}(a_j;q_j,q_{j-1})
+ \prod_{j=1}^{N-1}\big(e^{-\rho q_j^2}\,dq_j\big) .
+\]
+For \(\rho>0\) the integral is absolutely convergent. At fixed \(N\), the cutoffs tend strongly to the identity and their first two derivatives are uniformly bounded for \(0<\rho\le1\), also after translation. Thus Lemma 3 still applies with constants depending on \(N\). Strong convergence and \eqref{eq:interpolation} give pointwise convergence on each packet. By \eqref{eq:packet}, dominated convergence in \eqref{eq:kernel} identifies the inner limit. Theorem 4 gives the outer one.
+
+\boxnote{Atoms give observations at specified times, and \(\lambda(dt)=j(t)\,dt\) gives a time-distributed source. It extends by integration to \(F(q)=\int F_\lambda(q)\,d\nu(\lambda)\) for any finite complex Borel measure on a weak-* ball \(\|\lambda\|_{\tv}\le L\). Finite-grid values are measurable by \eqref{eq:source} and the Gaussian cutoff. Uniform bounds and dominated convergence justify this extension.}
+
+For the free particle the normalized answer is
+\[
+ \frac{K_{h,\mathrm{free}}^\lambda}{K_{h,\mathrm{free}}^0}=\exp\!\left(\ii\int\ell\,d\lambda-
+ \frac{\ii h}{2m}\iint [\min(s,t)-st/T]\,d\lambda(s)d\lambda(t)\right),
+\]
+where \(\ell(t)=y+(x-y)t/T\). Completing the finite Gaussian square gives the nodal Green matrix \(\min(t_i,t_j)-t_it_j/T\). Its bilinear interpolant converges uniformly.
+
+\pagehead{07}{Why a vanishing scale fails}
+\lab{Theorem 5.} Fix any \(T>0\) and a real nonconstant \(V\in C_b^{1,1}(\R)\). Let \(\eta_k\to0\) and \(h_k\to0^+\) at arbitrary relative rates. The products \(U_{\Delta_k,h_k}\) have no strongly convergent subsequence, even after multiplication by arbitrary scalar phases.
+
+\sub{A classical fact at any prescribed time}
+There is a point \(q_0\) for which the solution of \(\dot q=p/m,\ \dot p=-V'(q)\) with \(p(0)=0\) has \(p(T)\ne0\). Reflect coordinates if necessary and choose a component \((a,b)\) of \(\{V'>0\}\). A rest trajectory starting inside moves left and has strictly negative momentum until it reaches the left endpoint. If \(a=-\infty\) the claim follows. If \(b=+\infty\), start farther than \(T^2\|V'\|_\infty/(2m)\) from \(a\). Otherwise the right endpoint \(b\) is an equilibrium. By continuous dependence on initial data, starting just to its left keeps the trajectory away from \(a\) throughout \([0,T]\). This proves the fact without a nondegeneracy assumption.
+
+\sub{Follow a packet through each factor}
+At a potential step of duration \(s\), update the classical center by \(p\gets p-sV'(q)\). At a free step use \(q\gets q+sp/m\). For a normalized state \(u\) define \(d_x=\|(X-q)u\|_2\) and \(d_p=\|(P_h-p)u\|_2\). The exact identities
+\[
+ M_h(-s)P_h M_h(s)=P_h-sV'(X),\qquad
+ D_h(-s)X D_h(s)=X+sP_h/m
+\]
+give \(d_p'\le d_p+s\Lip(V') d_x\) at the kick and \(d_x'\le d_x+(s/m)d_p\) at the drift. The other distance is unchanged at each step. For \(u_k=U_{\Delta_k,h_k}f\) and the final discrete momentum \(p_k\), iteration gives
+\begin{equation}\label{eq:momentum}
+\|(P_{h_k}-p_k)u_k\|_2\le C_T\big(\|(X-q_0)f\|_2+h_k\|f'\|_2\big),\quad
+ C_T=e^{T(\Lip(V')+1/m)} .
+\end{equation}
+Here distances are expressed in fixed units. The classical discrete maps converge to the flow. Indeed, on the bounded region reached in time \(T\), the force is Lipschitz, each step has error \(O(a_j^2)\) by integrating the equations, and stability factors multiply to at most \(C_T\). Hence \(p_k\to p(T)\).
+
+\lab{Contradiction.} Choose one fixed unit vector \(f\in C_c^\infty\) supported so close to \(q_0\) that \(C_T\|(X-q_0)f\|_2<|p(T)|/2\). If a subsequence of \(u_k\), possibly rephased, converged strongly to \(u\), then \(\|u\|_2=1\) and \(P_{h_k}u_k\to0\) distributionally by testing against smooth functions. The left side of \eqref{eq:momentum} would have lower limit at least \(\|p(T)u\|_2=|p(T)|\), by duality. This contradicts \eqref{eq:momentum}. \(\square\)
+
+\boxnote{The same argument tracks the final position. A narrow, fixed initial state can move a macroscopic distance even though the total coefficient of the free Laplacian tends to zero. The potential steps generate wave numbers of order \(1/h\).}
+For example, set \(m=1\) and \(V(q)=1-\cos q\). A particle starting from rest at \(\pi/2\) has \(q(T)=\pi/2-T^2/2+O(T^4)\) and \(p(T)=-T+O(T^3)\). For a sufficiently short fixed \(T>0\), take a packet much narrower than \(T^2\). The position version of \eqref{eq:momentum} puts almost all the final probability away from the initial support as \(h_k,\eta_k\to0\).
+
+\pagehead{08}{The criterion at one prescribed time}
+\sub{A scale tending to infinity}
+By telescoping away the kicks and using \(|e^{\ii z}-1|\le |z|\) for real \(z\),
+\[
+             \|U_{\Delta,h}-D_h(T)\|_{2\to2}\le T\|V\|_\infty/h.
+\]
+The free kernel has modulus \((m/(2\pi hT))^{1/2}\). Pairing on \(L^1\cap L^2\) and using density gives weak convergence to zero as \(h\to\infty\), also after rephasing. Norm preservation excludes a strong limit.
+
+\sub{Two positive accumulation points}
+For \(r>0\) take \(f_n(x)=e^{\ii nx}g(x)\), where \(g\in C_c^\infty\) is a unit vector. Use the same factor identities as in Theorem 5. Refer momentum to \(rn\) and position to \(rnt/m\), the free center. Each kick increases the momentum error by at most \(s\|V'\|_\infty\). Adding all drift errors gives
+\[
+ \|(X-rnT/m)U_{\Delta,r} f_n\|_2
+ \le \|Xg\|_2 + \frac{T}{m}\big(r\|g'\|_2+T\|V'\|_\infty\big).
+\]
+The bound passes to \(U_r(T)\) by \eqref{eq:strong}, first truncating the position weight. For \(r\ne s\), the two predicted centers separate linearly in \(n\). On an interval of radius one third of their separation about the first center, the first state has norm tending to one and the other to zero. Thus \(U_r(T)\) and \(U_s(T)\) are distinct even modulo phase.
+
+\lab{Theorem 6.} For a real nonconstant \(V\in C_b^{1,1}(\R)\), fixed \(T>0\) and \(\eta_k\to0\), the symmetric products converge strongly if and only if \(h_k\to h\in(0,\infty)\). The criterion is unchanged for the left rule or if convergence is required only up to scalar phases.
+
+\lab{Proof.} Extract subsequences in \([0,\infty]\). Theorem 5 and the large-scale estimate exclude the two ends. Distinct interior limits are impossible by \eqref{eq:strong} and the separation argument, extracting convergent subsequences of the scalar phases as needed. Sufficiency is Theorem 1. \(\square\)
+
+\sub{Exceptions and scope}
+\lab{Constant potentials.} For \(V=c\) the product is \(e^{-\ii Tc/h}D_h(T)\). As \(h\downarrow0\), the free part tends strongly to the identity by dominated convergence in Fourier space. Along suitable sequences the whole product can converge to a scalar multiple of the identity.
+
+\lab{Weak limits.} For a nonconstant smooth compactly supported potential and \(f\in C_c^\infty\) supported outside its support, each kick fixes \(f\). Telescoping against the identity yields \(\|(U_{\Delta,h}-I)f\|_2\le hT\|f''\|_2/(2m)\). Thus a universal weak-zero claim at small \(h\) would also be false.
+
+\boxnote{With \(a=T/N\), the criterion reads \(\widetilde\epsilon_N/a\to h\in(0,\infty)\). This is a restriction on a specified family of products in a specified topology. Every positive \(h\) works. Classical stationarity alone supplies neither the numerical value of \(h\) nor the demand for strong quantum evolution.}
+
+\pagehead{09}{The criterion on a time interval}
+A less regular force can still be detected if an entire evolution is observed. Let \(V\in W^{1,\infty}(\R)\) be real, with its bounded Lipschitz representative. Choose a step \(a_k\downarrow0\) and the same \(h_k>0\) at all observation times \(0\le t\le T_0\), where \(T_0>0\). Set
+\[
+ \mathcal P_k(t)=S_{h_k}(a_k)^{\lfloor t/a_k\rfloor}.
+\]
+Each observation uses a prefix of one grid. The theorem concerns this sampling convention. Subdividing each \([0,t]\) separately into \(N_k\) links would change the step with \(t\).
+
+\lab{Theorem 7.} For nonconstant \(V\), there exist phases \(z_k(t)\in\mathbb S^1\) such that \(z_k(t)\mathcal P_k(t)\) converges strongly at every \(t\) to a strongly continuous family if and only if \(h_k\to h\in(0,\infty)\). In that case the unmodified products converge strongly, uniformly on the interval, to \(U_h(t)\). The same holds for the left rule.
+
+\lab{Proof.} Theorem 1 proves sufficiency. At a fixed \(t>0\) the final grid time tends to \(t\). Both the large-scale estimate and separation of positive scales in Section 8 apply unchanged, using only \(\|V'\|_\infty\). It remains to exclude \(h_k\to0\) on a subsequence.
+
+Take \(f\in C_c^\infty\), \(u_k(t)=\mathcal P_k(t)f\) and \(v(t)=\lim z_k(t)u_k(t)\). Weak differentiation of a Lipschitz multiplier gives the exact kick identity in Section 7 on \(H^1\). Hence
+\[
+ \|P_{h_k}u_k(t)\|_2\le h_k\|f'\|_2+T_0\|V'\|_\infty\|f\|_2 .
+\]
+For each \(t\), the rephased momenta converge weakly to zero by testing against smooth compactly supported functions and using this bound. Strong convergence of the states forces their momentum expectations \(p_k(t)=\langle u_k(t),P_{h_k}u_k(t)\rangle\) to vanish in the limit.
+
+\sub{The integrated Ehrenfest identity}
+Write \(b_k(t)=\langle u_k(t),V'u_k(t)\rangle\). A drift leaves momentum unchanged. A kick of length \(s\) changes its expectation by \(-s b_k\), and leaves \(b_k\) unchanged. The symmetric sum is the trapezoidal rule at the nodes. It differs from the left sum by half a step times the difference of the endpoint values. Including the last partial interval gives
+\begin{equation}\label{eq:ehrenfest}
+p_k(t)-p_k(0)=-\int_0^t b_k(s)\,ds+O(a_k\|V'\|_\infty\|f\|_2^2).
+\end{equation}
+The left rule gives the same estimate. By dominated convergence the integral of \(\langle v(s),V'v(s)\rangle\) vanishes for every upper endpoint. Continuity at zero yields \(\langle f,V'f\rangle=0\) for every \(f\), since \(v(0)\) differs from \(f\) only by a phase. Thus \(V'=0\) almost everywhere. Absolute continuity makes \(V\) constant, a contradiction. \(\square\)
+
+\boxnote{\lab{Why a coefficient count is insufficient.} At \(T=Na\) the total kinetic and potential coefficients are \(\tau=N\epsa=Th\) and \(\alpha=Na^2/\epsa=T/h\). Their product is \(T^2\). The limit \(\tau\to0\) controls free propagation on a fixed state. Between successive drifts the kicks change the state, and \eqref{eq:ehrenfest} measures the impulse that a count of the coefficients omits.}
+\pagehead{10}{A continuous singular potential}
+The last step of Theorem 7 uses the fact that a Lipschitz function is recovered by integrating its almost-everywhere derivative. It is instructive to lose just this property. We construct a nonconstant potential with modulus \(O(r\log(e/r))\) for which \(h_k\to0\) gives a nonconstant unitary group on the entire interval.
+
+\sub{Dynamics on an open plateau}
+On any interval where \(V=c\), take \(f\in C_c^\infty\) supported inside that interval. Both endpoint prescriptions satisfy
+\begin{equation}\label{eq:plateau}
+\|(S_h(a)^n-e^{-\ii nac/h})f\|_2
+       \le n\|(D_h(a)-I)f\|_2
+       \le \frac{nah}{2m}\|f''\|_2.
+\end{equation}
+Telescope against the scalar factor, applying the local estimate always to the original \(f\). This avoids any assumption that the free step preserves support. If the plateaus cover almost every point, finite sums of such functions are dense.
+
+\sub{The staircase}
+In \([0,1]\) keep two equal children at opposite ends of each surviving interval. At level \(n\), each of the \(2^n\) intervals has length \(\ell_n=2^{-n}/(n+1)\) and mass \(2^{-n}\). Let \(W\) be the distribution function of the resulting probability measure, extended by constants outside \([0,1]\). It is continuous since there are no atoms. The surviving length \(1/(n+1)\) tends to zero. On the gaps opened at level \(n\ge1\), \(W\) takes the values \((2j+1)2^{-n}\), \(0\le j<2^{n-1}\).
+
+For \(\ell_{n+1}\le r<\ell_n\), an interval of length \(r\) meets at most two level-\(n\) intervals, so the increment of \(W\) is at most \(2^{1-n}\le4(n+2)r\). Since \(n\le\log_2(1/r)\), this proves the claimed modulus. Thus \(W\in C^{0,\alpha}\) for every \(0<\alpha<1\). Its derivative is zero almost everywhere and its total increase is one, excluding Lipschitz continuity.
+
+\par\smallskip\begingroup\centering
+\setlength{\unitlength}{1bp}\footnotesize\sffamily\color{muted}
+\begin{picture}(458,98)
+% Begin graphic staircase
+\put(0,0){\pdfliteral{q
+1 J
+1 j
+.737255 .831373 .839216 RG
+.6 w
+n 24 83 m 195 83 l S
+0 .423529 .407843 RG
+3.8 w
+0 J
+n 24 83 m 195 83 l S
+.737255 .831373 .839216 RG
+.6 w
+n 24 69 m 195 69 l S
+0 .423529 .407843 RG
+3.8 w
+0 J
+n 24 69 m 66.75 69 l S
+n 152.25 69 m 195 69 l S
+.737255 .831373 .839216 RG
+.6 w
+n 24 55 m 195 55 l S
+0 .423529 .407843 RG
+3.8 w
+0 J
+n 24 55 m 38.25 55 l S
+n 52.5 55 m 66.75 55 l S
+n 152.25 55 m 166.5 55 l S
+n 180.75 55 m 195 55 l S
+.737255 .831373 .839216 RG
+.6 w
+n 24 41 m 195 41 l S
+0 .423529 .407843 RG
+3.8 w
+0 J
+n 24 41 m 29.34375 41 l S
+n 32.90625 41 m 38.25 41 l S
+n 52.5 41 m 57.84375 41 l S
+n 61.40625 41 m 66.75 41 l S
+n 152.25 41 m 157.5938 41 l S
+n 161.1562 41 m 166.5 41 l S
+n 180.75 41 m 186.0938 41 l S
+n 189.6562 41 m 195 41 l S
+.737255 .831373 .839216 RG
+.6 w
+n 24 27 m 195 27 l S
+0 .423529 .407843 RG
+3.8 w
+0 J
+n 24 27 m 26.1375 27 l S
+n 27.20625 27 m 29.34375 27 l S
+n 32.90625 27 m 35.04375 27 l S
+n 36.1125 27 m 38.25 27 l S
+n 52.5 27 m 54.6375 27 l S
+n 55.70625 27 m 57.84375 27 l S
+n 61.40625 27 m 63.54375 27 l S
+n 64.6125 27 m 66.75 27 l S
+n 152.25 27 m 154.3875 27 l S
+n 155.4563 27 m 157.5938 27 l S
+n 161.1562 27 m 163.2937 27 l S
+n 164.3625 27 m 166.5 27 l S
+n 180.75 27 m 182.8875 27 l S
+n 183.9563 27 m 186.0938 27 l S
+n 189.6562 27 m 191.7937 27 l S
+n 192.8625 27 m 195 27 l S
+.737255 .831373 .839216 RG
+.6 w
+n 24 13 m 195 13 l S
+0 .423529 .407843 RG
+3.8 w
+0 J
+n 24 13 m 24.89062 13 l S
+n 25.24687 13 m 26.1375 13 l S
+n 27.20625 13 m 28.09688 13 l S
+n 28.45312 13 m 29.34375 13 l S
+n 32.90625 13 m 33.79688 13 l S
+n 34.15312 13 m 35.04375 13 l S
+n 36.1125 13 m 37.00312 13 l S
+n 37.35938 13 m 38.25 13 l S
+n 52.5 13 m 53.39062 13 l S
+n 53.74688 13 m 54.6375 13 l S
+n 55.70625 13 m 56.59688 13 l S
+n 56.95312 13 m 57.84375 13 l S
+n 61.40625 13 m 62.29688 13 l S
+n 62.65313 13 m 63.54375 13 l S
+n 64.6125 13 m 65.50312 13 l S
+n 65.85938 13 m 66.75 13 l S
+n 152.25 13 m 153.1406 13 l S
+n 153.4969 13 m 154.3875 13 l S
+n 155.4563 13 m 156.3469 13 l S
+n 156.7031 13 m 157.5938 13 l S
+n 161.1562 13 m 162.0469 13 l S
+n 162.4031 13 m 163.2937 13 l S
+n 164.3625 13 m 165.2531 13 l S
+n 165.6094 13 m 166.5 13 l S
+n 180.75 13 m 181.6406 13 l S
+n 181.9969 13 m 182.8875 13 l S
+n 183.9563 13 m 184.8469 13 l S
+n 185.2031 13 m 186.0938 13 l S
+n 189.6562 13 m 190.5469 13 l S
+n 190.9031 13 m 191.7937 13 l S
+n 192.8625 13 m 193.7531 13 l S
+n 194.1094 13 m 195 13 l S
+.737255 .831373 .839216 RG
+.6 w
+n 247 12 m 451 12 l S
+n 247 47.5 m 451 47.5 l S
+n 247 83 m 451 83 l S
+n 247 12 m 247 83 l S
+0 .423529 .407843 RG
+1.5 w
+n 247 12 m 247 12 l 247.4554 13.10938 l 247.6071 13.10938 l 248.0625 14.21875 l 248.4875 14.21875 l 248.9429 15.32812 l 249.0946 15.32812 l 249.55 16.4375 l 250.825 16.4375 l 251.2804 17.54688 l 251.4321 17.54688 l 251.8875 18.65625 l 252.3125 18.65625 l 252.7679 19.76562 l 252.9196 19.76562 l 253.375 20.875 l 257.625 20.875 l 258.0804 21.98438 l 258.2321 21.98438 l 258.6875 23.09375 l 259.1125 23.09375 l 259.5679 24.20312 l 259.7196 24.20312 l 260.175 25.3125 l 261.45 25.3125 l 261.9054 26.42188 l 262.0571 26.42188 l 262.5125 27.53125 l 262.9375 27.53125 l 263.3929 28.64062 l 263.5446 28.64062 l 264 29.75 l 281 29.75 l 281.4554 30.85938 l 281.6071 30.85938 l 282.0625 31.96875 l 282.4875 31.96875 l 282.9429 33.07812 l 283.0946 33.07812 l 283.55 34.1875 l 284.825 34.1875 l 285.2804 35.29688 l 285.4321 35.29688 l 285.8875 36.40625 l 286.3125 36.40625 l 286.7679 37.51562 l 286.9196 37.51562 l 287.375 38.625 l 291.625 38.625 l 292.0804 39.73438 l 292.2321 39.73438 l 292.6875 40.84375 l 293.1125 40.84375 l 293.5679 41.95312 l 293.7196 41.95312 l 294.175 43.0625 l 295.45 43.0625 l 295.9054 44.17188 l 296.0571 44.17188 l 296.5125 45.28125 l 296.9375 45.28125 l 297.3929 46.39062 l 297.5446 46.39062 l 298 47.5 l 400 47.5 l 400.4554 48.60938 l 400.6071 48.60938 l 401.0625 49.71875 l 401.4875 49.71875 l 401.9429 50.82812 l 402.0946 50.82812 l 402.55 51.9375 l 403.825 51.9375 l 404.2804 53.04688 l 404.4321 53.04688 l 404.8875 54.15625 l 405.3125 54.15625 l 405.7679 55.26562 l 405.9196 55.26562 l 406.375 56.375 l 410.625 56.375 l 411.0804 57.48438 l 411.2321 57.48438 l 411.6875 58.59375 l 412.1125 58.59375 l 412.5679 59.70312 l 412.7196 59.70312 l 413.175 60.8125 l 414.45 60.8125 l 414.9054 61.92188 l 415.0571 61.92188 l 415.5125 63.03125 l 415.9375 63.03125 l 416.3929 64.14062 l 416.5446 64.14062 l 417 65.25 l 434 65.25 l 434.4554 66.35938 l 434.6071 66.35938 l 435.0625 67.46875 l 435.4875 67.46875 l 435.9429 68.57812 l 436.0946 68.57812 l 436.55 69.6875 l 437.825 69.6875 l 438.2804 70.79688 l 438.4321 70.79688 l 438.8875 71.90625 l 439.3125 71.90625 l 439.7679 73.01562 l 439.9196 73.01562 l 440.375 74.125 l 444.625 74.125 l 445.0804 75.23438 l 445.2321 75.23438 l 445.6875 76.34375 l 446.1125 76.34375 l 446.5679 77.45312 l 446.7196 77.45312 l 447.175 78.5625 l 448.45 78.5625 l 448.9054 79.67188 l 449.0571 79.67188 l 449.5125 80.78125 l 449.9375 80.78125 l 450.3929 81.89062 l 450.5446 81.89062 l 451 83 l
+S
+.654902 .262745 .141176 RG
+2 w
+n 298 47.5 m 400 47.5 l S
+Q}}
+% End graphic staircase
+\put(10,83){\makebox(0,0){\(0\)}}
+\put(10,69){\makebox(0,0){\(1\)}}
+\put(10,55){\makebox(0,0){\(2\)}}
+\put(10,41){\makebox(0,0){\(3\)}}
+\put(10,27){\makebox(0,0){\(4\)}}
+\put(10,13){\makebox(0,0){\(5\)}}
+\put(231,83){\makebox(0,0){\(1\)}}
+\put(231,47){\makebox(0,0){\(1/2\)}}
+\put(231,12){\makebox(0,0){\(0\)}}
+\put(247,3){\makebox(0,0){\(0\)}}
+\put(451,3){\makebox(0,0){\(1\)}}
+\end{picture}\par\endgroup
+{\small\color{muted}\lab{Figure 2.} Surviving intervals at levels 0 through 5 (left) and the piecewise linear approximation to \(W\) at level 6 (right). The central plateau has value \(1/2\).\par}
+
+\lab{Proposition 8.} Let \(V=V_0W\) with \(V_0>0\). Fix \(h_*>0\) and integers \(r_k\to\infty\). For any steps \(a_k\downarrow0\) choose
+\begin{equation}\label{eq:cantor}
+\frac1{h_k}=\frac1{h_*}+\frac{4\pi\,2^{r_k}}{a_k V_0}.
+ \qquad\text{Then}\qquad \mathcal P_k(t)\st e^{-\ii t V(X)/h_*}.
+\end{equation}
+Convergence is uniform for \(0\le t\le T_0\) on each fixed vector, for either product.
+
+\lab{Proof.} On any fixed plateau the extra phase of a half kick is eventually an integer multiple of \(2\pi\). Equation \eqref{eq:plateau} then costs \(O_f(T_0 h_k)\), and replacing the grid time by \(t\) costs \(O_f(a_k)\). Density and unitarity finish the proof. \(\square\)
+
+
+\pagehead{11}{When the grid resolves the phase}
+The example in \eqref{eq:cantor} has \(a_k/h_k\to\infty\). On the time scale \(t=\tau h_k\), a bounded potential can be observed directly if the grid is sufficiently fine. This gives a second way to prove necessity.
+
+\lab{Theorem 9.} Suppose that, up to scalar phases, the products on a common time grid converge strongly at every time in an interval starting at zero to a strongly continuous family. Let \(V\in L^\infty\) be real with at least two points in its essential range. Suppose \(h_k\to0\) on a subsequence and \(a_k/h_k\to\rho<\infty\) there. Then \(\rho>0\) and \(e^{-\ii\rho V}\) is constant almost everywhere. Consequently strong convergence up to phases is equivalent to \(h_k\to h\in(0,\infty)\) in both cases below.
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}
+\item The potential is as above and \(a_k/h_k\to0\).
+\item The potential is continuous and nonconstant, with \(\sup_k a_k/h_k<\infty\).
+\end{itemize}
+Both assertions also hold for the left rule.
+
+\lab{Proof.} For a unit vector \(f\) put \(d(u,v)=\inf_{|z|=1}\|u-zv\|_2\). For any grid times \(s_k=n_ka_k\to0\), the power law and unitarity give
+\[
+ d(\mathcal P_k(s_k)f,f)=\frac{2}{T_0}\int_0^{T_0/2}d(\mathcal P_k(t+s_k)f,\mathcal P_k(t)f)\,dt\longrightarrow0 .
+\]
+To see the limit, insert the limiting vectors \(v(t+s_k),v(t)\) by the triangle inequality. Continuity controls the middle term uniformly. Both outer integrals are bounded by \(\int_0^{T_0}d(\mathcal P_k(u)f,v(u))\,du\to0\) by dominated convergence. No regularity of the scalar phases is required.
+
+Write \(b_k=a_k/h_k\). Whenever \(n_k b_k\to\tau<\infty\), one has
+\[
+ \mathcal P_k(n_ka_k)f\longrightarrow e^{-\ii\tau V}f .
+\]
+In the rescaled time the free group is \(D_{h_k}(h_k u)=e^{\ii h_k^2u\partial_x^2/(2m)}\), strongly close to the identity uniformly for bounded \(u\). In the interaction picture the step generators are conjugates of \(V\) by this group. They approach \(V\) strongly and uniformly on the compact orbit \(\{e^{-\ii uV}f:0\le u\le\tau+1\}\). The Duhamel estimate of Section 3 applies even for bounded \(n_k\).
+
+The times \(s_k=n_ka_k=h_k(n_k b_k)\) tend to zero in this comparison. If \(\rho=0\), take \(n_k=\lfloor\tau/b_k\rfloor\) for any \(\tau>0\). Every nonzero vector must be an eigenvector of \(e^{-\ii\tau V}\), so this operator is scalar. Differentiation at zero gives a constant \(V\), a contradiction. If \(\rho>0\), take \(n_k=1\). This forces the asserted phase identity, impossible for a continuous nonconstant \(V\) by connectedness.
+
+\boxnote{For \(\rho>0\) the phase condition places the essential range of \(V\) in a translate of \((2\pi/\rho)\mathbb Z\). Boundedness makes this a finite set of allowed values. The condition is necessary at such a ratio. The next example realizes it for two values.}
+\pagehead{12}{Sampling and the choice of time}
+\lab{Completion of Theorem 9.} The large-scale exclusion in Section 8 requires only boundedness. To separate two positive accumulation points \(r,s\), Theorem 1 and phase compactness imply \(U_r(t)=z(t)U_s(t)\) for every \(t\), with one scalar per time. Taking an inner product against a unit vector in \(H^2\) shows that \(z\) is differentiable at zero. Thus
+\[
+ \frac{H_r}{r}-\frac{H_s}{s}
+ =-\frac{r-s}{2m}\partial_x^2+(r^{-1}-s^{-1})V
+\]
+must be scalar on \(H^2\), impossible for \(r\ne s\) by testing on high-frequency modulations. Compactness in \([0,\infty]\) now proves both criteria. \(\square\)
+
+\sub{A finite ratio can hide a jump}
+Take \(V(x)=V_0\mathbf 1_{(0,\infty)}(x)\) with \(V_0>0\), and set
+\[
+ h_k^{-1}=h_*^{-1}+4\pi/(a_k V_0).
+\]
+Here \(a_k/h_k\to4\pi/V_0\). Every half kick agrees exactly with its value at \(h_*\), and \eqref{eq:plateau} proves uniform strong convergence on bounded time intervals to \(e^{-\ii t V/h_*}\). Together with Section 10, this distinguishes phase repetitions at a finite ratio for a step from phase repetitions at unbounded ratios on a dense set of plateau heights.
+
+\sub{A single time can hide a return even on fine grids}
+For the staircase, fix \(T>0\) and choose \(h_k^{-1}=h_*^{-1}+2\pi\,2^{r_k}/(TV_0)\). Duhamel comparison with \(e^{-\ii tc/h_k}f\) on a plateau gives an error bounded by \(Th_k\|f''\|_2/(2m)\). The same telescoping bound holds for every partition. Thus \(U_{h_k}(T)\) and all these products converge strongly to \(e^{-\ii T V/h_*}\) at this one time. The mesh can even satisfy \(\eta_k/h_k\to0\). The observation over an interval in Theorem 9 is essential.
+
+For exact evolution the same averaging argument as in Theorem 9 uses arbitrary shifts \(s_k=\tau h_k\). Indeed \(U_{h_k}(\tau h_k)=e^{-\ii\tau H_{h_k}}\st e^{-\ii\tau V}\) by the same interaction-picture estimate. In particular, for any bounded nonconstant potential in the essential sense, strong convergence of the exact groups on an interval to a strongly continuous family, even modulo scalar phases, requires \(h_k\to h\in(0,\infty)\).
+
+\boxnote{\lab{Two different effects.} A sampled evolution can miss rapid rotations of the potential phase at every observation. An exact evolution can instead return at a single time. The next example gives such a return with motion of the spatial probability density.}
+
+\pagehead{13}{Reflection in joined harmonic wells}
+The staircase gives a limit diagonal in position. Can a vanishing action scale also give spatial transport? Fix \(L,\omega>0\) and set
+\[
+ V(x)=\tfrac12 m\omega^2\dist(x,2L\bbZ)^2,\quad
+ x_j=2Lj,\quad I_j=(x_j-L,x_j+L),\quad T=\pi/\omega .
+\]
+This periodic potential [\hyperlink{cite.PM}{PM}] is bounded and Lipschitz. Its derivative jumps at the joins. Write \(r=x-x_j\) on \(I_j\), and \((\RR f)(x_j+r)=f(x_j-r)\).
+
+\par\smallskip\begingroup\centering
+\setlength{\unitlength}{1bp}\footnotesize\sffamily\color{muted}
+\begin{picture}(458,83)
+% Begin graphic wells
+\put(0,0){\pdfliteral{q
+1 J
+1 j
+.737255 .831373 .839216 RG
+.8 w
+n 10 15 m 448 15 l S
+n 10 15 m 10 75 l S
+n 156 15 m 156 75 l S
+n 302 15 m 302 75 l S
+n 448 15 m 448 75 l S
+0 .423529 .407843 RG
+1.75 w
+n 10 72 m 58.66667 -4 107.3333 -4 156 72 c S
+.309804 .396078 .454902 RG
+1.25 w
+n 136.4 51.48 m 29.6 51.48 l S
+n 29.6 51.48 m 33.6 49.08 l S
+n 29.6 51.48 m 33.6 53.88 l S
+.094118 .2 .282353 rg
+n
+144.4 51.48 m
+144.4 53.13685 143.0569 54.48 141.4 54.48 c
+139.7431 54.48 138.4 53.13685 138.4 51.48 c
+138.4 49.82315 139.7431 48.48 141.4 48.48 c
+143.0569 48.48 144.4 49.82315 144.4 51.48 c
+f*
+.654902 .262745 .141176 rg
+n
+27.6 51.48 m
+27.6 53.13685 26.25685 54.48 24.6 54.48 c
+22.94315 54.48 21.6 53.13685 21.6 51.48 c
+21.6 49.82315 22.94315 48.48 24.6 48.48 c
+26.25685 48.48 27.6 49.82315 27.6 51.48 c
+f*
+0 .423529 .407843 RG
+1.75 w
+n 156 72 m 204.6667 -4 253.3333 -4 302 72 c S
+.309804 .396078 .454902 RG
+1.25 w
+n 186.55 39.0825 m 271.45 39.0825 l S
+n 271.45 39.0825 m 267.45 36.6825 l S
+n 271.45 39.0825 m 267.45 41.4825 l S
+.094118 .2 .282353 rg
+n
+184.55 39.0825 m
+184.55 40.73935 183.2069 42.0825 181.55 42.0825 c
+179.8931 42.0825 178.55 40.73935 178.55 39.0825 c
+178.55 37.42565 179.8931 36.0825 181.55 36.0825 c
+183.2069 36.0825 184.55 37.42565 184.55 39.0825 c
+f*
+.654902 .262745 .141176 rg
+n
+279.45 39.0825 m
+279.45 40.73935 278.1069 42.0825 276.45 42.0825 c
+274.7931 42.0825 273.45 40.73935 273.45 39.0825 c
+273.45 37.42565 274.7931 36.0825 276.45 36.0825 c
+278.1069 36.0825 279.45 37.42565 279.45 39.0825 c
+f*
+0 .423529 .407843 RG
+1.75 w
+n 302 72 m 350.6667 -4 399.3333 -4 448 72 c S
+.309804 .396078 .454902 RG
+1.25 w
+n 417.45 39.0825 m 332.55 39.0825 l S
+n 332.55 39.0825 m 336.55 36.6825 l S
+n 332.55 39.0825 m 336.55 41.4825 l S
+.094118 .2 .282353 rg
+n
+425.45 39.0825 m
+425.45 40.73935 424.1069 42.0825 422.45 42.0825 c
+420.7931 42.0825 419.45 40.73935 419.45 39.0825 c
+419.45 37.42565 420.7931 36.0825 422.45 36.0825 c
+424.1069 36.0825 425.45 37.42565 425.45 39.0825 c
+f*
+.654902 .262745 .141176 rg
+n
+330.55 39.0825 m
+330.55 40.73935 329.2069 42.0825 327.55 42.0825 c
+325.8931 42.0825 324.55 40.73935 324.55 39.0825 c
+324.55 37.42565 325.8931 36.0825 327.55 36.0825 c
+329.2069 36.0825 330.55 37.42565 330.55 39.0825 c
+f*
+Q}}
+% End graphic wells
+\put(10,5){\makebox(0,0){\(-3L\)}}
+\put(156,5){\makebox(0,0){\(-L\)}}
+\put(302,5){\makebox(0,0){\(L\)}}
+\put(448,5){\makebox(0,0){\(3L\)}}
+\put(83,5){\makebox(0,0){\(-2L\)}}
+\put(229,5){\makebox(0,0){\(0\)}}
+\put(375,5){\makebox(0,0){\(2L\)}}
+\end{picture}\par\endgroup
+{\small\color{muted}\lab{Figure 3.} Three cells of the periodic potential. Each arrow joins a rest position (blue) to the opposite turning point (rust) reached after half a period. The joins are cusps.\par}
+
+\lab{Theorem 10.} As \(h\downarrow0\), \(U_h(T)\st-\ii\RR\). For the symmetric products, let \(h,\eta\to0\) at arbitrary relative rates. Define the oscillator flow and the matrix of one symmetric step in position and momentum by
+\[
+ R(s)=\begin{pmatrix}
+ \cos\omega s&\frac{\sin\omega s}{m\omega}\\
+ -m\omega\sin\omega s&\cos\omega s
+ \end{pmatrix},\qquad
+ M(s)=\begin{pmatrix}
+ 1-\omega^2s^2/2&s/m\\
+ -m\omega^2s(1-\omega^2s^2/4)&1-\omega^2s^2/2
+ \end{pmatrix}.
+\]
+Let \(Q=R(-T)M(a_N)\cdots M(a_1)=\left(\begin{smallmatrix}A&B\\ C&D\end{smallmatrix}\right)\).
+Then \(Q=I+O(\eta^2)\), and for each fixed \(f\in L^2\)
+\begin{equation}\label{eq:focus}
+\left\|U_{\Delta,h}f+\ii\exp\!\left(\frac{\ii C r^2}{2h A}\right)\RR f\right\|_2
+       \longrightarrow0 .
+\end{equation}
+In particular \(\eta^2/h\to0\) gives the same reflection as the exact evolution.
+
+\sub{Proof, part 1. Localization inside a cell}
+Translate one well to zero and take \(f\in C_c^\infty(-L,L)\) supported in \(|y|\le L-\delta\). First use the full harmonic potential \(W(x)=m\omega^2x^2/2\). The two half kicks and drift give \(M(s)\) directly. Since \(M(s)-R(s)=O(s^3)\), telescoping with factor bounds \(1+O(s)\) gives \(O(\eta^2)\) for every prefix. At each kick the first row is unchanged across that kick. Thus the first row \((a,b)\) of the matrix at a kick satisfies \(|a|\le1+O(\eta^2)\), \(|b|\le C_T\). The exact oscillator has the same bounds at all times.
+
+For a matrix with second row \((c,d)\) and \(b\ne0\), the metaplectic kernel [\hyperlink{cite.DG}{DG}] has modulus \((2\pi h|b|)^{-1/2}\) and phase, up to a constant,
+\[
+                 \frac{d x^2-2xy+a y^2}{2hb}.
+\]
+Outside the cell \(|ay-x|\ge c_\delta(1+|x|)\) for small mesh. Integrating by parts \(k\) times in \(y\) therefore bounds the evolved state by
+\(C_k(h|b|)^{k-1/2}(1+|x|)^{-k}\), uniformly even near \(b=0\). At \(b=0\) the dilation and phase leave the support inside the cell.
+\pagehead{14}{The residual quadratic phase}
+For every \(M_0>0\), the preceding estimate gives
+\(\|(1+x^2)\mathbf1_{|x|\ge L}u\|_2=O(h^{M_0})\)
+for the harmonic states at the kicks. Since \(V=W\) inside the cell and \(|V-W|\le C(1+x^2)\) elsewhere, replacing a harmonic kick of duration \(s\) costs at most \((s/h)\|(V-W)u\|_2\). Sum with harmonic prefixes and unitary periodic suffixes. The durations sum to \(T\), independently of the number of slices. For the exact evolution Duhamel's formula gives the same estimate, since harmonic evolution preserves Schwartz data. Thus both problems reduce to the oscillator on this dense family of cell data.
+
+\sub{Proof, part 2. Selecting the phase}
+At \(T=\pi/\omega\) the oscillator spectrum \(h\omega(n+1/2)\) gives \(-\ii\) times parity [\hyperlink{cite.H}{H}]. To determine the relative metaplectic sign, interpolate a partial step by \(M(s)\) for \(0\le s\le a_j\). The relative path against \(R(t)\) stays \(O(\eta^2)\) from the identity by the prefix estimate. Its continuous lift starts at the identity and stays on the local sheet through it [\hyperlink{cite.DG}{DG}]. In that sheet \(A>0\) and
+\[
+ Q=\begin{pmatrix}1&0\\C/A&1\end{pmatrix}
+   \begin{pmatrix}A&0\\0&1/A\end{pmatrix}
+   \begin{pmatrix}1&B/A\\0&1\end{pmatrix}.
+\]
+These act, respectively, by multiplication by \(e^{\ii C x^2/(2hA)}\), unitary dilation \(A^{-1/2}f(x/A)\), and Fourier multiplication by \(e^{-\ii h(B/A)\xi^2/2}\). The last two tend strongly to the identity since \(A\to1\) and \(hB/A\to0\), even when \(C/h\) grows. The phase commutes with parity. On the translated support the reflected state is still in the original cell, so the quadratic factor there is precisely the one in \eqref{eq:focus}. Finite sums over cells are dense in \(L^2(\R)\). All operators in the comparison are unitary, which completes both assertions. \(\square\)
+
+\sub{An exact test for convergence at the return time}
+For \(h_k\to0\), set \(\gamma_k=C_k/(2h_k A_k)\) using the actual matrix product. The strong limit in \eqref{eq:focus} exists exactly when \(\gamma_k\) has a finite real limit. Sufficiency follows by dominated convergence. Distinct finite limits give distinct multiplication operators, even up to phase. If \(|\gamma_k|\to\infty\) along a subsequence, matrix elements tend to zero. Indeed on a single cell, splitting at zero and substituting \(v=r^2\) reduces them to Fourier transforms of \(L^1\) functions. Truncate to finitely many cells and use density. A weak zero limit is incompatible with strong convergence of unitaries.
+
+For example, take \(f\) supported in the right half of one well. In every case covered by \eqref{eq:focus} the squared norm in the left half tends to \(\|f\|_2^2\). Even a rapidly oscillating quadratic phase leaves this conclusion unchanged.
+
+\boxnote{The statement concerns one prescribed time. Theorem 7 excludes convergence to a strongly continuous evolution across the interval for this same potential when \(h_k\to0\). A reflection at a focal time and a continuum time evolution impose different requirements.}
+\pagehead{15}{How the mesh changes the return}
+The coefficient in \eqref{eq:focus} retains information about where a partition is refined. Write \(t_j^*=(t_{j-1}+t_j)/2\). The local matrix error is
+\[
+ M(s)-R(s)=s^3 E+O(s^4),\qquad
+ E=\begin{pmatrix}0&\omega^2/(6m)\\m\omega^4/12&0\end{pmatrix}.
+\]
+The centered matrix \(R(-s/2)M(s)R(-s/2)\) is \(I+s^3E+O(s^5)\). Its value at \(-s\) is its inverse, so the fourth-order coefficient vanishes. Transporting these factors to time zero gives
+\[
+ Q=I+\sum_j a_j^3 R(-t_j^*) E R(t_j^*)+O(\eta^4).
+\]
+Indeed \(\sum a_j^5\le T\eta^4\) and products containing at least two errors cost \(O((\sum a_j^3)^2)=O(\eta^4)\). Taking the lower left entry yields
+\begin{equation}\label{eq:coefficient}
+C=\frac{m\omega^4}{24}\sum_j a_j^3\big[3\cos(2\omega t_j^*)-1\big]+O(\eta^4).
+\end{equation}
+\sub{Uniform slicing}
+For \(N\ge2\) uniform steps \(a=T/N\), the cosine sums to zero. If \(a^2/h\to\kappa<\infty\), \eqref{eq:focus} gives
+\begin{equation}\label{eq:uniform}
+U_{\Delta,h} f \longrightarrow
+ -\ii\exp\!\left(-\frac{\ii \kappa Tm\omega^4}{48}\,r^2\right)\RR f.
+\end{equation}
+The dimensionless phase involves both the classical splitting error and the action scale. If \(a^2/h\to\infty\), the coefficient of \(r^2\) diverges in magnitude and the limit is weakly zero.
+
+\sub{Keeping the largest step fixed}
+Let \(\eta=T/N\). Keep the first step of size \(\eta\) and bisect all the remaining ones. In \eqref{eq:coefficient}, replacing the first two half steps of a fully bisected grid by one step costs \(O(\eta^3)\). Thus \(C=-Tm\omega^4\eta^2/96+O(\eta^3)\). For the same finite limit \(\eta^2/h\to\kappa\), the exponent in \eqref{eq:uniform} is divided by four.
+
+
+{\small\centering
+\begin{tabular*}{.88\linewidth}{@{\extracolsep{\fill}}rrr@{}}
+\toprule
+\(N=T/\eta\) & Uniform \(C/(2A\eta^2)\) & Partly bisected \(C/(2A\eta^2)\) \\
+\midrule
+16      & \(-0.06541836\) & \(-0.01043016\) \\
+256     & \(-0.06544972\) & \(-0.01597901\) \\
+4096    & \(-0.06544985\) & \(-0.01633849\) \\
+\(\infty\) & \(-0.06544985\) & \(-0.01636246\) \\
+\bottomrule
+\end{tabular*}\par}
+\boxnote{\lab{A test of decimation.} In units \(m=\omega=1\), the two limits of \(C/(2A\eta^2)\) are \(-\pi/48\) and \(-\pi/192\). This difference occurs for the same maximum step and the same vanishing action scale. At fixed positive scale Theorem 4 removes the partition dependence for the smoother potentials considered there, and Theorem 1 removes it for the present example in the strong operator topology.}
+
+\pagehead{16}{Regularity of the decimation error}
+For this calculation take \(m=h=1\), \(A=\ii\partial_x^2/2\), \(B=-\ii V\), and \(S(t)=e^{tB/2}e^{tA}e^{tB/2}\). The fixed-scale decimation defect is \(E(t)=S(t/2)^2-S(t)\). With two bounded derivatives of \(V\), \eqref{eq:commutator} gives \(\|E(t)f\|_2\le Ct^2\|f\|_{H^1}\) on bounded time intervals. A cubic bound in \(H^4\to L^2\) need not hold.
+
+\lab{Proposition 11.} For \(V\in C_b^2\), on \(f\in C_c^\infty\) the following limit holds in distributions.
+\begin{equation}\label{eq:cubic}
+\frac{E(t)f}{t^3}\longrightarrow
+ \left(-\frac1{16}[A,[A,B]]+\frac1{32}[B,[B,A]]\right)f.
+\end{equation}
+\lab{Proof.} Pair with a smooth compactly supported test function. Write \(D_s=e^{sA}\) and expand only the bounded \(B\) exponentials through degree three, with operator-norm remainder \(O(t^4)\). Terms with no \(B\) cancel. Those with one \(B\) give
+\[
+ t\left(\tfrac12D_{t/2}BD_{t/2}-\tfrac14 B D_t-\tfrac14D_tB\right).
+\]
+Expand the free groups on the two outer test functions through degree two to get the first double commutator in \eqref{eq:cubic}. The two-\(B\) terms need just one derivative of a free group at zero. This is legitimate since multiplication by \(V\) preserves \(H^2\). The two possible positions of a single \(A\) in the refined product give the average of \(e^{utB} A e^{(1-u)tB}\) at \(u=1/4,3/4\), compared with \(u=1/2\) in the coarse step. The quadratic coefficient of the difference is \((B^2A-2BAB+AB^2)/32\). Pure cubic \(B\) terms cancel by strong continuity. \(\square\)
+
+\sub{A local counterexample}
+Direct differentiation gives
+\[
+ [A,[A,B]]f=\ii\left(V'' f''+V'''f'+\tfrac14 V^{(4)}f\right),\qquad
+ [B,[B,A]]f=-\ii(V')^2f.
+\]
+Choose \(V=\chi(x)|x|^{7/2}\in C_b^3\), with \(\chi\) smooth, compactly supported and one near zero. Take \(f\in C_c^\infty\) equal to one there. On a punctured neighborhood \(V^{(4)}=(105/16)|x|^{-1/2}\). The limit in \eqref{eq:cubic} thus fails to be square integrable near zero. If \(t^{-3}E(t)f\) were bounded in \(L^2\) along any sequence \(t\downarrow0\), a weakly convergent subsequence would have an \(L^2\) limit agreeing with \eqref{eq:cubic} off zero. This is impossible.
+
+\lab{A sufficient repair.} With four bounded continuous derivatives of \(V\), the first double commutator maps \(H^2\) to \(L^2\). The one-\(B\) expression is a midpoint quadrature difference for \(D_{(1-u)t}BD_{ut}\), whose second derivative costs \(Ct^2\|f\|_{H^2}\). The two-\(B\) terms cost one derivative, and the remaining terms are bounded. This gives \(O(t^3)\) from \(H^2\) to \(L^2\) at fixed positive scale, consistent with [\hyperlink{cite.JL}{JL}, \hyperlink{cite.LL}{LL}].
+
+\boxnote{If the scale changes between levels, even the free defect can be of order \(t|h'-h|\). A fixed-scale cubic estimate cannot be used directly for this comparison. The proof of \eqref{eq:strong} requires no rate for \(h_k\to h\).}
+
+\pagehead{17}{Meaning of the continuum limit}
+\sub{What exists in real time}
+
+For a smooth bounded nonquadratic potential such as the pendulum \(V(x)=1-\cos x\) on the line, \eqref{eq:rate} is a real-time existence statement at prescribed endpoints and at arbitrary positive scale. The effect of adding a source is also defined. The result uses normalized oscillatory products and a class of tests. Even the free bridge at time \(0<s<T\) would have a one-time marginal
+\[
+ \frac{K_{h,\mathrm{free}}(T-s;x,z)K_{h,\mathrm{free}}(s;z,y)}
+      {K_{h,\mathrm{free}}(T;x,y)}\,dz,
+ \qquad \left|\frac{d\mu_s}{dz}\right|=\sqrt{\frac{mT}{2\pi h s(T-s)}} .
+\]
+Its total variation is infinite. No finite countably additive complex measure on real paths has these marginals. See [\hyperlink{cite.Ca}{Ca}] for the classical obstruction and [\hyperlink{cite.I}{I}] for a constructive treatment using Fourier transforms of measures.
+
+The Fourier observables in \eqref{eq:source} and their finite mixtures give a domain for the integral. The free bridge formula following \eqref{eq:rate} is a direct consistency check on this domain. Unitarity controls the products. It supplies no bound on total variation.
+
+\sub{The role of regularity}
+There are three separate uses of smoothness. Boundedness suffices for existence of the evolution at positive action scale. A Lipschitz force controls both the point-source construction and the propagation of a packet initially at rest. A bounded weak first derivative already detects a force if all times can be observed. The cubic error estimate involves still higher derivatives.
+
+Proposition 8 makes the Lipschitz threshold sharp among H\"older classes for a guarantee valid for every nonconstant potential on a common time grid. Its limit is nontrivial as a unitary group, although probability densities are stationary. Theorem 9 shows that sampling also matters. If \(a_k/h_k\to0\), the interval criterion needs no smoothness at all. Theorem 10 gives a spatial reflection at one special time even for an exact, unsampled evolution.
+
+The fixed-time proof for \(C_b^{1,1}\) and the Lipschitz counterexample leave open the intermediate classes \(C_b^{1,\alpha}\), \(0<\alpha<1\). All the necessity results concern a sequence of positive \(h_k\) with a single value used throughout each grid.
+
+\sub{Relation to other constructions}
+At fixed \(h\), ordinary equal-step kernel convergence without sources follows from [\hyperlink{cite.NT}{NT}, Thm.~1.3]. In one dimension two integrations by parts give uniform \(O(\langle\xi\rangle^{-2})\) decay of the localized Fourier transform of \(V\in C_b^{1,1}\), which suffices for the Sj\"ostrand class there. Free propagation is nonexceptional for \(T>0\). The proof of \eqref{eq:rate} treats arbitrary subdivisions, moving \(h\) and sources with explicit bounds. Other constructions use short classical actions [\hyperlink{cite.FK}{FK}] or integrated interaction symbols [\hyperlink{cite.Tr}{Tr}]. Uniform semiclassical estimates on densities and observables [\hyperlink{cite.GJP}{GJP}] concern a different topology from Theorem 5.
+
+{\small\color{muted}\lab{Acknowledgments.} The original work grew out of discussions with members of the theoretical physics groups at the Universidad de Zaragoza and the Universidad de Costa Rica. The author gratefully acknowledges their patience and feedback.}
+
+\pagehead{18}{References}
+\begingroup\small\raggedright
+\setlength{\parskip}{5pt}\linespread{1.04}\selectfont
+
+\refitem{R}{A. Rivero, \emph{A short derivation of Feynman formula}, \arx{quant-ph/9803035} (1998), Eqs.~(5)--(10).}
+
+\refitem{D}{P. A. M. Dirac, \emph{The Lagrangian in quantum mechanics}, Phys. Z. Sowjetunion \textbf{3} (1933), 64--72.}
+\refitem{F}{R. P. Feynman, \doi{10.1103/RevModPhys.20.367}{\emph{Space-time approach to non-relativistic quantum mechanics}}, Rev. Mod. Phys. \textbf{20} (1948), 367--387.}
+\refitem{M87}{I. D. Mandzhavidze, \emph{On the connection between classical and quantum descriptions}, Sov. J. Nucl. Phys. \textbf{45} (1987), 442. \arx{hep-ph/0311196}, \S2.}
+\refitem{M95}{J. Manjavidze, \emph{The unitary transformation of the path-integral measure}, \arx{quant-ph/9507003} (1995), \S2.}
+
+\refitem{LP}{P.-L. Lions and T. Paul, \doi{10.4171/RMI/143}{\emph{Sur les mesures de Wigner}}, Rev. Mat. Iberoamericana \textbf{9} (1993), 553--618. Example III.5, p.~577, computes the WKB limit.}
+
+\refitem{GRC}{K. S. Gurumoorthy, A. Rangarajan and J. Corring, \emph{Gradient density estimation in arbitrary finite dimensions using the method of stationary phase}, \arx{1211.3038} (2012), Thm.~3.2 and (4.1)--(4.4).}
+
+\refitem{TG}{J. F. Cari\~nena, J. Clemente-Gallardo, E. Follana, J. M. Gracia-Bond\'ia, A. Rivero and J. C. V\'arilly, \doi{10.1016/S0393-0440(98)00028-X}{\emph{Connes' tangent groupoid and strict quantization}}, J. Geom. Phys. \textbf{32} (1999), 79--96.}
+
+\refitem{WK}{K. G. Wilson and J. Kogut, \doi{10.1016/0370-1573(74)90023-4}{\emph{The renormalization group and the \(\epsilon\) expansion}}, Phys. Rep. \textbf{12} (1974), 75--199.}
+
+\refitem{N}{E. Nelson, \doi{10.1063/1.1704124}{\emph{Feynman integrals and the Schr\"odinger equation}}, J. Math. Phys. \textbf{5} (1964), 332--343, \S1 and Appendix B.}
+
+\refitem{C}{P. R. Chernoff, \doi{10.1016/0022-1236(68)90020-7}{\emph{Note on product formulas for operator semigroups}}, J. Funct. Anal. \textbf{2} (1968), 238--242.}
+
+\refitem{Ca}{R. H. Cameron, \doi{10.1002/sapm1960391126}{\emph{A family of integrals serving to connect the Wiener and Feynman integrals}}, J. Math. Phys. \textbf{39} (1960), 126--140.}
+
+\refitem{I}{K. It\^o, \href{https://digicoll.lib.berkeley.edu/record/113048/files/math_s5_v2_p1_article-09.pdf}{\emph{Generalized uniform complex measures in the Hilbertian metric space with their application to the Feynman integral}}, Fifth Berkeley Symposium (1967), 145--161, Thm.~2 and \S3.}
+
+\refitem{FK}{D. Fujiwara and N. Kumano-go, \doi{10.2969/jmsj/1156342040}{\emph{The second term of the semi-classical asymptotic expansion for Feynman path integrals with integrand of polynomial growth}}, J. Math. Soc. Japan \textbf{58} (2006), 837--867.}
+
+\refitem{NT}{F. Nicola and S. I. Trapasso, \doi{10.1007/s00220-019-03524-2}{\emph{On the pointwise convergence of the integral kernels in the Feynman--Trotter formula}}, Commun. Math. Phys. \textbf{376} (2020), 2277--2299. \arx{1904.12531}, Thm.~1.3.}
+\refitem{Tr}{S. I. Trapasso, \doi{10.1093/imrn/rnac179}{\emph{On the convergence of a novel family of time slicing approximation operators for Feynman path integrals}}, Int. Math. Res. Not. \textbf{2023}, 11930--11961. \arx{2107.00886}.}
+\refitem{JL}{T. Jahnke and C. Lubich, \emph{Error bounds for exponential operator splittings}, BIT Numer. Math. \textbf{40} (2000), 735--744, Thm.~2.1.}
+
+\refitem{LL}{C. Lasser and C. Lubich, \emph{Computing quantum dynamics in the semiclassical regime}, \arx{2002.00624}, \S7.2, Thm.~7.1, Lemma 7.3 and Eq.~(7.19).}
+
+\refitem{GJP}{F. Golse, S. Jin and T. Paul, \emph{On the convergence of time splitting methods for quantum dynamics in the semiclassical regime}, \arx{1906.03546}.}
+
+\refitem{PM}{R. L. Pavelich and F. Marsiglio, \doi{10.1119/1.4923026}{\emph{The Kronig--Penney model extended to arbitrary potentials via numerical matrix mechanics}}, Am. J. Phys. \textbf{83} (2015), 773--781. \arx{1411.3607}, Eq.~(31).}
+\refitem{DG}{M. A. de Gosson, \emph{Paths of canonical transformations and their quantization}, \arx{1501.03137}, \S\S3.1--3.2.}
+\refitem{H}{P. A. Horv\'athy, \doi{10.2478/s11534-010-0055-3}{\emph{The Maslov correction in the semiclassical Feynman integral}}, \arx{quant-ph/0702236}, Eqs.~(3.9)--(3.10) and (4.10).}
+\endgroup
+\end{document}

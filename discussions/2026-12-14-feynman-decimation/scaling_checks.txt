@@ -1,0 +1,26 @@
+Harmonic focusing, T = pi, mass = omega = 1
+  Residual c / (2 a^2 Q_11), a = pi/N
+  N          uniform stable    uniform product    nonuniform stable   nonuniform product
+     16     -0.065418362360    -0.065418362360     -0.010430160280      -0.010430160280
+     64     -0.065447875843    -0.065447875843     -0.014831590554      -0.014831590554
+    256     -0.065449723743    -0.065449723741     -0.015979009373      -0.015979009373
+   1024     -0.065449839249    -0.065449839269     -0.016266588247      -0.016266588284
+   4096     -0.065449846469    -0.065449845674     -0.016338493270      -0.016338494730
+  1048576   -0.065449846950                         -0.016362368111
+  limits    -0.065449846950 (-pi/48)                -0.016362461737 (-pi/192)
+
+Cantor plateaus and inverse-h tuning (exact rational arithmetic)
+  4079 plateau phase congruences verified without rounded phases.
+  The multiplier is 1 on each plateau through level r+1.
+  r     complement through r     complement through r+1     r × latter
+    1            1/2                      1/3                0.333333333
+    2            1/3                      1/4                0.500000000
+    4            1/5                      1/6                0.666666667
+    8            1/9                     1/10                0.800000000
+   16           1/17                     1/18                0.888888889
+   32           1/33                     1/34                0.941176471
+   64           1/65                     1/66                0.969696970
+  128          1/129                    1/130                0.984615385
+  The complement through r+1 has measure 1/(r+2), asymptotic to 1/r.
+
+All checks passed. These finite-dimensional checks do not prove operator limits.
