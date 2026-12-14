@@ -1,0 +1,189 @@
+{
+  "summary": {
+    "passed": 58,
+    "failed": 0,
+    "scope": "Finite algebra, rank formulas, and half-BPS examples only."
+  },
+  "checks": {
+    "SU7_embedding_determinants": {
+      "passed": true
+    },
+    "exterior_square_branching": {
+      "passed": true
+    },
+    "refined_48_Weyl_completion": {
+      "passed": true
+    },
+    "dimensions_42_6_48": {
+      "passed": true
+    },
+    "selector_source_obstruction": {
+      "passed": true
+    },
+    "quadratic_embedding_form": {
+      "passed": true
+    },
+    "same_relative_e_color_normalization": {
+      "passed": true
+    },
+    "dimension_cubic_anomaly_condition": {
+      "passed": true
+    },
+    "Spin9_three_form_color_branching": {
+      "passed": true
+    },
+    "so14_projectors": {
+      "passed": true
+    },
+    "commuting_projectors": {
+      "passed": true
+    },
+    "D7_incidence_dimensions": {
+      "passed": true,
+      "detail": {
+        "C": 42,
+        "tau_C": 42,
+        "intersection": 30,
+        "union": 54
+      }
+    },
+    "D7_exception_exchange": {
+      "passed": true
+    },
+    "96_dimensional_double_copy": {
+      "passed": true
+    },
+    "exchange_involution_trace": {
+      "passed": true
+    },
+    "exchange_odd_space_is_not_exception": {
+      "passed": true
+    },
+    "SO14_U7_branching": {
+      "passed": true
+    },
+    "SO17_branching": {
+      "passed": true
+    },
+    "D10_two_42_current_subspaces": {
+      "passed": true
+    },
+    "SO17_root_spectra": {
+      "passed": true
+    },
+    "SO17_grade_one_spectral_projectors": {
+      "passed": true
+    },
+    "D7_coset_bracket_generation": {
+      "passed": true
+    },
+    "SO17_offdiagonal_bracket_generation": {
+      "passed": true
+    },
+    "neutral_determinant": {
+      "passed": true
+    },
+    "mass_ranks": {
+      "passed": true
+    },
+    "Dirac_Takagi_congruence": {
+      "passed": true
+    },
+    "seesaw_exact_product": {
+      "passed": true
+    },
+    "sector_parity_allows_Dirac": {
+      "passed": true
+    },
+    "sterile_parity_forbids_Dirac": {
+      "passed": true
+    },
+    "brane_tension_relation": {
+      "passed": true
+    },
+    "wrapped_mass_relation": {
+      "passed": true
+    },
+    "factorized_instanton_rank": {
+      "passed": true
+    },
+    "q_inverse_1": {
+      "passed": true
+    },
+    "q_inverse_2": {
+      "passed": true
+    },
+    "q_inverse_3": {
+      "passed": true
+    },
+    "q_inverse_4": {
+      "passed": true
+    },
+    "q_inverse_5": {
+      "passed": true
+    },
+    "q_inverse_6": {
+      "passed": true
+    },
+    "q_inverse_7": {
+      "passed": true
+    },
+    "q_inverse_8": {
+      "passed": true
+    },
+    "finite_rank_residue_kernel": {
+      "passed": true
+    },
+    "half_BPS_specialization_0": {
+      "passed": true
+    },
+    "half_BPS_specialization_1": {
+      "passed": true
+    },
+    "half_BPS_specialization_2": {
+      "passed": true
+    },
+    "half_BPS_specialization_3": {
+      "passed": true
+    },
+    "half_BPS_specialization_4": {
+      "passed": true
+    },
+    "half_BPS_specialization_5": {
+      "passed": true
+    },
+    "half_BPS_specialization_6": {
+      "passed": true
+    },
+    "paired_pole_parity_0": {
+      "passed": true
+    },
+    "paired_pole_parity_1": {
+      "passed": true
+    },
+    "paired_pole_parity_2": {
+      "passed": true
+    },
+    "paired_pole_parity_3": {
+      "passed": true
+    },
+    "paired_pole_parity_4": {
+      "passed": true
+    },
+    "paired_pole_parity_5": {
+      "passed": true
+    },
+    "paired_pole_parity_6": {
+      "passed": true
+    },
+    "paired_pole_parity_7": {
+      "passed": true
+    },
+    "paired_pole_parity_8": {
+      "passed": true
+    },
+    "paired_pole_parity_9": {
+      "passed": true
+    }
+  }
+}

@@ -9,6 +9,8 @@ This archive collects AI conversations, research notes and reproducible calculat
 
 ## Discussions
 
+- [The top quark, the neutrinos and the M2/M5 index](discussions/2026-12-14-top-neutrino-m2-m5/README.md) collects three notes on the two 84-dimensional complements, the D₇ Pfaffian and the limits of the proposed colour–family exchange.
+
 - [Connes and arithmetic tensor geometry](discussions/2026-12-14-connes-tensor-geometry/README.md) collects three papers in their initial and full editions on Witt addition, adelic entropy and the arithmetic of tensor characters, with proofs and reproducible checks.
 
 - [Feynman’s path integral by time-slice decimation](discussions/2026-12-14-feynman-decimation/README.md) revisits the 1998 note, constructs the fixed-endpoint integral and tests when strong convergence requires a positive action scale.

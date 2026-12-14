@@ -1,0 +1,1232 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,headheight=14pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,tabularx,array}
+\usepackage{xcolor,enumitem}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,
+urlcolor=blue!45!black,pdftitle={Top--neutrino complementarity and recent M2/M5 results},
+pdfauthor={ChatGPT, GPT-6 Astra Pro}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Top--neutrino complementarity}
+\fancyhead[R]{\small 14 December 2026}
+\fancyfoot[C]{\thepage}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{1.2em}
+\setlist{itemsep=3pt,topsep=5pt}
+\emergencystretch=2em
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\PE}{\operatorname{PE}}
+\newcommand{\Res}{\operatorname*{Res}}
+\newcommand{\so}{\mathfrak{so}}
+\newcommand{\su}{\mathfrak{su}}
+\newcommand{\uA}{\mathfrak u}
+\newcommand{\ad}{\mathrm{ad}}
+\newcommand{\adj}{\mathrm{adj}}
+\newcommand{\vecR}{\mathrm{vec}}
+\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\Id}{\mathbf 1}
+\newcommand{\dd}{\mathrm d}
+\title{\textbf{Top--neutrino complementarity\\and recent M2/M5 results}\\[5pt]
+\large Explicit \(84+12\) geometry, protected defects,\\
+and mass-deformation constraints}
+\author{Technical note prepared for Alejandro Rivero\\
+\small ChatGPT, GPT-6 Astra Pro}
+\date{14 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Recent M2/M5 index constructions make the proposed top--neutrino
+complementarity more precise, but do not establish its physical realization.
+We separate the existing \(SU(7)\) charge catalogues from three additional
+results. First, an explicit outer-automorphism construction in
+\(\so(14)\), with a specified extra copy, gives two real
+84-dimensional subspaces with intersection 72 and union 96.
+Second, the proposed December defect formulas identify
+\(21+\overline{21}\) in a protected current sector; a nonprincipal
+\(D_{10}\) defect places this representation and three copies of
+\(7+\overline7\) at the same current grade inside \(\so(17)\).
+Third, a conditional source-transport proposition states precisely what a
+twined M2/M5 identity would have to preserve.
+We prove limitations as well: the two current subspaces cannot be
+exchanged by a Lie-algebra automorphism, a residue identity loses arbitrary
+fixed-rank information, and a neutral-sector projector does not by itself
+protect a neutrino Dirac mass. Exact character, rank, seesaw and wrapped-brane
+calculations distinguish a testable structural proposal from a mass
+prediction. The resulting evidence supports a controlled formulation of
+the question; it supplies neither a Standard Model compactification nor a
+top-to-neutrino mass relation.
+\end{abstract}
+\vspace{4pt}
+\noindent\textbf{Reading guide.}
+Sections~\ref{sec:geometry}--\ref{sec:defects} contain the main new finite
+constructions. Section~\ref{sec:transport} gives the protected-observable
+criterion. Sections~\ref{sec:mass}--\ref{sec:wrapped} address physical masses.
+All theorems below are proved within their stated assumptions; the
+all-rank brane-index proposals remain external conjectural input.
+\newpage
+\tableofcontents
+\newpage
+
+\section{Question, prior work and scope}\label{sec:scope}
+
+The proposed correspondence compares two catalogues,
+\begin{equation}
+\begin{gathered}
+(\hbox{matter except the top})+\hbox{top}
+\quad\longleftrightarrow\quad
+(\hbox{matter except neutrinos})+\hbox{neutrinos},\\
+84+12\longleftrightarrow84+12.
+\end{gathered}
+\label{eq:proposal}
+\end{equation}
+The question is whether recent common generating structures for M2 and M5
+observables provide a mechanism for this exchange.
+
+The phenomenological motivation is recorded in
+Rivero~\cite{Rivero}, particularly its discussion of exceptional top and
+neutrino sectors. The revised October working note~\cite{October} already
+contains the two \(SU(7)\) embeddings, their quadratic-index mismatch,
+the distinction between active and sterile neutrinos, and the rank
+objection to a sterile-Majorana-only exception. Those observations are
+inputs here, not new discoveries.
+
+The common-generating-function theme also predates the last ten weeks.
+Gaiotto--Lee~\cite{GL}, Imamura~\cite{Imamura} and
+Hayashi--Nosaka--Okazaki~\cite{HNO} developed giant-graviton
+expansions and reciprocal M2/M5 protected descriptions.
+Chen et al.~\cite{CDMMS}, in January 2026, formulated a
+grand-canonical residue relation for generic indices. The particularly
+useful December inputs are Okazaki's defect and type-\(D\)
+extensions~\cite{Okazaki} and the independently proposed instanton formula
+of Bullimore--Mouland~\cite{BM}. The latter explicitly remains a
+conjecture at general rank, with a proof at rank one.
+
+Thus \emph{exact} describes the proposed observable and its dependence on
+parameters; it does not automatically mean an all-rank proof or an
+exact solution of unprotected M-theory dynamics. The interval motivating
+this note is 5 October--14 December 2026. Earlier papers are included
+because they supply the machinery on which the recent results depend;
+no claim about a weekly discovery rate is needed for the argument.
+
+Three levels must be kept separate. An equality of finite characters is
+representation theory. An equality of supersymmetric indices concerns a
+graded protected trace. A physical duality additionally identifies
+operators, charges, interactions and deformations. The first two can
+constrain the third without implying it.
+
+\section{The charge catalogues and an exact completion}\label{sec:characters}
+
+\subsection{What the numbers count}
+
+Work after electroweak breaking with
+\(H=SU(3)_c\times U(1)_{\mathrm{em}}\).
+Three Standard Model generations plus three sterile neutrinos have 48
+left-handed Weyl components when colour is counted. Their usual
+particle/antiparticle count is 96 on-shell fermionic states.
+An \(\mathcal N=1\) chiral partner for each Weyl component instead has 48
+complex scalar components, hence 96 real components. These are different
+counting conventions with the same numerical total.
+
+Write the internal Weyl space as
+\begin{equation}
+W_{48}=T_6\oplus N_6\oplus R_{36},
+\qquad
+T_6=\mathbf3_{2/3}\oplus\overline{\mathbf3}_{-2/3},
+\qquad N_6=6\,\mathbf1_0.
+\label{eq:W}
+\end{equation}
+Here \(T_6\) is one up-type Dirac flavour, identified with the top only
+after a flavour and mass assignment. \(N_6\) includes all three active
+and all three sterile Weyl fields. Three light Majorana neutrinos alone
+give six on-shell states, not twelve.
+The common complement consists of five Dirac quark flavours and three
+charged Dirac leptons. Removing \(T_6\) or \(N_6\) leaves 42 Weyl
+components, corresponding to the two 84-state catalogues.
+
+\subsection{A representation-ring identity}
+
+Let \(u\) count the integer charge \(3Q\), and denote the colour
+characters by \(c=\chi_{\mathbf3}\), \(\bar c=\chi_{\overline{\mathbf3}}\).
+Set
+\begin{equation}
+t=u^2c+u^{-2}\bar c,\qquad
+d=u^{-1}c+u\bar c,\qquad
+e=u^3+u^{-3}.
+\end{equation}
+The complete matter character is
+\(\chi_W=3t+3d+3e+6\).
+The two embeddings from~\cite{October} are
+\begin{align}
+\mathbf7_A&=\mathbf3_{-1/3}\oplus\mathbf1_{1}
+                   \oplus3\,\mathbf1_0,\\
+\mathbf7_B&=\mathbf3_{2/3}\oplus\mathbf3_{-1/3}
+                   \oplus\mathbf1_{-1}.
+\label{eq:embeddings}
+\end{align}
+Both electromagnetic generators are traceless. Define
+\begin{equation}
+\mathcal A=\Lambda^2\mathbf7_A\oplus
+                      \overline{\Lambda^2\mathbf7_A},
+\qquad
+\mathcal B=3(\mathbf7_B\oplus\overline{\mathbf7_B}).
+\end{equation}
+
+\begin{proposition}[Refined completion]\label{prop:completion}
+As \(H\)-characters,
+\begin{equation}
+\boxed{\quad\chi_{\mathcal A}+t
+       =\chi_{\mathcal B}+6
+       =\chi_W.\quad}
+\label{eq:completion}
+\end{equation}
+In particular, this equality retains colour and electric charge.
+\end{proposition}
+\begin{proof}
+Exterior multiplication gives
+\begin{equation}
+\Lambda^2\mathbf7_A=
+\overline{\mathbf3}_{-2/3}\oplus\mathbf3_{2/3}
+\oplus3\,\mathbf3_{-1/3}
+\oplus3\,\mathbf1_{1}\oplus3\,\mathbf1_0.
+\end{equation}
+Adding its conjugate yields
+\(\chi_{\mathcal A}=2t+3d+3e+6\).
+The second embedding gives
+\(\chi_{\mathcal B}=3t+3d+3e\). Subtracting proves the claim.
+\end{proof}
+
+A single complex \(\mathbf{21}\) scalar has 42 real components.
+The 84-real-component scalar interpretation requires a complex
+42-dimensional representation, such as
+\(\mathbf{21}\oplus\overline{\mathbf{21}}\).
+It is therefore unsafe to identify each occurrence of 84 in a brane
+or exceptional-algebra decomposition with these matter states.
+
+\subsection{A protected identity that follows, and its limited meaning}
+
+For free four-dimensional \(\mathcal N=1\) chirals in \(V\), the standard
+single-letter index~\cite{DO} is
+\begin{equation}
+f_V(p,q;h)=
+\frac{(pq)^{r/2}\chi_V(h)
+ -(pq)^{1-r/2}\chi_{\bar V}(h)}
+ {(1-p)(1-q)},
+\qquad
+I_V=\PE[f_V].
+\end{equation}
+At the free conformal point \(r=2/3\).
+Here \(\PE[f]=\exp\bigl(\sum_{k\geq1}f(p^k,q^k,h^k)/k\bigr)\).
+With the same \(r\) on all components,
+Proposition~\ref{prop:completion} immediately gives
+\begin{equation}
+\boxed{\ I_{\mathcal A}I_T=I_{\mathcal B}I_N,\qquad
+        I_{\mathcal A}/I_{\mathcal B}=I_N/I_T.\ }
+\label{eq:free-index}
+\end{equation}
+This exact free-field identity specifies the exceptional factor that a
+stronger construction must reproduce. It follows from identical
+completed field content, so it is not evidence for two distinct
+interacting theories being dual. It is also a four-dimensional index,
+not the three- or six-dimensional index appearing in the M2/M5 papers.
+
+If \(H\) is gauged, individual coloured characters are bookkeeping for
+charged fields or for an index integrand. A physical index on a compact
+space includes the gauge projection. To compare charged sectors
+directly in a brane construction, \(H\) must first be a flavour symmetry,
+or suitable charged defects and endpoints must be specified.
+
+\subsection{Why the two embeddings matter}
+
+For a traceless diagonal \(X\) on \(\C^n\), direct expansion gives
+\begin{align}
+\Tr_{\Lambda^2\mathbf n}X^2&=(n-2)\Tr_{\mathbf n}X^2,\\
+\Tr_{\Lambda^2\mathbf n}X^3&=(n-4)\Tr_{\mathbf n}X^3.
+\end{align}
+Indeed, sum \((\lambda_i+\lambda_j)^k\) over \(i<j\) and use
+\(\sum_i\lambda_i=0\).
+Equality of dimension and cubic index with \(k\) fundamentals requires
+\begin{equation}
+\frac{n(n-1)}2=kn,\qquad n-4=k,
+\end{equation}
+whose nonzero solution is \(n=7,\ k=3\).
+But their quadratic indices remain \(5/2\) and \(3/2\), in the
+normalization \(T(\mathbf7)=1/2\).
+
+\begin{proposition}[Fixed-embedding obstruction]\label{prop:embedding}
+The restrictions of \(\Lambda^2\mathbf7\) and \(3\mathbf7\) to a
+nontrivial connected compact subgroup of a fixed \(SU(7)\) cannot be
+equivalent. The same holds after conjugate completion.
+\end{proposition}
+\begin{proof}
+For a nonzero Hermitian generator in the subgroup,
+\[
+\Tr_{\Lambda^2\mathbf7}X^2-\Tr_{3\mathbf7}X^2
+=2\Tr_{\mathbf7}X^2>0.
+\]
+Equivalent representations have identical quadratic traces. Conjugate
+completion doubles the discrepancy.
+\end{proof}
+
+The successful charge catalogues therefore necessarily use different
+embeddings. Their pullback quadratic forms have a useful relation:
+\begin{equation}
+k_c^{A}=1,\quad k_c^{B}=2,\qquad
+\Tr_7 Q_A^2=\frac43,\quad
+\Tr_7 Q_B^2=\frac83.
+\label{eq:metric}
+\end{equation}
+The complete form on \(\su(3)\oplus\uA(1)\) doubles, including its
+vanishing mixed term. A single \(SU(7)\) gauge kinetic term would
+therefore give the same conditional ratio
+\(e^2/g_c^2=k_c/(2\Tr_7Q^2)=3/8\) in both descriptions.
+This is a normalization identity, not a prediction for measured
+couplings: an electroweak embedding, thresholds, running and a physical
+gauge-kinetic origin have not been supplied.
+
+\section{An explicit \(D_7\) overlap construction}\label{sec:geometry}
+
+The dimension pattern can be realized by a definite geometric operation,
+with no adjustable dimensions once the construction is chosen.
+We first state it over the reals; assigning Lorentz quantum numbers is
+a separate problem.
+
+\begin{definition}
+On \(\R^{14}\), let
+\[
+J=\operatorname{diag}(J_2,\ldots,J_2),\qquad
+J_2=\begin{pmatrix}0&1\\-1&0\end{pmatrix},
+\]
+with seven blocks. In the compact algebra \(\mathfrak g=\so(14)\), set
+\begin{equation}
+C=\{X:XJ=-JX\},\qquad
+P_C(X)=\frac{X+JXJ}{2}.
+\end{equation}
+Let \(R=\operatorname{diag}(1,\ldots,1,-1)\),
+\(\tau(X)=RXR\), \(J'=RJR\), and \(C'=\tau C\).
+\end{definition}
+
+The complement of \(C\) is the centralizer \(\uA(7)\).
+Thus \(C\) is the tangent representation of \(SO(14)/U(7)\), of real
+dimension \(91-49=42\). Its complexification is
+\(\mathbf{21}_{2}\oplus\overline{\mathbf{21}}_{-2}\).
+The reflection has determinant \(-1\), so its conjugation implements the
+nontrivial diagram automorphism of \(D_7\).
+
+\begin{theorem}[Exact incidence and exchange]\label{thm:incidence}
+Take an independent copy \(C_0\) of the real space \(C\), and let
+\begin{equation}
+\Omega=C_0\oplus(C+C'),\quad
+A_{\R}=C_0\oplus C,\quad B_{\R}=C_0\oplus C',
+\quad S=\Id_{C_0}\oplus\tau.
+\end{equation}
+Then \(S^2=1\), \(S(A_{\R})=B_{\R}\), and
+\begin{equation}
+\boxed{
+\dim\Omega=96,\quad
+\dim A_{\R}=\dim B_{\R}=84,\quad
+\dim(A_{\R}\cap B_{\R})=72.}
+\label{eq:incidence}
+\end{equation}
+The two orthogonal exceptional spaces
+\(\Omega\ominus A_{\R}\) and \(\Omega\ominus B_{\R}\)
+have dimension 12 and are exchanged. In addition,
+\begin{equation}
+\dim\Omega_{S=+1}=84,\qquad
+\dim\Omega_{S=-1}=12,\qquad \Tr_\Omega S=72.
+\label{eq:trace72}
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Split \(\R^{14}=\R^{12}\oplus\R^2\).
+The two complex structures agree on the first summand and have opposite
+signs on the last. Their common anticommuting skew matrices in
+\(\so(12)\) form \(\so(12)/\uA(6)\), of dimension \(66-36=30\).
+
+For the off-diagonal \(12\)-by-\(2\) block, anticommutation with \(J\)
+selects complex-antilinear maps \(\C\to\C^6\); anticommutation with
+\(J'\) selects complex-linear maps. Each space has real dimension 12,
+and their intersection is zero. There is no contribution from the
+last \(\so(2)\) block. Therefore
+\[
+\dim(C\cap C')=30,\qquad \dim(C+C')=30+12+12=54.
+\]
+Adding the specified 42-dimensional copy proves
+\eqref{eq:incidence}.
+The reflection fixes the common 30-dimensional space and exchanges the
+two 12-dimensional off-diagonal spaces. Their symmetric and
+antisymmetric combinations each have dimension 12. It also fixes
+\(C_0\), so its eigenvalue multiplicities are \(42+30+12=84\) and 12.
+\end{proof}
+
+This construction has explicit rational projectors. For the inner
+product \(\langle X,Y\rangle=-\tfrac12\Tr(XY)\),
+\(P_C\) and \(P_{C'}=\tau P_C\tau\) are commuting orthogonal
+projectors, as is also apparent from the block decomposition. Hence
+\begin{equation}
+P_{\cap}=P_CP_{C'},\qquad
+P_{\cup}=P_C+P_{C'}-P_CP_{C'}.
+\label{eq:projectors}
+\end{equation}
+The catalogue projectors are
+\(\Pi_A=\Id_{C_0}\oplus P_C\) and
+\(\Pi_B=\Id_{C_0}\oplus P_{C'}\), restricted to \(\Omega\).
+They obey \(S\Pi_AS=\Pi_B\).
+
+\paragraph{A necessary distinction.}
+The projectors \((1\pm S)/2\) are not \(\Pi_A,\Pi_B\) or their
+exceptional complements. In particular, the \(S\)-odd twelve-dimensional
+space is made of antisymmetric combinations of the two exchanged
+exceptions. It is neither exception by itself. A future twined index
+with trace 72 would therefore still need its projector identified,
+not merely its dimension checked.
+
+\paragraph{What has and has not been constructed.}
+This is an exact realization of the overlap geometry. The copy \(C_0\)
+and its trivial \(S\)-action are explicitly added; they have not been
+derived from a brane spectrum. Nor are these selected subspaces closed
+operator algebras. The same construction for \(SO(2n)/U(n)\) gives
+\begin{equation}
+\dim\Omega=2(n^2-1),\quad
+\dim A_{\R}=2n(n-1),\quad
+\dim(A_{\R}\cap B_{\R})=2(n-1)^2,
+\end{equation}
+with exceptional dimension \(2(n-1)\).
+The numbers in \eqref{eq:incidence} are the \(n=7\) specialization of a
+general identity, not a unique fingerprint of M-theory.
+
+There is a precise charge limitation. Under the common
+\(U(6)\times U(1)\), the two exceptional spaces are realifications of
+\(\mathbf6_{+1}\) and \(\mathbf6_{-1}\), up to a common charge-sign
+convention. They have the same \(SU(6)\) content and hence the same
+content under any fixed colour subgroup there. The reflection cannot
+turn a coloured top into neutral neutrinos. Also, \(B_{\R}\) is a
+transported coset construction; it has not become the
+\(3(\mathbf7+\overline{\mathbf7})\) catalogue.
+
+\section{Protected defect sectors furnished by the recent formulas}
+\label{sec:defects}
+
+\subsection{\(D_7\): the antisymmetric sector at a definite grade}
+
+The source input is the proposed type-\(D_m\) defect formula of
+Okazaki~\cite{Okazaki}, equations (111)--(115). In its chiral limit, with
+\(\rho\) the Nahm embedding,
+\begin{equation}
+I^{D_m}_{\rho,\mathrm{ch}}
+=\PE\left[\sum_k\frac{q^{k+1}}{1-q}\chi_{R_k}\right],
+\qquad
+\so(2m)=\bigoplus_k V_k\otimes R_k,
+\label{eq:Wchar}
+\end{equation}
+where \(V_k\) has spin \(k\). We use this as a conditional physical
+input, and then perform finite representation theory. The displayed
+character is generic; special-level simple quotients can have extra
+null relations and must be treated separately.
+
+For the maximal \(D_7\) defect, \(\rho=0\) and \(R_0=\mathbf{91}\).
+Under \(SO(14)\supset U(7)\),
+\begin{equation}
+\mathbf{91}
+=\mathbf{48}_0+\mathbf1_0+
+  \mathbf{21}_{2}+\overline{\mathbf{21}}_{-2}.
+\end{equation}
+This follows by splitting the roots
+\(\pm e_i\pm e_j\) into differences and sums; the seven Cartan
+directions complete \(\uA(7)\).
+Consequently,
+\begin{equation}
+\left.\,[q]I^{D_7}_{\max,\mathrm{ch}}
+\right|_{U(1)\text{ charges }\pm2}
+=z^2\chi_{21}+z^{-2}\chi_{\overline{21}}.
+\label{eq:extractA}
+\end{equation}
+The antisymmetric catalogue now has a specified location: grade-one
+bosonic currents with specified flavour charges. These are not yet
+four-dimensional fermions.
+
+The other catalogue would require three vector modules,
+\(3\mathbf{14}=3(\mathbf7_1+\overline{\mathbf7}_{-1})\).
+They are absent as uncancelled graded characters in the bare affine
+vacuum module: the latter has weights in
+\[
+Q_{D_7}=\{(a_1,\ldots,a_7)\in\Z^7:\sum_i a_i\ {\rm even}\},
+\]
+whereas a vector has weights in a nontrivial coset.
+Equivalently, simultaneous \(w_i\mapsto-w_i\) is even on the current
+sector and odd on the vector. A centre-preserving interface cannot
+map one into the other.
+
+Charged modules obtained from physical defects are an established
+possibility: Bullimore--Kim~\cite{BK} derive affine modules from
+combined codimension-two and codimension-four defects in type \(A\).
+This is a precedent, not a verified all-fugacity \(D_7\) vector formula.
+At generic affine level, the \(D_7\) vector ground weight would be
+\(h_v=13/[2(k+12)]\), so its grading also need not equal that of a
+current.
+
+\subsection{\(D_{10}\): both catalogue shapes in one current representation}
+
+There is a stronger common ambient space. Take
+\begin{equation}
+\rho=[3,1^{17}]\quad\hbox{in }D_{10}.
+\end{equation}
+The twenty-dimensional defining representation is an
+\(\mathfrak{su}(2)\) triplet plus seventeen singlets; its commuting
+flavour algebra is \(\so(17)\).
+Equation \eqref{eq:Wchar} then gives, using \(R_0=\mathbf{136}\) and
+\(R_1=\mathbf1+\mathbf{17}\),
+\begin{equation}
+I^{D_{10}}_{\rho,\mathrm{ch}}
+=\PE\left[
+\frac{q\,\chi_{136}+q^2(1+\chi_{17})}{1-q}
+\right].
+\label{eq:D10}
+\end{equation}
+The new comparison follows from its grade-one coefficient.
+
+\begin{proposition}[A common protected-current target]\label{prop:SO17}
+Under \(U(7)\times SO(3)\subset SO(17)\),
+\begin{align}
+\mathbf{136}
+={}&\underbrace{(\mathbf{48}_0,\mathbf1)
+ +(\mathbf1_0,\mathbf1)+(\mathbf1_0,\mathbf3)}_{\text{dimension }52}
+\nonumber\\
+&\oplus\underbrace{(\mathbf{21}_{2},\mathbf1)
+ +(\overline{\mathbf{21}}_{-2},\mathbf1)}_{\text{dimension }42,\ A_c}
+\nonumber\\
+&\oplus\underbrace{(\mathbf7_{1},\mathbf3)
+ +(\overline{\mathbf7}_{-1},\mathbf3)}_{\text{dimension }42,\ B_c}.
+\label{eq:SO17}
+\end{align}
+Thus the two catalogue shapes occur at the same current grade,
+conditionally on \eqref{eq:D10}. Forgetting the \(SO(3)\) refinement
+turns \(B_c\) into three vector copies.
+\end{proposition}
+\begin{proof}
+For an orthogonal decomposition \(V_{17}=V_{14}\oplus V_3\),
+\[
+\Lambda^2V_{17}
+=\Lambda^2V_{14}\oplus\Lambda^2V_3\oplus(V_{14}\otimes V_3).
+\]
+These have dimensions 91, 3 and 42.
+Restrict \(V_{14}\) to \(\mathbf7_1+\overline{\mathbf7}_{-1}\);
+then its exterior square is
+\(\mathbf{21}_2+(\mathbf{48}+\mathbf1)_0+
+\overline{\mathbf{21}}_{-2}\), proving the result.
+\end{proof}
+
+The pieces have explicit projectors. If \(H_0\) is the Hermitian
+\(U(1)\) charge operator on the complexified grade-one current space,
+its eigenvalues are
+\(0,\pm1,\pm2\). Polynomial interpolation gives
+\begin{equation}
+P_A=\frac{H_0^2(H_0^2-1)}{12},\quad
+P_B=\frac{H_0^2(4-H_0^2)}3,\quad
+P_{\mathrm{rest}}=\frac{(H_0^2-1)(H_0^2-4)}4.
+\label{eq:SO17projectors}
+\end{equation}
+At those five eigenvalues they are orthogonal idempotents of ranks
+42, 42 and 52, summing to one. The restriction to grade one is
+essential: the charge spectrum of the full current algebra is
+unbounded, and these polynomials are not global projectors there.
+
+This avoids the bare-\(D_7\) vector-coset obstruction by putting
+everything inside the \(SO(17)\) adjoint. It introduces 52 other
+current directions. It is also an ambient space of dimension 136,
+with \emph{disjoint} 42-dimensional summands, not the 48-Weyl space
+of Section~\ref{sec:characters}. No quotient or truncation identifying
+their physical common complement has been constructed.
+
+\begin{proposition}[No current-algebra exchange]\label{prop:no-current}
+No automorphism of \(\so(17)\) maps the subspace \(A_c\) in
+\eqref{eq:SO17} onto \(B_c\).
+\end{proposition}
+\begin{proof}
+The real form of \(A_c\) is \(\so(14)/\uA(7)\).
+Its commutators span \(\uA(7)\): brackets of roots
+\(e_i+e_j\) and \(-e_k-e_l\) supply the difference roots, and
+opposite-root brackets span the Cartan.
+Hence \(\Lie\langle A_c\rangle=\so(14)\), of dimension 91.
+
+The subspace \(B_c\) consists of matrices
+\[
+Y(X)=\begin{pmatrix}0&X\\-X^T&0\end{pmatrix},
+\qquad X\in M_{14\times3}(\R).
+\]
+Using elementary rectangular \(X\)'s, brackets with a common column
+generate every elementary skew matrix in \(\so(14)\);
+brackets with a common row generate \(\so(3)\).
+Therefore \(\Lie\langle B_c\rangle=\so(17)\), of dimension 136.
+An automorphism preserves the dimension of the generated algebra,
+which rules out the exchange.
+\end{proof}
+
+The protected setting is consequently concrete, but the operation
+relating its two pieces cannot be an ordinary current-algebra
+automorphism. Furthermore, the physical charge catalogues still need
+the two distinct \(H\)-embeddings in \eqref{eq:embeddings}.
+The \(D_7\) overlap theorem and the \(SO(17)\) common-current theorem
+solve different parts of the problem; they have not been glued into
+one model.
+
+\section{What an M2/M5 generating identity can transport}
+\label{sec:transport}
+
+\subsection{The extraction map is not a fixed-rank state map}
+
+In the conventions of Chen et al.~\cite{CDMMS}, define
+\begin{equation}
+\Xi_2(\Lambda;\widetilde\theta)
+=\sum_{r\geq0}\Lambda^r I_{2,r}(\widetilde\theta).
+\end{equation}
+The chemical-potential substitution is
+\begin{equation}
+\widetilde\omega=\Delta_1,\quad
+\widetilde\Delta_i=\omega_i\ (i=1,2,3),\quad
+\widetilde\Delta_4=-\Delta_2.
+\label{eq:phi}
+\end{equation}
+Set \(B=I_{2,\infty}(\phi\theta)\) and \(a_m=e^{-m\Delta_2}\).
+The proposed M5 extraction is
+\begin{equation}
+I_{5,m}(\theta)
+=-\frac{1}{a_mB}\Res_{\Lambda=a_m}
+              \Xi_2(\Lambda;\phi\theta)
+=:\mathcal T_m[\Xi_2].
+\label{eq:residue}
+\end{equation}
+Here fugacities are generic, \(B\) is finite and nonzero, and the pole
+is isolated and simple. The residue is formed in the source convergence
+chamber and its coefficient is analytically continued to the M5 chamber
+before taking degenerate or unrefined limits. The original source sum
+need not converge in the target chamber.
+
+This is the unorbifolded ABJM/type-\(A\) M5 relation, including the free
+centre-of-mass tensor. A corresponding transport identity for the
+decorated \(D_7\) or \(D_{10}\) sectors of Section~\ref{sec:defects}
+is an additional hypothesis.
+The source rank \(r\), selected M5 rank \(m\), and dimension of a finite
+matter projector are three distinct quantities.
+
+In these conventions the fermion sign is absorbed into potentials:
+\(\Delta_1+\Delta_2-\sum_i\omega_i=2\pi i\bmod4\pi i\);
+the source satisfies the corresponding constraint.
+Half-integral charges make the sheet significant.
+One must translate conventions before comparing a trace with explicit
+\((-1)^F\).
+
+\begin{proposition}[Kernel of finite-pole extraction]\label{prop:kernel}
+An identity of the form \eqref{eq:residue}, by itself, cannot determine
+an arbitrary change to a fixed-rank character.
+\end{proposition}
+\begin{proof}
+For any finite \(r_0\) and character \(\chi(\theta)\), let
+\(\delta\Xi_2=\Lambda^{r_0}\chi(\theta)\).
+It changes the coefficient of \(\Lambda^{r_0}\) but has zero residue
+at every finite \(a_m\). Thus all the extractions are unchanged.
+\end{proof}
+
+Physical constraints and behaviour at infinity may reduce this kernel.
+They must be supplied separately; the displayed residue identity does
+not reconstruct a twelve-state projector.
+
+\subsection{A fully controlled half-BPS example}
+
+The elementary generating series underlying the older
+giant-graviton discussions~\cite{GL} makes the chamber issue explicit.
+For \(|x|<1\), write
+\((a;x)_N=\prod_{j=0}^{N-1}(1-ax^j)\). Then
+\begin{equation}
+I_N(x)=\frac1{(x;x)_N},\qquad
+\Xi(\Lambda;x)=\sum_{N\geq0}\frac{\Lambda^N}{(x;x)_N}
+             =\frac1{(\Lambda;x)_\infty}.
+\label{eq:q-binomial}
+\end{equation}
+For completeness, the last identity follows from the functional
+equation \((1-\Lambda)F(\Lambda)=F(x\Lambda)\) and \(F(0)=1\):
+its coefficient recursion is \(a_N=a_{N-1}/(1-x^N)\).
+The series is initially taken for \(|\Lambda|<1\), followed by
+meromorphic continuation. The poles are \(\Lambda=x^{-m}\), and direct
+product cancellation gives
+\begin{equation}
+\lim_{\Lambda\to x^{-m}}(1-\Lambda x^m)\Xi(\Lambda;x)
+=\frac1{(x;x)_\infty(x^{-1};x^{-1})_m}.
+\end{equation}
+
+Now invert \(x=v^{-1}\) coefficient by coefficient:
+\begin{equation}
+I_N(v^{-1})
+=\frac{(-1)^Nv^{N(N+1)/2}}{(v;v)_N}.
+\end{equation}
+Resumming in the \(|v|<1\) chamber gives
+\begin{equation}
+\Xi_{\mathrm{changed}}(\Lambda;v)
+=(\Lambda v;v)_\infty,\qquad
+\Xi_{\mathrm{changed}}(v^m;v)
+=\frac{(v;v)_\infty}{(v;v)_m}
+=\frac{I_m(v)}{I_\infty(v)}.
+\label{eq:chamber}
+\end{equation}
+The product follows from the recursion
+\(G(\Lambda)=(1-\Lambda v)G(v\Lambda)\).
+This finite specialization is taken after changing the expansion
+chamber. It is not the finite value of the original meromorphic
+function at one of its poles. The factor \((-1)^N\) is an algebraic
+continuation factor, not a proof that a particle has changed statistics.
+
+\subsection{A precise criterion for an exceptional-sector source}
+
+Let \(\sigma\) be an actual involution commuting with the supercharge and
+with every charge retained in a protected trace. Put
+\(P_-=(1-\sigma)/2\). Then
+\begin{equation}
+\eta^{P_-}=\frac{1+\eta}{2}\Id+\frac{1-\eta}{2}\sigma,
+\qquad
+I(\eta)=\frac{1+\eta}{2}I+\frac{1-\eta}{2}I_\sigma.
+\label{eq:twined-source}
+\end{equation}
+
+\begin{proposition}[Conditional projector transport]
+\label{prop:transport}
+Suppose a linear extraction \(\mathcal T\), with compatible
+normalizations and continuation prescription, satisfies both
+\[
+I_5=\mathcal T[\Xi_2],
+\qquad
+I_{5,\sigma_5}=\mathcal T[\Xi_{2,\sigma_2}].
+\]
+If \(\sigma_2,\sigma_5\) are well-defined commuting involutions as above,
+then
+\begin{equation}
+I_5(\eta)=\mathcal T[\Xi_2(\eta)]
+\end{equation}
+for the projector source in \eqref{eq:twined-source}.
+\end{proposition}
+\begin{proof}
+Insert the two assumed identities into
+\eqref{eq:twined-source} and use linearity.
+\end{proof}
+
+The hypotheses contain the physical work: existence of the symmetry,
+its action on defects, and the twined identity. They do not follow from
+the untwined equality. If twining changes the background factor or
+pole prescription, the two sectors must first be placed in a common
+linear formulation.
+
+There is a further distinction between a parity projector and a particle
+number. The source \(\eta^{P_-}\) labels the two parity sectors of the
+whole protected Hilbert space. If \(\sigma\) changes the sign of one
+species, its action on a Fock space records the parity of that species'
+occupation, not the full occupation number. A chemical potential for
+an integer-valued exceptional-particle number would require the full
+refined identity for that charge; the untwined and
+\(\mathbb Z_2\)-twined traces do not reconstruct it.
+
+Actual type-\(D_m\) twisted and projected indices occur in
+\cite{Okazaki}, equations (106)--(107) and (127)--(130), including
+\(I^\pm=(I\pm I_\tau)/2\) and paired-pole expansions.
+They make the question meaningful. They do not identify \(P_-\) with
+the top or neutrino projector. The principal-Nahm-pole twining formula
+cannot simply be reused for a maximally refined defect.
+For example, the elementary reflection on the full \(\so(14)\)
+adjoint has eigenvalue multiplicities 78 and 13, with trace 65,
+whereas the deliberately selected space \(\Omega\) of
+Theorem~\ref{thm:incidence} has trace 72.
+
+\subsection{Charge sources also require a nontrivial map}
+
+Even the finite characters show why a scalar selector is insufficient.
+Let
+\[
+F_A(\eta)=\chi_{\mathcal A}+\eta t,\qquad
+F_B(\eta')=\chi_{\mathcal B}+6\eta'.
+\]
+There is no fugacity-independent reparametrization
+\(\eta'=f(\eta)\), \(f(1)=1\), making these equal at all colour and
+electric fugacities. Differentiating at one would require
+\(t=6f'(1)\), whereas \(t\) is a nonconstant character.
+At identity fugacities \(t=6\); at a nontrivial colour-centre element
+and \(u=1\), \(t=-3\). A physical exchange must therefore also
+transport the charge embedding or a larger set of operators.
+
+The residue construction itself illustrates such mixing.
+Use independent target coordinates
+\((\omega_1,\omega_2,\omega_3,\Delta_2)\), with
+\(\Delta_1=\sum_i\omega_i-\Delta_2+2\pi i\).
+Writing \(w=\Lambda/a_m\), its local form is
+\[
+\Xi_2(a_mw;\phi\theta)/B=I_{5,m}/(1-w)+O(1).
+\]
+Differentiation at fixed \(w\) yields
+\begin{align}
+\partial_{\omega_i}I_{5,m}
+&=\mathcal T_m\!\left[
+(\partial_{\widetilde\omega}
++\partial_{\widetilde\Delta_i}
+-\partial_{\omega_i}\log B)\Xi_2\right],\\
+\partial_{\Delta_2}I_{5,m}
+&=\mathcal T_m\!\left[
+(-\partial_{\widetilde\omega}
+-\partial_{\widetilde\Delta_4}
+-m\Lambda\partial_\Lambda
+-\partial_{\Delta_2}\log B)\Xi_2\right].
+\label{eq:derivative}
+\end{align}
+The rank term comes from the moving pole; the last term subtracts the
+background. Before extraction, source charge combinations become
+\[
+L_i=\widetilde J+\widetilde Q_i,\qquad
+K=mr-(\widetilde J+\widetilde Q_4).
+\]
+These formulas explain why a source map can mix rank, spin and internal
+charges. They supply no identification with Standard Model colour or
+electric charge.
+
+\section{Mass deformations: a second, independent requirement}
+\label{sec:mass}
+
+\subsection{Exact rank constraints}
+
+For six left-handed neutral fields, the mass matrix is complex
+symmetric:
+\begin{equation}
+\mathcal M_N=
+\begin{pmatrix}M_L&D\\D^T&M_R\end{pmatrix}.
+\label{eq:Mnu}
+\end{equation}
+A sterile Majorana mass by itself has rank at most three. It leaves
+the three active Weyl fields massless. This does not produce a
+rank-six twelve-state exception.
+
+\begin{proposition}[Neutral rank]
+For \(M_L=0\) and \(n\) active plus \(n\) sterile fields,
+\begin{equation}
+\det\begin{pmatrix}0&D\\D^T&M_R\end{pmatrix}
+=(-1)^n(\det D)^2.
+\label{eq:det}
+\end{equation}
+For invertible \(M_R\), more generally,
+\begin{equation}
+\rank\mathcal M_N=n+\rank(M_L-DM_R^{-1}D^T).
+\label{eq:Schur}
+\end{equation}
+\end{proposition}
+\begin{proof}
+Exchange the two block columns in the matrix with \(M_L=0\).
+The result is block triangular with diagonal blocks \(D,D^T\);
+the permutation has sign \((-1)^{n^2}=(-1)^n\).
+For the second identity, invertible block elimination is a congruence
+to \(\operatorname{diag}(M_L-DM_R^{-1}D^T,M_R)\).
+\end{proof}
+
+For three families with \(M_L=0\), full neutral rank is equivalent
+to invertible \(D\), regardless of \(M_R\).
+If \(M_L=0\), \(M_R\) is invertible and \(\rank D=1\), the total rank is at most
+four. A large sterile scale does not remedy missing Dirac rank.
+
+The top block, counting colour, is
+\begin{equation}
+\mathcal M_T=m_t
+\begin{pmatrix}0&\Id_3\\\Id_3&0\end{pmatrix}.
+\end{equation}
+It has rank six and six equal Takagi singular values \(|m_t|\).
+For positive \(m_t\),
+\begin{equation}
+U=\frac1{\sqrt2}\begin{pmatrix}\Id_3&i\Id_3\\
+                              \Id_3&-i\Id_3\end{pmatrix},
+\qquad
+U^T(\mathcal M_T/m_t)U=\Id_6.
+\end{equation}
+Thus a Dirac block can be written as degenerate Majorana blocks if
+charges are forgotten. Its transformed colour generators still act
+nontrivially. This basis change does not create neutral particles.
+
+\subsection{A projector does not automatically protect the mass}
+
+Suppose a parity \(\sigma_N\) makes the whole six-Weyl neutral sector
+odd. Since a bilinear of two odd fields is even,
+\begin{equation}
+\sigma_N^T\mathcal M_N\sigma_N=\mathcal M_N
+\end{equation}
+places no restriction on any neutral mass entry. Such a parity can
+select the sector in an index while allowing its Dirac mass.
+
+A different parity can forbid the Dirac term:
+\begin{equation}
+\rho_N=\operatorname{diag}(\Id_3,-\Id_3),\qquad
+\rho_N^T\mathcal M_N\rho_N=\mathcal M_N
+\quad\Longrightarrow\quad D=0.
+\label{eq:sterile-parity}
+\end{equation}
+Both \(M_L\) and \(M_R\) are then allowed.
+Above electroweak breaking, take the sterile \(N^c\)'s odd and
+the lepton doublets and Higgs even. This forbids \(LHN^c\), while
+allowing \(N^cN^c\) and the Weinberg operator \((LH)^2\).
+With full-rank coefficients in the latter two sectors, all six neutral
+Weyl fields can acquire Majorana masses.
+
+This supplies a consistent \emph{two-grading} possibility:
+one grading selects the exceptional catalogue, another controls its
+Dirac operator. The recent indices do not establish either grading
+for Standard Model matter. Moreover, a parity selecting \(\nu_L\)
+but not its charged weak partner does not commute with unbroken
+\(SU(2)_L\); the catalogue selector is intrinsically an infrared
+construction unless a Higgs-dependent completion is supplied.
+The analogous top-component selector has the same weak-doublet issue.
+
+\subsection{What transporting an actual deformation would prove}
+
+\begin{proposition}[Local holomorphic transport]\label{prop:Hessian}
+Consider two rigid supersymmetric descriptions near corresponding
+critical points. Suppose their superpotentials obey
+\begin{equation}
+W_A(z;\lambda)=W_B(f(z);T\lambda)+c(\lambda),
+\end{equation}
+where \(f\) has nonsingular Jacobian \(J\).
+Then their holomorphic Hessians at those points satisfy
+\begin{equation}
+H_A=J^T H_BJ,
+\end{equation}
+and therefore have the same rank. If their nonsingular Kähler kinetic
+metrics are also transported, the canonically normalized chiral-fermion
+quadratic masses agree at the corresponding parameters in the local
+two-derivative effective theory.
+\end{proposition}
+\begin{proof}
+Two derivatives of the composed superpotential give the displayed
+congruence plus a term proportional to the first derivative of \(W_B\).
+That term vanishes at the critical point. Invertibility preserves
+rank. The metric statement follows by canonical normalization of the
+same quadratic action.
+\end{proof}
+
+This proposition applies to local field coordinates with the stated
+regularity, not automatically to dualities at singular vacua or to
+AdS supergravity, where the relevant covariant tensors differ.
+It nevertheless specifies the missing evidence: a map of the
+deformation and kinetic data. An undeformed index can remain unchanged
+while unprotected masses vary. Index equality alone cannot supply
+this Hessian relation. Nor does a tree-level Hessian identity alone
+prove equality of full quantum pole masses.
+
+\section{Wrapped masses and instantons}\label{sec:wrapped}
+
+\subsection{A conditional quadratic scale relation}
+
+The wrapped-brane discussion already present in~\cite{October} can be
+stated without a fitted numerical coefficient. In conventional
+eleven-dimensional units, with
+\(2\kappa_{11}^2=(2\pi)^8\ell_{11}^9\)~\cite{deAlwis},
+\begin{equation}
+T_2=\frac1{(2\pi)^2\ell_{11}^3},\qquad
+T_5=\frac1{(2\pi)^5\ell_{11}^6}=\frac{T_2^2}{2\pi}.
+\end{equation}
+For definiteness, compactify on a Calabi--Yau threefold to five
+dimensions and then on a spacetime circle to four. For an M2 on a
+curve of calibrated area \(A\), let \(\mu=T_2A\).
+An M5 on a calibrated four-cycle of volume \(V_D\) is first a
+five-dimensional string. Winding it on the additional circle of
+circumference \(2\pi R\) gives a particle of classical mass
+\(m_5=2\pi RT_5V_D\).
+With \(M_{\mathrm{KK}}=1/R\),
+\begin{equation}
+\boxed{\quad m_5=\frac{V_D}{A^2}\,
+                     \frac{\mu^2}{M_{\mathrm{KK}}}.\quad}
+\label{eq:wrapped}
+\end{equation}
+All masses must be measured in the same frame.
+This is a tension and geometry identity.
+The coefficient is the dimensionless ratio \(V_D/A^2\), not a universal
+\(1/2\). The latter occurs only for appropriate classical intersection
+data, for example when \(A=t\) and \(V_D=t^2/2\) in compatible units.
+Flux, induced charges and quantum periods can change the physical
+central charge.
+
+Equation \eqref{eq:wrapped} contains no top assignment. Setting one
+scale equal to a top or neutrino mass requires identifying the states,
+the compactification, and the relevant charges. A common protected
+generating function does not perform those identifications.
+
+For comparison, the one-family seesaw block
+\(\bigl(\begin{smallmatrix}0&d\\d&M\end{smallmatrix}\bigr)\),
+with fields rephased so that \(d,M\geq0\), has exact nonnegative masses
+\begin{equation}
+m_\pm=\frac{\sqrt{M^2+4d^2}\pm M}{2},
+\qquad m_+m_-=d^2.
+\end{equation}
+The familiar \(m_-\simeq d^2/M\) assumes \(M\gg d\).
+Its quadratic appearance resembles \eqref{eq:wrapped}, but equating
+their parameters would be an additional dynamical hypothesis.
+Neither relation by itself predicts a light-neutrino mass from \(m_t\).
+
+\subsection{Charge and flavour-rank requirements}
+
+In the wrapped-charge setting~\cite{Townsend}, an invertible
+electric--magnetic transformation of a charge lattice
+maps \(\gamma\neq0\) to another nonzero vector. It cannot turn a charged
+BPS state into an exactly neutral one. A state whose complete charge
+vanishes has vanishing central charge from that lattice; the usual
+massive charged-BPS argument no longer explains its mass.
+Hidden charges do not disappear by relabelling them.
+Consequently, a truly neutral Majorana fermion requires a mass-generating
+mechanism beyond merely exchanging electric and magnetic wrapped
+particles.
+
+Instantons can provide such operators, but their zero modes and flavour
+dependence matter. A concrete class of constructions in
+Antusch--Ib\'a\~nez--Macr\`i~\cite{AIM} produces factorized Majorana
+contributions. Under the factorization assumption, write
+\begin{equation}
+M_R=\sum_{a=1}^s\kappa_a v_av_a^T.
+\end{equation}
+Then \(\rank M_R\leq s\). For three profiles, with
+\(V=(v_1,v_2,v_3)\),
+\begin{equation}
+\det M_R=(\det V)^2\kappa_1\kappa_2\kappa_3.
+\end{equation}
+Full sterile rank therefore needs three independent nonzero profiles
+in this ansatz. This is not a theorem that every individual string
+instanton always has rank one. It is a statement about the displayed
+factorized class.
+
+A partition function or a nonzero classical instanton action does not
+alone establish a Majorana operator: unsaturated fermion zero modes
+can make its coefficient vanish. The necessary insertion and flavour
+calculation is absent from the recent M2/M5 index identities.
+The Euclidean instanton action and its operator prefactor are also
+different observables from the Lorentzian wrapped-particle rest mass
+in \eqref{eq:wrapped}.
+
+\section{Assessment}\label{sec:assessment}
+
+The developments substantiate a narrower and more informative statement
+than a direct top--neutrino duality.
+The proposal has an exact charge-character completion, a nontrivial
+coset construction realizing its numerical incidence pattern, and
+specified protected-current targets in the recent defect formulas.
+It also has a precise source-transport test: a compatible twined
+identity is required in addition to the untwined one.
+
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}p{0.25\textwidth}XX@{}}
+\toprule
+Result & What is established here & What does not follow\\
+\midrule
+Charge completion &
+\(\chi_{\mathcal A}+t=\chi_{\mathcal B}+6\), with all \(H\) fugacities &
+A mass map or an electroweak completion\\
+\addlinespace
+\(D_7\) incidence &
+\(96,\ 84,\ 72,\ 12\), explicit projectors and exchange &
+The top/neutral charge assignment or a closed BPS sector\\
+\addlinespace
+\(D_{10}\) defect target &
+Two catalogue shapes at grade one, conditional on the proposed index &
+A 48-Weyl truncation or an exchange automorphism\\
+\addlinespace
+Source transport &
+A proved conditional linear criterion &
+A physical twined Standard Model defect identity\\
+\addlinespace
+Mass relations &
+Exact rank constraints and conditional geometric scales &
+A top or light-neutrino mass prediction\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+The strongest unresolved requirement is the simultaneous operator and
+charge map. With colour and electromagnetism fixed,
+\(\operatorname{Hom}_H(T_6,N_6)=0\): no invertible linear
+\(H\)-equivariant operation exchanges these sectors. A viable duality
+would have to relate different gauge descriptions, composite
+operators, or differently embedded visible groups, and then transport
+the mass deformation as well.
+
+The recent papers make these requirements calculable rather than
+merely suggestive. They do not select the proposed Standard Model
+interpretation. The justified conclusion is \emph{structural support
+for a sharpened research hypothesis, with explicit obstructions to its
+simplest realizations}; it is not confirmation of a physical
+top--neutrino duality.
+
+\appendix
+\section{Two further restrictions on simple exchange mechanisms}
+\label{app:restrictions}
+
+\subsection{The familiar \(E_8\) exchange is insufficient}
+
+The complex decomposition
+\(\mathfrak e_8=\mathfrak{sl}_9\oplus\Lambda^3\C^9
+\oplus\Lambda^6\C^9\) contains \(80+84+84\).
+Its relation to three- and six-form fields is standard in the
+super-Ehlers discussion~\cite{FMT}.
+An involution exchanges the two exterior-power pieces, but this alone
+does not implement the charge catalogues.
+
+Pad the two embeddings by \(9_A=7_A+1+1\) and
+\(9_B=7_B+1+1\). Their colour indices remain 1 and 2.
+For \(X\in\mathfrak{sl}_9\),
+\begin{equation}
+\Tr_{\ad E_8}X^2
+=(18+21+21)\Tr_9X^2=60\Tr_9X^2.
+\end{equation}
+Here the exterior-cube coefficient is
+\(\binom{7}{2}=21\), obtained by summing
+\((\lambda_i+\lambda_j+\lambda_k)^2\).
+Every \(E_8\) automorphism preserves the Killing form.
+It therefore cannot map these two specific colour embeddings to each
+other. Rescaling the colour generators would not repair the problem,
+because a nontrivial scalar rescaling is not a Lie-algebra
+homomorphism.
+
+Real forms also matter. In the split \(E_{8(8)}\) setting,
+\(\Lambda^3\R^9\) is real 84-dimensional, whereas a complex
+\(SU(9)\) \(\mathbf{84}\) has 168 real components.
+These objects cannot be interchanged in the scalar count.
+The statement excludes the direct automorphism of these padded
+embeddings; it does not exclude emergent gauge descriptions.
+
+\subsection{A literal colour--family factor swap does not fit}
+
+One possible way to exchange a coloured and a neutral block is to
+introduce \(SU(3)_c\times SU(3)_f\) and exchange its two factors.
+Let \(T=(3,1)+(\bar3,1)\) and
+\(N=(1,3)+(1,\bar3)\).
+Assume the remaining 36 Weyl components form a representation invariant
+under the exchange and restrict to the actual colour content
+\begin{equation}
+R|_{SU(3)_c}=5(3+\bar3)+6\,1.
+\end{equation}
+These assumptions are inconsistent.
+
+To see this, every irreducible factor must have colour representation
+\(1,3,\bar3\); exchange invariance imposes the same condition on the
+family factor. If \(p,q\) count \((3,1)\) and \((\bar3,1)\), all
+other contributions to colour-triplet multiplicities are multiples
+of three. Hence \(p\equiv q\equiv5\equiv2\pmod3\), so \(p,q\geq2\).
+The exchanged \((1,3)\), \((1,\bar3)\) pieces then give at least
+\(3(p+q)\geq12\) colour singlets, but only six are available.
+This excludes a simple linear factor swap on the precise matter
+space. It does not exclude nonlinear or gauge-invariant dual
+descriptions.
+
+\section{Reproducibility and attribution}
+
+The accompanying \texttt{verify\_note.py} uses exact rational and
+symbolic arithmetic for the \(SU(7)\) characters, the
+\(91\times91\) \(\so(14)\) projectors, the \(SO(17)\) branching,
+mass matrices and tension relation. It also checks the elementary
+half-BPS product specialization at high precision.
+The output is \texttt{verification\_results.json}.
+The prose proofs, rather than a finite set of numerical examples,
+establish the general statements.
+
+The script does not verify the proposed all-rank M2/M5 identities,
+the defect compactification, an interacting duality, or a Standard Model
+mass spectrum. Original finite deductions in this note are not
+attributed to the authors of the brane-index papers. The prior October
+working note was consulted in its current revised form to avoid
+presenting its observations as new.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{Rivero}
+A.~Rivero, \emph{An interpretation of scalars in SO(32)},
+\href{https://arxiv.org/abs/2407.05397}{arXiv:2407.05397},
+version 3, especially Section V and footnote 2.
+
+\bibitem{October}
+A.~Rivero, \emph{From string dualities to composite mass geometry:
+M-theory, Higgs geometry, and SO(32) endpoint masses},
+revised private working draft, 18 October 2026.
+Consulted source: \texttt{infrared\_so32\_84plus12.tex}, version 3.
+
+\bibitem{GL}
+D.~Gaiotto and J.~H.~Lee, \emph{The Giant Graviton Expansion},
+\href{https://arxiv.org/abs/2109.02545}{arXiv:2109.02545},
+especially Section 5.4.
+
+\bibitem{Imamura}
+Y.~Imamura, \emph{Analytic continuation for giant gravitons},
+\href{https://arxiv.org/abs/2205.14615}{arXiv:2205.14615}.
+
+\bibitem{HNO}
+H.~Hayashi, T.~Nosaka and T.~Okazaki,
+\emph{M2-M5 giant graviton expansions},
+\href{https://arxiv.org/abs/2409.13239}{arXiv:2409.13239}.
+
+\bibitem{CDMMS}
+H.-Y.~Chen, N.~Dorey, S.~Moriyama, R.~Mouland and C.~\c{S}anl\i,
+\emph{An M2/M5 Duality from the Giant Graviton Expansion},
+\href{https://arxiv.org/abs/2601.17114}{arXiv:2601.17114},
+23 January 2026; PDF equations (1.4), (2.9)--(2.17).
+
+\bibitem{Okazaki}
+T.~Okazaki, \emph{The 6d (2,0) index from M2-branes},
+\href{https://arxiv.org/abs/2612.01663v1}{arXiv:2612.01663v1},
+1 December 2026; Sections 3.8, 4 and 5, especially
+equations (106), (111)--(115), (127)--(130).
+
+\bibitem{BM}
+M.~Bullimore and R.~Mouland,
+\emph{The Exact M5-brane Index I: Instanton Formula},
+\href{https://arxiv.org/abs/2612.04212}{arXiv:2612.04212},
+2 December 2026.
+
+\bibitem{DO}
+F.~A.~Dolan and H.~Osborn,
+\emph{Applications of the Superconformal Index for Protected Operators
+and q-Hypergeometric Identities to N=1 Dual Theories},
+\href{https://arxiv.org/abs/0801.4947}{arXiv:0801.4947},
+Nucl.\ Phys.\ B818 (2009) 137--178.
+
+\bibitem{BK}
+M.~Bullimore and H.-C.~Kim,
+\emph{The Superconformal Index of the (2,0) Theory with Defects},
+\href{https://arxiv.org/abs/1412.3872}{arXiv:1412.3872},
+JHEP 05 (2015) 048, especially Section 4.2.
+
+\bibitem{Townsend}
+P.~K.~Townsend, \emph{p-brane democracy},
+\href{https://arxiv.org/abs/hep-th/9507048}{hep-th/9507048}.
+
+\bibitem{deAlwis}
+S.~P.~de Alwis, \emph{A note on brane tension and M-theory},
+\href{https://arxiv.org/abs/hep-th/9607011}{hep-th/9607011},
+Phys.\ Lett.\ B388 (1996) 291--295, especially equation (0.6).
+
+\bibitem{AIM}
+S.~Antusch, L.~E.~Ib\'a\~nez and T.~Macr\`i,
+\emph{Neutrino Masses and Mixings from String Theory Instantons},
+\href{https://arxiv.org/abs/0706.2132}{arXiv:0706.2132},
+JHEP 09 (2007) 087, Section 2.
+
+\bibitem{FMT}
+S.~Ferrara, A.~Marrani and M.~Trigiante,
+\emph{Super-Ehlers in any dimension},
+\href{https://arxiv.org/abs/1206.1255}{arXiv:1206.1255},
+JHEP 11 (2012) 068, especially equations (5.49)--(5.51).
+\end{thebibliography}
+\end{document}
