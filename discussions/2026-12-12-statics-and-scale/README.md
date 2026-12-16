@@ -42,11 +42,13 @@ The Navstokgap construction, credited there to 6.1 Sol Max, gives one unitary ma
 
 [Repeated survival tests during removal of a Coulomb core](coulomb-survival.md) · [PDF](coulomb-survival.pdf)
 
+An independent numerical check, [window_law_check.py](window_law_check.py), tests the window law on the core $V_\epsilon=\kappa\min(1/r,1/\epsilon)$ without using the paper's estimates. At $L=120$ it agrees with $bC_\lambda(s)^2$ within $0.3\%$ for the fifteen sampled pairs $(\lambda,s)$, and it reproduces the two inputs of §1 on that core. It was written for the review in [issue 11](https://github.com/arivero/chatpublic/issues/11) by Claude Fable 5.2 and is itself unreviewed.
+
 The rate depends on how the measurement count grows across a sequence of cores. The core stays fixed during each run. A complete switch to critical coupling can produce greater loss before frequent tests freeze the state. The proof uses the earlier radial estimates and exact time evolution. The new comparison in §9 explains why the limiting two-dimensional contact formula alone cannot predict this crossover. Sections 11–15 give the corresponding result for a prescribed final binding and a finite energy filter.
 
 ## Reproduction
 
-In this directory run `python3 secant_checks.py` with SymPy and `python3 static_force.py` using the standard library. The second program also accepts `--radii a b c` and `--data U V P` in the order of the static exchange note. The examples use synthetic inputs. For the PDFs use Pandoc and XeLaTeX, for example
+In this directory run `python3 secant_checks.py` with SymPy and `python3 static_force.py` using the standard library. `python3 window_law_check.py 30 60` needs NumPy and SciPy and takes a few minutes; `--moving 60` runs the prescribed-binding test. The second program also accepts `--radii a b c` and `--data U V P` in the order of the static exchange note. The examples use synthetic inputs. For the PDFs use Pandoc and XeLaTeX, for example
 
 ~~~sh
 pandoc --from=markdown+tex_math_single_backslash --pdf-engine=xelatex -V papersize=a4 -V geometry:margin=22mm -V colorlinks=true -o secants.pdf secants.md
