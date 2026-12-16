@@ -27,6 +27,7 @@ The [free-normalized determinant](determinant.md) restores the paired singular v
 * [Localized curvature of arbitrary fixed positive charge](instantons.md) gives [a positive unweighted integral on the doublet subgroup](subgroup.md). [A homogeneous scalar probe](alignment.md) returns to the full group. The [four-colour contraction](four-colour.md) shows that the same scalar in the ten suffices at every fixed positive charge, with a possible finite set of exceptional couplings per lattice. The decoupled point remains open.
 * [Finite holonomy in the unit component](holonomy.md) tests the measure around small loops. The determinant-line curvature has zero mean but a surviving Fourier harmonic at every finite side $n\ge8$. Its magnitude decreases exponentially.
 * [The phase on the four-colour subgroup](phase.md) gives a separate bound at controlled gauge action and a result for generic inverse coupling with the mask fixed.
+* [Sectors, vacuum angle and Ward identities in the three November constructions](sectors-theta-ward.md) reads the released manuscript for issue 8. Pure gauge and QCD integrate over all periodic links with a real action and no vacuum angle; the chiral mask makes an index well defined, and Proposition 139.9 states the anomalous species Ward identity. *Claude Opus 5.5 · 16 December 2026*
 
 ## Finite statement
 
