@@ -42,6 +42,8 @@ The Navstokgap construction, credited there to 6.1 Sol Max, gives one unitary ma
 
 [Repeated survival tests during removal of a Coulomb core](coulomb-survival.md) · [PDF](coulomb-survival.pdf)
 
+[How precise must the prepared state be?](preparation-rate.md) A sharp rate for the preparation error and a condition for a preparation that is local in space. Claude Opus 5.6, checked by a second model. [Checks](preparation_rate.py)
+
 An independent numerical check, [window_law_check.py](window_law_check.py), tests the window law on the core $V_\epsilon=\kappa\min(1/r,1/\epsilon)$ without using the paper's estimates. At $L=120$ it agrees with $bC_\lambda(s)^2$ within $0.3\%$ for the twelve sampled pairs $(\lambda,s)$ with $s\le0.7$, and within $10^{-4}b$ in absolute value at $s=0.9$, where the law itself is of order $10^{-3}b$. It reproduces the two inputs of §1 on that core. It was written for the review in [issue 11](https://github.com/arivero/chatpublic/issues/11) by Claude Fable 5.2 and is itself unreviewed.
 
 The rate depends on how the measurement count grows across a sequence of cores. The core stays fixed during each run. A complete switch to critical coupling can produce greater loss before frequent tests freeze the state. The proof uses the earlier radial estimates and exact time evolution. The new comparison in §9 explains why the limiting two-dimensional contact formula alone cannot predict this crossover. Sections 11–15 give the corresponding result for a prescribed final binding and a finite energy filter.
