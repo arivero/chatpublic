@@ -77,6 +77,7 @@ Lowering the W mass at fixed Fermi constant pushes the quintic regime to the ori
 15. Singlet selector (26 November, `notes/sw_selector.md`): promoting the one-flavour mass to a singlet with a tadpole gives a unique vacuum with m/Lambda = zeta/2 + 1/(4 zeta^2), zeta = t/(y mu Lambda); the Argyres-Douglas value 3/4 requires t = y mu Lambda, an input of the model. Near it m and U move quadratically and the gluino condensate linearly. A second confining sector with N' massive flavours produces the linear tadpole exactly and leaves zeta a free ratio of the two sectors' scales. Novelty of singlet deformations is not claimed; the dictionary to R1-R3 is open.
 16. The AME2020 masses place the maximum total proton–neutron central charge 104.26 MeV below the tin-pair mass. With one common factor relating particle scales to nuclear charge norms, the identity between tin-100 and 25 helium-4 charge vectors gives $M_Z+M_H\leq v/2+50m_{D^0}$. Positive alignment gives 125.164 GeV for the Higgs mass with the Breit–Wigner $Z$, or 125.198 GeV with the pole $Z$. [Derivation and assumptions](notes/tin_charge_bounds.md)
 17. Exact iron-58 and nickel-62 saturation places the charm mass below 1864.82345 MeV even with arbitrary phases. Assigning both free nucleon masses to scaled charges gives 1874.437 MeV instead. Helium binding helps explain the size of the separate threshold comparison. The two paired mechanisms give a nuclear-curvature test and a one-loop flat-direction test. [Iron–nickel follow-up](notes/iron_nickel_charm.md) · [Thresholds](notes/light_mass_controls.md) · [Mechanisms](notes/paired_mass_mechanisms.md)
+18. 22 December (`notes/binding_response.md`, unreviewed): the binding residual of the mass response for d, t, 3He and 4He in the light-quark and common heavy-threshold directions. Published hadron-mass derivatives, taken with other strong scales fixed, sum to 23 to 49 where a full dilation gives 1, and the sigma-term choice limits the prediction from one deuteron calibration. [Note](notes/binding_response.md)
 
 ## Reproduce
 
@@ -86,6 +87,7 @@ python -I calculations/fission_yields_check.py NFY_DIR SFY_DIR > calculations/fi
 python -I calculations/sw_selector.py > calculations/sw_selector_output.txt
 python3 -I calculations/tin_charge_bounds.py > calculations/tin_charge_bounds_output.txt
 python3 -I calculations/theory_iron_nickel_charm.py > calculations/theory_iron_nickel_charm_output.txt
+python3 -I calculations/binding_response.py > calculations/binding_response_output.txt
 python3 -I calculations/theory_light_mass_controls.py > calculations/theory_light_mass_controls_output.txt
 python3 -I calculations/theory_paired_mass_mechanisms.py > calculations/theory_paired_mass_mechanisms_output.txt
 python3 -I calculations/alpha_transfer.py > calculations/alpha_transfer_output.txt

@@ -1,0 +1,62 @@
+B_nuc (MeV): 2H 2.224566, 3H 8.481796, 3He 7.717989, 4He 28.295611
+
+1. Dilation sum rule: sum over hadron masses of d ln E/d ln m (exact value 1)
+   AV14      2H   sum   26.52   missing derivatives   -25.52
+   AV14      3H   sum   29.80   missing derivatives   -28.80
+   AV14      3He  sum   31.80   missing derivatives   -30.80
+   AV14      4He  sum   23.27   missing derivatives   -22.27
+   AV18+UIX  2H   sum   42.46   missing derivatives   -41.46
+   AV18+UIX  3H   sum   45.43   missing derivatives   -44.43
+   AV18+UIX  3He  sum   48.54   missing derivatives   -47.54
+   AV18+UIX  4He  sum   33.92   missing derivatives   -32.92
+   AV28      2H   sum   24.77   missing derivatives   -23.77
+   toy (attraction 114.38 MeV): strengths scaled 1.0000, strengths frozen -3.08
+
+2. Light-mass direction: K = d ln B/d ln m_q at fixed Lambda
+   DSE    AV14      2H -0.835 3H -0.888 3He -0.954 4He -0.684
+   DSE    AV18+UIX  2H -1.389 3H -1.442 3He -1.547 4He -1.076
+   update AV14      2H -0.384 3H -0.245 3He -0.269 4He -0.153
+   update AV18+UIX  2H -0.478 3H -0.336 3He -0.367 4He -0.228
+   DSE values reproduce Table V of 0709.0077
+
+   Residual R = -K B (MeV), per Hamiltonian, no calibration
+   DSE    AV14      2H   1.86 3H   7.53 3He   7.36 4He  19.34
+   DSE    AV18+UIX  2H   3.09 3H  12.23 3He  11.94 4He  30.45
+   update AV14      2H   0.85 3H   2.08 3He   2.08 4He   4.34
+   update AV18+UIX  2H   1.06 3H   2.85 3He   2.83 4He   6.45
+
+   Term split of R (MeV), DSE: kinetic, delta_N, delta_Delta, OPE, rest of mpi, mV
+   AV14      2H     -1.23   -0.63    0.47    1.72    3.06   -1.53
+   AV14      3H     -3.26   -3.43    2.56    1.90   17.23   -7.47
+   AV14      3He    -3.18   -3.32    2.47    1.92   16.72   -7.25
+   AV14      4He    -7.19   -9.16    6.83    2.82   46.08  -20.03
+   AV18+UIX  2H     -1.27   -1.27    0.94    1.55    5.92   -2.79
+   AV18+UIX  3H     -3.30   -5.69    4.24    1.56   27.62  -12.21
+   AV18+UIX  3He    -3.23   -5.53    4.12    1.61   26.83  -11.86
+   AV18+UIX  4He    -7.23  -14.25   10.63    2.68   69.47  -30.85
+
+3. Ratios kappa = K_A/K_d, heavy direction uses (1-K_d*kappa)
+   DSE    AV14      2H  1.000 3H  1.064 3He  1.143 4He  0.819
+   DSE    AV18+UIX  2H  1.000 3H  1.039 3He  1.114 4He  0.775
+   update AV14      2H  1.000 3H  0.637 3He  0.700 4He  0.399
+   update AV18+UIX  2H  1.000 3H  0.703 3He  0.768 4He  0.477
+
+4. Calibrated on the deuteron (K_d = -0.86 +0.45 -0.50), MeV
+   columns: central, upper calibration error, lower, Hamiltonian half-spread, R_A/R_d
+   light 2H      1.91 + 1.11 - 1.00  +-0.00     1.00
+   light 3H      7.67 + 4.46 - 4.01  +-0.09     4.01
+   light 3He     7.49 + 4.36 - 3.92  +-0.09     3.92
+   light 4He    19.39 +11.27 -10.15  +-0.54    10.14
+   light with updated sigma terms: 2H 1.91+-0.00, 3H 4.89+-0.24, 3He 4.87+-0.23, 4He 10.66+-0.94
+   heavy 2H     -0.92 + 0.22 - 0.25  +-0.00     1.00
+   heavy 3H     -3.59 + 0.89 - 0.99  +-0.02     3.90
+   heavy 3He    -3.38 + 0.87 - 0.97  +-0.02     3.68
+   heavy 4He   -10.60 + 2.25 - 2.51  +-0.12    11.53
+   heavy with updated sigma terms: 2H -0.92+-0.00, 3H -2.97+-0.05, 3He -2.80+-0.05, 4He -8.66+-0.21
+
+5. Cross-checks from chiral EFT
+   3H: K -0.94, light R 7.94, heavy R -3.65; heavy R/R_d 4.0 (corners 2.9 to 4.6); per binding 1.04
+   3He: K -0.94, light R 7.23, heavy R -3.32; heavy R/R_d 3.6 (corners 2.6 to 4.2); per binding 1.04
+   4He: K -0.55, light R 15.60, heavy R -9.75; heavy R/R_d 10.6 (corners 10.0 to 11.6); per binding 0.83
+   deuteron heavy R -0.919
+   1303.4856 4He: K^pi -0.318, K^q -0.157 +-0.26, R 4.4 +-7.5
