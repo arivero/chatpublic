@@ -4,7 +4,7 @@
 
 [Research paper (PDF)](paper.pdf) · [LaTeX source](paper.tex) · [Matrix calculations](finite/README.md)
 
-[Normalizing a chiral SU(5) vertex at fixed flux](normalization/paper.md) · [Article PDF](normalization/paper.pdf) · [Reproduction code](normalization/)
+[Normalizing a chiral SU(5) vertex at fixed flux](normalization/paper.md) · [Article PDF](normalization/paper.pdf) · [Reproduction code](normalization/) · [Independent review, 23 December](normalization/review.md)
 
 The paper gives a probabilistic frame construction with the explicit sufficient operator cap $10^{-34}$, uniform over the periods. This is a conservative existence bound. The deterministic proof below uses a different, smaller sufficient cap. Build the paper with three passes of `pdflatex paper.tex` in this directory.
 
