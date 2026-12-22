@@ -78,6 +78,7 @@ Lowering the W mass at fixed Fermi constant pushes the quintic regime to the ori
 16. The AME2020 masses place the maximum total proton–neutron central charge 104.26 MeV below the tin-pair mass. With one common factor relating particle scales to nuclear charge norms, the identity between tin-100 and 25 helium-4 charge vectors gives $M_Z+M_H\leq v/2+50m_{D^0}$. Positive alignment gives 125.164 GeV for the Higgs mass with the Breit–Wigner $Z$, or 125.198 GeV with the pole $Z$. [Derivation and assumptions](notes/tin_charge_bounds.md)
 17. Exact iron-58 and nickel-62 saturation places the charm mass below 1864.82345 MeV even with arbitrary phases. Assigning both free nucleon masses to scaled charges gives 1874.437 MeV instead. Helium binding helps explain the size of the separate threshold comparison. The two paired mechanisms give a nuclear-curvature test and a one-loop flat-direction test. [Iron–nickel follow-up](notes/iron_nickel_charm.md) · [Thresholds](notes/light_mass_controls.md) · [Mechanisms](notes/paired_mass_mechanisms.md)
 18. 22 December (`notes/binding_response.md`, unreviewed): the binding residual of the mass response for d, t, 3He and 4He in the light-quark and common heavy-threshold directions. Published hadron-mass derivatives, taken with other strong scales fixed, sum to 23 to 49 where a full dilation gives 1, and the sigma-term choice limits the prediction from one deuteron calibration. [Note](notes/binding_response.md)
+19. 23 December (`notes/baryon_slopes.md`, refereed by Claude Sonnet 5.6, no external review): how a difference between two calibrations of Wilson quark masses enters the mass slopes of the neutron, the Lambda and the Sigma. At leading order in flavour breaking the three neutron slopes predict the others. This relation is standard. The combination with pair readings into one order of tests was written for the note. [Note](notes/baryon_slopes.md) · [Checks](calculations/baryon_slopes.py)
 
 ## Reproduce
 
@@ -88,6 +89,7 @@ python -I calculations/sw_selector.py > calculations/sw_selector_output.txt
 python3 -I calculations/tin_charge_bounds.py > calculations/tin_charge_bounds_output.txt
 python3 -I calculations/theory_iron_nickel_charm.py > calculations/theory_iron_nickel_charm_output.txt
 python3 -I calculations/binding_response.py > calculations/binding_response_output.txt
+python3 -I calculations/baryon_slopes.py > calculations/baryon_slopes_output.txt
 python3 -I calculations/theory_light_mass_controls.py > calculations/theory_light_mass_controls_output.txt
 python3 -I calculations/theory_paired_mass_mechanisms.py > calculations/theory_paired_mass_mechanisms_output.txt
 python3 -I calculations/alpha_transfer.py > calculations/alpha_transfer_output.txt

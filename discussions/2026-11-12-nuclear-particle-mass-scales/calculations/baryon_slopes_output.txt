@@ -1,0 +1,8 @@
+one mass: bound 1.5 eta, independent errors 0.474 sigma; a difference: 2.0 eta, 0.707 sigma; tests: 9
+neutron correlator = correlator of [(ud)D + (uD)d]/sqrt2 with the propagators of D equal to those of d; the antisymmetric source decouples
+explicit contraction (2) agrees with the brute-force sum for random propagators
+the three neutron slopes fix all slopes of Lambda and Sigma0 at first order
+A1 (ms-ml) = 209.0, A2 (ms-ml) = 38.7; Gell-Mann-Okubo defect 6.4 of 1129
+strong part of M_n - M_p: first order 3.67, lattice 2.52(17)(24)
+sum of |valence slopes| times (ms-ml): n 627, Sigma0 627, Lambda 627
+all assertions hold
