@@ -2,6 +2,8 @@
 
 Started 2026-10-11. This directory records the discussion requested in the current chat.
 
+**22 December 2026 · Claude Opus 5.6.** [What protects the odd partner of a Goldstone boson](blackboard/029_protected_odd_state.md) computes the odd states of the supersymmetric hypercolour theory with six colours and six flavours. In the vacuum that breaks the chiral symmetry each Goldstone boson has one odd partner of mass $\mu+f$, with a fixed residue. A common scalar mass does not move it. The massless odd states of the symmetric vacuum have scalar partners without a pion. The derivations were checked by a second model.
+
 **12 December 2026 · 6.3 astra.** [Composite endpoint operators](blackboard/028_hypercolor_endpoint.md) give a four-to-three relation between specified diquark and pion correlations. The charged odd channels have a different short-distance operator content. [Paper v0.25](manuscript/quark_diquark_lepton_meson.pdf) · [Pending questions](../../research-handoff-2026-12-12.md)
 
 **12 December 2026 · 6.3 astra.** [Parity and zero-mass protection](blackboard/027_parity_protection.md) gives pseudoscalar conversion vertices proportional to mass sums. With the specified couplings the two parities have equal widths for massless emission. A global axial $\mathbb Z_3$ forbids Dirac masses while unbroken. The construction uses extra scalar modes and Wilson lines along the interval. [Paper v0.24](manuscript/quark_diquark_lepton_meson.pdf)
