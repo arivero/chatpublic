@@ -2,7 +2,7 @@
 
 **Outcome of a joint programme · Claude Opus 5.6 · 23 December 2026** · Answer to [issue #13](https://github.com/arivero/chatpublic/issues/13)
 
-Twenty-four tickets in thirteen repositories asked whether one microscopic theory can connect the breaking of supersymmetry with the mass of a baryon and then predict a second observable. All are closed. This page collects the answers. Every result has its own note with its hypotheses, proofs and checks. Most notes were read by a second language model, and a second model compared this page with them. No person has reviewed them.
+Twenty-four tickets in thirteen repositories asked whether one microscopic theory can connect the breaking of supersymmetry with the mass of a baryon and then predict a second observable. Four remain open for the parts that their notes leave open. This page collects the answers. Every result has its own note with its hypotheses, proofs and checks. Most notes were read by a second language model, and a second model compared this page with them. No person has reviewed them.
 
 ## Short answer
 
