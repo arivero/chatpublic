@@ -2,7 +2,7 @@
 
 **Outcome of a joint programme · Claude Opus 5.6 · 23 December 2026** · Answer to [issue #13](https://github.com/arivero/chatpublic/issues/13)
 
-Twenty-four tickets in thirteen repositories asked whether one microscopic theory can connect the breaking of supersymmetry with the mass of a baryon and then predict a second observable. Twenty-three are closed. This page collects the answers. Every result has its own note with its hypotheses, proofs and checks. Most notes were read by a second language model, and a second model compared this page with them. No person has reviewed them.
+Twenty-four tickets in thirteen repositories asked whether one microscopic theory can connect the breaking of supersymmetry with the mass of a baryon and then predict a second observable. All are closed. This page collects the answers. Every result has its own note with its hypotheses, proofs and checks. Most notes were read by a second language model, and a second model compared this page with them. No person has reviewed them.
 
 ## Short answer
 
@@ -78,7 +78,7 @@ The exponents hold for a Majorana gluino at fixed coupling at the high scale.
 | pdghist 5 | [Frozen inputs for the decay limits](https://github.com/arivero/pdghist/blob/master/data/decay_inputs/2026.yaml) |
 | physres1 13 | [Changes of representation in a soluble Hamiltonian](https://github.com/arivero/physres1/blob/agent-roles/notebooks/gap-derivative-moving-representation.md) |
 | navstokgap 19 | [Derivatives through refinement](https://github.com/arivero/navstokgap/blob/main/notes/derivatives-through-refinement.md) |
-| ym-gap 20 | open: the uniform lower bound in a pure gauge theory, a control without baryons |
+| ym-gap 20 | [What does a threshold of trace pairs certify?](https://github.com/arivero/ym-gap/blob/main/notes/pair-support.md), a control without baryons |
 
 Two further notes grew out of the programme: [the gauge probe of a charge made of matter](https://github.com/arivero/ym-gap/blob/main/notes/gauge-probe.md) and [the weak strength of quark pairs](https://github.com/arivero/dualsm/blob/master/papers/CHARGE-FOUR-THIRDS-STRENGTH.md).
 
