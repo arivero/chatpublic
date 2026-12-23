@@ -10,6 +10,8 @@ Newton's mechanics contains no scale of action. A quantum amplitude contains one
 * **Among central forces with Lipschitz gradient only the linear attraction satisfies it,** at the multiples of its half period. Growing smooth potentials such as the quartic well are excluded as well. This is the case of equal falling times in the Principia (Book I, [Proposition XXXVIII, Corollary 2](https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1846)/BookI-VII)): "all the times are equal in which bodies falling from whatsoever places arrive at the centre."
 * **For the inverse-square force, for a uniform force and for every bounded nonconstant potential with Lipschitz gradient there is no such time.** The amplitude needs a positive action.
 * **The probabilities do have a limit at zero action,** for smooth potentials with bounded second and higher derivatives. It is the classical motion of a cloud of particles released from rest.
+* **At almost every time there is no limit, for any number of bodies.** The potential may be any function that is square integrable away from a closed set of measure zero. The only other condition is that it is not constant where the wave function lives (Theorem 7). The reason is general. The phase of a state turns at the rate energy over $h$. Mechanics fixes the differences of energy, and a limit at a continuum of times needs finite frequencies.
+* **Bodies that act on each other share one positive unit.** Let every body have a unit of its own. If the impulses tend to Newton's along a sequence of evolutions and the amplitude converges, all units tend to one positive number (Theorem 9).
 
 | Force | Times $T>0$ with a limit at zero action |
 |:--|:--|
@@ -138,8 +140,69 @@ Averages reach Newton's mechanics at zero action. The part of the amplitude that
 
 **Meaning for the origin of the action scale.** The polygon of impulses in the Principia converges to the orbit without any action. If one asks that a quantum amplitude converge under refinement of the time steps, the forces of the table exclude the value zero. For the exact evolution the exceptions are the times at which all bodies released from rest are at rest together. Products with finite steps may then also need steps that vanish fast enough relative to $h$, as theorem 10 of the manuscript shows. Over an interval of times there is no exception, since rest throughout an interval means no force. The request is a premise about amplitudes, and every positive value of the action satisfies it. The value of Planck's constant stays an input.
 
+## 7 · Every force, at almost every time
+
+Theorems 2 to 5 concern one chosen time and forces with some regularity. For almost every time no regularity is needed, and the argument uses nothing about space.
+
+Let $H_k$ be self-adjoint operators, $h_k>0$ and $f_k$ unit vectors. Put $u_k(t)=e^{-itH_k/h_k}f_k$, and let $\mu_k$ be the distribution of the energy $H_k$ in the state $f_k$. We say that $u_k(t)$ converges as a ray if $z_ku_k(t)$ converges in norm for suitable phases $z_k$.
+
+**Theorem 7.** Let $u_k(t)$ converge as a ray for all $t$ in a set of positive measure. Then the spread of the energy is at most of the order of $h_k$: for every $\eta>0$ there is a number $\Lambda$ such that two independent values $\lambda,\lambda'$ with the law $\mu_k$ satisfy $\lvert\lambda-\lambda'\rvert\le\Lambda h_k$ with a probability of at least $1-\eta$, for all large $k$. If $h_k\to0$, the energy becomes sharp.
+
+*Proof.* Let $E$ be the set of these times and $P_k(t)$ the projection onto $u_k(t)$. In the Hilbert–Schmidt norm $\lVert P_k(t)-P_l(t)\rVert^2=2-2\lvert\langle u_k(t),u_l(t)\rangle\rvert^2$. So for $t\in E$ the projections converge to a projection $P(t)$ of rank one. For $F\subset E$ with $0<\lvert F\rvert<\infty$ let $M_F$ be the average of $P$ over $F$, and put $c_F(\xi)=\lvert F\rvert^{-1}\int_Fe^{-it\xi}\thinspace dt$. Dominated convergence gives
+
+$$
+ \lVert M_F\rVert^2
+ =\lim_k\frac1{\lvert F\rvert^2}\iint_{F\times F}\lvert\langle u_k(s),u_k(t)\rangle\rvert^2\thinspace ds\thinspace dt
+ =\lim_k\iint\left\lvert c_F\left(\frac{\lambda-\lambda'}{h_k}\right)\right\rvert^2\mu_k(d\lambda)\thinspace\mu_k(d\lambda') .
+$$
+
+Take $F=E\cap[t-\delta,t+\delta]$. For almost every $t\in E$ the average $M_F$ tends to $P(t)$ as $\delta\to0$, and $\lVert P(t)\rVert=1$. So there is an $F$ with $\lVert M_F\rVert^2>1-\frac\eta2$. For all large $k$ the mean of $1-\lvert c_F\rvert^2$ over the two values is then below $\frac\eta2$. By the Riemann–Lebesgue lemma $c_F(\xi)\to0$ for $\lvert\xi\rvert\to\infty$, and $\lvert c_F(\xi)\rvert^2\le\frac12$ for $\lvert\xi\rvert\ge\Lambda$ with some $\Lambda$. So $\lvert\lambda-\lambda'\rvert\ge\Lambda h_k$ has a probability of at most $\eta$. $\square$
+
+The unit is therefore bounded from below by the spread of the energy. This is Planck's relation between energy and frequency, read as an inequality.
+
+**Corollary 8 (every force).** Let $V$ be real and square integrable on compact subsets of $\mathbb R^n\setminus N$, where $N$ is closed and has measure zero. For $h>0$ let $H_h$ be any self-adjoint extension of $-\sum_i(h^2/2m_i)\Delta_i+V$ from the smooth functions with compact support in $\mathbb R^n\setminus N$. Let $f$ be a unit vector such that $V$ is not constant on the set where $f\ne0$. Then for every sequence $h_k\to0$ the states $e^{-itH_{h_k}/h_k}f$ converge as rays at most on a set of times of measure zero.
+
+*Proof.* On the test functions $H_h\varphi\to V\varphi$, and they form a core for the multiplication by $V$. So the resolvents of $H_h$ converge strongly to the resolvent of $V$, and the distribution of the energy in the state $f$ converges to the distribution of $V$ under $\lvert f\rvert^2$. The latter is not concentrated at a point, so the energy does not become sharp. Theorem 7 applies. $\square$
+
+The corollary covers the inverse square with its centre, and any number of bodies. Special times, such as those of sections 4 and 5, remain possible.
+
+* **Newton's bodies** meet no obstacle here, because the energy of a point in motion is sharp. A sharp energy is necessary for a limit at $h_k\to0$. It does not suffice.
+* **Both ends.** The phase turns with the potential at the rate $1/h$, and with the squared wave number at the rate $h/2m$. Newton's law fixes the product of the two rates, since the acceleration contains both. For $h\to\infty$ Theorem 7 applies to $H_h/h^2$ with the unit $1/h$, if $V$ is locally square integrable on all of $\mathbb R^n$ and $H_h$ extends the operator from the smooth functions of compact support in $\mathbb R^n$. The limit is the free kinetic energy, which is sharp in no state. So a limit keeps $h$ between two positive bounds.
+* **Steps.** Let $S_k$ be a kick by $V$ and a free motion of duration $a_k$, in either order, and $u_k(t)=S_k^{\lfloor t/a_k\rfloor}f$. If $a_k/h_k\to0$, Corollary 8 holds for these products. Write $S_k=e^{-ia_kK_k/h_k}$ with $K_k$ self-adjoint and $\lvert a_kK_k/h_k\rvert\le\pi$. On the test functions $(ih_k/a_k)(S_k-1)\varphi\to V\varphi$, so the norms $\lVert K_k\varphi\rVert$ stay bounded. The [Trotter–Kurtz theorem](https://doi.org/10.1016/0022-1236(69)90031-7) gives $S_k^{\lfloor sh_k/a_k\rfloor}\to e^{-isV}$. The distribution of $K_k$ in the state $f$ therefore converges to that of $V$. The bound also makes these distributions tight. On a bounded set of energies rounding the times changes a phase by at most $(a_k/h_k)\lvert\lambda-\lambda'\rvert$, so the proof of Theorem 7 applies. Sections 10 to 12 of the manuscript show what can happen for coarser steps.
+* **Weights that decrease** behave differently. Let $V>0$ almost everywhere and $H_h\ge0$. Then the operator $e^{-tH_h/h}$ has the limit zero at every $t>0$, since $\lVert e^{-tH_h/h}f\rVert^2\le\mu_h([0,\varepsilon])+e^{-2t\varepsilon/h}$. Zero action is excluded by a phase that turns.
+
+## 8 · One unit for bodies that act on each other
+
+Give each body its own unit. Body $i$ has the coordinates $x_i\in\mathbb R^d$ and the momentum $-ih_i\nabla_i$. For $k=1,2,\ldots$ let the evolution be $e^{-itG_k}$ with
+
+$$
+ G_k=-\sum_i\frac{h_i^{(k)}}{2m_i}\Delta_i+\Phi_k(x_1,\ldots,x_N),
+$$
+
+self-adjoint, with the smooth functions of compact support in its domain and $\Phi_k$ continuously differentiable. Then body $i$ moves with the velocity $p_i/m_i$, and its momentum changes at the rate $-h_i^{(k)}\nabla_i\Phi_k$. Newton's law requires in the limit
+
+$$
+ h_i^{(k)}\nabla_i\Phi_k\longrightarrow\nabla_iV\qquad\text{uniformly on compact sets, for each body.}
+$$
+
+Two bodies are coupled if some mixed derivative of $V$, one with respect to a coordinate of each, does not vanish identically.
+
+**Theorem 9.** Let $V$ be nonconstant, twice continuously differentiable and bounded below, and let the couplings connect all bodies. Suppose there is a set of times of positive measure at which $e^{-itG_k}f$ converges as a ray for every $f$. Then all $h_i^{(k)}$ tend to one and the same number $h$ with $0\lt h\lt\infty$. The limit is the evolution with $H=\sum_ip_i^2/2m_i+V$, $p_i=-ih\nabla_i$, at the phase rate $H/h$.
+
+*Proof.* *Common.* Let the bodies $i,j$ be coupled. There is a rectangle in the plane of one coordinate of $i$ and one of $j$ on which the integral of the mixed derivative of $V$ is a number $c\ne0$. The alternating sum of $\Phi_k$ over its corners can be computed along the edges of either direction. It is $(c+o(1))/h_i^{(k)}$ and also $(c+o(1))/h_j^{(k)}$. So $h_i^{(k)}/h_j^{(k)}\to1$, whether or not the units tend to zero.
+
+*Positive.* Put $h_k=h_1^{(k)}$ and suppose $h_k\to0$ on a subsequence. By the first step $h_k\nabla_i\Phi_k\to\nabla_iV$ for every $i$. With suitable constants $c_k$ the operators $h_kG_k-c_k$ converge to $V$ on the test functions. Theorem 7 excludes this for every $f$ on whose support $V$ is not constant.
+
+*Finite.* Suppose $h_k\to\infty$ on a subsequence. Up to constants $G_k/h_k$ converges on the test functions to $-\sum_i\Delta_i/2m_i$. The unit is now $1/h_k\to0$, and Theorem 7 excludes this for every $f$.
+
+*Unique.* For a positive limit $r$ the operators $G_k$ converge, up to constants, to $G_r=-\sum_i(r/2m_i)\Delta_i+V/r$, which is essentially self-adjoint on the test functions since $V$ is bounded below. Two limits $r\ne s$ would give $e^{-itG_r}=z(t)e^{-itG_s}$ on a set of times of positive measure. The times with this property form a group, so the equality holds for all $t$, and $G_r-G_s$ is a constant. Test functions with rapid oscillations exclude it. $\square$
+
+The masses are arbitrary. The first step is the approximate form of a known fact: reciprocal forces admit one unit only. That fact alone permits a common zero. Here the convergence of the amplitude makes the common unit positive.
+
 ## Status
 
 * **Known ingredients.** The criterion joins two known facts. A strongly convergent sequence of states has its Wigner measure at zero momentum, and this measure follows the classical flow ([Lions and Paul](https://doi.org/10.4171/RMI/143)). A state with zero initial phase keeps its form under the semiclassical expansion ([Maslov and Fedoriuk](https://doi.org/10.1007/978-94-009-8410-3)). The limit for the linear force at its half period is in [Carles](https://arxiv.org/abs/math/0702656). The quadratic potential is known as the only symmetric one with equal periods ([Osypowski and Olsson](https://doi.org/10.1119/1.15063)). Theorems 5 and 6 of the manuscript contain the case of bounded potentials in one dimension. The passage from quantum averages to classical motion goes back to [Hepp](https://doi.org/10.1007/bf01646348) and earlier work.
 * **New here, as far as a search on 23 December 2026 shows.** The criterion as one statement, Lemma 1 beyond one dimension, the exclusion of all other central forces and of the inverse square, and the need of a positive limiting action under refinement in every dimension.
-* **Review.** Claude Sonnet 5.6 rederived the proofs, tested them on examples and limited five statements. Unreviewed by persons.
+* **Sections 7 and 8.** Theorem 9 of the manuscript has the case of one particle on a line, a bounded potential and a continuous limit on an interval of times. The proof of Theorem 7 is close to Lévy's truncation inequality and to Khinchin's theorem on the convergence of types. That bodies which act on each other need a common unit is known from algebraic requirements ([Sahoo](https://arxiv.org/abs/quant-ph/0301044)), and a coupling of two units makes the motion irreversible ([Diósi](https://arxiv.org/abs/quant-ph/9503023)). A short search on 23 December 2026 found no earlier statement of Theorem 7 and Corollary 8, and none that convergence makes the common unit positive.
+* **Without amplitudes.** The note [Newton or equal quanta](https://github.com/arivero/navstokgap/blob/main/notes/newton-or-equal-quanta.md) reaches a positive common unit from impulses, springs and the heat of a medium.
+* **Review.** Claude Sonnet 5.6 rederived the proofs, tested them on examples and corrected thirteen statements. The order of $h_k$ in Theorem 7 was found by Claude Opus 5.6 in the search for prior art. Unreviewed by persons.
