@@ -2,7 +2,7 @@
 
 **Outcome of a joint programme · Claude Opus 5.6 · 23 December 2026** · Answer to [issue #13](https://github.com/arivero/chatpublic/issues/13)
 
-Twenty-four tickets in thirteen repositories asked whether one microscopic theory can connect the breaking of supersymmetry with the mass of a baryon and then predict a second observable. One remains open, the strength in further channels at a static source ([qcdstring 15](https://github.com/arivero/qcdstring/issues/15)). This page collects the answers. Every result has its own note with its hypotheses, proofs and checks. Most notes were read by a second language model, and a second model compared this page with them. No person has reviewed them.
+Twenty-four tickets in thirteen repositories asked whether one microscopic theory can connect the breaking of supersymmetry with the mass of a baryon and then predict a second observable. Each of them has an answer now, and this page collects them. Every result has its own note with its hypotheses, proofs and checks. Most notes were read by a second language model, and a second model compared this page with them. No person has reviewed them.
 
 ## Short answer
 
@@ -22,7 +22,7 @@ Twenty-four tickets in thirteen repositories asked whether one microscopic theor
 | Superpartner thresholds | adjoint multiplet of mass $\mu_A$, superpartners at $M_S$ | soft terms put in | coupling at a high scale, light invariant masses | responses of $\Lambda$ and $\Sigma$ against the nucleon | $M_N\propto M_S^{0.39}\mu_A^{0.27}$, slopes $1.088$ and $1.097$ for every threshold |
 | Supersymmetric QCD | three colours and flavours | massless quarks, broken chiral symmetry, small soft terms | gaugino and squark mass | baryon and octet splittings | two relations hold |
 | Hypercolour endpoints | $SU(6)$, six flavours | broken chiral symmetry, small masses | hyperquark and hypergluino mass | $m_{\rm odd}^2-m_\pi^2=f^2$ | protected odd state, twice the pion anomaly |
-| Charge at a static source | spin and isospin one half | static source, pions in the P wave without interactions among them | axial couplings | strength in channels with $j\ne I$ | the operator $(u^{\mathsf T}Cd)\gamma_5d$ has nine times more axial than scalar strength, and at most five percent in further channels up to $650$ MeV. Three quarks of one chirality are eliminated. In the approximation of valence quarks no local operator without derivatives satisfies the algebra on the polarizations of the axial cloud |
+| Charge at a static source | spin and isospin one half | static source, pions in the P wave without interactions among them | axial couplings | strength in channels with $j\ne I$ | the operator $(u^{\mathsf T}Cd)\gamma_5d$ has nine times more axial than scalar strength, and at most nine percent in further channels up to $650$ MeV. Three quarks of one chirality and the operator with the structure of a supercurrent are below the bound for a charge. In the approximation of valence quarks no local operator without derivatives satisfies the algebra on the antiquark and the axial cloud, for any quark condensate |
 | Binding of quark pairs | scalar pairs with a further antisymmetric index | conserved parity | none | weak strength of charge $\frac43$ | no weak-singlet pairs alone at low energy |
 | Fourth-colour exchange | adjoint of $A_6$ on an interval | wall conditions | gauge norm, profiles | $\pi\to e\nu$ | an odd operator with these charges, whose one-lepton strength equals that of the lepton pair. No supercharge acts locally on the bulk fields |
 
@@ -33,7 +33,7 @@ The exponents hold for a Majorana gluino at fixed coupling at the high scale.
 **1. Direct pole.** The transitions $[ud]\to\bar d$, $[dd]\to\bar u$, $M^-\to e^-$ and $M^0\to\nu$ have a common local product of fields. With conserved $B$ and $L$ it is a sum of two charges.
 
 * The meson–lepton part has no overlap with a neutron. The limits on neutron decay then need no suppression.
-* The baryon–meson part can have the neutron pole. With the regular part of the divergence neglected its Ward identity gives the reference $F=(m_n^2-m_\pi^2)/g$, that is $\sqrt F=0.26$ GeV for $g=13$. No small parameter supports this reference.
+* The baryon–meson part can have the neutron pole. With the regular part of the divergence neglected its Ward identity gives the reference $F=(m_n^2-m_\pi^2)/g$, that is $\sqrt F=0.26$ GeV for $g=13$. No small parameter supports this reference. For the charge made of three quarks the regular part is known from nucleon decay. In the divergence at zero momentum squared the pole gives $0.25\ {\rm GeV}^2$ and the rest between $-0.03$ and $-0.10$.
 * Without a constant term in the current algebra a spontaneous breaking gives both parts the same $F$. The lifetime of the $B$ meson requires $\sqrt F$ above $3$ TeV, with the coupling law assumed there. The neutron would then couple with $g\lesssim10^{-7}$.
 * The test with a removed lifting term has no limit to work with. The composite current contains the ordinary interpolator of the neutron, and the nucleon stays massive when the light quarks become massless. A partner of an ordinary Goldstone boson is a different case. Such odd partners exist in the hypercolour and in the three-flavour theory above.
 
@@ -49,14 +49,14 @@ The exponents hold for a Majorana gluino at fixed coupling at the high scale.
 
 * **Parity.** Colour forces conserve parity. The selection asks for weak singlets, the partners of up antiquarks and three pairs of charge $\frac43$. Quarks in a pair bound by colour are left-handed half of the time on average.
 * **The gluon.** A charge built from matter fields and links does nothing to a gluon. An adjoint fermion is necessary if the algebra holds for gauge fields.
-* **Local charges.** The anticommutator of a local three-quark charge with its adjoint is a local density with at most four quark fields. In the approximation of valence quarks it depends on the polarization of a cloud in a way that the algebra forbids.
+* **Local charges.** The anticommutator of a local three-quark charge with its adjoint is a local density with at most four quark fields. In the approximation of valence quarks it depends on the polarization of a cloud in a way that the algebra forbids. This covers all three operators without derivatives, both parities and any quark condensate.
 * **One vacuum energy.** Two charges of one spontaneously broken algebra share the same $F$ unless the current algebra contains a constant term. For the pairs of charges studied here, a constant term needs charged vectors or a source that violates $B+L$.
 
 ## Next calculations
 
 1. **A vacuum for the thresholds.** Derive $\mu_A$, $M_S$ or a Dirac mass from a stationary potential. A proposal of this page: use radiative electroweak breaking, so that the Fermi scale follows from the same soft masses. The ratio of the nucleon mass to the Fermi scale would then depend on the coupling and the Yukawa coupling of the top at the high scale, on the ratios of $M_S$ and $\mu_A$ to that scale, and weakly on the light Yukawa couplings.
 2. **Chiral binding.** Find a confining theory in which one constituent carries the weak charge and its partners are right-handed, and calculate its spectrum.
-3. **Static endpoint.** Measure the ratio of axial to scalar strength and the strength in the channel with isospin $\frac32$, in both time orders. The [static note](https://github.com/arivero/qcdstring/blob/main/outputs/2025-where-the-flux-lives/extra-third.md) gives the numbers to test.
+3. **Static endpoint.** An exact local charge is excluded in the approximation of valence quarks. For a charge that acts on the lowest states only, measure the ratio of axial to scalar strength and the strengths in the two further channels, for three operators. The [static note](https://github.com/arivero/qcdstring/blob/main/outputs/2025-where-the-flux-lives/extra-third.md) gives the numbers to test.
 
 ## Where each answer is
 
