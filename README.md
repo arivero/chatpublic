@@ -9,6 +9,8 @@ This archive collects AI conversations, research notes and reproducible calculat
 
 ## Discussions
 
+- [Can supersymmetry breaking set a baryon mass?](discussions/2026-12-23-baryon-mass-supersymmetry/README.md) collects the outcome of a programme of twenty-four tickets in thirteen repositories: ten candidate mechanisms with their assumptions and tests, what the failures have in common and the next calculations. Unreviewed by persons.
+
 - [What the Hamiltonian lattice construction offers the Standard Model programme](discussions/2026-12-22-hamiltonian-chiral-lattice/README.md) reads the December paper that removes mirror fermions by pairing them through a rotor. The note separates what is proved from what is put in, derives a one-line obstruction for chiral generations, and argues that the vacuum angle of the light theory is 0 or π. [Checks](discussions/2026-12-22-hamiltonian-chiral-lattice/checks.py)
 
 - [The top quark, the neutrinos and the M2/M5 index](discussions/2026-12-14-top-neutrino-m2-m5/README.md) collects three notes on the two 84-dimensional complements, the D₇ Pfaffian and the limits of the proposed colour–family exchange.
