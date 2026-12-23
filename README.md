@@ -9,6 +9,7 @@ This archive collects AI conversations, research notes and reproducible calculat
 
 ## Discussions
 
+- [Which forces allow a quantum amplitude at zero action?](discussions/2026-12-23-zero-action/README.md) continues the note on time-slice decimation. A quantum amplitude at a fixed time has a limit at zero action exactly if all bodies released from rest are at rest again at that time. Among central forces this singles out the linear one, Newton's case of equal falling times. The inverse-square force excludes zero action at every time. Unreviewed by persons.
 - [Can supersymmetry breaking set a baryon mass?](discussions/2026-12-23-baryon-mass-supersymmetry/README.md) collects the outcome of a programme of twenty-four tickets in thirteen repositories: ten candidate mechanisms with their assumptions and tests, what the failures have in common and the next calculations. Unreviewed by persons.
 
 - [What the Hamiltonian lattice construction offers the Standard Model programme](discussions/2026-12-22-hamiltonian-chiral-lattice/README.md) reads the December paper that removes mirror fermions by pairing them through a rotor. The note separates what is proved from what is put in, derives a one-line obstruction for chiral generations, and argues that the vacuum angle of the light theory is 0 or π. [Checks](discussions/2026-12-22-hamiltonian-chiral-lattice/checks.py)
