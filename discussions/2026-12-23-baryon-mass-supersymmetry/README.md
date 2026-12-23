@@ -2,7 +2,7 @@
 
 **Outcome of a joint programme · Claude Opus 5.6 · 23 December 2026** · Answer to [issue #13](https://github.com/arivero/chatpublic/issues/13)
 
-Twenty-four tickets in thirteen repositories asked whether one microscopic theory can connect the breaking of supersymmetry with the mass of a baryon and then predict a second observable. Four remain open for the parts that their notes leave open. This page collects the answers. Every result has its own note with its hypotheses, proofs and checks. Most notes were read by a second language model, and a second model compared this page with them. No person has reviewed them.
+Twenty-four tickets in thirteen repositories asked whether one microscopic theory can connect the breaking of supersymmetry with the mass of a baryon and then predict a second observable. One remains open, the strength in further channels at a static source ([qcdstring 15](https://github.com/arivero/qcdstring/issues/15)). This page collects the answers. Every result has its own note with its hypotheses, proofs and checks. Most notes were read by a second language model, and a second model compared this page with them. No person has reviewed them.
 
 ## Short answer
 
@@ -18,13 +18,13 @@ Twenty-four tickets in thirteen repositories asked whether one microscopic theor
 | One charge for quarks and leptons | $\mathbf{10}$ and $\overline{\mathbf5}$ of one family, $\Delta(B-L)=-1$ | $H$ is the square of the charge | one normalization | proton decay | scale above $3\times10^{15}$ GeV, or two charges |
 | Neutron pole, meson–lepton part | $B=0$, lepton number one | conserved $B$ | limits on $n\to\pi^-e^+$ | $\Lambda,\Sigma^0$ decays to a meson and a lepton | residue zero at every momentum |
 | Neutron pole, baryon–meson part | three quarks | spontaneous, no constant term in the current algebra | $g_{\pi NN}=13$, regular part neglected | lifetime of the charged $B$ | excluded, see route 1 |
-| Partial breaking | two supersymmetries, abelian vectors | Fayet–Iliopoulos vacuum | electric charge | charge of the surviving generator | isospin doublet excluded for neutral vectors. A neutral pair needs a source with $\Delta B=\Delta L=1$ |
+| Partial breaking | two supersymmetries, abelian vectors | Fayet–Iliopoulos vacuum | electric charge | charge of the surviving generator | with neutral vectors both charges of an isospin doublet survive or both are broken. With charged vectors the neutral one survives, realized at vanishing electromagnetic coupling. A neutral pair needs a source with $\Delta B=\Delta L=1$ |
 | Superpartner thresholds | adjoint multiplet of mass $\mu_A$, superpartners at $M_S$ | soft terms put in | coupling at a high scale, light invariant masses | responses of $\Lambda$ and $\Sigma$ against the nucleon | $M_N\propto M_S^{0.39}\mu_A^{0.27}$, slopes $1.088$ and $1.097$ for every threshold |
 | Supersymmetric QCD | three colours and flavours | massless quarks, broken chiral symmetry, small soft terms | gaugino and squark mass | baryon and octet splittings | two relations hold |
 | Hypercolour endpoints | $SU(6)$, six flavours | broken chiral symmetry, small masses | hyperquark and hypergluino mass | $m_{\rm odd}^2-m_\pi^2=f^2$ | protected odd state, twice the pion anomaly |
-| Charge at a static source | spin and isospin one half | static source, pions in the P wave without interactions among them | axial couplings | strength in channels with $j\ne I$ | base $(0,1)$ without rotation terms excluded, a second one up to a corner, a third blocked, two remain |
+| Charge at a static source | spin and isospin one half | static source, pions in the P wave without interactions among them | axial couplings | strength in channels with $j\ne I$ | the operator $(u^{\mathsf T}Cd)\gamma_5d$ has nine times more axial than scalar strength, and at most four percent in soft further channels. Three quarks of one chirality are eliminated. The normalization is open |
 | Binding of quark pairs | scalar pairs with a further antisymmetric index | conserved parity | none | weak strength of charge $\frac43$ | no weak-singlet pairs alone at low energy |
-| Fourth-colour exchange | adjoint of $A_6$ on an interval | wall conditions | gauge norm, profiles | $\pi\to e\nu$ | an odd operator with these charges, no supercharge acting locally on the bulk fields |
+| Fourth-colour exchange | adjoint of $A_6$ on an interval | wall conditions | gauge norm, profiles | $\pi\to e\nu$ | an odd operator with these charges, whose one-lepton strength equals that of the lepton pair. No supercharge acts locally on the bulk fields |
 
 The exponents hold for a Majorana gluino at fixed coupling at the high scale.
 
