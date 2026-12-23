@@ -22,7 +22,7 @@ Twenty-four tickets in thirteen repositories asked whether one microscopic theor
 | Superpartner thresholds | adjoint multiplet of mass $\mu_A$, superpartners at $M_S$ | soft terms put in | coupling at a high scale, light invariant masses | responses of $\Lambda$ and $\Sigma$ against the nucleon | $M_N\propto M_S^{0.39}\mu_A^{0.27}$, slopes $1.088$ and $1.097$ for every threshold |
 | Supersymmetric QCD | three colours and flavours | massless quarks, broken chiral symmetry, small soft terms | gaugino and squark mass | baryon and octet splittings | two relations hold |
 | Hypercolour endpoints | $SU(6)$, six flavours | broken chiral symmetry, small masses | hyperquark and hypergluino mass | $m_{\rm odd}^2-m_\pi^2=f^2$ | protected odd state, twice the pion anomaly |
-| Charge at a static source | spin and isospin one half | static source, pions in the P wave without interactions among them | axial couplings | strength in channels with $j\ne I$ | the operator $(u^{\mathsf T}Cd)\gamma_5d$ has nine times more axial than scalar strength, and at most four percent in soft further channels. Three quarks of one chirality are eliminated. The normalization is open |
+| Charge at a static source | spin and isospin one half | static source, pions in the P wave without interactions among them | axial couplings | strength in channels with $j\ne I$ | the operator $(u^{\mathsf T}Cd)\gamma_5d$ has nine times more axial than scalar strength, and at most five percent in further channels up to $650$ MeV. Three quarks of one chirality are eliminated. In the approximation of valence quarks no local operator without derivatives satisfies the algebra on the polarizations of the axial cloud |
 | Binding of quark pairs | scalar pairs with a further antisymmetric index | conserved parity | none | weak strength of charge $\frac43$ | no weak-singlet pairs alone at low energy |
 | Fourth-colour exchange | adjoint of $A_6$ on an interval | wall conditions | gauge norm, profiles | $\pi\to e\nu$ | an odd operator with these charges, whose one-lepton strength equals that of the lepton pair. No supercharge acts locally on the bulk fields |
 
@@ -49,13 +49,14 @@ The exponents hold for a Majorana gluino at fixed coupling at the high scale.
 
 * **Parity.** Colour forces conserve parity. The selection asks for weak singlets, the partners of up antiquarks and three pairs of charge $\frac43$. Quarks in a pair bound by colour are left-handed half of the time on average.
 * **The gluon.** A charge built from matter fields and links does nothing to a gluon. An adjoint fermion is necessary if the algebra holds for gauge fields.
+* **Local charges.** The anticommutator of a local three-quark charge with its adjoint is a local density with at most four quark fields. In the approximation of valence quarks it depends on the polarization of a cloud in a way that the algebra forbids.
 * **One vacuum energy.** Two charges of one spontaneously broken algebra share the same $F$ unless the current algebra contains a constant term. For the pairs of charges studied here, a constant term needs charged vectors or a source that violates $B+L$.
 
 ## Next calculations
 
 1. **A vacuum for the thresholds.** Derive $\mu_A$, $M_S$ or a Dirac mass from a stationary potential. A proposal of this page: use radiative electroweak breaking, so that the Fermi scale follows from the same soft masses. The ratio of the nucleon mass to the Fermi scale would then depend on the coupling and the Yukawa coupling of the top at the high scale, on the ratios of $M_S$ and $\mu_A$ to that scale, and weakly on the light Yukawa couplings.
 2. **Chiral binding.** Find a confining theory in which one constituent carries the weak charge and its partners are right-handed, and calculate its spectrum.
-3. **Static endpoint.** Measure the ratio of axial to scalar strength and the strength in the channel with isospin $\frac32$.
+3. **Static endpoint.** Measure the ratio of axial to scalar strength and the strength in the channel with isospin $\frac32$, in both time orders. The [static note](https://github.com/arivero/qcdstring/blob/main/outputs/2025-where-the-flux-lives/extra-third.md) gives the numbers to test.
 
 ## Where each answer is
 
