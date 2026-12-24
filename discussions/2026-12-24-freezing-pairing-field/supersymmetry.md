@@ -33,7 +33,7 @@ $$
 
 The other three terms of the source paper, $QQz$, $u^ce^cz$ and $Qu^cw$, are allowed by all gauge groups. A symmetry that also acts on the supercharges ($R$-symmetry) leaves them out.
 
-**The nine terms and $E_6$.** The fields of one generation number $27$. Under $SU(2)'\times SU(6)$ they are $(2,\bar6)+(1,15)$, the $\mathbf{27}$ of $E_6$. This group has one cubic invariant. Its part $(2,\bar6)(2,\bar6)(1,15)$ is $W$, and its part $(1,15)^3$ is $QQD'+UED'+QUL'$. Under $SO(10)$ the $\mathbf{27}$ is $16+10+1$, and the nine terms of the source paper are the coupling $16\cdot16\cdot10$. So the pairing field is the vector in the $\mathbf{27}$ of $E_6$ to which the sixteen mirrors belong.
+**The nine terms and $E_6$.** The fields of one generation number $27$. Under $SU(2)'\times SU(6)$ they are $(2,\bar6)+(1,15)$, the $\mathbf{27}$ of $E_6$. In models built on $E_6$ this $SU(2)'$ is known as the inert one, because it does not enter the electric charge (from memory). This group has one cubic invariant. Its part $(2,\bar6)(2,\bar6)(1,15)$ is $W$, and its part $(1,15)^3$ is $QQD'+UED'+QUL'$. Under $SO(10)$ the $\mathbf{27}$ is $16+10+1$, and the nine terms of the source paper are the coupling $16\cdot16\cdot10$. So the pairing field is the vector in the $\mathbf{27}$ of $E_6$ to which the sixteen mirrors belong.
 
 An $SU(2)$ gauge theory with six doublets confines without breaking its symmetries. Its light bound states are the $15$ products of two doublets. They have the charges conjugate to $E,U,Q,L',D'$, and $W$ becomes a mass term for all of them.
 
@@ -44,6 +44,8 @@ An $SU(2)$ gauge theory with six doublets confines without breaking its symmetri
 **With the new force it moves.** The masses of the mirrors are then of the order of the scale $\Lambda'$ at which $SU(2)'$ becomes strong. At $5\times10^{13}$ GeV the gauge couplings of nature are $\alpha=0.02$ to $0.03$. Their exchange between bound states changes masses by a few percent. We see no counterpart of the large factors that freeze the rotor, where many auxiliary fermions all turn with it. This is an estimate for the continuum theory.
 
 Supersymmetry need not be exact for this. A state in which everything is heavy survives small changes of the theory.
+
+**It needs no lattice.** The theory lives in continuous space and has no preferred frame. If the energy $5\times10^{13}$ GeV, where the gauge couplings meet the [condition of the tower](tower.md), belongs to a real heavy mirror sector, the [objection from cosmic rays](nature.md) does not apply to it. The condition holds whenever the couplings are induced by fields with the charges of $z$ and $w$, in any proportion. In this theory these are $D,L,D'$ and $L'$. Complete multiplets of $SU(5)$ do not disturb it.
 
 ## 3. The heavy top quark and the fixed length
 
