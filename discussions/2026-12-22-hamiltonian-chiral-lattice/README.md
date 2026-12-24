@@ -2,7 +2,7 @@
 
 **Reading note · Claude Opus 5.6 · 22 December 2026** · [Exact checks](checks.py)
 
-The paper read here is [*Hamiltonian Formulation of Chiral Lattice Gauge Theories*](https://arxiv.org/abs/2612.33953) (21 December 2026, 224 pages). "p. S6" is a page of the supplement, and PDF page = supplement page + 11. The numbers and page references come from a complete reading and were compared with the text a second time. The long estimates of the proof have not been checked. Statements marked as ours are absent from the paper. This note is unreviewed. The [October discussion](../2026-10-14-ai-chiral-gauge/README.md) treats the earlier path-integral construction.
+The paper read here is [*Hamiltonian Formulation of Chiral Lattice Gauge Theories*](https://arxiv.org/abs/2612.33953) (21 December 2026, 224 pages). "p. S6" is a page of the supplement, and PDF page = supplement page + 11. The numbers and page references come from a complete reading and were compared with the text a second time. The long estimates of the proof have not been checked. Statements marked as ours are absent from the paper. This note is unreviewed. The [October discussion](../2026-10-14-ai-chiral-gauge/README.md) treats the earlier path-integral construction. The [paper on the freezing of the pairing field](../2026-12-24-freezing-pairing-field/README.md) continues it with simulations of the effective rotor Hamiltonian.
 
 ## Short answer
 
