@@ -10,7 +10,7 @@ These programs belong to the companion text [Could the pairing field move at nat
 | `finite_g.py` | Energy of a cube to all orders in $g$ against the lowest order | `python3 finite_g.py 1 2 .55 orb random 40 10 2` |
 | `with_links.py`, `mirror_with_links.py` | The pairing matrix with gauge links in the hops (eq. S147), and the spectral weight of the mirror fields near zero | `python3 mirror_with_links.py 4 2 1 .55 S5xS3 2 1 240` |
 | `hopping.py` | Response to the links through the pairing field alone and together with the hops, random field against static field | `python3 hopping.py 4 2 1 1` |
-| `covariance.py`, `cube_cost.py`, `tables.py` | Energy of a cube for any nested rule, and its tables for the simulation | in `build.sh` |
+| `covariance.py`, `cube_cost.py`, `tables.py` | Energy of a cube for any nested rule, and its tables for the simulation. The last argument refines the auxiliary grid; the example is the version that keeps the proof | in `build.sh`, `python3 cube_cost.py orb cube 1 600 4` |
 | `cube_energy.hpp`, `split_energy.hpp`, `simulate.cpp`, `static.cpp` | Simulation in continuous imaginary time and the cheapest static lattice. The group is set by `CZ`, `CW` (0.28, 0.30 for equal couplings), the sphere by `ORB` and `SHARE` | `CZ=.28 CW=.30 ORB=1 DIMG=12 GROUP=SM TAB=tet12.bin ./simulate 6 4 .66 20 random 60 12 1 0 3 name - 110` |
 | `lean.cpp` | Gauge energy of a cube whose weak parts lean. The last argument reverses the lean along one axis | `TAB=tet12.bin ./lean 1600000 7 .4 4` |
 | `running.py`, `higgs_mass.py` | Couplings of the Standard Model at two loops, and the Higgs mass for a self-coupling at the lattice scale | `python3 higgs_mass.py` |
