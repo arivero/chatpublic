@@ -70,7 +70,10 @@ These are the six doublets that the theory needs, for three generations. The fir
 
 The rule that a family of quarks paired with one field of the charges of $d_R$ gives all charges of a family of superpartners is in the [dualsm notes](https://github.com/arivero/dualsm/blob/master/papers/FULL-BAND.md). The addition is the place of the two indices. The generation of the mirror is the flavour $d,s,b$. The doublet index of the confining force is the first or second generation, with one common $SU(2)$ for $u_R$, $q_L$ and $d_R$. An $SU(2)$ has room for two light up quarks, and the top quark stays outside.
 
-What speaks against more than an observation: colour binds the pairs of light quarks at one GeV, and the pairing acts at the scale of the lattice.
+Two facts speak against more than an observation.
+
+* Colour binds the pairs of light quarks at one GeV, and the pairing acts at the scale of the lattice.
+* The quarks $u$ and $c$ are the same for all three generations of pairs. One $SU(2)'$ for all three would have eighteen doublets, and a supersymmetric $SU(2)$ becomes strong at low energy only with fewer than twelve. The mirrors need one $SU(2)'$ for each generation.
 
 ## 5. Costs and open questions
 
