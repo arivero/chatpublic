@@ -103,7 +103,7 @@ $$
 \lambda(1/a)=\tfrac18\thinspace(g_2^2+g_Y^2)\cos^22\beta ,
 $$
 
-where $\beta$ tells how the light doublet is shared between the two doublets of the theory. At $4.5\times10^{13}$ GeV this gives masses from $128$ GeV for equal shares to $141$ GeV for one doublet alone ([calculation](code/closer/high_scale_susy.py)). This range was [published before the boson was found](https://arxiv.org/abs/0910.2235). The measured $125.2$ GeV lies just below its lower end, which belongs to equal shares. A top quark lighter by $1.4$ GeV would remove the difference. So a vanishing self-coupling at high energy has two candidate explanations here, a [doublet that forgets](nature.md) and two supersymmetric doublets with equal shares.
+where $\beta$ tells how the light doublet is shared between the two doublets of the theory. At $4.5\times10^{13}$ GeV this gives masses from $128$ GeV for equal shares to $141$ GeV for one doublet alone ([calculation](code/closer/high_scale_susy.py)). This range was [published before the boson was found](https://arxiv.org/abs/0910.2235). The measured $125.2$ GeV lies just below its lower end, which belongs to equal shares. A top quark lighter by $1.4$ GeV would remove the difference. So a vanishing self-coupling at high energy has two candidate explanations here, a [doublet that forgets](nature.md) and two supersymmetric doublets with equal shares. The first needs real nodes in space, and cosmic rays speak against them. The second needs no lattice.
 
 The two uses of supersymmetry pull in opposite directions. To explain the self-coupling it may break near $1/a$. To hide a real lattice it has to survive to much lower energies.
 
@@ -111,7 +111,7 @@ The two uses of supersymmetry pull in opposite directions. To explain the self-c
 
 * Eleven more fermions for each generation, a new gauge force with its three partners and all scalar partners, on the side of the mirrors only.
 * A lattice version of this strongly coupled theory is missing. It would have to reach the phase in which everything is heavy. Inside this phase no tuning is needed.
-* The light fields of nature get no supersymmetry from this. To hide a real lattice they would need it. Kept exact in part, it is known on spatial lattices for theories with more supersymmetry only ([hep-lat/0206019](https://arxiv.org/abs/hep-lat/0206019), abstract read).
+* The light fields of nature get no supersymmetry from this. To hide a real lattice they would need it. Kept exact in part, it is known on spatial lattices for theories with more supersymmetry only ([hep-lat/0206019](https://arxiv.org/abs/hep-lat/0206019), abstract read). There is a reason. A lattice can keep a supercharge $\mathcal Q$ with $\mathcal Q^2=0$ and $\lbrace\mathcal Q,\mathcal Q^\dagger\rbrace=H$, because continuous shifts in space do not enter. With one supersymmetry in four dimensions no combination of the four supercharges has this property. If the anticommutator is the energy alone, the square is a shift across some axis. With two supersymmetries there is such a combination, but then no field is chiral.
 * Is there a link between the confining force of the mirrors and the flavours $(u,c)\times(d,s,b)$ of the light quarks?
 
 ## 8. Status
