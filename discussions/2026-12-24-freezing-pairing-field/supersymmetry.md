@@ -47,7 +47,7 @@ An $SU(2)$ gauge theory with six doublets confines without breaking its symmetri
 
 Supersymmetry need not be exact for this. A state in which everything is heavy survives small changes of the theory.
 
-**It needs no lattice.** The theory lives in continuous space and has no preferred frame. If the energy $5\times10^{13}$ GeV, where the gauge couplings meet the [condition of the tower](tower.md), belongs to a real heavy mirror sector, the [objection from cosmic rays](nature.md) does not apply to it. The condition holds whenever the couplings are induced by fields with the charges of $z$ and $w$, in any proportion. In this theory these are $D,L,D'$ and $L'$. Complete multiplets of $SU(5)$ do not disturb it.
+**It needs no lattice.** The theory lives in continuous space and has no preferred frame. If the energy $5\times10^{13}$ GeV, where the gauge couplings meet the [condition of the tower](tower.md), belongs to a real heavy mirror sector, the [objection from cosmic rays](nature.md) does not apply to it. The condition holds whenever the couplings are induced by fields with the charges of $z$ and $w$, in any proportion. In this theory these are $D,L,D'$ and $L'$. Complete multiplets of $SU(5)$ do not disturb it. The mirror fields of a generation form such multiplets, a whole $\mathbf{27}$ of $E_6$. Above their mass they weaken the fall of the colour coupling, but with three generations of them $\alpha_s$ stays below $0.04$ up to $10^{19}$ GeV.
 
 ## 3. One force for three generations
 
