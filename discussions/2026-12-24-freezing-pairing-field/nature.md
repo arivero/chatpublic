@@ -68,7 +68,7 @@ On a large lattice bad spots occur at a finite, very small density. A mirror mod
 ## 3. Three terms that the formula treats roughly
 
 * **The response $\kappa$.** The source paper computes it for a uniform field and uses $4\times0.30$ everywhere. For perturbations that come from gauge links we find $4\times0.333(5)$ in ten random fields, for its own rule and for ours, and for tetrahedra on the fine grid $4\times0.32$ in a random and $4\times0.29$ in the static field. The difference between the two fields then grows by a factor $1.12$.
-* **The links in the hops.** The formula leaves them out. For rotors four steps apart they are at most a few percent. For the last row of the table they add $22\%$ to the difference between a random and a static field. On the original grid with a rotor on every site they add $80\%$, so the finer grid is needed.
+* **The links in the hops.** The formula leaves them out. For rotors four steps apart they are at most a few percent. For the last row of the table they add $22(1)\%$ to the difference between a random and a static field, in five pairs of fields. On the original grid with a rotor on every site they add $80\%$, so the finer grid is needed.
 * **Higher orders in $g$.** At $g=0.55$ and $0.7$ the energy of random corners agrees with the lowest order within $1\%$. Aligned corners cost $20$ to $40\%$ more, which favours the moving field.
 
 Together the first two raise the energy difference by a factor $1.12\times1.22=1.37$. The freezing couplings below are divided by its square root.
@@ -182,7 +182,7 @@ If the couplings of separate doublets to the quarks differ, the loop of the top 
 ## 9. Limits
 
 * The Hamiltonian is the effective one, for one generation, with averages over the gauge vacuum.
-* The corrections of section 3 come from one lattice size and few samples.
+* The corrections of section 3 come from one lattice size, $4^3$ sites, and few samples.
 * The simulations have $4^3$ to $8^3$ rotors.
 * The statistics of bad fields assume independent rotors and flat links.
 * The self-coupling of section 5 is a mean-field number. Its size matters little for the mass, because all large values run to nearly the same one.
