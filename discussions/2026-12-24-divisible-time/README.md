@@ -31,6 +31,8 @@ $$
 
 exchanges $a$ and $b$ when it is done twice. After half a step the body is on both sides with equal weight. If half a step carries place and velocity into quantities made of place and velocity, then place and velocity do not commute.
 
+**Fields.** The same happens to a field with an interaction, for example a Yang–Mills field. There is a uniform field that goes to its opposite in one step and back in the next. A free field is a collection of springs, and its step can be halved. So it is the interaction that asks for amplitudes.
+
 ## How small can the unit be?
 
 With a very small unit half a step is a strange motion. The two sides of a rectangle are then far apart compared with the unit, and no half carries every sharply placed body to one sharp place. Let all parts carry sharp states into sharp states, and let the spread grow by a bounded factor. Then the unit per mass has a lower bound,
