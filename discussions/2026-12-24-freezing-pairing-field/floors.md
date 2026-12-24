@@ -136,6 +136,8 @@ The first and the third point meet in one remark. In four dimensions the sphere 
 | quaternions | $S^5$ | colour | $SU(6)/Sp(6)$, 14 | passes |
 | octonions | $S^9$ | both | $E_6/F_4$, 26 | passes |
 
+The same order decides how a field leans. Numbers of dimension $k=1,2,4,8$ give spheres in $N=k+2$ dimensions, and the ratio $N/4$ of section 3 becomes $\frac34,1,\frac32,\frac52$. The complex case lies exactly at the border. So the sphere that can carry a light Higgs doublet is the one that cannot pair the mirrors, and on the two spheres that can pair them a resetting field jumps. In this sense the two tasks of the field, to make the mirrors heavy and to give the $W$ its mass, need two different algebras.
+
 ## 8. Status
 
 | Statement | Status |
