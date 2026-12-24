@@ -92,7 +92,7 @@ A rotor on every site raises a question that the source paper avoids by placing 
 
 ## 5. The Higgs boson
 
-The weak part $w$ of $X$ is a doublet with hypercharge $\frac12$. Could it be the Higgs field? Section 6 of the main paper shows that a rotor on $S^3$ that only resets has the energy $\rho m^2$ for a lean $m$, with no higher power. A doublet made of it has no self-coupling at leading order. Four real components are the only number with this property.
+The weak part $w$ of $X$ is a doublet with hypercharge $\frac12$. Could it be the Higgs field? Section 6 of the main paper shows that a rotor on $S^3$ that only resets has the energy $\rho m^2$ for a lean $m$, with no higher power. A doublet made of it has no self-coupling at leading order. Four real components are the only number with this property ([proof](floors.md), Proposition 2).
 
 The gauge energy changes this. For independent rotors with lean $m$ we find for the last row of the table
 

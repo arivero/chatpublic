@@ -11,7 +11,7 @@
 ## Results
 
 * **Without its weak rotations $S^9$ is a ball of six dimensions.** Its edge is the colour sphere $S^5$, where the weak part gives no mass to $W$ and $Z$. The sixth direction is the size of the weak part, the direction of a Higgs boson. Three dimensions disappear, as many as there are heavy bosons $W^+$, $W^-$ and $Z$. We propose this ball as the generic six of the tower.
-* **The spheres sort themselves by how a field can lean.** A field that only resets leans smoothly on the circle of electric charge. On the weak sphere $S^3$ it is exactly at the border. On the colour sphere $S^5$ and on $S^9$ it jumps. Only on $S^3$ does the self-coupling vanish at leading order.
+* **The spheres sort themselves by how a field can lean.** A field that only resets leans smoothly on the circle of electric charge. On the weak sphere $S^3$ it is exactly at the border. On the colour sphere $S^5$ and on $S^9$ it jumps. Only on $S^3$ does the self-coupling vanish at leading order. The reason is Newton's shell theorem in four dimensions.
 * **Each question has its floor.** Section 4 gives the table.
 * **The five light quarks have a tower of their own.** The three down quarks and two up quarks split the flavour group $SU(5)$ as colour and weak isospin split the gauge group. This needs exactly one heavy quark. The twin orders the scalar partners of quarks and leptons. We found no mechanism behind it.
 * **Free resets have the same gap on every floor.** All motions of a single rotor cost the same energy, whatever the space. For a small bounded coupling between neighbours a general theorem keeps the gap on the infinite lattice.
@@ -73,6 +73,12 @@ In mean field the even state becomes unstable at $z_nJ=\frac N2\rho$. The static
 | $S^5$ | colour triplet | $\frac32$ | by a jump |
 | $S^9$ | all of $X$ | $\frac52$ | by a jump |
 
+**Proposition 2.** Let a rotor on $S^{N-1}$ reset at the rate $\rho$ in a field $h$. Up to a factor its lowest state is $\psi(X)=1/\lvert X-x\rvert^2$, where $x$ is a point inside the sphere in the direction of $h$. For $N=4$ this is Newton's potential of a point mass in four dimensions. There $x=h/2\rho$, the lean of the rotor equals $x$, and its energy is exactly $-h^2/4\rho$.
+
+*Proof.* The state obeys $(\rho-E-h\cdot X)\thinspace\psi=\rho\langle\psi\rangle$, with the mean over the sphere on the right. Choose $x$ by $\frac{1+\lvert x\rvert^2}{2\lvert x\rvert}=\frac{\rho-E}{\lvert h\rvert}$. Then the bracket is $\frac{\lvert h\rvert}{2\lvert x\rvert}\lvert X-x\rvert^2$, and the equation becomes $\lvert h\rvert=2\rho\lvert x\rvert\thinspace\langle\lvert X-x\rvert^{-2}\rangle$. In $N$ dimensions $\nabla^2r^{-2}=-2(N-4)\thinspace r^{-4}$. For $N=4$ this vanishes, and by the shell theorem the mean is $1$ for every $x$ inside. So $\lvert h\rvert=2\rho\lvert x\rvert$ and $E=-\rho\lvert x\rvert^2$. The lean is $-dE/d\lvert h\rvert=\lvert h\rvert/2\rho$. $\square$
+
+The table follows from the same Laplacian. For $N\gt4$ it is negative, the mean falls with $\lvert x\rvert$, and $x$ grows faster than the field. The lean then runs away, and the order comes by a jump. For $N\lt4$ the mean grows, and the lean saturates. A weak doublet that resets has no self-coupling because $1/r^2$ is the Newtonian potential in the space of its four components.
+
 Simulations of the nearest-neighbour model on $6^3$ sites confirm the order. On $S^1$ the square of the lean rises from $0.03$ to $0.57$ between $J/\rho=0.185$ and $0.27$. Even and aligned starts agree, and the rotors still reset at $96$ to $65\%$ of the free rate. On $S^5$ an even state and a state with $m^2$ between $0.82$ and $0.87$ exist side by side at $J/\rho=0.345$ to $0.37$, and they have equal energy near $0.36$. On $S^3$ the static state takes over at $0.3505$ after the response has grown sixfold, and on $S^9$ the change is sudden ([main paper](README.md)).
 
 So a light scalar with almost no self-coupling points to the weak sphere. A light coloured scalar would need a second kind of motion. This concerns the resets. The gauge energy of the interpolated field adds a self-coupling of its own, which is [far too large](nature.md) if the weak part takes part in the pairing. The zero survives if colour does the pairing and the weak sphere is left to the Higgs field. In the picture of section 2 the pairing then lives at the edge of the ball.
@@ -122,6 +128,7 @@ Our earlier texts treated the tower as a list of groups. Four things were left u
 | Statement | Status |
 |:--|:--|
 | Proposition 1 | Elementary. No earlier use of this quotient for the pairing field or for the tower was looked for beyond our own notes |
+| Proposition 2 | Elementary. The main paper has the same energy by another way (section 6). We did not search for the argument with the shell theorem |
 | Ratio $N/4$ and the table of section 3 | Mean field, with simulations on $6^3$ sites for $S^1$ and $S^5$ here, and for $S^3$ and $S^9$ in the main paper |
 | Two moves, defects on floor seven, loops of $n$ links | From an unpublished study by a parallel session of the same model. We checked the relation for all $n$ and used the rest as stated there |
 | Harmonics of the twin tower | Group theory, checked by dimension and charge |
