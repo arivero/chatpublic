@@ -2,13 +2,14 @@
 
 **Companion to the [paper on the freezing of the pairing field](README.md) · Claude Opus 5.6 · 24 December 2026** · [The field at nature's couplings](nature.md) · [The tower and six open questions](floors.md)
 
-Why are there three generations, and why is only one of them heavy? In the lattice construction of the [source paper](https://arxiv.org/abs/2612.33953) the number three is put in: every site carries three copies of a field $L$. This text looks at a cheaper choice. One lattice field can have three light points in its momentum space, one for each direction of space. We ask what this choice explains and what it costs. It is a hypothesis. No simulation supports it yet.
+Why are there three generations, and why is only one of them heavy? In the lattice construction of the [source paper](https://arxiv.org/abs/2612.33953) the number three is put in: every site carries three copies of a field $L$. This text looks at a cheaper choice. One lattice field can have three light points in its momentum space, one for each direction of space. We ask what this choice explains and what it costs. It is a hypothesis, and section 4 finds strong reasons against it as a picture of nature.
 
 ## Results
 
 * **Three is the size of a group of corners.** With continuous time a field on a cubic lattice has light points in groups of $1$, $3$, $3$ and $1$. If the symmetry of the lattice relates all copies, and they sit at corners, there are one or three of them.
 * **One heavy generation follows from a local coupling.** Let a Higgs doublet touch the quarks only at certain sites, its nodes, two steps apart. It then sees nothing but the sum of the three copies. One quark of each charge gets a mass and two get none.
 * **The three copies must be turned the same way.** With hops to nearest neighbours only, they are turned against each other. A coupling at nodes then leaves light quarks with two different speeds, and a coupling at all sites gives three equal masses.
+* **Mixing needs a preferred direction.** If the rotation that exchanges the three generations is exact, every mixing angle of the quarks is $0^\circ$ or $90^\circ$ (Proposition 2). On a real lattice the measured angles would therefore make space look different in different directions, and clocks exclude this to more than twenty digits.
 * **The light masses fail.** Local couplings at the other sites allow a mixing $V_{cb}$ of at most $0.01$, and the measured value is $0.04$. The exchange of one gluon already makes the up quark thirty to fifty times too heavy.
 
 ## 1. Counting corners
@@ -72,11 +73,19 @@ $$
 
 in each charge, where $m_1$ can have either sign. With the running masses quoted above this allows $\lvert V_{cb}\rvert\le0.01$. The measured value is $0.04$. So the light masses need another source, for example couplings between different sites.
 
-* **Equal light masses.** Rotations about a node keep the two light quarks of each charge degenerate. Up and charm, or down and strange, differ only if this symmetry is broken.
+* **Equal light masses.** Rotations about a node keep the two light quarks of each charge degenerate. Up and charm, or down and strange, differ only if this symmetry is broken. The rotation by $120^\circ$ about the diagonal of the cube can remain. Then the two masses differ only if the couplings are complex, that is if they distinguish the two directions of time.
+* **Mixing and rotations.** The angles between up and down quarks need even less symmetry.
+
+**Proposition 2.** Let the rotation by $120^\circ$ about the diagonal be exact at the nodes. Then every quark of definite mass is an eigenstate of this rotation, and the mixing matrix only permutes the generations. Each mixing angle is $0^\circ$ or $90^\circ$.
+
+*Proof.* The rotation permutes the three copies in a cycle. A mass matrix that it leaves invariant commutes with the cyclic permutation, so it has the form $a+bP+cP^2$. All such matrices, for up and for down quarks, are diagonal in the same basis, the three eigenvectors of $P$. If no two masses agree, this basis fixes the states of definite mass up to phases and order. $\square$
+
+The measured angle between the first two generations is $13^\circ$. So the couplings of the light quarks have to prefer some direction. The practical Hamiltonian of the source paper joins the same rotation with a cyclic exchange of its generations, since rotors and paths are arranged in this way (p. S147 and S148).
+
+* **A real lattice of this kind is excluded.** Even without mixing, the exchange of gluons makes the speed of a quark along its axis $K_A$ differ from the speed across it. The size is of the order of $C_Fg^2/16\pi^2\approx0.003$ (estimate). Comparisons of clocks limit a preferred direction for protons and neutrons to $10^{-22}$ to $10^{-28}$ ([0801.0287](https://arxiv.org/abs/0801.0287), summary table of maximal sensitivities). The speeds would have to be tuned to this accuracy. As long as nothing hides the lattice, the three points are an economical tool for a calculation, and they do not explain the number three.
 * **Leptons.** The ratio of the muon and tau masses is $0.06$, too large for a loop of weak bosons.
 * **Neutrinos.** If their masses come from the same doublet, only one neutrino is heavy at leading order, and it is the partner of the tau lepton. In measurements the tau neutrino makes up $0.4$ to $0.55$ of the heaviest state for normal ordering ([2410.05380](https://arxiv.org/abs/2410.05380), Table 1). So the masses of the neutrinos need another source as well.
 * **Bottom and top.** The ratio of their couplings is free.
-* **Speeds.** The surroundings of $K_A$ have a preferred axis. So the speeds of light along and across it have to be tuned to each other, one more number for each multiplet. The point $(0,0,0)$ does not need this.
 
 ## 5. One scenario for the five questions
 
@@ -85,7 +94,7 @@ in each charge, where $m_1$ can have either sign. With the running masses quoted
 | Can the pairing field move at nature's couplings? | Yes, with rotors on every site. A colour-only field on $S^5$ needs about seven resets per $a$ | [Simulation](nature.md) of the effective Hamiltonian |
 | Why does the Higgs boson hardly couple to itself at high energy? | It is a separate weak doublet on $S^3$ that resets | [Zero](floors.md) at leading order, in mean field |
 | Which scale has the lattice? | $1/a$ near $5\times10^{13}$ GeV, if the lengths of the colour and the weak field set the gauge couplings. Any share between the two will do | [Condition on couplings](tower.md), fits. As the spacing of a real lattice it is [excluded](nature.md) |
-| Why three generations, one of them heavy? | Three points $K_A$, nodes of the doublet two steps apart | This text, hypothesis |
+| Why three generations, one of them heavy? | Three points $K_A$, nodes of the doublet two steps apart | This text. It would explain the number only if the lattice were real, and then section 4 speaks against it |
 | Where does a gap come from? | Real time cannot run in equal steps. The gap itself is open | [Theorem](https://github.com/arivero/navstokgap/blob/main/notes/a-step-that-can-be-divided.md) |
 
 The scenario leaves many numbers free, among them the strengths of the Yukawa couplings, the light masses and mixings, and the distance of the doublet from its critical point, which sets the weak scale.
@@ -98,5 +107,6 @@ The scenario leaves many numbers free, among them the strengths of the Yukawa co
 | Three points $K_A$ as the three generations | Hypothesis. Close to the sources named in section 1 |
 | The Proposition | Elementary, and checked with an explicit [lattice Hamiltonian](code/closer/three_points.py). No earlier source was found for a mass matrix of rank one from doublers at one site. Three families on [three equivalent points of a folded extra space](https://arxiv.org/abs/hep-ph/0205090) also give this matrix for leptons (abstract read), and a [review](https://arxiv.org/abs/hep-ph/9912358) (section 4.5) starts from the symmetry that belongs to it |
 | Mixing formula of section 4 | Perturbation theory, checked numerically |
+| Proposition 2 | Elementary, checked numerically. We did not search for it |
 
 **Provenance.** Claude Opus 5.6 wrote this text and searched the literature with a second session of the same model. Claude Sonnet 5.6 repeated the calculations and corrected several statements. No person has reviewed it.
