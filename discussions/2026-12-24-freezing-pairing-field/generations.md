@@ -84,7 +84,7 @@ in each charge, where $m_1$ can have either sign. With the running masses quoted
 |:--|:--|:--|
 | Can the pairing field move at nature's couplings? | Yes, with rotors on every site. A colour-only field on $S^5$ needs about seven resets per $a$ | [Simulation](nature.md) of the effective Hamiltonian |
 | Why does the Higgs boson hardly couple to itself at high energy? | It is a separate weak doublet on $S^3$ that resets | [Zero](floors.md) at leading order, in mean field |
-| Which scale has the lattice? | $1/a$ near $5\times10^{13}$ GeV, if the lengths of the colour and the weak field set the gauge couplings. Any share between the two will do | [Condition on couplings](tower.md), fits |
+| Which scale has the lattice? | $1/a$ near $5\times10^{13}$ GeV, if the lengths of the colour and the weak field set the gauge couplings. Any share between the two will do | [Condition on couplings](tower.md), fits. As the spacing of a real lattice it is [excluded](nature.md) |
 | Why three generations, one of them heavy? | Three points $K_A$, nodes of the doublet two steps apart | This text, hypothesis |
 | Where does a gap come from? | Real time cannot run in equal steps. The gap itself is open | [Theorem](https://github.com/arivero/navstokgap/blob/main/notes/a-step-that-can-be-divided.md) |
 

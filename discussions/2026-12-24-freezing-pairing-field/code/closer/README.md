@@ -16,6 +16,7 @@ These programs belong to the companion text [Could the pairing field move at nat
 | `running.py`, `higgs_mass.py` | Couplings of the Standard Model at two loops, and the Higgs mass for a self-coupling at the lattice scale | `python3 higgs_mass.py` |
 | `doublet_one_loop.py`, `doublet_neighbours.py` | First correction to the self-coupling of a doublet that only resets | `python3 doublet_neighbours.py` |
 | `proton.py` | Lifetime of the proton for an operator of dimension six with the coefficient $ca^2$ | `python3 proton.py` |
+| `real_lattice.py` | Decay of energetic photons and the limit from cosmic rays, if the lattice were a real structure | `python3 real_lattice.py` |
 | `top_loop.py` | Pull of the top quark on the mass term of its own doublet | `python3 top_loop.py` |
 | `three_points.py` | One lattice field with three light points and the masses from a doublet at nodes, for [the text on generations](../../generations.md) | `python3 three_points.py` |
 | `gluon_loop.py` | Mass that one gluon exchange gives to the two light generations in the same text | `python3 gluon_loop.py 12 16` |

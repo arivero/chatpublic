@@ -12,7 +12,7 @@ The chiral lattice construction of the main paper needs a pairing field $X$ that
 * **The weak part of this field cannot be the Higgs boson of nature.** It becomes light and starts to lean, that is to prefer one direction, shortly before the field freezes. Its self-coupling at the lattice scale is then about $4$. The boson would weigh about $190$ GeV. The measured mass is $125$ GeV.
 * **Colour alone can pair the mirrors.** The rotor may stay on the sphere $S^5$ of the three colour directions. The weak directions are then free for a Higgs doublet that takes no part in the interpolation. If that doublet only resets, its self-coupling at the lattice scale is zero at leading order. If each node couples to many neighbours, the first correction is small and negative, as the coupling is in nature.
 * **Three equal pairing fields do not make the top quark heavy.** They would lean together and make three heavy generations. If the couplings of the generations to a separate doublet field differ, the largest one selects its own doublet. That explains why one doublet is light. The large coupling itself remains an input.
-* **A spacing near $10^{14}$ GeV is allowed.** It agrees with the relation between the gauge couplings and with the mass of the heaviest neutrino, within the accuracy of both. The pairing makes protons decay, and the estimated rate stays below the experimental limit.
+* **A scale near $10^{14}$ GeV fits, and a real lattice of this spacing does not.** The scale agrees with the relation between the gauge couplings and with the mass of the heaviest neutrino, within the accuracy of both. The pairing makes protons decay, and the estimated rate stays below the experimental limit. But on a real lattice the speed of light would depend on the energy, and cosmic rays exclude this by many orders of magnitude. So the lattice is a tool, or a symmetry hides it.
 
 All of this holds for the effective Hamiltonian of the source paper with the changes below. No simulation of the full theory was made.
 
@@ -147,10 +147,19 @@ The number is the quartic term of the Gaussian fluctuations around a uniform lea
 | $1/\alpha_Y=1/\alpha_2+\frac23\cdot1/\alpha_3$ ([tower](tower.md), section 9), two loops | $4.5\times10^{13}$ GeV |
 | Heaviest neutrino $0.05$ eV, neutrino coupling equal to that of the top quark | $1.0\times10^{14}$ GeV |
 | No proton decay seen | see below |
+| Photons and cosmic rays, if the lattice is real | above about $10^{21}$ GeV, see below |
 
 If the second condition fixes the spacing, the first becomes a test. At $10^{14}$ GeV it asks for $\sin^2\theta_W=0.224$ at the $Z$ mass, and the measured value is $0.231$. The equality of the two couplings is an assumption. The same symmetry would also make the couplings of the bottom quark and the tau lepton equal at that scale, and they differ by a factor $1.7$.
 
 **Protons.** The pairing breaks $B$ and $L$ through $z$. An operator $(c\thinspace a^2)\thinspace QQQ\ell$ gives the decay $p\to e^+\pi^0$ a lifetime of $1.0\times10^{26}/c^2$ years at $1/a=4.5\times10^{13}$ GeV and $2.4\times10^{27}/c^2$ years at $10^{14}$ GeV, with the [matrix element of lattice QCD](https://arxiv.org/abs/1705.01338). The [measured limit](https://arxiv.org/abs/2010.16098) of $2.4\times10^{34}$ years asks for $c\lt6\times10^{-5}$ and $c\lt3\times10^{-4}$. In the source paper a light field of small momentum has no coupling to $X$ at flat links (eqs. S141 and S233). It needs two hard gauge bosons to reach the paired fields. With an amplitude $\epsilon$ for this, $c\approx\frac2{5a\rho}\epsilon^4$. An estimate by a reader of the source paper gives $\epsilon$ between $0.01$ and $0.1$. Then $c$ is at most $10^{-5}$, and the proton lives at least $10^{36}$ years. This protection comes from the flat cutoff functions of the source paper. The symmetries would allow the operator with a coefficient of order one, and then $1/a$ would have to exceed $6\times10^{15}$ GeV.
+
+**A real lattice?** So far $1/a$ is the energy at which a condition on the couplings holds. If it is the spacing of a real lattice, waves of short length feel the lattice. The light fermion of the source paper has the energy $p-\frac1{12}a^2p^3$ (eq. S143), and a photon along an axis of the lattice $p-\frac1{24}a^2p^3$.
+
+* **Photons.** With these energies a photon decays into an electron and a positron above $0.5$ to $0.6$ PeV, if $1/a=4.5\times10^{13}$ GeV. Photons of $1.4$ PeV reach us ([2106.12350](https://arxiv.org/abs/2106.12350), [calculation](code/closer/real_lattice.py)).
+* **Protons.** The spectrum of cosmic rays limits the coefficient of $p^4$ in $E^2$ to about $10^{-6}$ in Planck units ([0902.1756](https://arxiv.org/abs/0902.1756), abstract read). The lattice gives about $10^{10}$ for a free quark.
+* **Loops.** Better hops and a better plaquette term remove these terms at leading order. Loops then make the speeds of different fields differ by $0.1$ to $10$ percent, unless the bare speeds are tuned to more than twenty digits ([gr-qc/0403053](https://arxiv.org/abs/gr-qc/0403053)).
+
+A rigid lattice of this spacing is therefore excluded as a structure of nature. Two readings of the scale remain. The lattice can be a tool. Then the condition on the couplings belongs to the pairing field, and that field needs a form without a lattice. Or a symmetry hides the lattice. One such symmetry is known. In a supersymmetric theory a preferred frame does not change the relation between energy and momentum at high energies ([hep-ph/0404271](https://arxiv.org/abs/hep-ph/0404271), abstract read). This is a reason to look for a supersymmetry in the construction.
 
 ## 8. One light doublet and the heavy top quark
 
