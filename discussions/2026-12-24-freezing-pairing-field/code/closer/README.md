@@ -16,6 +16,7 @@ These programs belong to the companion text [Could the pairing field move at nat
 | `running.py`, `higgs_mass.py` | Couplings of the Standard Model at two loops, and the Higgs mass for a self-coupling at the lattice scale | `python3 higgs_mass.py` |
 | `doublet_one_loop.py`, `doublet_neighbours.py` | First correction to the self-coupling of a doublet that only resets | `python3 doublet_neighbours.py` |
 | `proton.py` | Lifetime of the proton for an operator of dimension six with the coefficient $ca^2$ | `python3 proton.py` |
+| `high_scale_susy.py` | Higgs mass if supersymmetry holds above the lattice scale | `python3 high_scale_susy.py` |
 | `partners.py` | Charges of the supersymmetric pairing theory, its place in $E_6$, and the pairs of five light quarks with the same charges, for [the text on supersymmetry](../../supersymmetry.md) | `python3 partners.py` |
 | `real_lattice.py` | Decay of energetic photons and the limit from cosmic rays, if the lattice were a real structure | `python3 real_lattice.py` |
 | `top_loop.py` | Pull of the top quark on the mass term of its own doublet | `python3 top_loop.py` |

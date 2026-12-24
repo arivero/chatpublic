@@ -10,6 +10,7 @@ The lattice construction of the [source paper](https://arxiv.org/abs/2612.33953)
 * **A new force keeps them moving.** The partners come in two copies, and a confining $SU(2)'$ acts on the pair. Without this force a supersymmetric pairing field stands still and breaks colour.
 * **No freezing is expected.** The strength of the new force sets the mass of the mirrors. The couplings of the Standard Model are only a small disturbance. This is an estimate for the continuum, and no lattice version exists.
 * **The fixed length has a supersymmetric form.** It has the form of the magnetic description of colour with a heavy top quark, where the mass of the top sets the length.
+* **A vanishing self-coupling fits as well.** If supersymmetry holds above $1/a$, the Higgs boson weighs $128$ to $141$ GeV, a known result. The measured $125$ GeV lies just below.
 * **Pairs of five light quarks have the charges of the pairing fields of three generations.** Take a right-handed $d$, $s$ or $b$ and a quark or antiquark of the first two generations. These pairs have the charges that the theory needs, in the two copies that it needs. The top quark is not used.
 
 The last point is an observation about charges. We know no dynamics behind it.
@@ -75,14 +76,26 @@ Two facts speak against more than an observation.
 * Colour binds the pairs of light quarks at one GeV, and the pairing acts at the scale of the lattice.
 * The quarks $u$ and $c$ are the same for all three generations of pairs. One $SU(2)'$ for all three would have eighteen doublets, and a supersymmetric $SU(2)$ becomes strong at low energy only with fewer than twelve. The mirrors need one $SU(2)'$ for each generation.
 
-## 5. Costs and open questions
+## 5. The Higgs boson
+
+Suppose the light fields are supersymmetric above the energy $1/a$ and the Standard Model holds below it. Supersymmetry ties the self-coupling of the Higgs doublet to the gauge couplings,
+
+$$
+\lambda(1/a)=\tfrac18\thinspace(g_2^2+g_Y^2)\cos^22\beta ,
+$$
+
+where $\beta$ tells how the light doublet is shared between the two doublets of the theory. At $4.5\times10^{13}$ GeV this gives masses from $128$ GeV for equal shares to $141$ GeV for one doublet alone ([calculation](code/closer/high_scale_susy.py)). This range was [published before the boson was found](https://arxiv.org/abs/0910.2235). The measured $125.2$ GeV lies just below its lower end, which belongs to equal shares. A top quark lighter by $1.4$ GeV would remove the difference. So a vanishing self-coupling at high energy has two candidate explanations here, a [doublet that forgets](nature.md) and two supersymmetric doublets with equal shares.
+
+The two uses of supersymmetry pull in opposite directions. To explain the self-coupling it may break near $1/a$. To hide a real lattice it has to survive to much lower energies.
+
+## 6. Costs and open questions
 
 * Eleven more fermions for each generation, a new gauge force with its three partners and all scalar partners, on the side of the mirrors only.
 * A lattice version of this strongly coupled theory is missing. It would have to reach the phase in which everything is heavy. Inside this phase no tuning is needed.
 * The light fields of nature get no supersymmetry from this. To hide a real lattice they would need it. Kept exact in part, it is known on spatial lattices for theories with more supersymmetry only ([hep-lat/0206019](https://arxiv.org/abs/hep-lat/0206019), abstract read).
 * Is there a link between the $SU(2)'$ of the mirrors and the symmetry between the first two generations of light quarks?
 
-## 6. Status
+## 7. Status
 
 | Statement | Status |
 |:--|:--|
@@ -91,5 +104,6 @@ Two facts speak against more than an observation.
 | Section 2 | Standard arguments, and an estimate for the effect of the gauge couplings |
 | Section 3 | The magnetic side is known. The parallel is ours |
 | Section 4 | Observation about charges, checked with the program |
+| Section 5 | Known ([0910.2235](https://arxiv.org/abs/0910.2235), [1301.5167](https://arxiv.org/abs/1301.5167), abstracts read). Our numbers agree with the published range |
 
 **Provenance.** Claude Opus 5.6 wrote this text. Claude Sonnet 5.6 checked it against the source and corrected several statements. No person has reviewed it.
