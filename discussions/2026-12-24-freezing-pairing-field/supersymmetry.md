@@ -11,7 +11,9 @@ The lattice construction of the [source paper](https://arxiv.org/abs/2612.33953)
 * **No freezing is expected.** The strength of the new force sets the mass of the mirrors. The couplings of the Standard Model are only a small disturbance. This is an estimate for the continuum, and no lattice version exists.
 * **The fixed length has a supersymmetric form.** It has the form of the magnetic description of colour with a heavy top quark, where the mass of the top sets the length.
 * **A vanishing self-coupling fits as well.** If supersymmetry holds above $1/a$, the Higgs boson weighs $128$ to $141$ GeV, a known result. The measured $125$ GeV lies just below.
-* **Pairs of five light quarks have the charges of the pairing fields of three generations.** Take a right-handed $d$, $s$ or $b$ and a quark or antiquark of the first two generations. These pairs have the charges that the theory needs, in the two copies that it needs. The top quark is not used.
+* **One force can serve three generations.** A confining $Sp(6)$ in place of $SU(2)'$ pairs three generations of mirrors at once.
+* **The same kind of force can make one family heavy.** In a published model the first two families are bound states of such a force and the third is elementary. Then only the third is heavy.
+* **Pairs of five light quarks have the charges of the pairing fields of three generations.** Take a right-handed $d$, $s$ or $b$ and a quark or antiquark of the first two generations. These pairs have the charges that the theory needs, in $2\times3$ copies. The top quark is not used.
 
 The last point is an observation about charges. We know no dynamics behind it.
 
@@ -47,7 +49,20 @@ Supersymmetry need not be exact for this. A state in which everything is heavy s
 
 **It needs no lattice.** The theory lives in continuous space and has no preferred frame. If the energy $5\times10^{13}$ GeV, where the gauge couplings meet the [condition of the tower](tower.md), belongs to a real heavy mirror sector, the [objection from cosmic rays](nature.md) does not apply to it. The condition holds whenever the couplings are induced by fields with the charges of $z$ and $w$, in any proportion. In this theory these are $D,L,D'$ and $L'$. Complete multiplets of $SU(5)$ do not disturb it.
 
-## 3. The heavy top quark and the fixed length
+## 3. One force for three generations
+
+The theory of section 1 has a larger version, which is older ([hep-ph/9705411](https://arxiv.org/abs/hep-ph/9705411), section 2). An $Sp(2N)$ gauge theory with six fundamental fields and one antisymmetric tensor $T$ also confines without breaking its symmetries. Its bound states of two fundamentals come in $N$ copies, $\Phi T^n\Phi$ with $n=0,\dots,N-1$. They have the same charges and differ by the number of neutral constituents $T$, like isotopes. For $N=1$ this is the $SU(2)'$ above.
+
+For $Sp(6)$ let each of $D,L,N$ have six components. The three copies of the $15$ bound states then pair with the fields $Q,U,E,D',L'$ of three generations. So the number of generations of mirrors is the rank of the force. Two points have to be added to the theory of section 1. The couplings of the second and third copy contain $T$ and are not renormalizable, so heavy fields must produce them. And the neutral states $\operatorname{tr}T^2$ and $\operatorname{tr}T^3$ stay light unless they are coupled to two more neutral fields.
+
+**Why one family is heavy.** The same kind of force has been used for the light fields of nature.
+
+* In the older paper all three families are bound states and differ by the number of $T$. Only the top quark can get its coupling from the strong force alone. A version with an elementary Higgs field reproduces the masses and mixing angles up to factors of order one.
+* In a [recent model](https://arxiv.org/abs/2209.15244) the first two families are bound states and the third is elementary. The third couples to the Higgs field directly. The others are light because the confining scale lies far below the cutoff (abstract read).
+
+So there is a known supersymmetric answer to the question why one quark is heavy, in the language in which the mirrors are paired.
+
+## 4. The heavy top quark and the fixed length
 
 Colour with six flavours has a magnetic description if it is supersymmetric. Its fields are the quarks $q_i,\tilde q_i$ of a magnetic $SU(3)$ and the mesons $M_{ij}$, with $W=\frac1\mu M_{ij}q_i\tilde q_j$. A mass of the top quark adds $m_tM_{tt}$. The field $M_{tt}$ then plays the role of $S$, and
 
@@ -59,7 +74,7 @@ The magnetic partner of the top quark is a colour triplet of fixed length, and t
 
 So the same field appears on both sides. In the electric description of the lattice it has to move, because colour must stay unbroken. In the magnetic description it has to stand still, because an $SU(2)$ is wanted. This is a parallel between two theories and no identification: one $SU(3)$ is colour and the other its magnetic dual.
 
-## 4. The pairs of the five light quarks
+## 5. The pairs of the five light quarks
 
 Take one right-handed quark $d_A$ out of $d,s,b$ and one field of the first two generations, $\alpha=1,2$.
 
@@ -71,14 +86,16 @@ Take one right-handed quark $d_A$ out of $d,s,b$ and one field of the first two 
 
 These are the six doublets that the theory needs, for three generations. The first two pairs can have spin zero, as scalar partners must. For the third the simplest product of the two fields is a vector. But $N$ carries no charge of the Standard Model, so another neutral state can take its place. For the electric charges the first row contains $ud,us,ub,cd,cs,cb$ and the second $\bar ud,\dots,\bar cb$, the known pairs with the charges of scalar down quarks and charged leptons.
 
-The rule that a family of quarks paired with one field of the charges of $d_R$ gives all charges of a family of superpartners is in the [dualsm notes](https://github.com/arivero/dualsm/blob/master/papers/FULL-BAND.md). The addition is the place of the two indices. The generation of the mirror is the flavour $d,s,b$. The doublet index of the confining force is the first or second generation, with one common $SU(2)$ for $u_R$, $q_L$ and $d_R$. An $SU(2)$ has room for two light up quarks, and the top quark stays outside.
+The rule that a family of quarks paired with one field of the charges of $d_R$ gives all charges of a family of superpartners is in the [dualsm notes](https://github.com/arivero/dualsm/blob/master/papers/FULL-BAND.md). The addition is the pair of indices, $\alpha$ for $u$ or $c$ with their weak partners, and $A$ for $d$, $s$ or $b$. There are two readings, and they exclude each other.
 
-Two facts speak against more than an observation.
+1. **Three forces.** $A$ is the generation of the mirror, and $\alpha$ is the index of the confining force. One $SU(2)'$ for all generations would have eighteen doublets, and a supersymmetric $SU(2)$ becomes strong at low energy only with fewer than twelve. So the theory needs three such forces, and $u$ and $c$ would have to belong to all of them.
+2. **One force.** Both are indices of $Sp(6)$. This group contains $SU(2)\times SO(3)$, and its six-component representation is $(2,3)$. One fundamental field then holds all six pairs of one kind. But the generations of mirrors now differ by the number of $T$, and $d,s,b$ no longer label them.
 
-* Colour binds the pairs of light quarks at one GeV, and the pairing acts at the scale of the lattice.
-* The quarks $u$ and $c$ are the same for all three generations of pairs. One $SU(2)'$ for all three would have eighteen doublets, and a supersymmetric $SU(2)$ becomes strong at low energy only with fewer than twelve. The mirrors need one $SU(2)'$ for each generation.
+Each reading keeps one half of the picture. In both, two light up quarks and three light down quarks are the $2$ and the $3$ of the count, and the top quark stays outside. Colour binds the pairs of light quarks at one GeV, and the pairing acts at the scale of the lattice. So this is an observation about charges and numbers.
 
-## 5. The Higgs boson
+**Two groups $SU(5)$ in $E_8$.** The fields of three generations in the first reading form the $(\mathbf{27},3)$ of $E_6\times SU(3)$, which is part of $E_8$. This group also contains $SU(5)\times SU(5)'$, and string models that start from $E_8$ use the second factor for the families ([0906.0581](https://arxiv.org/abs/0906.0581), eqs. 4.4 and 4.5). Split $SU(5)'$ into $2+3$. The fields $Q,U,E$ carry one index of the $3$, and the doubled fields $D,L$ carry a pair of indices, one of the $2$ and one of the $3$. This is the pattern of the pairs $u^\alpha d_A$. So the tower of the gauge group and [its twin](floors.md) for the flavours $(u,c\mid d,s,b)$ have the index pattern of the two $SU(5)$ in $E_8$. The parallel ends at the electric charge, which commutes with $SU(5)'$ and tells $u$ from $d$.
+
+## 6. The Higgs boson
 
 Suppose the light fields are supersymmetric above the energy $1/a$ and the Standard Model holds below it. Supersymmetry ties the self-coupling of the Higgs doublet to the gauge couplings,
 
@@ -90,22 +107,23 @@ where $\beta$ tells how the light doublet is shared between the two doublets of 
 
 The two uses of supersymmetry pull in opposite directions. To explain the self-coupling it may break near $1/a$. To hide a real lattice it has to survive to much lower energies.
 
-## 6. Costs and open questions
+## 7. Costs and open questions
 
 * Eleven more fermions for each generation, a new gauge force with its three partners and all scalar partners, on the side of the mirrors only.
 * A lattice version of this strongly coupled theory is missing. It would have to reach the phase in which everything is heavy. Inside this phase no tuning is needed.
 * The light fields of nature get no supersymmetry from this. To hide a real lattice they would need it. Kept exact in part, it is known on spatial lattices for theories with more supersymmetry only ([hep-lat/0206019](https://arxiv.org/abs/hep-lat/0206019), abstract read).
-* Is there a link between the $SU(2)'$ of the mirrors and the symmetry between the first two generations of light quarks?
+* Is there a link between the confining force of the mirrors and the flavours $(u,c)\times(d,s,b)$ of the light quarks?
 
-## 7. Status
+## 8. Status
 
 | Statement | Status |
 |:--|:--|
 | Supersymmetric theory of section 1 | Known, [2009.05037](https://arxiv.org/abs/2009.05037), section 2.3 read. The source paper cites it |
 | Its scalars have the charges of $\bar X$, comparison of the couplings, the $\mathbf{27}$ | Checked with the [program](code/closer/partners.py). That the model comes from $SU(6)$ with six doublets is in the source, and the decomposition of $E_6$ is standard |
 | Section 2 | Standard arguments, and an estimate for the effect of the gauge couplings |
-| Section 3 | The magnetic side is known. The parallel is ours |
-| Section 4 | Observation about charges, checked with the program |
-| Section 5 | Known ([0910.2235](https://arxiv.org/abs/0910.2235), [1301.5167](https://arxiv.org/abs/1301.5167), abstracts read). Our numbers agree with the published range |
+| Section 3 | The theory and its use for families are known ([hep-ph/9705411](https://arxiv.org/abs/hep-ph/9705411), sections 1 to 3 and 5 read, [2209.15244](https://arxiv.org/abs/2209.15244), abstract read). Its use for three generations of mirrors is a direct consequence |
+| Section 4 | The magnetic side is known. The parallel is ours |
+| Section 5 | Observation about charges, checked with the program. In 12 searches we found no source that reads the indices as the flavours of light quarks |
+| Section 6 | Known ([0910.2235](https://arxiv.org/abs/0910.2235), [1301.5167](https://arxiv.org/abs/1301.5167), abstracts read). Our numbers agree with the published range |
 
 **Provenance.** Claude Opus 5.6 wrote this text. Claude Sonnet 5.6 checked it against the source and corrected several statements. No person has reviewed it.

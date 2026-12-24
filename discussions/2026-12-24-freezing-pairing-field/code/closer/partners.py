@@ -48,3 +48,16 @@ NINE = {'nu d z': ('N', 'D', "D'"), 'u e z': ('U', 'E', "D'"), 'Q Q z': ('Q', 'Q
         'Q u w': ('Q', 'U', "L'"), 'nu l w': ('N', 'L', "L'"), 'Q d wbar': ('Q', 'D', 'L'), 'l e wbar': ('L', 'E', 'L')}
 have = {tuple(sorted(t)) for t in W}; rest = {tuple(sorted(t)) for t in second}
 print('terms of the pairing matrix in W:', [n for n, t in NINE.items() if tuple(sorted(t)) in have], '\nthe others, in (1,15)^3        :', [n for n, t in NINE.items() if tuple(sorted(t)) in rest])
+
+# One force for N generations: Sp(2N) with six fundamentals and a traceless antisymmetric tensor (hep-ph/9705411, section 2).
+# Dynkin indices with mu(fundamental) = 1; confinement without breaking needs the sum minus mu(adjoint) = 2.
+import numpy as np
+print()
+for n in (1, 2, 3):
+    print('Sp(%d): index sum %d, 6 x %d constituents = %d x (2,6bar), copies of the 15: %d' % (2 * n, 6 + (2 * n - 2) - (2 * n + 2), 2 * n, n, n))
+form = np.kron([[0, 1], [-1, 0]], np.eye(3))
+a, b = .7, 1.1
+u = np.array([[np.exp(1j * a) * np.cos(b), np.sin(b)], [-np.sin(b), np.exp(-1j * a) * np.cos(b)]])
+r = np.array([[np.cos(a), np.sin(a), 0], [-np.sin(a), np.cos(a), 0], [0, 0, 1]]) @ np.array([[1, 0, 0], [0, np.cos(b), np.sin(b)], [0, -np.sin(b), np.cos(b)]])
+g = np.kron(u, r)
+print('6 = (2,3) of SU(2) x SO(3) keeps the antisymmetric form:', np.allclose(form, -form.T) and np.allclose(g.T @ form @ g, form))
