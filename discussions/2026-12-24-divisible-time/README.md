@@ -31,6 +31,20 @@ $$
 
 exchanges $a$ and $b$ when it is done twice. After half a step the body is on both sides with equal weight. If half a step carries place and velocity into quantities made of place and velocity, then place and velocity do not commute.
 
+## How small can the unit be?
+
+With a very small unit half a step is a strange motion. The two sides of a rectangle are then far apart compared with the unit, and no half carries every sharply placed body to one sharp place. Let all parts carry sharp states into sharp states, and let the spread grow by a bounded factor. Then the unit per mass has a lower bound,
+
+$$
+h\ge c\thinspace(k^2\tau)^{1/3},
+$$
+
+for the attraction $k/r^2$ per mass and the interval $\tau$ ([Theorem 4 of the note](https://github.com/arivero/navstokgap/blob/main/notes/newton-polygon-cannot-be-halved.md#4-the-size-of-the-circle-and-the-unit)). The proof gives a positive number $c$ without its value. A [calculation](code/best_half.py) shows the size in one example. A body starts in a round packet on the short side of a rectangle, with half of the largest angular momentum $L_{\ast}=(k/2)^{2/3}\tau^{1/3}$. Among all halves of the step that respect turns, the best one brings it into a single packet with the probability in the figure.
+
+![The best half of a step finds the body in one packet with probability 0.95 for a unit of half L*, 0.92 for a quarter, 0.71 for a tenth and about one half for a twentieth.](best_half.png)
+
+For a unit of $0.25\thinspace L_{\ast}$ the best half keeps the body together with $92$ percent, and for $0.05\thinspace L_{\ast}$ with $50$ percent. So in this example the unit has to be about a tenth of $L_{\ast}$ or more, that is $h\gtrsim0.06\thinspace(k^2\tau)^{1/3}$. For an electron and a proton the interval is then at most about $10^{-13}$ seconds. For the Earth and the Sun it is at most about $10^{-213}$ seconds. One finite step for all bodies is out of reach if every step has such halves.
+
 ## Pushes at random
 
 Pushes need not come at equal intervals. Let them come at random, like the hits of single quanta. Points then obey the premise, and they pay with the energy. Between two pushes the speed is constant while the body climbs or falls, so the sum of both energies changes. No energy that holds the body is conserved.
@@ -50,7 +64,7 @@ Nature has fermions of one hand. A lattice theory of nature with divisible time 
 ## What is open
 
 * Why should a force act by finite pushes at all? Under a continuous force points obey the premise.
-* The lower bound for the unit contains a number that is not calculated yet. And what fixes the interval between pushes?
+* The lower bound for the unit contains a number that is known from one example only. And what fixes the interval between pushes?
 * The statements on lattices concern free fermions.
 
 **Provenance.** Claude Opus 5.6 wrote the text and found the argument on the rectangle. Claude Sonnet 5.6 checked the proofs of the notes by hand and read this page as a cold reader. The mathematical tools are known, and each note says which statements have earlier sources.
