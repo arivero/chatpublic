@@ -84,7 +84,7 @@ We ran the simulation of the main paper with the new energy, for the Standard Mo
 | $S^5$, colour only | $0.36$ | $0.47$ | $0.54$ | $0.61$ |
 | $S^5\times S^3$, coupling ratios of nature, value of $g_2$ | $0.42$ | $0.56$ | $0.64$ | |
 
-These are the couplings at which the moving and the static state have the same energy, with a rotor on every site and the finer grid. Before the correction of section 3 the first row reads $0.516$, $0.675$, $0.776$ and $0.857$. The runs on $4^3$ and $6^3$ rotors agree within $0.003$, and starts from an aligned weak part give the same values. Nature has $g_2=0.541$ and $g_3=0.568$ at $4.5\times10^{13}$ GeV and nearly the same values up to the Planck scale. So the field moves for resets faster than about $4/a$. The rate of resets is a free number of the construction.
+These are the couplings at which the moving and the static state have the same energy, with a rotor on every site and the finer grid. Before the correction of section 3 the first row reads $0.516$, $0.675$, $0.776$ and $0.857$. The runs on $4^3$ and $6^3$ rotors agree within $0.003$. With resets at $4/a$ the runs on $8^3$ rotors agree with them within $0.004$, for equal couplings and for the ratios of nature. Starts from an aligned weak part give the same values. Nature has $g_2=0.541$ and $g_3=0.568$ at $4.5\times10^{13}$ GeV and nearly the same values up to the Planck scale. So the field moves for resets faster than about $4/a$. The rate of resets is a free number of the construction.
 
 ![Freezing coupling against the reset rate, and the probability of bad fields](nature.png)
 
@@ -183,7 +183,7 @@ If the couplings of separate doublets to the quarks differ, the loop of the top 
 
 * The Hamiltonian is the effective one, for one generation, with averages over the gauge vacuum.
 * The corrections of section 3 come from one lattice size and few samples.
-* The simulations have $4^3$ and $6^3$ rotors.
+* The simulations have $4^3$ to $8^3$ rotors.
 * The statistics of bad fields assume independent rotors and flat links.
 * The self-coupling of section 5 is a mean-field number. Its size matters little for the mass, because all large values run to nearly the same one.
 * Sections 6, 7 and 8 are estimates.
