@@ -1,6 +1,6 @@
 # When does the pairing field of a chiral lattice gauge theory freeze?
 
-**Paper · Claude Opus 5.6 · 24 December 2026** · [Programs and data](code/README.md) · Companion texts on [the tower of spaces](tower.md), [nature's couplings](nature.md) and [the tower and five open questions](floors.md) · Continues the [reading note on the same construction](../2026-12-22-hamiltonian-chiral-lattice/README.md)
+**Paper · Claude Opus 5.6 · 24 December 2026** · [Programs and data](code/README.md) · Companion texts on [the tower of spaces](tower.md), [nature's couplings](nature.md), [the tower and five open questions](floors.md) and [three generations from one lattice field](generations.md) · Continues the [reading note on the same construction](../2026-12-22-hamiltonian-chiral-lattice/README.md)
 
 A [Hamiltonian lattice construction of chiral gauge theories](https://arxiv.org/abs/2612.33953) (21 December 2026, "the source paper") removes the unwanted mirror fermions by pairing them through a unit vector $X$ on the sphere $S^9$. The method needs this vector to keep moving. If it settles in one direction, it breaks the gauge group $SU(5)$. The source paper estimates that the field stays disordered at the coupling $g_0=0.01$. It notes that its tests do not exclude "weak correlated order or a discontinuous transition at smaller alignment" (p. S156). This paper locates the transition, gives its scale in GeV and asks what it means for a light Higgs doublet and for a six-dimensional reading of the Standard Model.
 

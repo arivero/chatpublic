@@ -17,6 +17,8 @@ These programs belong to the companion text [Could the pairing field move at nat
 | `doublet_one_loop.py`, `doublet_neighbours.py` | First correction to the self-coupling of a doublet that only resets | `python3 doublet_neighbours.py` |
 | `proton.py` | Lifetime of the proton for an operator of dimension six with the coefficient $ca^2$ | `python3 proton.py` |
 | `top_loop.py` | Pull of the top quark on the mass term of its own doublet | `python3 top_loop.py` |
+| `three_points.py` | One lattice field with three light points and the masses from a doublet at nodes, for [the text on generations](../../generations.md) | `python3 three_points.py` |
+| `gluon_loop.py` | Mass that one gluon exchange gives to the two light generations in the same text | `python3 gluon_loop.py 12 16` |
 | `figure.py`, `floors_figure.py` | Figures of the two texts | `python3 figure.py`, `python3 floors_figure.py` |
 
 `ORB=1` puts the rotors on $S^5\times S^3$ with the weak share `SHARE` (0.4 if not set, 0 for $S^5$), and `ORB=0` on $S^9$. `data/` holds the freezing couplings, the levels of the subset simulation and the static field used by `hopping.py`. `resets-s1.txt` and `resets-s5.txt` are runs of `../model1.cpp` on the circle and on $S^5$, compiled with `-DNC=2` and `-DNC=6`. Their resets have the rate 2, so $J/\rho$ is half of the entry `J`.

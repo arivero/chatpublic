@@ -90,7 +90,7 @@ So a light scalar with almost no self-coupling points to the weak sphere. A ligh
 | Can the field move at nature's couplings? | $S^5\times S^3$, $S^9$ and $S^5$ | [In the effective Hamiltonian yes](nature.md), with rotors on every site. At resets of $4/a$ the three spaces freeze at $0.58$, $0.54$ and $0.47$. The orbit of the Standard Model moves longest |
 | Why does the Higgs boson hardly couple to itself at high energy? | $S^3$ | It is the only sphere on which a resetting field has no self-coupling at leading order |
 | Which scale has the lattice? | $S^5\times S^3$ | The lengths on this floor give $1/\alpha_Y=1/\alpha_2+\frac23\cdot1/\alpha_3$, which nature fulfils near $5\times10^{13}$ GeV |
-| Why is one quark heavy? | the twin tower of section 5 | Exactly one heavy quark gives the split $3+2$. The reason stays open |
+| Why is one quark heavy? | the twin tower of section 5 | Exactly one heavy quark gives the split $3+2$. The reason stays open. [One lattice field for three generations](generations.md) is a candidate |
 | Where does a gap come from? | every floor | From compactness in a finite box, and from resets beyond it, section 6 |
 
 The relation in the third row holds for kinetic terms from a metric and for those from loops. The study mentioned above considers loops of $n$ links around which $X$ is carried. They induce couplings with $1/g_a^2\propto\mathrm{tr}(M^nT_a^2)$, where $M$ is the mean of $XX^\dagger$. The relation holds for every $n$, because hypercharge has the squares $\frac19$ and $\frac14$ on the two parts. Only the weak share that fits nature changes: $\lvert w\rvert^2=0.424$ for $n=1$, the rule of Kaluza and Klein, and $0.406$ for the smallest loop on a lattice, $n=4$. The source paper uses $0.400$.
