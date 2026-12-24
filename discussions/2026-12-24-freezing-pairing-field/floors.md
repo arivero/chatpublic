@@ -14,6 +14,7 @@
 * **The spheres sort themselves by how a field can lean.** A field that only resets leans smoothly on the circle of electric charge. On the weak sphere $S^3$ it is exactly at the border. On the colour sphere $S^5$ and on $S^9$ it jumps. Only on $S^3$ does the self-coupling vanish at leading order. The reason is Newton's shell theorem in four dimensions.
 * **Each question has its floor.** Section 4 gives the table.
 * **The five light quarks have a tower of their own.** The three down quarks and two up quarks split the flavour group $SU(5)$ as colour and weak isospin split the gauge group. This needs exactly one heavy quark. The twin orders the scalar partners of quarks and leptons. We found no mechanism behind it.
+* **The spheres follow the four division algebras.** The weak sphere $S^3$ is complex, the colour sphere $S^5$ quaternionic and $S^9$ octonionic. Only the last two can pair the mirrors without defects or instantons. Above $S^9$ lies a floor with $26$ dimensions for the group $E_6$.
 * **Free resets have the same gap on every floor.** All motions of a single rotor cost the same energy, whatever the space. For a small bounded coupling between neighbours a general theorem keeps the gap on the infinite lattice.
 
 ## 1. Two moves and a third
@@ -126,6 +127,15 @@ Our earlier texts treated the tower as a list of groups. Four things were left u
 
 The first and the third point meet in one remark. In four dimensions the sphere of the weak group is too small to pair the mirrors, and the sphere of three colours is the first that is large enough. If the generations are the [three directions of space](generations.md), both numbers three go back to the dimension of space. This is an observation and explains neither group.
 
+**The four division algebras.** The spheres of the tower have a common origin. The unit elements of hermitian $2\times2$ matrices over the real, complex, quaternionic and octonionic numbers form $S^2$, $S^3$, $S^5$ and $S^9$. So the weak sphere is the complex case, the colour sphere the quaternionic one, and the full field the octonionic one. In four dimensions a pairing field should have no defects and no instantons. Only the quaternionic and the octonionic spheres fulfil this. With $3\times3$ matrices the same rule gives a floor above nine. It is the space $E_6/F_4$ with $26$ dimensions, which can pair the $27$ mirror fields of the group $E_6$ ([proof](https://github.com/arivero/conneskk/blob/master/results/130_a_floor_above_nine.md)).
+
+| Numbers | $2\times2$ | Part of $X$ | $3\times3$ | Test in four dimensions |
+|:--|:--|:--|:--|:--|
+| real | $S^2$ | | $SU(3)/SO(3)$, 5 | fails |
+| complex | $S^3$ | weak | $SU(3)$, 8 | fails |
+| quaternions | $S^5$ | colour | $SU(6)/Sp(6)$, 14 | passes |
+| octonions | $S^9$ | both | $E_6/F_4$, 26 | passes |
+
 ## 8. Status
 
 | Statement | Status |
@@ -134,6 +144,7 @@ The first and the third point meet in one remark. In four dimensions the sphere 
 | Proposition 2 | Elementary. The main paper has the same energy by another way (section 6). We did not search for the argument with the shell theorem |
 | Ratio $N/4$ and the table of section 3 | Mean field, with simulations on $6^3$ sites for $S^1$ and $S^5$ here, and for $S^3$ and $S^9$ in the main paper |
 | Two moves, defects on floor seven, loops of $n$ links | From an unpublished study by a parallel session of the same model. We checked the relation for all $n$ and used the rest as stated there |
+| The four division algebras | Known spaces. Their use as a test for the pairing field is ours, checked by a second model |
 | Harmonics of the twin tower | Group theory, checked by dimension and charge |
 | Reading of the ball as the floor of the Standard Model | Hypothesis |
 
