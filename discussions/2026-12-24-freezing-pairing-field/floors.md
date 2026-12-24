@@ -91,7 +91,7 @@ So a light scalar with almost no self-coupling points to the weak sphere. A ligh
 | Why does the Higgs boson hardly couple to itself at high energy? | $S^3$ | It is the only sphere on which a resetting field has no self-coupling at leading order |
 | Which scale has the lattice? | $S^5\times S^3$ | The lengths on this floor give $1/\alpha_Y=1/\alpha_2+\frac23\cdot1/\alpha_3$, which nature fulfils near $5\times10^{13}$ GeV |
 | Why is one quark heavy? | the twin tower of section 5 | Exactly one heavy quark gives the split $3+2$. The reason stays open. [One lattice field for three generations](generations.md) is a candidate |
-| How small can the pairing field be? | $S^5$ | Colour alone pairs all mirrors, and the weak $S^3$ fails (section 7). $S^5$ is also the smallest sphere on which a field in four dimensions has neither defects nor instantons, since $\pi_k(S^5)=0$ for $k\le4$, while $\pi_4(S^4)=\mathbb Z$ and $\pi_4(S^3)=\mathbb Z_2$ |
+| How small can the pairing field be? | $S^5$ | Colour alone pairs all mirrors, and the weak $S^3$ fails (section 7). $S^5$ is also the smallest sphere on which a field in four dimensions has neither defects nor instantons, since $\pi_k(S^5)=0$ for $k\le4$, while $\pi_4(S^4)=\mathbb Z$ and $\pi_3(S^3)=\mathbb Z$. A unit vector of $N$ colours lives on $S^{2N-1}$. So three is the least number of colours with this property |
 | Where does a gap come from? | every floor | From compactness in a finite box, and from resets beyond it, section 6 |
 
 The relation in the third row holds for kinetic terms from a metric and for those from loops. The study mentioned above considers loops of $n$ links around which $X$ is carried. They induce couplings with $1/g_a^2\propto\mathrm{tr}(M^nT_a^2)$, where $M$ is the mean of $XX^\dagger$. The relation holds for every $n$, because hypercharge has the squares $\frac19$ and $\frac14$ on the two parts. Only the weak share that fits nature changes: $\lvert w\rvert^2=0.424$ for $n=1$, the rule of Kaluza and Klein, and $0.406$ for the smallest loop on a lattice, $n=4$. The source paper uses $0.400$.
@@ -123,6 +123,8 @@ Our earlier texts treated the tower as a list of groups. Four things were left u
 2. The quotient by a whole group, which gives the six and the Higgs doublet.
 3. The number of components of each sphere, which decides how it orders.
 4. The second vector in $\mathbb C^5$ that nature offers, the light quarks.
+
+The first and the third point meet in one remark. In four dimensions the sphere of the weak group is too small to pair the mirrors, and the sphere of three colours is the first that is large enough. If the generations are the [three directions of space](generations.md), both numbers three go back to the dimension of space. This is an observation and explains neither group.
 
 ## 8. Status
 
