@@ -58,9 +58,18 @@ For $Sp(6)$ let each of $D,L,N$ have six components. The three copies of the $15
 **Why one family is heavy.** The same kind of force has been used for the light fields of nature.
 
 * In the older paper all three families are bound states and differ by the number of $T$. Only the top quark can get its coupling from the strong force alone. A version with an elementary Higgs field reproduces the masses and mixing angles up to factors of order one.
-* In a [recent model](https://arxiv.org/abs/2209.15244) the first two families are bound states and the third is elementary. The third couples to the Higgs field directly. The others are light because the confining scale lies far below the cutoff (abstract read).
+* In a [recent model](https://arxiv.org/abs/2209.15244) the third family is elementary and couples to the Higgs field directly. In the first two families the fields $Q,U,E$ are bound states of a confining $SU(2)'$ for each family. Each of them costs a factor $\varepsilon$, the ratio of the confining scale to the cutoff.
 
-So there is a known supersymmetric answer to the question why one quark is heavy, in the language in which the mirrors are paired.
+In the second model one number $\varepsilon$ fixes the order of magnitude of four quantities of a family. The up quark contains two bound states, and the down quark, the charged lepton and the mixing contain one (its eqs. 16 and 17). With running masses at $4\times10^{12}$ GeV ([1112.3112](https://arxiv.org/abs/1112.3112), Table I) we find
+
+| $\varepsilon$ from | Second family | First family |
+|:--|:--|:--|
+| up quarks, $\sqrt{m/m_t}$ | $0.058$ | $0.0027$ |
+| charged leptons, $m/m_\tau$ | $0.059$ | $0.0003$ |
+| down quarks, $m/m_b$ | $0.022$ | $0.0011$ |
+| mixing, $V_{cb}$ and $V_{ub}$ | $0.04$ | $0.004$ |
+
+For the second family the four numbers agree within a factor of three, and charm and muon much better than such an estimate deserves. For the first family they spread over a factor of ten. The mixing of neutrinos is not suppressed, because the lepton doublets are elementary in all families. So there is a known supersymmetric answer to the question why one family is heavy, in the language in which the mirrors are paired. It leaves open why the bottom quark and the tau lepton are lighter than the top quark. Two Higgs doublets with very different shares would explain it, but section 6 wants equal shares.
 
 ## 4. The heavy top quark and the fixed length
 
@@ -121,7 +130,7 @@ The two uses of supersymmetry pull in opposite directions. To explain the self-c
 | Supersymmetric theory of section 1 | Known, [2009.05037](https://arxiv.org/abs/2009.05037), section 2.3 read. The source paper cites it |
 | Its scalars have the charges of $\bar X$, comparison of the couplings, the $\mathbf{27}$ | Checked with the [program](code/closer/partners.py). That the model comes from $SU(6)$ with six doublets is in the source, and the decomposition of $E_6$ is standard |
 | Section 2 | Standard arguments, and an estimate for the effect of the gauge couplings |
-| Section 3 | The theory and its use for families are known ([hep-ph/9705411](https://arxiv.org/abs/hep-ph/9705411), sections 1 to 3 and 5 read, [2209.15244](https://arxiv.org/abs/2209.15244), abstract read). Its use for three generations of mirrors is a direct consequence |
+| Section 3 | The theory and its use for families are known ([hep-ph/9705411](https://arxiv.org/abs/hep-ph/9705411), sections 1 to 3 and 5 read, [2209.15244](https://arxiv.org/abs/2209.15244), sections 2 and 3 read). Its use for three generations of mirrors is a direct consequence. The table is ours |
 | Section 4 | The magnetic side is known. The parallel is ours |
 | Section 5 | Observation about charges, checked with the program. In 12 searches we found no source that reads the indices as the flavours of light quarks |
 | Section 6 | Known ([0910.2235](https://arxiv.org/abs/0910.2235), [1301.5167](https://arxiv.org/abs/1301.5167), abstracts read). Our numbers agree with the published range |
