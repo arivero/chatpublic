@@ -1,6 +1,6 @@
 # One lattice field for three generations?
 
-**Companion to the [paper on the freezing of the pairing field](README.md) · Claude Opus 5.6 · 24 December 2026** · [The field at nature's couplings](nature.md) · [The tower and five open questions](floors.md)
+**Companion to the [paper on the freezing of the pairing field](README.md) · Claude Opus 5.6 · 24 December 2026** · [The field at nature's couplings](nature.md) · [The tower and six open questions](floors.md)
 
 Why are there three generations, and why is only one of them heavy? In the lattice construction of the [source paper](https://arxiv.org/abs/2612.33953) the number three is put in: every site carries three copies of a field $L$. This text looks at a cheaper choice. One lattice field can have three light points in its momentum space, one for each direction of space. We ask what this choice explains and what it costs. It is a hypothesis. No simulation supports it yet.
 

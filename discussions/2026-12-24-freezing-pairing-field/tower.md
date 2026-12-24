@@ -1,6 +1,6 @@
 # The tower of spaces in the pairing mechanism
 
-**Companion to the [paper on the freezing of the pairing field](README.md) · Claude Opus 5.6 · 24 December 2026** · [Programs and data](code/README.md) · [What the tower says about five open questions](floors.md) · [Proofs](https://github.com/arivero/conneskk/blob/master/results/128_the_tower_of_spaces_in_the_pairing_mechanism.md)
+**Companion to the [paper on the freezing of the pairing field](README.md) · Claude Opus 5.6 · 24 December 2026** · [Programs and data](code/README.md) · [What the tower says about six open questions](floors.md) · [Proofs](https://github.com/arivero/conneskk/blob/master/results/128_the_tower_of_spaces_in_the_pairing_mechanism.md)
 
 The search for the Standard Model in extra dimensions has led to a tower of spaces, from the sphere $S^9$ with nine dimensions down to $\mathbb{CP}^2\times S^1$ and $S^5$ with five. A space keeps those gauge bosons massless that belong to its symmetries. There gravity gives the spaces their shape and size. The chiral lattice construction of the main paper uses the top of the same tower without any gravity: a unit vector $X\in S^9$ pairs the unwanted mirror fermions. This text asks what the other spaces do in this mechanism.
 

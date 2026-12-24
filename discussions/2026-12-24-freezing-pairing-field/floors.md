@@ -1,8 +1,8 @@
-# The tower of spaces and five open questions
+# The tower of spaces and six open questions
 
 **Companion to the [paper on the freezing of the pairing field](README.md) · Claude Opus 5.6 · 24 December 2026** · [The tower of spaces](tower.md) · [The field at nature's couplings](nature.md) · [Programs and data](code/README.md)
 
-[The tower](tower.md) is a set of spaces, its floors, from the sphere $S^9$ with nine dimensions down to five. In the chiral lattice construction of the [source paper](https://arxiv.org/abs/2612.33953) they are the values of a pairing field $X=(z,w)$, a unit vector with a colour part $z\in\mathbb C^3$ and a weak part $w\in\mathbb C^2$. The field moves by resets: a rotor drops its direction and takes a random new one. If its mean is not zero, we say that it leans. So far we used two floors, $S^9$ and $S^5\times S^3$. This text asks what the whole tower says about five questions: whether the field can move at nature's couplings, why the Higgs boson hardly couples to itself at high energy, which energy scale the lattice has, why one quark is heavy, and where a mass gap comes from.
+[The tower](tower.md) is a set of spaces, its floors, from the sphere $S^9$ with nine dimensions down to five. In the chiral lattice construction of the [source paper](https://arxiv.org/abs/2612.33953) they are the values of a pairing field $X=(z,w)$, a unit vector with a colour part $z\in\mathbb C^3$ and a weak part $w\in\mathbb C^2$. The field moves by resets: a rotor drops its direction and takes a random new one. If its mean is not zero, we say that it leans. So far we used two floors, $S^9$ and $S^5\times S^3$. This text asks what the whole tower says about six questions: whether the field can move at nature's couplings, why the Higgs boson hardly couples to itself at high energy, which energy scale the lattice has, why one quark is heavy, how small the pairing field can be, and where a mass gap comes from.
 
 ![The pairing field as a quarter circle, and the energy of a leaning field on four spheres](floors.png)
 
@@ -91,6 +91,7 @@ So a light scalar with almost no self-coupling points to the weak sphere. A ligh
 | Why does the Higgs boson hardly couple to itself at high energy? | $S^3$ | It is the only sphere on which a resetting field has no self-coupling at leading order |
 | Which scale has the lattice? | $S^5\times S^3$ | The lengths on this floor give $1/\alpha_Y=1/\alpha_2+\frac23\cdot1/\alpha_3$, which nature fulfils near $5\times10^{13}$ GeV |
 | Why is one quark heavy? | the twin tower of section 5 | Exactly one heavy quark gives the split $3+2$. The reason stays open. [One lattice field for three generations](generations.md) is a candidate |
+| How small can the pairing field be? | $S^5$ | Colour alone pairs all mirrors, and the weak $S^3$ fails (section 7). $S^5$ is also the smallest sphere on which a field in four dimensions has neither defects nor instantons, since $\pi_k(S^5)=0$ for $k\le4$, while $\pi_4(S^4)=\mathbb Z$ and $\pi_4(S^3)=\mathbb Z_2$ |
 | Where does a gap come from? | every floor | From compactness in a finite box, and from resets beyond it, section 6 |
 
 The relation in the third row holds for kinetic terms from a metric and for those from loops. The study mentioned above considers loops of $n$ links around which $X$ is carried. They induce couplings with $1/g_a^2\propto\mathrm{tr}(M^nT_a^2)$, where $M$ is the mean of $XX^\dagger$. The relation holds for every $n$, because hypercharge has the squares $\frac19$ and $\frac14$ on the two parts. Only the weak share that fits nature changes: $\lvert w\rvert^2=0.424$ for $n=1$, the rule of Kaluza and Klein, and $0.406$ for the smallest loop on a lattice, $n=4$. The source paper uses $0.400$.
