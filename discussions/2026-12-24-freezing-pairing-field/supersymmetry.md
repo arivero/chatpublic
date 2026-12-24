@@ -60,7 +60,7 @@ For $Sp(6)$ let each of $D,L,N$ have six components. The three copies of the $15
 * In the older paper all three families are bound states and differ by the number of $T$. Only the top quark can get its coupling from the strong force alone. A version with an elementary Higgs field reproduces the masses and mixing angles up to factors of order one.
 * In a [recent model](https://arxiv.org/abs/2209.15244) the third family is elementary and couples to the Higgs field directly. In the first two families the fields $Q,U,E$ are bound states of a confining $SU(2)'$ for each family. Each of them costs a factor $\varepsilon$, the ratio of the confining scale to the cutoff.
 
-So the same $SU(2)'$ theory can play two parts. With the partner fields $Q,U,E$ of section 1 it makes a mirror generation heavy. Without them its bound states stay massless, and they are the $Q,U,E$ of a light family.
+So the same $SU(2)'$ theory can play two parts. With the partner fields $Q,U,E$ of section 1 it makes a mirror generation heavy. Without them its bound states stay massless, and they are the $Q,U,E$ of a light family. [A mass term between the light fields and their mirrors](mirror-mixing.md) leads from one part to the other. With one force for three generations it leaves exactly one family heavy.
 
 In the second model one number $\varepsilon$ fixes the order of magnitude of four quantities of a family. The up quark contains two bound states, and the down quark, the charged lepton and the mixing contain one (its eqs. 16 and 17). With running masses at $4\times10^{12}$ GeV ([1112.3112](https://arxiv.org/abs/1112.3112), Table I) we find
 

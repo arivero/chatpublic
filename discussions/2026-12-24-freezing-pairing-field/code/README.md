@@ -25,6 +25,7 @@ OPENBLAS_NUM_THREADS=2 python3 checks.py      # check values, about one minute
 | `leaning_checks.py` | Leaning, even and static state with the lost overlap (S155), the true generators and all orders in the coupling. The commands are in the file |
 | `static_energy.py` | Common directions of the static lattices, and their energy at the freezing coupling with the full formula: `python3 static_energy.py 12 14 14` |
 | `tower_figure.py`, `leaning.py` | Figures of the companion text |
+| `families.py` | Masses and mixings of three families that share one pairing force with their mirrors, for [this text](../mirror-mixing.md): `python3 families.py`, a few seconds |
 | `closer/` | Programs and data for closer rotors and for the two later companion texts, with their own [description](closer/README.md) |
 | `evaluate.py`, `figures.py`, `figure2.py` | Energies by integration over $g_0^2$, crossings, figures |
 
