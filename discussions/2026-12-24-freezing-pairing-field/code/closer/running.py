@@ -56,3 +56,7 @@ if __name__=='__main__':
     for mh in (125.03,125.20,125.37):
         f=lambda mt: (lambda s: s(scale(s))[4])(run(mt,mh=mh))
         print('mh %.2f -> mt = %.2f'%(mh,brentq(f,168,175)))
+    # self-coupling at the scale of the relation, with the errors of the inputs (top mass .29 or .5 GeV, alpha_s .0009, Higgs mass .11 GeV)
+    at=lambda mt=172.57,mh=125.20,as_=.1180: (lambda s: s(scale(s))[4])(run(mt,mh=mh,as_=as_))
+    d=[(at(mt=172.57+x)-at(mt=172.57-x))/2 for x in (.29,.5)]+[(at(as_=.1189)-at(as_=.1171))/2,(at(mh=125.31)-at(mh=125.09))/2]
+    print('lambda(mu*) = %.4f, errors: mt %.4f (%.4f for .5 GeV), alpha_s %.4f, mh %.4f; total %.4f (%.4f)'%(at(),abs(d[0]),abs(d[1]),d[2],d[3],np.hypot(np.hypot(d[0],d[2]),d[3]),np.hypot(np.hypot(d[1],d[2]),d[3])))
