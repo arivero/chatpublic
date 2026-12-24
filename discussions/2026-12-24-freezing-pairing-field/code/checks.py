@@ -22,6 +22,29 @@ near("second-order crossing, rho=2, J", min(np.roots([6/80, -3, 2]).real), .678,
 out = subprocess.run(["./model1", "1", "2", "2", "10", "0", "30000", "1000", "7"], capture_output=True, text=True).stdout.split()
 near("two rotors, J=2, simulation", float(out[11]), -.10131, 5*float(out[12]))
 
+# one rotor that only resets, in a field: exact energy against the series with free cumulants (rho=1)
+def free_cumulants(n, top=14):
+    m = [1.] + [0.]*top
+    for k in range(2, top + 1, 2):
+        m[k] = m[k - 2]*(k - 1)/(n + k - 2)
+    kappa = [0.]*(top + 1)
+    for k in range(1, top + 1):
+        power, total = [1.] + [0.]*top, 0.
+        for i in range(1, k):
+            power = [sum(power[a]*m[b - a] for a in range(b + 1)) for b in range(top + 1)]
+            total += kappa[i]*power[k - i]
+        kappa[k] = m[k] - total
+    return kappa
+
+
+for n, h in ((4, .5), (4, 1.5), (6, .4), (10, .4)):
+    weight = lambda t: np.sin(t)**(n - 2)
+    total = quad(weight, 0, np.pi)[0]
+    level = brentq(lambda e: quad(lambda t: weight(t)/(1 - e - h*np.cos(t)), 0, np.pi)[0]/total - 1, -3, 1 - h - 1e-9)
+    kappa = free_cumulants(n)
+    near(f"resets on the sphere in R^{n}, field {h}, series against exact", -sum(k*h**i for i, k in enumerate(kappa)), round(level, 8), 1e-7)
+    near(f"fourth free cumulant in R^{n}", kappa[4], round((n - 4)/(n*n*(n + 2)), 8), 1e-8)
+
 # cube energy
 G = covariance()
 rng = np.random.default_rng(1)
