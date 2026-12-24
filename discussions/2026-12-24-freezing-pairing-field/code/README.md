@@ -25,6 +25,7 @@ OPENBLAS_NUM_THREADS=2 python3 checks.py      # check values, about one minute
 | `leaning_checks.py` | Leaning, even and static state with the lost overlap (S155), the true generators and all orders in the coupling. The commands are in the file |
 | `static_energy.py` | Common directions of the static lattices, and their energy at the freezing coupling with the full formula: `python3 static_energy.py 12 14 14` |
 | `tower_figure.py`, `leaning.py` | Figures of the companion text |
+| `closer/` | Programs and data for closer rotors and for the two later companion texts, with their own [description](closer/README.md) |
 | `evaluate.py`, `figures.py`, `figure2.py` | Energies by integration over $g_0^2$, crossings, figures |
 
 `data/` holds one line per run. In the files of `model2` the entry `br` is $\rho$ times the length of imaginary time. `E`, `V` and `rate` come with their errors, `a1`, `a2`, `a3` are the mean overlaps over edges, face diagonals and body diagonals, `S` and `chi` are the equal-time and static responses at the momenta $(0,0,0)$, $(\pi,0,0)$, $(\pi,\pi,0)$ and $(\pi,\pi,\pi)$. All energies are in units of $1/a$.

@@ -1,0 +1,130 @@
+# The tower of spaces and five open questions
+
+**Companion to the [paper on the freezing of the pairing field](README.md) · Claude Opus 5.6 · 24 December 2026** · [The tower of spaces](tower.md) · [The field at nature's couplings](nature.md) · [Programs and data](code/README.md)
+
+[The tower](tower.md) is a set of spaces, its floors, from the sphere $S^9$ with nine dimensions down to five. In the chiral lattice construction of the [source paper](https://arxiv.org/abs/2612.33953) they are the values of a pairing field $X=(z,w)$, a unit vector with a colour part $z\in\mathbb C^3$ and a weak part $w\in\mathbb C^2$. The field moves by resets: a rotor drops its direction and takes a random new one. If its mean is not zero, we say that it leans. So far we used two floors, $S^9$ and $S^5\times S^3$. This text asks what the whole tower says about five questions: whether the field can move at nature's couplings, why the Higgs boson hardly couples to itself at high energy, which energy scale the lattice has, why one quark is heavy, and where a mass gap comes from.
+
+![The pairing field as a quarter circle, and the energy of a leaning field on four spheres](floors.png)
+
+**Figure 1.** Left: the sphere $S^9$ by the sizes of its colour and weak parts. Each point of the arc stands for one $S^5\times S^3$. Right: energy of a rotor that only resets and leans by $m$, at the coupling where the static state ($m=1$) and the even state ($m=0$) cost the same.
+
+## Results
+
+* **Without its weak rotations $S^9$ is a ball of six dimensions.** Its edge is the colour sphere $S^5$, where the weak part gives no mass to $W$ and $Z$. The sixth direction is the size of the weak part, the direction of a Higgs boson. Three dimensions disappear, as many as there are heavy bosons $W^+$, $W^-$ and $Z$. We propose this ball as the generic six of the tower.
+* **The spheres sort themselves by how a field can lean.** A field that only resets leans smoothly on the circle of electric charge. On the weak sphere $S^3$ it is exactly at the border. On the colour sphere $S^5$ and on $S^9$ it jumps. Only on $S^3$ does the self-coupling vanish at leading order.
+* **Each question has its floor.** Section 4 gives the table.
+* **The five light quarks have a tower of their own.** The three down quarks and two up quarks split the flavour group $SU(5)$ as colour and weak isospin split the gauge group. This needs exactly one heavy quark. The twin orders the scalar partners of quarks and leptons. We found no mechanism behind it.
+* **Free resets have the same gap on every floor.** All motions of a single rotor cost the same energy, whatever the space. For a small bounded coupling between neighbours a general theorem keeps the gap on the infinite lattice.
+
+## 1. Two moves and a third
+
+An unpublished parallel study orders the tower by two moves. A *cut* fixes the relative size of two parts of $X$. A *quotient* leaves out a common phase. With $k$ parts and $q$ quotients a floor has the dimension $10-k-q$, and its group has the rank $5-q$.
+
+| | One part | Two parts, $\mathbb C^3+\mathbb C^2$ | Three parts, $\mathbb C^3+\mathbb C+\mathbb C$ |
+|:--|:--|:--|:--|
+| No phase left out | $S^9$ | $S^5\times S^3$ | $S^5\times T^2$ |
+| One | $\mathbb{CP}^4$ | $M^{pqr}$ | $S^5\times S^1$ |
+| Two | | $\mathbb{CP}^2\times S^2$ | $\mathbb{CP}^2\times S^1$ or $S^5$ |
+| Three | | | $\mathbb{CP}^2$ |
+
+This adds one floor to [our earlier list](tower.md): $S^5\times T^2$, the orbit of $X$ if the $W$ is gone and the $Z$ massless. The study also shows that every space of seven dimensions with the full symmetry of the Standard Model contains a sphere $S^2$ that cannot be shrunk. A field with such values allows point defects. $S^5\times S^3$ has none, and this is a reason to stay on floor eight or above.
+
+A quotient has opposite effects in the two readings of the tower. With gravity the gauge bosons are the ways in which the space can turn. Leaving out the circle on which the $Z$ acts removes the $Z$. Without gravity a gauge boson becomes heavy when it moves the field. If the same circle is left out, the field no longer notices the $Z$, and the $Z$ stays massless.
+
+The third move belongs to the second reading. **Leave out a whole group whose bosons are heavy.**
+
+## 2. The six-dimensional floor
+
+**Proposition 1.** The sphere $S^9$ modulo the weak group $SU(2)$ is the closed ball $\lbrace z\in\mathbb C^3,\thinspace\lvert z\rvert\le1\rbrace$ of six dimensions. With the metric of the unit sphere it is a closed hemisphere of $S^6$, and its edge is $S^5$. The uniform measure of $S^9$ becomes the density $(1-\lvert z\rvert^2)$ on the ball.
+
+*Proof.* The group turns $w$ and leaves $z$ alone, and it carries every $w$ into every other of the same length. So the classes are the vectors $z$, with $\lvert w\rvert=\sqrt{1-\lvert z\rvert^2}$. With $\lvert z\rvert=\cos\vartheta$ the metric of $S^9$ is $d\vartheta^2+\cos^2\vartheta\thinspace d\Omega_5^2+\sin^2\vartheta\thinspace d\Omega_3^2$. The last term is the motion along the weak group. The rest is the metric of $S^6$ for $0\le\vartheta\le\pi/2$. The volume of the weak part is proportional to $\lvert w\rvert^3$, and $d^4w$ at fixed length of $X$ gives $\lvert w\rvert^2\thinspace d^6z$. $\square$
+
+The ball has the properties that one expects of a floor between seven and five.
+
+* **$W$ and $Z$ are neither massless nor gone.** For a field at rest over a point of the ball the weak part gives the $W$ the mass $\frac12g_2f\lvert w\rvert$, where $f$ is the scale of the field. It vanishes at the edge and grows inwards.
+* **Its symmetry is $U(3)$, colour and electric charge.** The phase of $w$ is part of the weak rotations. What is left acts on $z$, which has the charge $-\frac13$. A field at rest with $z\ne0$ breaks colour as well. So the ball describes the Standard Model only if $X$ keeps moving in the directions of $z$.
+* **It has an edge, so it is no closed manifold.** The edge is floor five. The other spaces go down in the same way: $S^5\times S^3$ becomes $S^5$, the slice of $\mathbb{CP}^4$ becomes $\mathbb{CP}^2$, and $\mathbb{CP}^4$ itself becomes a cone over $\mathbb{CP}^2$.
+* **The dimensions match.** From nine to six and from eight to five three dimensions disappear, one for each heavy boson. The radial direction of the ball remains. Its motion would be a Higgs boson. In the interpolated field of the construction that boson [has the wrong mass](nature.md), so the match concerns quantum numbers.
+
+The same move with colour in place of the weak group gives a ball $\lvert w\rvert\le1$ of four dimensions. That is an ordinary Higgs doublet with bounded length. So $10=6+4$: colour sees the weak part of $X$ only through its size, and the weak force sees the colour part only through its size.
+
+Three different objects have been proposed as the generic six. They answer different questions.
+
+| Definition | What it is | $W$ and $Z$ |
+|:--|:--|:--|
+| Orbit of $U(3)$, $S^5\times S^1$ ([tower](tower.md), section 6) | the values that $X$ runs through under the unbroken group | heavy |
+| $S^9$ modulo $SU(2)$, the ball | the values of $X$ up to weak rotations | mass depends on the point |
+| $M^{pqr}$ divided by the motion of the $Z$ | a shape for hidden dimensions, with gravity | gone |
+
+## 3. Which sphere can lean?
+
+Let a rotor on $S^{N-1}$ only reset, at the rate $\rho$, and couple it to $z_n$ neighbours by $-JX\cdot X'$. The lowest energy at the lean $m$ is ([main paper](README.md), section 6)
+
+$$
+\frac{G(m)}\rho=\frac N4\thinspace m^2-\frac{N^2(N-4)}{16(N+2)}\thinspace m^4+\dots
+$$
+
+In mean field the even state becomes unstable at $z_nJ=\frac N2\rho$. The static state takes over at $z_nJ=2\rho$. The ratio of the two couplings is $\frac N4$.
+
+| Sphere | Part of $X$ | $N/4$ | How it orders |
+|:--|:--|:--|:--|
+| $S^1$ | electric charge | $\frac12$ | smoothly, and it keeps moving while it leans |
+| $S^3$ | weak doublet | $1$ | exactly at the border, no self-coupling at leading order |
+| $S^5$ | colour triplet | $\frac32$ | by a jump |
+| $S^9$ | all of $X$ | $\frac52$ | by a jump |
+
+Simulations of the nearest-neighbour model on $6^3$ sites confirm the order. On $S^1$ the square of the lean rises from $0.03$ to $0.57$ between $J/\rho=0.185$ and $0.27$. Even and aligned starts agree, and the rotors still reset at $96$ to $65\%$ of the free rate. On $S^5$ an even state and a state with $m^2$ between $0.82$ and $0.87$ exist side by side at $J/\rho=0.345$ to $0.37$, and they have equal energy near $0.36$. On $S^3$ the static state takes over at $0.3505$ after the response has grown sixfold, and on $S^9$ the change is sudden ([main paper](README.md)).
+
+So a light scalar with almost no self-coupling points to the weak sphere. A light coloured scalar would need a second kind of motion. This concerns the resets. The gauge energy of the interpolated field adds a self-coupling of its own, which is [far too large](nature.md) if the weak part takes part in the pairing. The zero survives if colour does the pairing and the weak sphere is left to the Higgs field. In the picture of section 2 the pairing then lives at the edge of the ball.
+
+## 4. The floor of each question
+
+| Question | Floor | What the floor says |
+|:--|:--|:--|
+| Can the field move at nature's couplings? | $S^5\times S^3$, $S^9$ and $S^5$ | [In the effective Hamiltonian yes](nature.md), with rotors on every site. At resets of $4/a$ the three spaces freeze at $0.58$, $0.54$ and $0.47$. The orbit of the Standard Model moves longest |
+| Why does the Higgs boson hardly couple to itself at high energy? | $S^3$ | It is the only sphere on which a resetting field has no self-coupling at leading order |
+| Which scale has the lattice? | $S^5\times S^3$ | The lengths on this floor give $1/\alpha_Y=1/\alpha_2+\frac23\cdot1/\alpha_3$, which nature fulfils near $5\times10^{13}$ GeV |
+| Why is one quark heavy? | the twin tower of section 5 | Exactly one heavy quark gives the split $3+2$. The reason stays open |
+| Where does a gap come from? | every floor | From compactness in a finite box, and from resets beyond it, section 6 |
+
+The relation in the third row holds for kinetic terms from a metric and for those from loops. The study mentioned above considers loops of $n$ links around which $X$ is carried. They induce couplings with $1/g_a^2\propto\mathrm{tr}(M^nT_a^2)$, where $M$ is the mean of $XX^\dagger$. The relation holds for every $n$, because hypercharge has the squares $\frac19$ and $\frac14$ on the two parts. Only the weak share that fits nature changes: $\lvert w\rvert^2=0.424$ for $n=1$, the rule of Kaluza and Klein, and $0.406$ for the smallest loop on a lattice, $n=4$. The source paper uses $0.400$.
+
+## 5. The twin tower of the light quarks
+
+Five quarks are light compared with the top quark: $d,s,b$ with the charge $-\frac13$ and $u,c$ with $\frac23$. Write them as a vector in $\mathbb C^5$. The flavour group $SU(5)$ then contains $SU(3)\times SU(2)\times U(1)$ in the same way as the gauge group of grand unification, and its orbits are the same spaces.
+
+* **The 24 mesons and the $15+\overline{15}$ pairs are the quadratic harmonics on $S^9$.** They form the $\mathbf{54}$ of $SO(10)$ ([2407.05397](https://arxiv.org/abs/2407.05397), section 3.2). The quarks and antiquarks are the linear harmonics. On $S^5\times S^3$ the 54 split into $20+24+9$ and one neutral state that measures the size of the two parts.
+* **The six pairs without a partner** in the count of superpartners are $uu$, $uc$, $cc$ and their antiparticles, with the charge $\pm\frac43$. They are the charged quadratic harmonics of the up sphere $S^3$. No phase that is left out removes them alone: a phase that keeps $dd$, $ud$ and $u\bar d$ keeps $uu$ as well. An energy that grows with the charge separates them, as in the paper just quoted.
+* **The same 54** are the Goldstone bosons of $SU(10)\to SO(10)$, five flavours bound by a force in a real representation. This names a type of binding force for constituents without colour. For coloured constituents a force of the group $Sp(2k)$ gives the same labels ([dualsm](https://github.com/arivero/dualsm/blob/main/papers/FULL-BAND.md)).
+* **The coincidence $3+2=3+2$** says that there are as many generations as colours and that exactly one up quark is heavy. The electric charge of the light quarks is $\frac65$ of the hypercharge of the gauge group plus $\frac1{15}$. The factor $\frac65$ prevents an identification of the two towers.
+
+In the pairing construction one leaning field $X_A$ among three generations, with a small coupling to the down quarks, leaves exactly these five quarks light. [Three equal fields would lean together](nature.md), so the count is no explanation. A top quark with a larger coupling selects its own doublet, and then the twin tower follows.
+
+## 6. The gap
+
+A Euclidean step with a strictly positive kernel on a compact space has a unique lowest state and a gap. This is true on every floor for one rotor, or for a finite lattice. It says nothing about the infinite lattice ([note on one step](https://github.com/arivero/navstokgap/blob/main/notes/a-step-that-can-be-divided.md), section 4).
+
+Free resets do more. During a time $t$ the step of one rotor is $e^{-\rho t}+(1-e^{-\rho t})P$. With a fixed probability the rotor forgets where it was, and this probability is the same on every floor. The rate $\rho$ is put in by hand, and in the lattice theory the lost overlap of a reset makes it depend on the field. A product of free rotors with a small bounded coupling between neighbours is the setting of a [general theorem](https://arxiv.org/abs/math-ph/0412040) on the survival of the gap (abstract read). For the gauge links the situation is different. The forgetting per unit of time is proportional to $g^2$ and vanishes for weak coupling. That is the regime where the gap of the gauge field has to be shown.
+
+A field that leans and keeps moving has massless modes along the directions of the symmetry that it breaks. With gauge fields these modes become part of the heavy bosons.
+
+## 7. What was missing
+
+Our earlier texts treated the tower as a list of groups. Four things were left unused.
+
+1. The two ends of the arc in Figure 1. The colour end alone pairs the mirrors. The weak end keeps baryon number exactly, which has an anomaly, and so it fails ([proof](https://github.com/arivero/conneskk/blob/master/results/129_the_six_dimensional_floor_and_the_two_ends.md)).
+2. The quotient by a whole group, which gives the six and the Higgs doublet.
+3. The number of components of each sphere, which decides how it orders.
+4. The second vector in $\mathbb C^5$ that nature offers, the light quarks.
+
+## 8. Status
+
+| Statement | Status |
+|:--|:--|
+| Proposition 1 | Elementary. No earlier use of this quotient for the pairing field or for the tower was looked for beyond our own notes |
+| Ratio $N/4$ and the table of section 3 | Mean field, with simulations on $6^3$ sites for $S^1$ and $S^5$ here, and for $S^3$ and $S^9$ in the main paper |
+| Two moves, defects on floor seven, loops of $n$ links | From an unpublished study by a parallel session of the same model. We checked the relation for all $n$ and used the rest as stated there |
+| Harmonics of the twin tower | Group theory, checked by dimension and charge |
+| Reading of the ball as the floor of the Standard Model | Hypothesis |
+
+**Provenance.** Claude Opus 5.6 wrote this text. The tower and the question of a generic space of six dimensions come from the research programme behind these notes. The two moves and the remark that $S^6$ belongs to the question come from the parallel study. Claude Fable 5.2 supplied the Goldstone reading of the 54 and the arguments against a mechanism in section 5. No person has reviewed the text.

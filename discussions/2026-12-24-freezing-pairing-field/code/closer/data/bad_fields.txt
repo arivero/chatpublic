@@ -1,0 +1,10 @@
+tet S9 n6 s2 seed 51 pop 18:  P(<0.250)=3.7e-02  P(<0.200)=9.1e-04  P(<0.150)=3.4e-05  P(<0.100)=3.9e-09  P(<0.070)=3.2e-11  P(<0.050)=1.8e-12  P(<0.040)=1.4e-12  | log P so far -30.76, lowest 0.0315, accepted 0.74, 841 s, 31303 products
+tet S9 n6 s2 seed 52 pop 18:  P(<0.250)=1.6e-02  P(<0.200)=3.0e-04  P(<0.150)=2.8e-06  P(<0.100)=4.8e-11  P(<0.070)=4.6e-13  | log P so far -31.86, lowest 0.0442, accepted 0.74, 841 s, 32115 products
+tet S9 n6 s2 seed 53 pop 18:  P(<0.250)=1.0e-04  P(<0.200)=3.1e-07  P(<0.150)=4.3e-10  P(<0.100)=8.7e-14  | log P so far -30.76, lowest 0.0846, accepted 0.79, 840 s, 28253 products
+tet S9 n6 s2 seed 54 pop 18:  P(<0.250)=2.3e-04  P(<0.200)=5.9e-05  P(<0.150)=4.7e-06  P(<0.100)=5.2e-09  P(<0.070)=3.7e-11  | log P so far -29.66, lowest 0.0530, accepted 0.75, 840 s, 30519 products
+tet S9 n6 s2 seed 55 pop 18:  P(<0.250)=3.7e-02  P(<0.200)=1.3e-04  P(<0.150)=8.5e-06  P(<0.100)=2.2e-09  P(<0.070)=7.9e-13  | log P so far -30.76, lowest 0.0559, accepted 0.74, 840 s, 31212 products
+tet S5xS3 n6 s2 seed 61 pop 18:  P(<0.250)=2.1e-03  P(<0.200)=7.6e-05  P(<0.150)=5.2e-07  P(<0.100)=1.4e-10  | log P so far -30.76, lowest 0.0748, accepted 0.75, 841 s, 31339 products
+tet S5xS3 n6 s2 seed 62 pop 18:  P(<0.250)=1.0e-04  P(<0.200)=1.3e-06  P(<0.150)=2.2e-09  P(<0.100)=3.3e-13  | log P so far -28.56, lowest 0.0965, accepted 0.77, 841 s, 29421 products
+tet S5xS3 n6 s2 seed 63 pop 18:  P(<0.250)=3.1e-02  P(<0.200)=5.3e-04  P(<0.150)=8.4e-07  | log P so far -27.47, lowest 0.0968, accepted 0.73, 841 s, 31524 products
+tet S5xS3 n6 s2 seed 64 pop 18:  P(<0.250)=1.2e-02  P(<0.200)=1.5e-04  P(<0.150)=1.5e-08  P(<0.100)=1.8e-12  | log P so far -27.47, lowest 0.0881, accepted 0.76, 841 s, 28923 products
+tet S5xS3 n6 s2 seed 65 pop 18:  P(<0.250)=1.1e-03  P(<0.200)=4.2e-05  P(<0.150)=3.8e-06  P(<0.100)=2.0e-13  | log P so far -32.96, lowest 0.0894, accepted 0.73, 841 s, 33494 products

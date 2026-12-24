@@ -1,0 +1,21 @@
+# Freezing couplings at lowest order (moving energy = static energy), tetrahedra, Standard Model group, equal couplings unless stated. Runs: ./simulate, 4^3 and 6^3 rotors, trace at 20 resets.
+# rotor space, distance of the nodes, refinement of the auxiliary grid, resets per a, static energy per g^2, freezing coupling on 4^3, on 6^3
+S5xS3  1 2 2  3.37  .519  .516
+S5xS3  1 2 4  3.37  .676  .675
+S5xS3  1 2 6  3.37  .778  .776
+S5xS3  1 2 8  3.37  .856  .857
+S5xS3  2 1 2 14.63  .316  .314
+S5xS3  2 1 4 14.63  .410  -
+S9     1 2 2  2.12  .475  -
+S9     1 2 4  2.12  .628  -
+S9     1 2 6  2.12  .728  -
+S9     2 1 2 10.49  .286  -
+S5     1 2 2  4.25  .423  -
+S5     1 2 4  4.25  .553  -
+S5     1 2 6  4.25  .630  -
+S5     1 2 8  4.25  .712  -
+# coupling ratio of nature at 4.5e13 GeV (g3^2 = 1.104 g2^2, gY^2 = .623 g2^2), values of g2
+S5xS3n 1 2 2  3.57  .494  -
+S5xS3n 1 2 4  3.57  .654  -
+S5xS3n 1 2 6  3.57  .747  -
+# onset of the lean of the weak part (L^2 * order equal on 4^3 and 6^3), S5xS3 1 2, lowest order: resets 2, 4, 6 per a -> .488, .62, .70
