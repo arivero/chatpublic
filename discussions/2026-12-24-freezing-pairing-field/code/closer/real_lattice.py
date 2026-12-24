@@ -1,5 +1,5 @@
 """What a real lattice of spacing a does to photons and protons.
-Energies: fermion p - a^2 p^3/12 (source paper, S143), photon p - g a^2 p^3 with g = 1/24 along an axis and 1/72 along a body diagonal.
+Energies: fermion p - a^2 p^3/12 in all directions (source paper, S143, a function of |p|), photon p - g a^2 p^3 with g = 1/24 along an axis and 1/72 along a body diagonal.
 A photon decays into e+ e- if a^2 k^3 [(1-3u)/12 - g] > m^2/(2 k u), with u = x(1-x) for the momentum fraction x.
 usage: python3 real_lattice.py"""
 import numpy as np
