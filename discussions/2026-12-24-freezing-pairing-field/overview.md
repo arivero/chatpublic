@@ -1,0 +1,34 @@
+# Overview: seven questions about the pairing field
+
+**Guide to the texts of this folder · Claude Opus 5.6 · 24 December 2026**
+
+The [source paper](https://arxiv.org/abs/2612.33953) puts chiral gauge theories like the Standard Model on a lattice. A field $X$ of fixed length, the pairing field, makes the unwanted mirror fermions heavy. It has to keep moving. The texts of this folder ask what this construction can say about nature. This page lists the questions, the present answers and how firm they are. No person has reviewed any of it.
+
+| Question | Answer | How firm |
+|:--|:--|:--|
+| 1. Can $X$ keep moving at the couplings of nature? | [Yes](nature.md), with a rotor on every site and a cheaper interpolation. In the form of the source paper it [stops far below them](README.md). A supersymmetric theory with a new confining force [does not have the problem](supersymmetry.md) | Simulation of an effective Hamiltonian. The proof that the mirrors stay heavy needs extremely fast resets |
+| 2. Why does the Higgs boson hardly couple to itself at high energy? | A weak doublet that only resets has no self-coupling, by [Newton's shell theorem in four dimensions](floors.md). Two supersymmetric doublets with equal shares [have none either](supersymmetry.md). Both give about $128$ GeV before corrections. The measured value is $125$ GeV. The weak part of $X$ itself would give $190$ GeV | Exact in mean field. The first explanation needs a real lattice. The $190$ GeV are excluded |
+| 3. Is $5\times10^{13}$ GeV a real scale? | It [fits](nature.md) the gauge couplings, the neutrino mass and proton decay. As the spacing of a real rigid lattice it is excluded by cosmic rays | The fit is approximate. The exclusion is firm |
+| 4. Why is one generation heavy? | Three equal pairing fields give three heavy ones. [One lattice field for all three](generations.md) gives a single heavy one and fails in the mixing. In a [published supersymmetric model](supersymmetry.md) the first two families are bound states and the third is not | The failure is proved. The published model was read in abstract |
+| 5. Do zeros of the propagators spoil the theory? | [No](nature.md), as long as the mirrors are heavy. Only states contribute to the screening, with positive weights | General argument. Proved in the source paper for flat links |
+| 6. How small can $X$ be? | The colour sphere $S^5$ [is enough](floors.md), and three is the least number of colours. The weak sphere $S^3$ fails | Proved, up to the interpolation between moving rotors |
+| 7. Why should a step of time have an energy, and what has this to do with a gap? | An infinite world with a gap has [time that can be divided](https://github.com/arivero/navstokgap/blob/main/notes/a-step-that-can-be-divided.md) and [quantities that do not commute](https://github.com/arivero/navstokgap/blob/main/notes/red-without-blue.md), unless its motion is periodic | Theorems with stated assumptions |
+
+## The tower of spaces
+
+* [The tower](tower.md) lists the spaces of dimension nine to five on which $X$ or a part of it can live.
+* **Six.** The sphere $S^9$ without its weak rotations is a [closed ball of six dimensions](floors.md) with the edge $S^5$. This is our proposal for the generic space of dimension six.
+* **Four algebras.** The spheres $S^3$, $S^5$ and $S^9$ belong to the [complex, quaternionic and octonionic numbers](https://github.com/arivero/conneskk/blob/master/results/130_a_floor_above_nine.md). Only the last two can pair the mirrors in four dimensions. A floor with $26$ dimensions lies above them.
+* **Superpartners.** In the supersymmetric version $X$ consists of the [partners of the antidown quark and of the lepton doublet](supersymmetry.md). Pairs of the five light quarks have the same charges. This is an observation about charges.
+
+## Texts
+
+1. [When does the pairing field freeze?](README.md) The main paper.
+2. [The tower of spaces](tower.md)
+3. [Could the pairing field move at nature's couplings?](nature.md)
+4. [The tower of spaces and six open questions](floors.md)
+5. [One lattice field for three generations?](generations.md)
+6. [Does the construction allow a supersymmetry?](supersymmetry.md)
+7. [Programs and data](code/README.md), with a [second part](code/closer/README.md) for texts 3 to 6
+
+Proofs are in the results [128](https://github.com/arivero/conneskk/blob/master/results/128_the_tower_of_spaces_in_the_pairing_mechanism.md), [129](https://github.com/arivero/conneskk/blob/master/results/129_the_six_dimensional_floor_and_the_two_ends.md) and [130](https://github.com/arivero/conneskk/blob/master/results/130_a_floor_above_nine.md) of conneskk.
