@@ -74,6 +74,7 @@ in each charge, where $m_1$ can have either sign. With the running masses quoted
 
 * **Equal light masses.** Rotations about a node keep the two light quarks of each charge degenerate. Up and charm, or down and strange, differ only if this symmetry is broken.
 * **Leptons.** The ratio of the muon and tau masses is $0.06$, too large for a loop of weak bosons.
+* **Neutrinos.** If their masses come from the same doublet, only one neutrino is heavy at leading order, and it is the partner of the tau lepton. In measurements the tau neutrino makes up $0.4$ to $0.55$ of the heaviest state for normal ordering ([2410.05380](https://arxiv.org/abs/2410.05380), Table 1). So the masses of the neutrinos need another source as well.
 * **Bottom and top.** The ratio of their couplings is free.
 * **Speeds.** The surroundings of $K_A$ have a preferred axis. So the speeds of light along and across it have to be tuned to each other, one more number for each multiplet. The point $(0,0,0)$ does not need this.
 
