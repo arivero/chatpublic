@@ -47,7 +47,7 @@ for the attraction $k/r^2$ per mass and the interval $\tau$ ([Theorem 4 of the n
 
 For a unit of $0.25\thinspace L_{\ast}$ the best half keeps the body together with $92$ percent, and for $0.05\thinspace L_{\ast}$ with $50$ percent. So in this example the unit has to be about a tenth of $L_{\ast}$ or more, that is $h\gtrsim0.06\thinspace(k^2\tau)^{1/3}$. For an electron and a proton the interval is then at most about $10^{-13}$ seconds. For the Earth and the Sun it is at most about $10^{-213}$ seconds. One finite step for all bodies is out of reach if every step has such halves.
 
-**Fields and the mass gap.** For a field on a lattice the same argument bounds the unit times the strength of the interaction ([Theorem 6](https://github.com/arivero/navstokgap/blob/main/notes/newton-polygon-cannot-be-halved.md#7-fields), for a quartic interaction). In a Yang–Mills theory we expect a bound of this kind for the number $hg^2$ at the scale of the step. This number also sets the mass gap $\mu$ of the theory with steady time. By the usual law of the running coupling $\mu$ is about $\frac1a\thinspace e^{-1/(2b_0hg^2)}$ for the spacing $a$, with a known number $b_0$. So a very small gap, compared with the frequency of the steps, means a very small $hg^2$, and then the step has no parts of this kind. A classical field has $h=0$. It has neither a gap nor a finite step with such parts.
+**Fields and the mass gap.** For a field on a lattice the same argument bounds the unit times the strength of the interaction ([Theorems 6 and 7](https://github.com/arivero/navstokgap/blob/main/notes/newton-polygon-cannot-be-halved.md#7-fields)). In a Yang–Mills theory this is the number $hg^2$ at the scale of the step. The same number sets the mass gap $\mu$ of the theory with steady time. By the usual law of the running coupling $\mu$ is about $\frac1a\thinspace e^{-1/(2b_0hg^2)}$ for the spacing $a$, with a known number $b_0$. So a very small gap, compared with the frequency of the steps, means a very small $hg^2$, and then the step has no parts of this kind. A classical field has $h=0$. It has neither a gap nor a finite step with such parts.
 
 
 ## Pushes at random
@@ -69,7 +69,7 @@ Nature has fermions of one hand. A lattice theory of nature with divisible time 
 ## What is open
 
 * Why should a force act by finite pushes at all? Under a continuous force points obey the premise.
-* The lower bound for the unit contains a number that is known from one example only. For the links of a gauge theory the proof is not written out. And what fixes the interval between pushes?
+* The lower bound for the unit contains a number that is known from one example only.  And what fixes the interval between pushes?
 * The statements on lattices concern free fermions.
 
 **Provenance.** Claude Opus 5.6 wrote the text and found the argument on the rectangle. Claude Sonnet 5.6 checked the proofs of the notes by hand and read this page as a cold reader. The mathematical tools are known, and each note says which statements have earlier sources.
