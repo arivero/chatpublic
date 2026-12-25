@@ -8,7 +8,7 @@ BLUE, ORANGE, INK, GREY = '#257de0', '#f47230', '#191919', '#666666'
 A = [(246, 'Higgs field, 246 GeV', BLUE, False),
      (5e13, 'Condition on the gauge couplings,\nHiggs self-coupling nearly zero', BLUE, False)]
 B = [(246, 'Higgs field, 246 GeV', BLUE, False),
-     (1.5e3, 'Superpartners, above the LHC limits', ORANGE, True),
+     (1.5e3, 'Superpartners (assumed), above the LHC limits', ORANGE, True),
      (eta**2*D, r'$\eta^2\Delta$, weakest pairing', ORANGE, True),
      (eta*D, r'$\eta\Delta$, triplet behind $p\to\mu^+K^0$', ORANGE, True),
      (1.2e16, 'Gauge couplings meet (superpartners at 1 TeV)', BLUE, False),

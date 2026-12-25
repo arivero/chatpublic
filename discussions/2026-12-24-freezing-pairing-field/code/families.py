@@ -64,14 +64,14 @@ def distance(o):
     return n @ C @ n, np.mean(q > n @ C @ n)
 
 if __name__ == '__main__':
-    e0, x0 = 1/(4*np.pi), 2.
+    e0, x0 = 1/(4*np.pi), 1.
     o, top, proton = draw(e0, x0)
-    print('eta = 1/(4 pi) = %.3f, m = 2 Delta' % e0)
+    print('eta = 1/(4 pi) = %.3f, m = Delta' % e0)
     for k in nature:
         a, b, c = np.percentile(o[k], [16, 50, 84])
         print('  %-7s median %.2g, 68%% %.2g to %.2g, nature %.2g, share of draws below nature %.2f' % (k, b, a, c, nature[k], np.mean(o[k] < nature[k])))
     print('  Vcb/Vus median %.2f, share below 0.18: %.2f' % (np.median(o['Vcb']/o['Vus']), np.mean(o['Vcb']/o['Vus'] < .18)))
-    print('  top coupling / Y: median %.2f' % np.median(top))
+    print('  top coupling / Y: median %.2f, elementary share of the heavy family at equal couplings %.2f' % (np.median(top), 1/(1 + x0**2)))
     print('  distance of nature %.1f, share of draws farther away %.2f' % distance(o))
     print('operator QQ(UE)^dagger in units (y/Delta)^2 and lower bound on Delta/y:')
     for m in proton:
