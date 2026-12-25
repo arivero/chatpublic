@@ -52,6 +52,14 @@ def neutrinos():
     ratio = (m[:, 1]**2 - m[:, 2]**2)/(m[:, 0]**2 - m[:, 2]**2)
     return dict(sin2_12=np.mean(s12 < .307), sin2_23=np.mean(s23 < .561), sin2_13=np.mean(s13 < .02195), ratio_dm2=np.mean(ratio < .0298))
 
+def partners(R, antisymmetric):
+    """The other picture, ../floors.md section 4: masses by the exchange of heavy partners with the mass matrix M = R v'.
+    Couplings x v (light doublets to partners) and x' v' (light singlets to partners), random. Returns the three masses / v."""
+    M = g()
+    if antisymmetric: M = (M - np.swapaxes(M, 1, 2))/np.sqrt(2)
+    w = np.linalg.svd(np.concatenate([g(), R*M], 2))[2][:, 3:].conj()
+    return np.linalg.svd(g() @ np.swapaxes(w[:, :, 3:], 1, 2), compute_uv=False)
+
 def bound(S, mode):
     """Lower bound on Delta/y in GeV from the limit on a decay mode, for the operator S (y/Delta)^2 QQ(UE)^dagger.
     Lifetime 1.0e26 years/c^2 at 4.5e13 GeV for e+ pi0 (closer/proton.py). Limits: arXiv:2010.16098, 2208.13188."""
@@ -91,6 +99,10 @@ if __name__ == '__main__':
     print('scan, distance of nature (share of draws farther away):')
     for x in (.5, 1., 2., 4.):
         print('  m/Delta %.1f: ' % x + ', '.join('eta %.3f %.1f (%.2f)' % (e, *distance(draw(e, x)[0])) for e in (.03, .05, e0, .12)))
+    print('other picture, masses from heavy partners with M = R v\':')
+    for R in (10, 100):
+        for a in (False, True):
+            s = partners(R, a); print('  R = %d, %s: top %.2f, second/top %.2g, first/second %.2f' % (R, 'antisymmetric' if a else 'general', np.median(s[:, 0]), np.median(s[:, 1]/s[:, 0]), np.median(s[:, 2]/s[:, 1])))
     ANTISYMMETRIC = True
     print('antisymmetric mass matrix, eta = 1/(4 pi):')
     for x in (1., 2., 3., 4., 6.):
