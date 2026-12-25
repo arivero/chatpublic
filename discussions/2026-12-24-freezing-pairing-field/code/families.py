@@ -77,6 +77,9 @@ if __name__ == '__main__':
     for m in proton:
         q = np.percentile(proton[m], [50, 16, 84]); w = '' if m == 'e+ K0' else ', Delta/y above %.1e GeV (%.1e to %.1e)' % tuple(bound(q, m))
         print('  %-8s median %.2g, 68%% %.2g to %.2g' % (m, *q) + w)
+    kin = lambda M, l: (1 - ((M + l)/.938272)**2)*(1 - ((M - l)/.938272)**2)    # square of 2p/m_p, enters the rate twice for light leptons
+    w = {m: proton[m]**2*(.103 if 'K0' in m else .131)**2*kin(.497611 if 'K0' in m else .134977, .10566 if 'mu' in m else .000511) for m in proton}
+    tot = sum(w.values()); print('  shares of the four modes: ' + ', '.join('%s %.2g (%.1g to %.1g)' % (m, *np.percentile(w[m]/tot, [50, 16, 84])) for m in w))
     r = proton['mu+ K0']/proton['e+ pi0']; print('  amplitude mu+ K0 over e+ pi0: median %.0f, 68%% %.0f to %.0f' % tuple(np.percentile(r, [50, 16, 84])))
     print('neutrinos, share of draws below nature: ' + ', '.join('%s %.2f' % x for x in neutrinos().items()))
     o = draw(e0, x0, True)[0]
