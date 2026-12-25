@@ -8,10 +8,10 @@ This page tells in plain words what one premise about time implies, from the fir
 
 **In short.**
 
-* **Pushes.** If a central force acts by pushes at equal intervals, points have no halves of a step, neither with certainty nor with rules of chance. Amplitudes have them. This holds for every attraction by a power of the distance except the spring, and for halves that are continuous or respect turns.
+* **Pushes.** If a central force acts by pushes at equal intervals, points have no halves of a step, neither with certainty nor with rules of chance. Amplitudes have them. This holds for every attraction by a power of the distance except the spring. It holds for halves that are continuous, and for halves that respect turns and keep the angular momentum. (A half respects turns if it makes no difference whether the picture is turned before or after it.)
 * **Gap.** If an infinite world has a lowest excitation energy above its vacuum, a gap, its time can be divided and its quantities do not all commute. The exception is a world whose motion repeats after some steps.
 * **One hand.** On a lattice in space the premise gives free massless fermions as many right-handed as left-handed kinds. Every fermion of one hand then has a mirror partner of the other hand. A theory of nature on such a lattice is expected to need heavy mirrors.
-* **The unit.** Amplitudes with halves need a positive unit of action. Its size stays free. If the parts have to carry sharp states into sharp states, without a strong growth of the spread, the unit has a lower bound that grows with the force and with the interval.
+* **The unit.** Amplitudes with halves need a positive unit of action. Its size stays free. If the parts have to carry sharp states into sharp states nearby, without a strong growth of the spread, the unit has a lower bound that grows with the force and with the interval.
 
 ## The rectangle of Proposition I
 
@@ -31,11 +31,11 @@ $$
 
 exchanges $a$ and $b$ when it is done twice. After half a step the body is on both sides with equal weight. If half a step carries place and velocity into quantities made of place and velocity, then place and velocity do not commute.
 
-**Fields.** The same happens to a field with an interaction, for example a Yang–Mills field. There is a uniform field that goes to its opposite in one step and back in the next. A free field is a collection of springs, and its step can be halved. So it is the interaction that asks for amplitudes.
+**Fields.** The same happens to a field with a quartic interaction. There is a uniform field that goes to its opposite in one step and back in the next. In lattice Yang–Mills theory a uniform field returns after four steps. A part that moves these four states by little would keep them, and then the whole step would keep them too. A free field is a collection of springs, and its step can be halved. So it is the interaction that asks for amplitudes.
 
 ## How small can the unit be?
 
-With a very small unit half a step is a strange motion. The two sides of a rectangle are then far apart compared with the unit, and no half carries every sharply placed body to one sharp place. Let all parts carry sharp states into sharp states, and let the spread grow by a bounded factor. Then the unit per mass has a lower bound,
+With a very small unit half a step is a strange motion. The two sides of a rectangle are then far apart compared with the unit, and no half carries every sharply placed body to one sharp place. Let the parts respect turns, move every state by little, and carry sharp states into sharp ones with a bounded growth of the spread. Then the unit per mass, $h=\hbar/m$, has a lower bound,
 
 $$
 h\ge c\thinspace(k^2\tau)^{1/3},
@@ -45,9 +45,9 @@ for the attraction $k/r^2$ per mass and the interval $\tau$ ([Theorem 4 of the n
 
 ![The best half of a step finds the body in one packet with probability 0.95 for a unit of half L*, 0.92 for a quarter, 0.71 for a tenth and about one half for a twentieth.](best_half.png)
 
-For a unit of $0.25\thinspace L_{\ast}$ the best half keeps the body together with $92$ percent, and for $0.05\thinspace L_{\ast}$ with $50$ percent. So in this example the unit has to be about a tenth of $L_{\ast}$ or more, that is $h\gtrsim0.06\thinspace(k^2\tau)^{1/3}$. For an electron and a proton the interval is then at most about $10^{-13}$ seconds. For the Earth and the Sun it is at most about $10^{-213}$ seconds. One finite step for all bodies is out of reach if every step has such halves.
+In this example the unit has to be about a tenth of $L_{\ast}$ or more if the body is to stay together, that is $h\gtrsim0.06\thinspace(k^2\tau)^{1/3}$. We take this number for an estimate. For an electron and a proton the interval is then at most about $10^{-13}$ seconds. For the Earth and the Sun it is at most about $10^{-213}$ seconds. One finite step for all bodies is out of reach if every step has such halves.
 
-**Fields and the mass gap.** For a field on a lattice the same argument bounds the unit times the strength of the interaction ([Theorems 6 and 7](https://github.com/arivero/navstokgap/blob/main/notes/newton-polygon-cannot-be-halved.md#7-fields)). In a Yang–Mills theory this is the number $hg^2$ at the scale of the step. The same number sets the mass gap $\mu$ of the theory with steady time. By the usual law of the running coupling $\mu$ is about $\frac1a\thinspace e^{-1/(2b_0hg^2)}$ for the spacing $a$, with a known number $b_0$. So a very small gap, compared with the frequency of the steps, means a very small $hg^2$, and then the step has no parts of this kind. A classical field has $h=0$. It has neither a gap nor a finite step with such parts.
+**Fields and the mass gap.** For a field on a lattice the same argument bounds the unit times the strength of the interaction ([Theorems 6 and 7](https://github.com/arivero/navstokgap/blob/main/notes/newton-polygon-cannot-be-halved.md#7-fields)). In a Yang–Mills theory this is the number $hg^2$ at the scale of the step. The same number sets the mass gap $\mu$ of the theory with steady time. By the usual law of the running coupling, which is not proved, $\mu$ is about $\frac1a\thinspace e^{-1/(2b_0hg^2)}$ for the spacing $a$, with a known number $b_0$. So a very small gap, compared with the frequency of the steps, means a very small $hg^2$, and then the step has no parts of this kind. A classical Yang–Mills field has $h=0$. It has no gap, and a finite step of it has no such parts.
 
 
 ## Pushes at random
@@ -70,6 +70,6 @@ Nature has fermions of one hand. A lattice theory of nature with divisible time 
 
 * Why should a force act by finite pushes at all? Under a continuous force points obey the premise.
 * The lower bound for the unit contains a number that is known from one example only.  For pushes at random times the unit fixes the mean interval, as $h$ divided by the strength of the force's energy. For pushes at equal times the interval stays free.
-* The statements on lattices concern free fermions.
+* The statement on one hand concerns free fermions.
 
 **Provenance.** Claude Opus 5.6 wrote the text and found the argument on the rectangle. Claude Sonnet 5.6 checked the proofs of the notes by hand and read this page as a cold reader. The mathematical tools are known, and each note says which statements have earlier sources.

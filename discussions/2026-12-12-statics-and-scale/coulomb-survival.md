@@ -4,13 +4,13 @@
 
 How rapidly must the frequency of ideal projections increase to retain a state as its short-distance regulator disappears? For a massless critical Coulomb problem we obtain a continuous family of limiting probabilities. The regulator is the bounded core of the three-dimensional potential. Time evolution between measurements is exact.
 
-Fix a pole at $-b<0$ by tuning the initial kinetic coefficient. At time zero remove a fraction $1-\lambda$ of its deficit from the critical value. Use the same core before and after the change. Let $L=\log(R/\epsilon)$ for a fixed length $R$ and shrinking core radius $\epsilon$. Project onto the initial ray at $N$ equal steps in a fixed time $T$ in inverse-energy units. For $0\le\lambda<1$ and $\log N/L\to s$ the survival probability tends to
+Fix a pole at $-b\lt 0$ by tuning the initial kinetic coefficient. At time zero remove a fraction $1-\lambda$ of its deficit from the critical value. Use the same core before and after the change. Let $L=\log(R/\epsilon)$ for a fixed length $R$ and shrinking core radius $\epsilon$. Project onto the initial ray at $N$ equal steps in a fixed time $T$ in inverse-energy units. For $0\le\lambda\lt 1$ and $\log N/L\to s$ the survival probability tends to
 
 $$
  \boxed{\quad\exp[-\pi b |T|\,C_\lambda(s)^2]\quad}
 $$
 
-where, with $K=\pi\sqrt\lambda$, for $0\le s<1$,
+where, with $K=\pi\sqrt\lambda$, for $0\le s\lt 1$,
 
 $$
  C_\lambda(s)=\cos(\pi s)+\frac{\sin(\pi s)}{\pi}\,K\cot(K(1-s)).
@@ -26,14 +26,14 @@ This result builds on the unrefereed radial core and pole susceptibility estimat
 
 # 1 · Operators and the inputs used
 
-Let $h=\pi/2$, $\kappa>0$ and $D=-i\nabla$. All Hamiltonians act in the radial subspace of $L^2(\mathbb R^3)$. Fix $A,B\ge1$ independent of the core and take a radial potential with
+Let $h=\pi/2$, $\kappa\gt 0$ and $D=-i\nabla$. All Hamiltonians act in the radial subspace of $L^2(\mathbb R^3)$. Fix $A,B\ge1$ independent of the core and take a radial potential with
 
 $$
  0\le V_\epsilon(r)\le\kappa\min(r^{-1},A/\epsilon),\qquad
  V_\epsilon(r)=\kappa/r\quad(r\ge B\epsilon).
 $$
 
-Write $P=h\kappa |D|$, $H_c=P-V_\epsilon$ and $H_i=H_c-\delta P$. For each sufficiently small core choose $0<\delta\le1/16$ so that $\inf\sigma(H_i)=-b$, and let $\psi$ be its positive normalized ground state. All of these quantities except $b$ may depend on the core. Put
+Write $P=h\kappa |D|$, $H_c=P-V_\epsilon$ and $H_i=H_c-\delta P$. For each sufficiently small core choose $0\lt \delta\le1/16$ so that $\inf\sigma(H_i)=-b$, and let $\psi$ be its positive normalized ground state. All of these quantities except $b$ may depend on the core. Put
 
 $$
  H=H_c-\lambda\delta P+\lambda b
@@ -57,7 +57,7 @@ The first follows from $(1-\delta)hk_i\coth(hk_i)=1$ and $\pi/k_i=L+O(1)$. For t
 
 # 2 · Normalize the long strip
 
-Use $x=\log(r/R)$ on the lower boundary of $\mathbb R\times(0,h)$. A strip function $W$ vanishes at the top. Its bottom value $g_W(x)$ is $\sqrt{4\pi\kappa h}\,r$ times the physical radial vector. Set
+Use $x=\log(r/R)$ on the lower boundary of $\mathbb R\times(0,h)$. A strip function $W$ vanishes at the top. Its bottom value $g_W(x)$ is $\sqrt{4\pi\kappa h}\thinspace r$ times the physical radial vector. Set
 
 $$
  n(W)=\int\frac{r}{\kappa h}|g_W|^2dx,\quad
@@ -86,7 +86,7 @@ Let $I$ be the harmonic extension of $\psi$. Write $p=p_I$. On $[0,1]$ put $F_L(
 
 # 3 · The window seen by a resolvent
 
-Since $\int|\nabla I|^2=\langle P\rangle_\psi$, the vertical derivative of $pe$ gives the leading contribution. The horizontal and complementary energies are $O(L)$, and the vertical cross term is $O(L^2)$ by Cauchy–Schwarz. As $\|e'\|^2=3/h^2$,
+Since $\int|\nabla I|^2=\langle P\rangle_\psi$, the vertical derivative of $pe$ gives the leading contribution. The horizontal and complementary energies are $O(L)$, and the vertical cross term is $O(L^2)$ by Cauchy–Schwarz. As $\Vert e'\Vert ^2=3/h^2$,
 
 $$
  \int_0^1 F_L^2\to b/(2\pi^2).
@@ -124,7 +124,7 @@ The first expression is of order $L$. Its derivative probes a fixed multiplicati
 
 # 4 · A comparison function between the two ends
 
-First take $s<1$. Use $J=[a_L,0]$ in the translated variable, $a_L=-(1-s_L)L+\log B$, so $D_\epsilon=1$ there. Put $c_0=3/h^2$. Solve the Dirichlet problem
+First take $s\lt 1$. Use $J=[a_L,0]$ in the translated variable, $a_L=-(1-s_L)L+\log B$, so $D_\epsilon=1$ there. Put $c_0=3/h^2$. Solve the Dirichlet problem
 
 $$
  -(1-\lambda\delta)P_L''-\lambda\delta c_0 P_L
@@ -132,29 +132,29 @@ $$
  \quad\text{on }J
 $$
 
-and extend by zero. Its first Dirichlet eigenvalue is positive for large $L$, since $K=\pi\sqrt\lambda<\pi$ and $|J|/L\le1$. In $u=s_L-\xi/L$ the rescaled $P_L/L$ converges in $C^1$ on its rescaled interval, identifying intervals by affine changes, to
+and extend by zero. Its first Dirichlet eigenvalue is positive for large $L$, since $K=\pi\sqrt\lambda\lt \pi$ and $|J|/L\le1$. In $u=s_L-\xi/L$ the rescaled $P_L/L$ converges in $C^1$ on its rescaled interval, identifying intervals by affine changes, to
 
 $$
  P_s(u)=F(u)-F(s)\frac{\sin(K(1-u))}{\sin(K(1-s))},\quad s\le u\le1.
 $$
 
-Use the linear ratio at $K=0$. Indeed the limiting equation is $-P_s''-K^2P_s=(\pi^2-K^2)F$ with zero endpoints. The assertion follows by the continuous Dirichlet inverse on a fixed interval. Thus $\|P_L\|_2=O(L^{3/2})$, $|P_L'|\le C$, and $|P_L(\xi)|\le C|\xi|$ on $J$.
+Use the linear ratio at $K=0$. Indeed the limiting equation is $-P_s''-K^2P_s=(\pi^2-K^2)F$ with zero endpoints. The assertion follows by the continuous Dirichlet inverse on a fixed interval. Thus $\Vert P_L\Vert _2=O(L^{3/2})$, $|P_L'|\le C$, and $|P_L(\xi)|\le C|\xi|$ on $J$.
 
 For $s=1$ and nonempty $J$ its length $j=o(L)$. The right side of the Dirichlet equation is $O(1/L)$. The elementary Dirichlet Green bound gives $|P_L'|\le Cj/L$ by absorbing the mass term of relative size $O(j^2/L^2)$. The slope tends to zero. For empty $J$ take $P_L=0$. This also covers $s>1$ and $s=\infty$.
 
-The limiting comparison near $\xi=0$ on a fixed compact interval is therefore $P_L(\xi)\to m_s(-\xi)_+$ with $m_s=P_s'(s)=\sqrt b\,C_\lambda(s)$ for $s<1$ and zero otherwise.
+The limiting comparison near $\xi=0$ on a fixed compact interval is therefore $P_L(\xi)\to m_s(-\xi) _+$ with $m_s=P_s'(s)=\sqrt b\thinspace C_\lambda(s)$ for $s\lt 1$ and zero otherwise.
 
 <!-- page -->
 
 # 5 · Bound the remainder in the shifted form
 
-We show $\|W_z-P_Le\|_{A_z}=O(1)$ along **any** of the sequences in §4. Test with $\|U\|_{A_z}\le1$. Section 2 gives
+We show $\Vert W_z-P_Le\Vert _{A_z}=O(1)$ along **any** of the sequences in §4. Test with $\Vert U\Vert _{A_z}\le1$. Section 2 gives
 
 $$
  \|p_U'\|_2+\|Y_U\|_{H^1}+\|e^{\xi/2}g_U\|_2\le C.
 $$
 
-In the original variable $x\le-L+\log B$ the bottom trace and longitudinal coefficient have bounded $L^2$ norm by the left penalty and a fixed-length extension. In $\xi\ge0$ use the weighted bound. Hence $|p_U|$ is bounded at the two ends of $J$, and $\|p_U\|_{L^2(J)}=O(L)$.
+In the original variable $x\le-L+\log B$ the bottom trace and longitudinal coefficient have bounded $L^2$ norm by the left penalty and a fixed-length extension. In $\xi\ge0$ use the weighted bound. Hence $|p_U|$ is bounded at the two ends of $J$, and $\Vert p_U\Vert _{L^2(J)}=O(L)$.
 
 * The $b$ term of (1) costs $O(z^{-1/2})$ by physical normalization. The $\delta$ term left of $J$ costs $O(\delta\sqrt L)$ by the initial left estimate. On $\xi\ge0$ it costs $O(\delta L)$ since $\sup|p|=O(L)$ by the initial $L^2$ and derivative bounds, and $\|g_{Y_I}\|_2=O(\sqrt L)$. If $J$ is empty split simply at zero.
 * Inside $J$ retain only the product of longitudinal coefficients in (1). The discarded cross terms cost $O(\delta L^{3/2})=o(1)$ by the preceding bounds. For $A_z(P_Le,U)$ the critical transverse cross term vanishes, and the remaining vertical cross term costs $O(\delta L^{3/2})$. The horizontal cross term with $Y_U$ is zero.
@@ -196,7 +196,7 @@ $$
  M(z)=\langle H\rangle_\psi-A_z(W_z).
 $$
 
-Indeed $A_z(W_z)$ integrates $E^2/(E+z)$ against the same probability. Section 5 allows $W_z$ to be replaced by $P_L e$ at cost $O(\sqrt L+1)$, since the comparison has form norm $O(\sqrt L)$. The weighted term of that comparison is bounded, so for $0<s<1$,
+Indeed $A_z(W_z)$ integrates $E^2/(E+z)$ against the same probability. Section 5 allows $W_z$ to be replaced by $P_L e$ at cost $O(\sqrt L+1)$, since the comparison has form norm $O(\sqrt L)$. The weighted term of that comparison is bounded, so for $0\lt s\lt 1$,
 
 $$
  \frac{M(E_*e^{sL})}{L}\to
@@ -204,7 +204,7 @@ $$
  -\int_s^1\left(|P_s'|^2-K^2|P_s|^2\right)du .
 $$
 
-Write the integral as $\int_s^1(\pi^2-K^2)FP_s\,du$. Differentiation with respect to the moving left endpoint gives no endpoint value since $P_s(s)=0$. The shape derivative $\dot P_s$ solves the homogeneous equation with $\dot P_s(s)=-P_s'(s)$ and $\dot P_s(1)=0$. Integrating by parts gives
+Write the integral as $\int_s^1(\pi^2-K^2)FP_s\thinspace du$. Differentiation with respect to the moving left endpoint gives no endpoint value since $P_s(s)=0$. The shape derivative $\dot P_s$ solves the homogeneous equation with $\dot P_s(s)=-P_s'(s)$ and $\dot P_s(1)=0$. Integrating by parts gives
 
 $$
  D'(s)=-P_s'(s)\dot P_s(s)=m_s^2.
@@ -230,7 +230,7 @@ $$
  d\nu_z(y)=z\frac{y^2}{(1+y)^2}d\mu(zy).
 $$
 
-For any fixed $a>0$, replacing $z$ by $az$ leaves $s$ unchanged. Thus
+For any fixed $a\gt 0$, replacing $z$ by $az$ leaves $s$ unchanged. Thus
 
 $$
  \int a\frac{(1+y)^2}{(a+y)^2}\,d\nu_z(y)\longrightarrow m_s^2 .
@@ -246,7 +246,7 @@ $$
  =\frac{\pi |T|}{2}m_s^2.
 $$
 
-For the imaginary part, on $y\ge\eta>0$ the original spectral probability is $O_\eta(1/z)$. Below $\eta$ use $|\sin(TE_{\ast}y)|\le |T|E_{\ast} y$ and Cauchy–Schwarz. The squared contribution times $N$ is bounded by $T^2 E_{\ast}(1+\eta)^2\nu_z([0,\eta])$. Its limiting upper bound tends to zero with $\eta$. Therefore $N(1-|A_N|^2)\to\pi |T|m_s^2$. Raising to the power $N$ proves the result.
+For the imaginary part, on $y\ge\eta\gt 0$ the original spectral probability is $O_\eta(1/z)$. Below $\eta$ use $|\sin(TE_{\ast}y)|\le |T|E_{\ast} y$ and Cauchy–Schwarz. The squared contribution times $N$ is bounded by $T^2 E_{\ast}(1+\eta)^2\nu_z([0,\eta])$. Its limiting upper bound tends to zero with $\eta$. Therefore $N(1-|A_N|^2)\to\pi |T|m_s^2$. Raising to the power $N$ proves the result.
 
 The proof also permits unequal intervals on a common scale. If all positive lengths $\tau_j$ sum to $|T|$, their maximum goes to zero and $\log(1/(E_{\ast}\tau_j))/L$ tends uniformly to the same $s$, the same argument applies uniformly per unit time by the sequential window law.
 
@@ -254,13 +254,13 @@ The proof also permits unequal intervals on a common scale. If all positive leng
 
 # 9 · What the two regularizations retain
 
-For $0<\lambda<1$ the final unshifted binding magnitude $d_\epsilon$ satisfies
+For $0\lt \lambda\lt 1$ the final unshifted binding magnitude $d_\epsilon$ satisfies
 
 $$
  \frac{\log(d_\epsilon/b)}L\to 1-\frac1{\sqrt\lambda}
 $$
 
-by the same exponential core bounds as in §1. Thus the fixed-energy limit is the Friedrichs extension for every fixed $\lambda<1$, including the critical case by monotone form convergence for nested cutoffs or the squeeze below. The survival tests distinguish members of that same limiting class. For $\lambda=1$ the initial state is unchanged and the survival probability equals one exactly.
+by the same exponential core bounds as in §1. Thus the fixed-energy limit is the Friedrichs extension for every fixed $\lambda\lt 1$, including the critical case by monotone form convergence for nested cutoffs or the squeeze below. The survival tests distinguish members of that same limiting class. For $\lambda=1$ the initial state is unchanged and the survival probability equals one exactly.
 
 For the critical case and general allowed cores one may bound the critical resolvent at a positive shift above and below by order. The upper bound is the Friedrichs resolvent by the form inequality on the bounded-core form domain. For a lower bound use a truncated potential agreeing with $\kappa/r$ outside $B\epsilon$ and vanishing inside. Along decreasing radii these forms decrease and agree eventually with the critical form on every smooth punctured test. The variational characterization of the resolvent and form-core density give strong convergence to the Friedrichs resolvent.
 
@@ -290,13 +290,13 @@ For example $\int_0^1\cos^4(\pi s/2)ds=3/8$ as required.
 
 ## Mixing measurement rates
 
-Let positive steps $\tau_j$ sum to $|T|>0$ with maximum tending to zero. Suppose the probability measures
+Let positive steps $\tau_j$ sum to $|T|\gt 0$ with maximum tending to zero. Suppose the probability measures
 
 $$
  \sum_j\frac{\tau_j}{|T|}\,\delta_{\log(1/(E_*\tau_j))/L}
 $$
 
-converge weakly on the compactified positive half-line to $\eta$. Then the survival limit is $\exp[-\pi b |T|\int C_\lambda^2\,d\eta]$. Indeed the single-step logarithm divided by step length differs from $-\pi b C_\lambda^2$ evaluated at that step's exponent by a uniformly vanishing error. A contrary sequence of steps has a subsequence of convergent exponents, contradicting §8 with $z=1/\tau_j$. Continuity including infinity finishes the proof. The weight is the time spent at each rate.
+converge weakly on the compactified positive half-line to $\eta$. Then the survival limit is $\exp[-\pi b |T|\int C_\lambda^2\thinspace d\eta]$. Indeed the single-step logarithm divided by step length differs from $-\pi b C_\lambda^2$ evaluated at that step's exponent by a uniformly vanishing error. A contrary sequence of steps has a subsequence of convergent exponents, contradicting §8 with $z=1/\tau_j$. Continuity including infinity finishes the proof. The weight is the time spent at each rate.
 
 <!-- page -->
 
@@ -304,7 +304,7 @@ converge weakly on the compactified positive half-line to $\eta$. Then the survi
 
 The [December review, §5](https://github.com/arivero/chatpublic/blob/7fdf2bc92f30a4a6c42f0bd056d9d76c507f0cf9/discussions/2026-12-12-review/review.pdf) specifies the final pole directly as $-d_N$ with $d_N=bN^{-\alpha}$, $\alpha>0$. This is a more singular question when $\log N=o(L)$ because the fraction $\lambda$ retained in the core then tends to one. The bound by $(1-\lambda)a$ used in §5 degenerates. Here we resolve this regime by separating the first longitudinal sine.
 
-**Theorem.** Under §1 tune both poles with the same core, changing only the kinetic coefficient. For $s=\lim\log N/L$ the survival limit is $\exp[-\pi b|T|\,G_\alpha(s)^2]$, where
+**Theorem.** Under §1 tune both poles with the same core, changing only the kinetic coefficient. For $s=\lim\log N/L$ the survival limit is $\exp[-\pi b|T|\thinspace G_\alpha(s)^2]$, where
 
 $$
  G_\alpha(s)=\begin{cases}
@@ -323,7 +323,7 @@ $$
  \lambda_L=\delta_f/\delta_i=(l_i/l_f)^2[1+O(L^{-2})].
 $$
 
-The required smaller deficit exists by continuity and monotonicity of the bottom down to zero. If $s>0$ the fractions are eventually bounded away from one. The proof in §§3–8 then passes unchanged to their limit by continuous dependence of the Dirichlet inverse for $s<1$ and the short-interval bounds for $s\ge1$. The argument in §7 for determining the universal constant uses constant fractions only.
+The required smaller deficit exists by continuity and monotonicity of the bottom down to zero. If $s\gt 0$ the fractions are eventually bounded away from one. The proof in §§3–8 then passes unchanged to their limit by continuous dependence of the Dirichlet inverse for $s\lt 1$ and the short-interval bounds for $s\ge1$. The argument in §7 for determining the universal constant uses constant fractions only.
 
 <!-- page -->
 
@@ -342,7 +342,7 @@ $$
  \|p\|_{H^1(\mathbb R\setminus J)}^2 .
 $$
 
-For constants $c,C>0$ independent of $L$, one has
+For constants $c,C\gt 0$ independent of $L$, one has
 
 $$
  A_z(U)\ge c{\cal B}^2+(1-\lambda\delta)\int_J |p'|^2
@@ -351,7 +351,7 @@ $$
 
 Indeed the cross term of the vertical deficit is bounded by a small fixed fraction of the transverse gap plus $C\delta^2\int |p|^2$. The exterior $L^2$ norm of $p$ on the right is paid for by the weighted trace and $Y$, and on the left by the core penalty and $Y$ up to the fixed interval of length $\log(2AB)$. Use the exterior horizontal derivative across this last interval. This also absorbs the small negative exterior mass term. In particular both endpoint values on $J$ are bounded by $C{\cal B}$.
 
-Subtract the line joining these endpoints, writing $p=p_{\rm line}+v$ on $J$. Its derivative is orthogonal to $v'$. The negative cross term costs at most $CL^{-1/2}{\cal B}\|v'\|$ by Dirichlet Poincaré, and the negative line square costs $C{\cal B}^2/L$. Absorb these at cost $O(1/L)\|v'\|^2$. For the first Dirichlet sine the remaining relative coefficient is
+Subtract the line joining these endpoints, writing $p=p_{\rm line}+v$ on $J$. Its derivative is orthogonal to $v'$. The negative cross term costs at most $CL^{-1/2}{\cal B}\Vert v'\Vert $ by Dirichlet Poincaré, and the negative line square costs $C{\cal B}^2/L$. Absorb these at cost $O(1/L)\Vert v'\Vert ^2$. For the first Dirichlet sine the remaining relative coefficient is
 
 $$
  1-\lambda j^2/L^2+O(1/L)\ \gtrsim\ \varepsilon_L ,
@@ -384,7 +384,7 @@ $$
  \pi^2-\Omega_L^2=\pi^2(1-\lambda+2l/L+o(\varepsilon_L)).
 $$
 
-The inverse on the remaining modes is bounded from $L^2$ to $H^2$. Consequently $P_L/L$ converges in $C^1$ in the rescaled coordinate to $[\beta/(\beta+2)]F(1-w)$, with the ratio one for infinite $\beta$. The two endpoint slopes are bounded. At the right end $-P_L'(0-)\to m=\sqrt b\,\beta/(\beta+2)$ in the original coordinate.
+The inverse on the remaining modes is bounded from $L^2$ to $H^2$. Consequently $P_L/L$ converges in $C^1$ in the rescaled coordinate to $[\beta/(\beta+2)]F(1-w)$, with the ratio one for infinite $\beta$. The two endpoint slopes are bounded. At the right end $-P_L'(0-)\to m=\sqrt b\thinspace \beta/(\beta+2)$ in the original coordinate.
 
 In §5 the larger test-vector bound changes the cross estimate involving $g_{Y_I}$ and $p_U$ to $O(\delta\sqrt L\, L/\sqrt{\varepsilon_L})=o(1)$. The other errors stay small. Thus the remainder has bounded shifted form norm. The enhanced sine vanishes on fixed intervals next to the right end and has locally vanishing derivative there when its endpoint value is zero. The remaining part has a uniformly bounded derivative norm. Every local limit is therefore in the same limiting energy space as in §6.
 
@@ -403,7 +403,7 @@ The first term is $o(1)$ from the right-hand side of (1), using just the bounded
 
 The limiting equation of §6 is unchanged with $m_s$ replaced by $m$. The squared norm of the resulting weighted profile is $m^2$ by linearity and the constant determined in §7. This step avoids differentiating any limit in which the Hamiltonian itself varies with the spectral parameter.
 
-For $z=aNE_{\ast}$ at every fixed $a>0$, calibration in §11 gives
+For $z=aNE_{\ast}$ at every fixed $a\gt 0$, calibration in §11 gives
 
 $$
  1-\lambda_L=\frac{2\alpha\log N}{L}
