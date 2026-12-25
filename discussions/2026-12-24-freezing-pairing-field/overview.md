@@ -38,6 +38,7 @@ The first picture came out of the main paper and the tower. The second one needs
 * **Six.** The sphere $S^9$ without its weak rotations is a [closed ball of six dimensions](floors.md) with the edge $S^5$. This is our proposal for the generic space of dimension six.
 * **Four algebras.** The spheres $S^3$, $S^5$ and $S^9$ belong to the [complex, quaternionic and octonionic numbers](https://github.com/arivero/conneskk/blob/master/results/130_a_floor_above_nine.md). Only the last two can pair the mirrors in four dimensions. A floor with $26$ dimensions lies above them.
 * **Superpartners.** In the supersymmetric version $X$ consists of the [partners of the antidown quark and of the lepton doublet](supersymmetry.md). Pairs of the five light quarks have the same charges. This is an observation about charges.
+* **Three families on a sphere.** A sphere $S^2$ with three units of magnetic flux carries three families. A mass that changes its sign at the equator joins two of them to their mirrors and [leaves one heavy](mirror-mixing.md#3-three-generations-and-one-force). This is an example of a role that a space can play for the families. The sphere is a different one from the $S^2$ in the tower, whose rotations are the weak force.
 
 ## Texts
 
