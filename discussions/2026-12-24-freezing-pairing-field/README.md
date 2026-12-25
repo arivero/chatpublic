@@ -217,7 +217,7 @@ In this reading the six-dimensional orbit is the part that belongs to the Standa
 ## 8. Limits, and what would change the answer
 
 * The Hamiltonian is the effective one of the source paper, for one generation, with positive weights and without dynamical gauge fields. The transition of the full theory may differ.
-* The error in $0.0311(2)$ covers statistics, lattice size and the first correction in $g_0^2$. The model inputs add more. $V_C$ and the lost overlap are proportional to the response $\kappa=1.2$ of the paired sea. The source paper repeats its own test with $\kappa$ larger by half (p. S157), which moves the crossing to $0.025$.
+* The error in $0.0311(2)$ covers statistics, lattice size and the first correction in $g_0^2$. The model inputs add more. $V_C$ and the lost overlap are proportional to the response $\kappa=1.2$ of the paired sea. The value was calculated for a uniform field. In [random fields](nature.md) it is about a tenth larger. The source paper repeats its own test with $\kappa$ larger by half (p. S157), which moves the crossing to $0.025$.
 * $V_C$ is taken at lowest order. At $g_0=0.03$ the corrections are $1$ to $2\%$ for typical cubes of the moving state.
 * The overlap $D_c$ comes from the printed fit. A direct calculation of the lost overlap at lowest order agrees with it within $10\%$ for random and for orthogonal cubes. For aligned cubes the loss is $1.6$ to $3.3$ times larger than the fit, which makes the frozen state stiffer.
 * The frozen energy is an upper bound. An ordered state with lower energy would move the transition to smaller coupling. The runs from aligned starts, extrapolated to zero temperature, end at the static energy within $0.004/a$.

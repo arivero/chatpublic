@@ -9,7 +9,7 @@ This page tells in plain words what one premise about time implies, from the fir
 **In short.**
 
 * **Pushes.** If a central force acts by pushes at equal intervals, points have no halves of a step, neither with certainty nor with rules of chance. Amplitudes have them. This holds for every attraction by a power of the distance except the spring. It holds for halves that are continuous, and for halves that respect turns and keep the angular momentum. (A half respects turns if it makes no difference whether the picture is turned before or after it.)
-* **Gap.** If an infinite world has a lowest excitation energy above its vacuum, a gap, its time can be divided and its quantities do not all commute. The exception is a world whose motion repeats after some steps.
+* **Gap.** Take an infinite world with a single vacuum, in which distant parts are independent. If it has a lowest excitation energy, a gap, its time can be divided and its quantities do not all commute. The exception is a world whose motion repeats after some steps.
 * **One hand.** On a lattice in space the premise gives free massless fermions as many right-handed as left-handed kinds. Every fermion of one hand then has a mirror partner of the other hand. A theory of nature on such a lattice is expected to need heavy mirrors.
 * **The unit.** Amplitudes with halves need a positive unit of action. Its size stays free. If the parts have to carry sharp states into sharp states nearby, without a strong growth of the spread, the unit has a lower bound that grows with the force and with the interval.
 

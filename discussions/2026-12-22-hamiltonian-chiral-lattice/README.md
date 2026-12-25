@@ -19,6 +19,10 @@ The paper read here is [*Hamiltonian Formulation of Chiral Lattice Gauge Theorie
 | $S(U(3)\times U(2))$ | The same lower bound | Eleven lattices with prescribed couplings | S25, S113 |
 | Both | Light three-fermion states, current strengths of the three gauge factors, and the change $(3,1)$ of the numbers of $\mathbf{10}$ and $\overline{\mathbf5}$ per generation and unit charge | The same eleven lattices, for both groups | S5, S88, S104, S107–S117, S139 |
 
+Three details help later work. The threshold of the mirrors in $SU(5)$ is known from both sides, $0.995\thinspace\gamma/a\le E\le1.002\thinspace\gamma/a$, the upper value for $n\ge10^{61}$ (Eqs. S57, S58, S244). At a fixed length of the box and a fixed energy the exclusion of the mirrors persists for $a\to0$ (pp. S211, S212). The step for large volume is written for $SU(5)$ and uses its centre $\mathbb Z_5$ (Eqs. S43 to S47), so the subgroup has no statement that is uniform in the volume.
+
+The reflection positivity named in the Letter (p. 2) is the positivity of $e^{-tH}$ between states. It holds for every self-adjoint $H$ with a lowest energy, and it contains no statement about Euclidean space-time (p. S4).
+
 The continuum limit at fixed renormalized coupling is open (pp. S139, S213). The hypercharge coupling grows at short distance and the finite sequence does not settle triviality (p. S117). A light Higgs doublet and Yukawa couplings are left out (pp. 3, S117, S205).
 
 The rotor has to stay heavy in this proof. Its energy coefficient $\delta=6.26\thinspace\gamma$ is split in two. One part pays for the gauge charge that an excited rotor can carry, with $0.840\thinspace\delta$ reserved and less than $0.31\thinspace\delta$ used (pp. S31, S64). The other part must exceed the mirror threshold $\gamma$. A lighter rotor is not considered in the paper, so the conclusion is ours.
@@ -28,7 +32,7 @@ The rotor has to stay heavy in this proof. Its energy coefficient $\delta=6.26\t
 | Quantity | Status in the paper |
 |:--|:--|
 | Gauge group, $\mathbf{10}\oplus\overline{\mathbf5}$ | input |
-| Number of generations | the range of a sum. The pairing acts on each generation separately |
+| Number of generations | the range of a sum. The pairing acts on each generation separately. No step restricts the number, and the discrete anomaly that could is removed by explicit breaking (p. S107) |
 | $g_3,g_2,g'$ | independent bare couplings (pp. S5, S113) |
 | Higgs mass, Yukawa couplings, mixing | absent |
 
