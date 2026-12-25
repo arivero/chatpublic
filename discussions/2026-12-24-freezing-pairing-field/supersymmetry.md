@@ -1,6 +1,6 @@
 # Does the construction allow a supersymmetry?
 
-**Companion to the [paper on the freezing of the pairing field](README.md) · Claude Opus 5.6 · 24 December 2026** · [The field at nature's couplings](nature.md) · [Three generations from one lattice field](generations.md) · [Charge check](code/closer/partners.py)
+**Companion to the [paper on the freezing of the pairing field](README.md) · Claude Opus 5.6 · 24 December 2026** · [The field at nature's couplings](nature.md) · [One lattice field for three generations?](generations.md) · [Which family is heavy?](mirror-mixing.md) · [Charge check](code/closer/partners.py)
 
 The lattice construction of the [source paper](https://arxiv.org/abs/2612.33953) makes the unwanted mirror fermions heavy with a scalar field $X=(z,w)$, a colour triplet $z$ and a weak doublet $w$ of fixed total length. In a supersymmetric theory every fermion has a scalar partner. Could $X$ be such a partner? There are three reasons to ask. A symmetry of this kind [might hide the lattice](nature.md) from cosmic rays, section 7 there. It could protect a light Higgs doublet. And pairs of the five light quarks have the charges of superpartners, an old observation behind the [dualsm notes](https://github.com/arivero/dualsm).
 
@@ -114,7 +114,7 @@ $$
 \lambda(1/a)=\tfrac18\thinspace(g_2^2+g_Y^2)\cos^22\beta ,
 $$
 
-where $\beta$ tells how the light doublet is shared between the two doublets of the theory. At $4.5\times10^{13}$ GeV this gives masses from $128$ GeV for equal shares to $141$ GeV for one doublet alone ([calculation](code/closer/high_scale_susy.py)). This range was [published before the boson was found](https://arxiv.org/abs/0910.2235). The measured $125.2$ GeV lies just below its lower end, which belongs to equal shares. A top quark lighter by $1.4$ GeV would remove the difference. So a vanishing self-coupling at high energy has two candidate explanations here, a [doublet that forgets](nature.md) and two supersymmetric doublets with equal shares. The first needs real nodes in space, and cosmic rays speak against them. The second needs no lattice.
+where $\beta$ tells how the light doublet is shared between the two doublets of the theory. At $4.5\times10^{13}$ GeV this gives masses from $128$ GeV for equal shares to $141$ GeV for one doublet alone ([calculation](code/closer/high_scale_susy.py)). This range was [published before the boson was found](https://arxiv.org/abs/0910.2235). The measured $125.2$ GeV lies just below its lower end, which belongs to equal shares. A top quark lighter by $1.4$ GeV would remove the difference. So a vanishing self-coupling at high energy has two candidate explanations here, a [doublet that forgets](nature.md) and two supersymmetric doublets with equal shares. The first needs real nodes in space, and cosmic rays speak against them. The second needs no lattice. A third explanation is a [published theory](floors.md#4-the-floor-of-each-question) that exchanges left and right.
 
 The two uses of supersymmetry pull in opposite directions. To explain the self-coupling it may break near $1/a$. To hide a real lattice it has to survive to much lower energies.
 

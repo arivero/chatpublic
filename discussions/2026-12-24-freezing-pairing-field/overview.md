@@ -23,7 +23,7 @@ The answers to the questions 2, 3 and 4 fit into two pictures. They differ in th
 | Superpartners of the light particles | none below this scale | light, above the limits of the LHC |
 | [Condition of the tower](tower.md) on the gauge couplings | holds at this scale | holds at $10^{16}$ GeV, where the three couplings are nearly equal. The pairing lies a few times higher |
 | Self-coupling of the Higgs boson | nearly vanishes at this scale ($-0.009$), and three explanations exist | superpartners change its running, so the small value has no meaning here |
-| One heavy family | possible, if the masses of the heavy partners form [an antisymmetric matrix](floors.md#4-the-floor-of-each-question). The first two families would then be alike | [mixes least with its mirrors](mirror-mixing.md), and of the other two the lighter one contains one more neutral constituent |
+| One heavy family | [an antisymmetric matrix](floors.md#4-the-floor-of-each-question) of heavy partners would give it. The large difference between the first two families stays unexplained | [mixes least with its mirrors](mirror-mixing.md), and of the other two the lighter one contains one more neutral constituent |
 | Protons | their decay has to be suppressed by a factor above $10^4$ in the amplitude | should decay mainly into $\mu^+K^0$, if a symmetry closes a second way |
 | Real rigid lattice of this spacing | excluded by cosmic rays | not needed |
 | What can decide | a precise mass of the top quark near $171$ GeV | superpartners, or the decay $p\to\mu^+K^0$ |
