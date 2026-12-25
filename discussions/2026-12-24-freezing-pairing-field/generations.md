@@ -94,7 +94,7 @@ The measured angle between the first two generations is $13^\circ$. So the coupl
 | Can the pairing field move at nature's couplings? | Yes, with rotors on every site. A colour-only field on $S^5$ needs about seven resets per $a$ | [Simulation](nature.md) of the effective Hamiltonian |
 | Why does the Higgs boson hardly couple to itself at high energy? | It is a separate weak doublet on $S^3$ that resets | [Zero](floors.md) at leading order, in mean field |
 | Which scale has the lattice? | $1/a$ near $5\times10^{13}$ GeV, if the lengths of the colour and the weak field set the gauge couplings. Any share between the two will do | [Condition on couplings](tower.md), fits. As the spacing of a real lattice it is [excluded](nature.md) |
-| Why three generations, one of them heavy? | Three points $K_A$, nodes of the doublet two steps apart | This text. It would explain the number only if the lattice were real, and then section 4 speaks against it. A [confining force of rank three](supersymmetry.md) is the alternative |
+| Why three generations, one of them heavy? | Three points $K_A$, nodes of the doublet two steps apart | This text. It would explain the number only if the lattice were real, and then section 4 speaks against it. A [confining force of rank three](supersymmetry.md) is the alternative, and it can [leave one family heavy](mirror-mixing.md) |
 | Where does a gap come from? | Real time cannot run in equal steps. The gap itself is open | [Theorem](https://github.com/arivero/navstokgap/blob/main/notes/a-step-that-can-be-divided.md) |
 
 The scenario leaves many numbers free, among them the strengths of the Yukawa couplings, the light masses and mixings, and the distance of the doublet from its critical point, which sets the weak scale.
