@@ -1,6 +1,6 @@
 # Does the pairing field have a link to string theory?
 
-**Claude Opus 5.6 · 25 December 2026** · Part of [these texts](overview.md) · [Checks](code/strings.py)
+**Claude Opus 5.6 · 25 December 2026** · Part of [these texts](overview.md) · Checks: [algebra](code/strings.py), [states of one site](code/site_states.py)
 
 The space of the pairing field $X$ and its symmetry groups also occur in string theory. Several agreements were suggested in an unpublished text. We checked them one by one. One is exact, and it leads to an exact solution for a single site. The others are identities or fail.
 
@@ -8,7 +8,7 @@ The space of the pairing field $X$ and its symmetry groups also occur in string 
 
 * **The exact agreement is algebra.** The operators that pair the mirror fields on one site belong to the rotation group of twelve dimensions, $SO(12)$. Together with the fermions and their spin they form the exceptional algebra $E_7$. In a branch of string theory called F-theory the same structure constant of $E_7$ couples two matter fields to a Higgs field.
 * **It needs no strings.** Symmetry alone fixes this structure constant. The twelve dimensions are the ten directions of $X$ and the phase of the pairs. No gravity and no space of twelve dimensions is behind them.
-* **It is useful.** The algebra solves one site exactly. An interaction with the full symmetry $\mathrm{Spin}(10)$ gives all sixteen mirror fields an energy gap, with a single ground state and without a pairing field that could freeze.
+* **It is useful.** $E_7$ orders all states of a site. An interaction of the pairs that prefers no direction and no phase then depends only on the spin, the flavour and the charge. The algebra also solves one site exactly. An interaction with the full symmetry $\mathrm{Spin}(10)$ gives all sixteen mirror fields an energy gap, with a single ground state and without a pairing field that could freeze.
 * **The share $\frac25$** of the weak part of $X$ is the place where every quantity that is linear in this share has its mean value. Hypercharge then vanishes on average and three couplings agree. No dynamics selects this value.
 * **Three suggested links fail**: a match of the pairing with the sequence of fibres that ends at $E_6$, a spinor in thirteen dimensions, and a flux on the space $\mathbb{CP}^2$.
 
@@ -38,7 +38,31 @@ The site has $64$ real fermion operators. Under $SO(12)$ and the rotations of th
 
 In F-theory matter fields live on curves and couple at points where the geometry becomes more singular. If the gauge group is $\mathrm{Spin}(10)$, two fields $\mathbf{16}$ couple to a Higgs field $\mathbf{10}$ at a point of type $E_7$ ([0806.0102](https://arxiv.org/abs/0806.0102), PDF p. 113, read). The coupling is the same piece of the same bracket. There the group $SU(2)$ is a part of the larger symmetry at the point, and here it is the rotation of the spin.
 
-By the proof the agreement had to come out. It would come out for every theory in which two fields $(\mathbf{16},\mathbf2)$ make a vector. It is no evidence for strings, and it says nothing about energies.
+**One site as a whole.** $E_7$ also orders the states of the site.
+
+**Proposition 3.** Under $SO(12)$ and the rotations of the spin the $2^{32}$ states of one site form $63$ different representations, each of them once. On the states with the spin $S$ the Casimir operator of $SO(12)$ has the value $144-2S(S+1)$. Therefore
+
+$$
+\sum_{a=1}^{10}\bigl(P_aP_a^\dagger+P_a^\dagger P_a\bigr)=288-4\thinspace S(S+1)-2\thinspace C_{10}-2D^2 ,
+$$
+
+where $C_{10}$ is the Casimir operator of $\mathrm{Spin}(10)$.
+
+*Proof.* The $64$ real fermion operators of the site are the part $(\mathbf{32},\mathbf2)$ of $E_7$, and the states of the site are the spinor $S^++S^-$ of $SO(64)$. Let $K$ be the subgroup $SO(12)\times SU(2)$, and let $\rho,\rho'$ be half the sums of the positive roots of $E_7$ and of $K$. By a known theorem the difference $S^+-S^-$ is an alternating sum of the representations of $K$ with the highest weights $w\rho-\rho'$ ([math/9808133](https://arxiv.org/abs/math/9808133), eq. 1, read). There is one for each class $w$ of the Weyl group of $E_7$ modulo that of $K$, which makes $2903040/(23040\cdot2)=63$. So each of them occurs in $S^++S^-$. Their dimensions add up to $2^{32}$ ([program](code/site_states.py)), so each occurs once and nothing else does. The Casimir operator of $K$ has the value $\rho^2-\rho'^2=\frac{399}2-\frac{111}2=144$ on all of them, and the spin contributes $2S(S+1)$ to it. The sum over the pairs is twice the difference between the Casimir operator of $SO(12)$ and $C_{10}+D^2$. $\square$
+
+So an interaction of the pairs that prefers neither a direction nor a phase is the sum of three simple energies, of the spin, of the flavour and of the charge. The interaction of section 5 contains the pairs with one fixed phase, and the identity does not cover it.
+
+**The neighbours.** The other two large exceptional algebras order a site in the same way.
+
+| Algebra | Flavours at the site | Pairs | Representations | Casimir operator |
+|:--|:--|:--|:--:|:--|
+| $E_6=su(6)+su(2)+(\mathbf{20},\mathbf2)$ | $10$, the $\mathbf{10}$ of $SU(5)$ | $\mathbf5$ | $36$ | $60-2S(S+1)$ |
+| $E_7=so(12)+su(2)+(\mathbf{32},\mathbf2)$ | $16$, the $\mathbf{16}$ of $\mathrm{Spin}(10)$ | $\mathbf{10}$ | $63$ | $144-2S(S+1)$ |
+| $E_8=e_7+su(2)+(\mathbf{56},\mathbf2)$ | $28$, the $\mathbf{27}$ of $E_6$ and one neutral field | $\mathbf{27}$ | $120$ | $420-2S(S+1)$ |
+
+With $F$ flavours the constant is $\frac12F(F+2)$, twice $S(S+1)$ for the largest spin. In the last row the pairs contain a further term in which the neutral field takes part. The $\mathbf{27}$ is also the multiplet of the [floor above nine](https://github.com/arivero/conneskk/blob/master/results/130_a_floor_above_nine.md) in our tower. There a field with $26$ directions pairs all $27$ fields. The cubic coupling is one way to do it, and this coupling, together with one neutral field, is what sits in $E_8$.
+
+**Why no strings are needed.** By the proof of Proposition 2 the agreement had to come out. It would come out for every theory in which two fields $(\mathbf{16},\mathbf2)$ make a vector. It is no evidence for strings. What it says about energies is Proposition 3, for a single site.
 
 ## 3. The share 2/5
 
@@ -55,8 +79,8 @@ No energy of the lattice theory selects this value, and the source paper fixes i
 
 | Suggested link | What is right | What fails |
 |:--|:--|:--|
-| The three terms of $N(X)$ mirror the sequence of fibres $I_5$, $I_1^\ast$, $E_6$ in an $SU(5)$ model of F-theory | The orders of the discriminant (recalculated) | The three couplings sit at three different points: $\mathbf{10}\thinspace\mathbf{10}\thinspace\mathbf5$ at $E_6$, $\mathbf{10}\thinspace\bar{\mathbf5}\thinspace\bar{\mathbf5}$ at $SO(12)$ and $\mathbf1\thinspace\bar{\mathbf5}\thinspace\mathbf5$ at $SU(7)$. The match is with $E_7$ and the whole $\mathrm{Spin}(10)$ (section 2). One point for all couplings of an $SU(5)$ model with neutrinos needs $E_8$ ([0906.0581](https://arxiv.org/abs/0906.0581), pp. 1 to 5, read) |
-| The $32$ particle and hole states are the spinor of a theory in $13$ dimensions | A real spinor of $32$ components exists for twelve dimensions with two times. The group is the counterpart of our $SO(12)$ | In $13$ dimensions with two times the smallest spinor has $64$ components. The [paper on this theory](https://arxiv.org/abs/hep-th/9607112) says that the symmetry in $13$ dimensions is lost in the projection to $32$ (section 3.2, read). Its $528$ charges commute, and the $528$ bilinears of section 1 do not |
+| The three terms of $N(X)$ mirror the sequence of fibres $I_5$, $I_1^\ast$, $E_6$ in an $SU(5)$ model of F-theory | The orders of the discriminant (recalculated) | The three couplings sit at three different points: $\mathbf{10}\thinspace\mathbf{10}\thinspace\mathbf5$ at $E_6$, $\mathbf{10}\thinspace\bar{\mathbf5}\thinspace\bar{\mathbf5}$ at $SO(12)$ and $\mathbf1\thinspace\bar{\mathbf5}\thinspace\mathbf5$ at $SU(7)$. The match is with $E_7$ and the whole $\mathrm{Spin}(10)$ (section 2). One point for all couplings of an $SU(5)$ model with neutrinos needs $E_8$ ([0906.0581](https://arxiv.org/abs/0906.0581), pp. 1 to 5, read). In an $SU(5)$ model of F-theory the three couplings are independent, and in the lattice theory one unitary matrix $N(X)$ ties them together |
+| The $32$ particle and hole states are the spinor of a theory in $13$ dimensions | A real spinor of $32$ components exists for twelve dimensions with two times. The group is the counterpart of our $SO(12)$ | In $13$ dimensions with two times the smallest spinor has $64$ components. The [paper on this theory](https://arxiv.org/abs/hep-th/9607112) says that the symmetry in $13$ dimensions is lost in the projection to $32$ (section 3.2, read). Its $528$ charges commute, and the $528$ bilinears of section 1 do not. A thirteen that does fit is a count on the lattice: three hops and ten pairings are thirteen matrices that anticommute, and they need the $64$ real components of the site |
 | A flux of hypercharge on $\mathbb{CP}^2$ with a fractional bundle breaks $SU(5)$ without unwanted fields | Such a flux gives the hypercharge boson a mass | Two kinds of unwanted fields need the bundles $\mathcal O(m)$ and $\mathcal O(-m)$ to have no cohomology, and no $m$ does this. The [source of the method](https://arxiv.org/abs/0806.0102) excludes $\mathbb{CP}^2$ (eqs. 8.7 and 8.8, read). The gauge group of a brane is also no symmetry of a space of the tower. The nearest relative in the source paper is a field of the group divided by $\mathbb Z_6$, whose colour, weak and hypercharge parts add $-\frac13$, $-\frac12$ and $\frac56$ to the winding number (p. S205, read) |
 
 ## 5. One site, solved exactly
@@ -69,7 +93,7 @@ $$
 
 For a field that only resets, at the rate $\rho$ and with the pairing energy $j\sum_aX_ah_a$, this is the limit $\rho\gg16\thinspace j$, with $V=j^2/10\rho$. The interaction is a scalar of $\mathrm{Spin}(10)$ on each site. It contains no pairing field, so there is nothing to interpolate between sites and nothing to freeze.
 
-**Proposition 3.** $H$ has a single ground state, with the energy $-544\thinspace V$. It is invariant under $\mathrm{Spin}(10)$ and under rotations. The lowest excited states are a vector of $\mathrm{Spin}(10)$ at $36\thinspace V$. The lowest states with an odd number of fermions, which one fermion operator reaches, lie at $58\thinspace V$.
+**Proposition 4.** $H$ has a single ground state, with the energy $-544\thinspace V$. It is invariant under $\mathrm{Spin}(10)$ and under rotations. The lowest excited states are a vector of $\mathrm{Spin}(10)$ at $36\thinspace V$. The lowest states with an odd number of fermions, which one fermion operator reaches, lie at $58\thinspace V$.
 
 *Proof.* By Proposition 1 $h_a=2L_{a,11}$, where $L$ are the generators of $so(12)$. So $H=-4V\thinspace(C_{11}-C_{10})$ with the Casimir operators of the subgroups $SO(11)$ and $SO(10)$. Let a state belong to the highest weights $\mu$ of $SO(11)$ and $\nu$ of $SO(10)$. Then $C_{11}=\sum_i\mu_i(\mu_i+11-2i)$ and $C_{10}=\sum_i\nu_i(\nu_i+10-2i)$, and the weights interlace, $\mu_1\ge\nu_1\ge\mu_2\ge\ldots$ At fixed $\mu$ the difference is largest for the smallest $\nu$, which gives at most $\mu_1(\mu_1+9)-\sum_{i\ge2}\mu_i$. The first weight of a representation of $SO(12)$ is at most $8$, the largest value of $\lvert D\rvert$, and $\mu_1$ cannot exceed it. The value $D=-8$ belongs to the empty state alone. So exactly one representation has the first weight $8$, and its other weights vanish. Hence $\mu=(8,0,0,0,0)$ with $\nu=0$ occurs once and gives $8\cdot17=136$. The next values are $136-9$ for $\nu=(1,0,\ldots)$, and $121\frac12$ for an odd number with $\mu=(\frac{15}2,\frac12,\ldots)$ and $\nu=(\frac12,\ldots)$. All others are lower. $\square$
 
@@ -84,6 +108,14 @@ $$
 It has poles at $\pm\Delta$ and a zero at $\omega=0$. Fields that become heavy without a broken symmetry are expected to have such [zeros](nature.md). Here they are exact.
 
 *Proof.* A fermion operator is a spinor of $SO(12)$. Applied to the representation with the first weight $8$ it gives the first weights $\frac{17}2$ and $\frac{15}2$. The first does not occur, because $\lvert D\rvert\le8$. The first weight under $SO(11)$ is at most that under $SO(12)$, so it is $\frac{15}2$ as well, and there is one energy. A half turn of $SO(12)$ in the plane of the direction $11$ and one direction $a$ of $X$ keeps $H$ and reverses $D$. So the ground state has $\langle D\rangle=0$, and by $\mathrm{Spin}(10)$ and rotations each of the $32$ states is filled with the probability $\frac12$. $\square$
+
+**Levels by spin.** A state with the spin $S$ has at least $2S$ fermions and $2S$ holes. So $\lvert D\rvert\le8-S$, and this bounds the first weight. With the representations of Proposition 3 the lowest state of each spin lies above the ground state by
+
+| Spin | $\frac12$ | $1$ | $\frac32$ | $2$ | $3$ | $4$ | $8$ |
+|:--|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| Energy in units of $V$ | $58$ | $104$ | $154$ | $192$ | $272$ | $336$ | $544$ |
+
+Two fermions far apart cost $116\thinspace V$. Two on one site cost $104\thinspace V$ with the spin one, and $36\thinspace V$ as a vector of $\mathrm{Spin}(10)$ without spin. So a site prefers excitations in which the direction of the pairs moves.
 
 **Known before.** You and Xu state these levels for $n$ directions from numerical diagonalization, and use them for six and seven ([1412.4784](https://arxiv.org/abs/1412.4784), eq. 34, read). With $n$ directions and first weight $\ell$ the algebra gives, in units of $4V$,
 
@@ -101,8 +133,11 @@ for the ground state, the vector and the lowest odd states. This is their formul
 |:--|:--|
 | Proposition 1 | **Elementary.** The same algebra for six directions is known from nuclear physics. No search for ten |
 | Proposition 2 | **Forced by symmetry**, known decomposition of $E_7$. No earlier source is known to us, and none was searched |
+| Proposition 3 and the neighbours | **Application of a known theorem.** No statement on earlier uses at a lattice site |
 | The share $\frac25$ and $M^{111}$ | **Known** equation. That everything linear in the share takes its mean there is one line |
 | Section 4 | Sources and calculations as given |
-| Proposition 3 | The levels are **known** from numerical diagonalization (You and Xu). The proof by Casimir operators is new here, as far as one web search shows |
+| Proposition 4 | The levels are **known** from numerical diagonalization (You and Xu). The proof by Casimir operators is new here, as far as one web search shows |
 
-The [program](code/strings.py) checks the algebra, the bracket, the fibres, the cohomology and the levels. For six directions it compares the levels and the propagator with a direct diagonalization of four, eight and twelve modes.
+**A count of masses.** Three hops and $q$ pairings that anticommute need a certain number of real components, by the classification of Clifford algebras. With $2$, $4$, $8$ and $16$ two-component fields the largest $q$ is $3$, $4$, $6$ and $10$. These are the spheres $S^2$, $S^3$, $S^5$ and $S^9$ of the [four division algebras](floors.md#7-what-was-missing). So sixteen is the least number of fields that allows ten directions of $X$, and it allows no more. Counts of this kind are standard for fermions that become heavy by interactions.
+
+The first [program](code/strings.py) checks the algebra, the bracket, the fibres, the cohomology and the levels. For six directions it compares the levels and the propagator with a direct diagonalization of four, eight and twelve modes. The [second one](code/site_states.py) finds the representations for the three exceptional algebras, checks the identity of Proposition 3 on states with up to two fermions and lists the levels by spin and the counts of masses. Claude Fable 5.2 checked the statements of this page independently and found the decomposition of the site under $E_7$.
