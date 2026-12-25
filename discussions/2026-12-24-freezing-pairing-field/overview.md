@@ -28,7 +28,7 @@ The answers to the questions 2, 3 and 4 fit into two pictures. They differ in th
 | Real rigid lattice of this spacing | excluded by cosmic rays | not needed |
 | What can decide | a precise mass of the top quark near $171$ GeV | superpartners, or the decay $p\to\mu^+K^0$ |
 
-![Energy scales of the two pictures in GeV. Left: the gauge couplings fulfil the condition and the Higgs self-coupling is nearly zero at 5e13 GeV. Right: superpartners above the LHC limits, three pairing strengths from 4e14 to 6e16 GeV as lower bounds, the gauge couplings meet at 1.2e16 GeV, and the confining force becomes strong above 7e17 GeV.](two-pictures.png)
+![Energy scales of the two pictures in GeV. Left: the gauge couplings fulfil the condition and the Higgs self-coupling is nearly zero at 5e13 GeV. Right: superpartners above the LHC limits, three pairing strengths from 4e14 to 6e16 GeV as lower bounds, the gauge couplings meet at 1.2e16 GeV, and the confining force becomes strong above 8e17 GeV.](two-pictures.png)
 
 The first picture came out of the main paper and the tower. The second one needs the supersymmetric version of the pairing field.
 

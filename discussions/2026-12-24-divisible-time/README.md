@@ -54,7 +54,7 @@ In this example the unit has to be about a tenth of $L_{\ast}$ or more if the bo
 
 Pushes need not come at equal intervals. Let them come at random, like the hits of single quanta. Points then obey the premise, and they pay with the energy. Between two pushes the speed is constant while the body climbs or falls, so the sum of both energies changes. No energy that holds the body is conserved.
 
-Quantum mechanics uses the same flights and pushes in another way. Its motion is a sum over all histories of flights and pushes, each with an amplitude, and this sum conserves the energy exactly. Each push is the unit of action times a wave number of the force. The third law for each push gives bodies that act on each other the same unit. [Section 6 of the note](https://github.com/arivero/navstokgap/blob/main/notes/newton-polygon-cannot-be-halved.md#6-pushes-at-other-times)
+Quantum mechanics uses the same flights and pushes in another way. Its motion is a sum over all histories of flights and pushes, each with an amplitude, and this sum conserves the energy exactly. Each push is the unit of action times a wave number of the force. The third law for each push gives bodies that act on each other the same unit. The number of pushes that matter is the energy of the force times the time, divided by the unit. Take the time that light needs from one body to the other. For two unit charges the number is then $1/137$, at every distance. For the Earth and the Sun it is $2.5\times10^{70}$, so the pull of the Sun looks continuous. [Section 6 of the note](https://github.com/arivero/navstokgap/blob/main/notes/newton-polygon-cannot-be-halved.md#6-pushes-at-other-times)
 
 ## The gap
 
