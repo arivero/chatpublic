@@ -50,7 +50,7 @@ The first picture came out of the main paper and the tower. The second one needs
 6. [Does the construction allow a supersymmetry?](supersymmetry.md)
 7. [Which family is heavy?](mirror-mixing.md)
 8. [Does the pairing field have a link to string theory?](strings.md) With an exact solution for one site, and the order that $E_7$ gives to all its states.
-9. [Fifteen labels and a neutral one](fifteen-and-one.md), a twin of the $SO(32)$ construction with five light quarks: gauge $SU(5)$ and three generations take the places of flavour and colour.
+9. [Fifteen labels and a neutral one](fifteen-and-one.md), a twin of the $SO(32)$ construction with five light quarks. Gauge $SU(5)$ and three generations take the places of flavour and colour. The product of two pairing fields is the list of scalar partners that the construction finds for one generation, and three fields have three such products.
 10. [Programs and data](code/README.md), with a [second part](code/closer/README.md) for texts 3 to 6
 
 Proofs are in the results [128](https://github.com/arivero/conneskk/blob/master/results/128_the_tower_of_spaces_in_the_pairing_mechanism.md), [129](https://github.com/arivero/conneskk/blob/master/results/129_the_six_dimensional_floor_and_the_two_ends.md) and [130](https://github.com/arivero/conneskk/blob/master/results/130_a_floor_above_nine.md) of conneskk.

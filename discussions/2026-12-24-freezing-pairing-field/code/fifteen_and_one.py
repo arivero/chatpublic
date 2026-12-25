@@ -73,6 +73,35 @@ for f, (a, b, s) in partner.items():
     assert change[0] - change[1] == 1 and change == ((1, 0) if f == "uc" else (0, -1))
 print("2. every partner has B - L higher by one; B changes for u^c only, L for the others")
 
+# --- 2a. Two pairing fields: antisymmetric and symmetric square of the real vector 5 + 5bar of Spin(10)
+vector = [tuple(F(int(i == k)) * s for k in range(5)) for i in range(5) for s in (1, -1)]
+charge5 = [F(-1, 3)] * 3 + [F(1), F(0)]                                     # electric charges of the 5: three colours, two weak
+for first, small in ((1, 45), (0, 55)):
+    square = Counter(tuple(a + b for a, b in zip(vector[i], vector[j])) for i in range(10) for j in range(i + first, 10))
+    level = Counter(sum(w) for w in square.elements())                      # 2: pairs of two fives, 0: five and antifive, -2
+    assert sum(square.values()) == small and (level[2], level[0], level[-2]) == ((10, 25, 10) if first else (15, 25, 15))
+    if first:                                                               # triplets of colour: one colour index left over
+        color = Counter()
+        for w, m in square.items():
+            c = [w[0] - w[1], w[1] - w[2]]
+            q = sum(x * y for x, y in zip(w, charge5))
+            color[tuple(c), q] += m
+        highest = lambda p, q: color[(F(p[0]), F(p[1])), q]                 # highest weights of 3 and 1 (8 has weight zero twice)
+        assert [highest((1, 0), F(x, 3)) for x in (2, -1, -4)] == [2, 2, 1] # up twice, down twice, charge -4/3 once
+        assert [highest((0, 0), F(x)) for x in (1, 0, -1)] == [2, 1 + 1 + 1 + 2, 2]
+print("   product of two pairing fields: 45 = 10 + 10bar + 24 + 1; symmetric 54 + 1 = 15 + 15bar + 24 + 1")
+
+# --- 2b. Koide's rule with the neutral field as common constituent: energies K (z0 + z_A)^2 and K z_C^2 in MeV
+mass = dict(e=0.51099895, mu=105.6583755, tau=1776.93)
+K, z0 = sum(mass.values()), 6**-0.5
+z = {k: (v / K)**0.5 - z0 for k, v in mass.items()}
+assert abs(sum(z.values())) < 1e-4 and abs(sum(v * v for v in z.values()) / 3 / z0**2 - 1) < 1e-4
+assert [round(K * v * v) for v in z.values()] == [289, 55, 597]
+print("   pairs with the neutral field: masses of e, mu, tau; pairs of two fives: 289, 55 and 597 MeV")
+electric = lambda ms: {(c, t3 + y) for c, d, y in ms for t3 in [F(d - 1, 2) - k for k in range(d)]}
+assert all(abs(q) != F(4, 3) for c, q in electric(S) if c in ("3", "3bar"))
+print("   no colour triplet of charge 4/3 among the pairs without spin")
+
 # --- 3. E7 of one site under SU(5) x SU(3) x U(1). Coordinates: five of SO(10), the number D, the spin.
 so12 = [tuple(s * (k == i) + t * (k == j) for k in range(6)) + (0,) for i in range(6) for j in range(i) for s in (1, -1) for t in (1, -1)]
 spin = [(0,) * 6 + (s,) for s in (1, -1)]
