@@ -37,6 +37,17 @@ def draw(eta, x, all_mix=False):
               'e+ K0': amp(J(bu[:, 2], bd[:, 1]), J(bU[:, 2], bE[:, 2])), 'mu+ K0': amp(J(bu[:, 2], bd[:, 1]), J(bU[:, 2], bE[:, 1]))}
     return o, su[:, 0], proton
 
+def neutrinos():
+    """Lepton doublets are elementary, so all couplings are random: M = Y^T R^(-1) Y with heavy right-handed neutrinos.
+    Returns the shares of draws below the measured values of arXiv:2410.05380, Table 1 (normal ordering)."""
+    Y, R = g(), g(); R = R + np.swapaxes(R, 1, 2)
+    _, m, v = np.linalg.svd(np.swapaxes(Y, 1, 2) @ np.linalg.inv(R) @ Y)
+    L = np.linalg.svd(g())[0]                            # left rotation of the charged leptons
+    P = abs(np.swapaxes(L.conj(), 1, 2) @ np.swapaxes(v.conj(), 1, 2))**2      # columns: heavy, middle, light neutrino
+    s13 = P[:, 0, 0]; s12 = P[:, 0, 1]/(1 - s13); s23 = P[:, 1, 0]/(1 - s13)
+    ratio = (m[:, 1]**2 - m[:, 2]**2)/(m[:, 0]**2 - m[:, 2]**2)
+    return dict(sin2_12=np.mean(s12 < .307), sin2_23=np.mean(s23 < .561), sin2_13=np.mean(s13 < .02195), ratio_dm2=np.mean(ratio < .0298))
+
 def bound(S, mode):
     """Lower bound on Delta/y in GeV from the limit on a decay mode, for the operator S (y/Delta)^2 QQ(UE)^dagger.
     Lifetime 1.0e26 years/c^2 at 4.5e13 GeV for e+ pi0 (closer/proton.py). Limits: arXiv:2010.16098, 2208.13188."""
@@ -67,6 +78,7 @@ if __name__ == '__main__':
         q = np.percentile(proton[m], [50, 16, 84]); w = '' if m == 'e+ K0' else ', Delta/y above %.1e GeV (%.1e to %.1e)' % tuple(bound(q, m))
         print('  %-8s median %.2g, 68%% %.2g to %.2g' % (m, *q) + w)
     r = proton['mu+ K0']/proton['e+ pi0']; print('  amplitude mu+ K0 over e+ pi0: median %.0f, 68%% %.0f to %.0f' % tuple(np.percentile(r, [50, 16, 84])))
+    print('neutrinos, share of draws below nature: ' + ', '.join('%s %.2f' % x for x in neutrinos().items()))
     o = draw(e0, x0, True)[0]
     print('D and L mix as well: ' + ', '.join('%s %.2g' % (k, np.median(o[k])) for k in ('s_b', 'd_b', 'mu_tau', 'e_tau')))
     print('scan, distance of nature (share of draws farther away):')
