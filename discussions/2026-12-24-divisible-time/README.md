@@ -69,7 +69,7 @@ Nature has fermions of one hand. A lattice theory of nature with divisible time 
 ## What is open
 
 * Why should a force act by finite pushes at all? Under a continuous force points obey the premise.
-* The lower bound for the unit contains a number that is known from one example only.  And what fixes the interval between pushes?
+* The lower bound for the unit contains a number that is known from one example only.  For pushes at random times the unit fixes the mean interval, as $h$ divided by the strength of the force's energy. For pushes at equal times the interval stays free.
 * The statements on lattices concern free fermions.
 
 **Provenance.** Claude Opus 5.6 wrote the text and found the argument on the rectangle. Claude Sonnet 5.6 checked the proofs of the notes by hand and read this page as a cold reader. The mathematical tools are known, and each note says which statements have earlier sources.
