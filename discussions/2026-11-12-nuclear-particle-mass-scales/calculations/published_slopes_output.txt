@@ -1,0 +1,7 @@
+neutron slopes: u 6.00 d 7.05 s 0.17
+right side of (1): 3.18 +- 0.66
+left side, direct: 0.92 +- 1.04 (errors as independent); from the measured splitting, linear law: 0.87
+light slopes: Lambda minus Sigma 0.68, linear law 0.87
+A1 D = 215, A2 D = 39 MeV; A1 2.43 A2 0.44
+sigma_piN from the linear law with c0 = 0.17: 26 MeV, lattice 43.9(4.7)
+strange slopes Lambda, Sigma from linear law: 2.17 3.04; lattice 1.56(0.73) 2.49(0.74)

@@ -15,9 +15,10 @@ $$
  =\frac23\left(2\thinspace\frac{\partial M_n}{\partial m_u}-\frac{\partial M_n}{\partial m_d}-\frac{\partial M_n}{\partial m_s}\right) .                 \tag{1}
 $$
 
+* **Published numbers.** The side of (1) with $\Sigma$ and $\Lambda$ is consistent with lattice results at the physical quark masses, within large errors. The side with the neutron comes out $3.6$ times too large there (section 6). So (1) serves near equal quark masses, and the three neutron slopes at the physical point do not predict those of the hyperons.
 * **What a calibration can change.** Differences between flavours, and (1), change by a common factor only. The sum over the sea adds one common shift to all slopes. The first difference that neither removes is a factor that depends on the mass itself.
 
-No ensemble was analysed. The note fixes the algebra and the order of the tests. Claude Sonnet 5.6 refereed two versions and corrected the part on Wilson quarks.
+No ensemble was analysed for this note. It fixes the algebra and the order of the tests. Claude Sonnet 5.6 refereed two versions and corrected the part on Wilson quarks.
 
 ## 1. Sources
 
@@ -131,6 +132,22 @@ $$
 
 A disagreement in step 5 that is common to both calibrations and survives step 6 measures second-order flavour breaking.
 
+## 6. Published numbers at the physical point
+
+Added on 25 December 2026. All slopes are changes of a mass per change of a quark mass at $2$ GeV, so they are pure numbers. We take the sigma terms $m_q\thinspace\partial M_B/\partial m_q$ of [one lattice group](https://arxiv.org/abs/2211.03744) (Table 10, read), the quark masses $m_{ud}=3.364$, $m_s=92.03$, $m_u=2.27$ and $m_d=4.67$ MeV of the [review of 2021](https://arxiv.org/abs/2111.09849) for three flavours (read), and the strong part $2.52(29)$ MeV of $M_n-M_p$ from [above](https://arxiv.org/abs/1406.4088). The linear law uses the measured masses of $N$, $\Lambda$ and $\Sigma$, which give $A_1=2.43$ and $A_2=0.44$. (With $\Xi$ in place of the other two $A_1$ is $2.36$, as in section 3.) Its $c_0=0.2(7)$ is the published strange slope of the nucleon.
+
+| Slope | Linear law | Published |
+|:--|:--:|:--:|
+| strange, $\Sigma$ minus $\Lambda$, left side of (1) | $0.87$ | $0.9(1.0)$ |
+| light quarks together, $\Lambda$ minus $\Sigma$ | $0.87$ | $0.7(2.1)$ |
+| strange, $\Lambda$ and $\Sigma$ | $2.2$ and $3.0$ | $1.6(7)$ and $2.5(7)$ |
+| light quarks together, nucleon | $7.6(1.4)$ | $13.1(1.4)$ |
+| neutron side of (1) | $0.87$ | $3.2(7)$ |
+
+The errors are taken as independent. The hyperons are consistent with the linear law, within errors of $30\%$ and more. The nucleon responds to the light quarks almost twice as strongly at the physical point, and in the neutron side of (1) this grows to a factor of $3.6$. The chiral expansion explains such an enhancement by the cloud of light pions. ([Calculation](../calculations/published_slopes.py))
+
+For step 5 of section 5 this means that the neutron slopes have to be measured near equal quark masses, at the point where the flavour expansion starts. A test of the two calibrations at the physical point would see second-order flavour breaking first.
+
 **Known and new.** The contraction identity, the pair projection and the flavour expansion are elementary or known. Relation (1) is a standard consequence of the expansion, and [hyperon sigma terms](https://arxiv.org/abs/1110.4971) have been computed with the expansion. The combination with the pair readings into one order of tests was written for this ticket.
 
-**Stays open.** The numbers. They need ensembles with the insertions of the release, or a proof that carries them to an existing ensemble.
+**Stays open.** The comparison of the two calibrations. It needs ensembles near equal quark masses with the insertions of the release, or a proof that carries them to an existing ensemble.
