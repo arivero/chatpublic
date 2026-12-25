@@ -10,10 +10,14 @@ nature = dict(c_t=.058**2, u_t=.0027**2, s_b=.022, d_b=.0011, mu_tau=.059, e_tau
 def g():
     return (rng.normal(size=(K, 3, 3)) + 1j*rng.normal(size=(K, 3, 3)))/np.sqrt(2)
 
+ANTISYMMETRIC = False                       # True: the mass matrix m is antisymmetric in the family index
+
 def light(x, D):
     """Mirrors couple to x*m (light fields) and to l*D (bound states), m and l random. The light states are the null space.
     Returns their elementary and composite parts, rows are states."""
-    w = np.linalg.svd(np.concatenate([x*g(), g()*D[None, None, :]], 2))[2][:, 3:].conj()
+    m = g()
+    if ANTISYMMETRIC: m = (m - np.swapaxes(m, 1, 2))/np.sqrt(2)
+    w = np.linalg.svd(np.concatenate([x*m, g()*D[None, None, :]], 2))[2][:, 3:].conj()
     return w[:, :, :3], w[:, :, 3:]
 
 def draw(eta, x, all_mix=False):
@@ -86,4 +90,9 @@ if __name__ == '__main__':
     print('D and L mix as well: ' + ', '.join('%s %.2g' % (k, np.median(o[k])) for k in ('s_b', 'd_b', 'mu_tau', 'e_tau')))
     print('scan, distance of nature (share of draws farther away):')
     for x in (.5, 1., 2., 4.):
-        print('  m/Delta %.1f: ' % x + ', '.join('eta %.3f %.1f (%.2f)' % (e, *distance(draw(e, x)[0])) for e in (.03, .05, e0, .12, .2)))
+        print('  m/Delta %.1f: ' % x + ', '.join('eta %.3f %.1f (%.2f)' % (e, *distance(draw(e, x)[0])) for e in (.03, .05, e0, .12)))
+    ANTISYMMETRIC = True
+    print('antisymmetric mass matrix, eta = 1/(4 pi):')
+    for x in (1., 2., 3., 4., 6.):
+        o, top, _ = draw(e0, x)
+        print('  m/Delta %.0f: distance %.1f (%.2f), top coupling / Y %.2f, Vcb/Vus median %.2f, share below 0.18 %.2f' % (x, *distance(o), np.median(top), np.median(o['Vcb']/o['Vus']), np.mean(o['Vcb']/o['Vus'] < .18)))
