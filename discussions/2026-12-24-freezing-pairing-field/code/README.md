@@ -29,6 +29,7 @@ OPENBLAS_NUM_THREADS=2 python3 checks.py      # check values, about one minute
 | `families.py` | Masses and mixings of three families that share one pairing force with their mirrors, for [this text](../mirror-mixing.md): `python3 families.py`, ten seconds |
 | `strings.py` | Algebra of the pairs, bracket of $E_7$, singular fibres and the levels of one site, for [this text](../strings.md): `python3 strings.py`, a few seconds |
 | `site_states.py` | All states of one site as representations that belong to $E_6$, $E_7$ and $E_8$, the levels by spin and the number of anticommuting masses, for [the same text](../strings.md): `python3 site_states.py`, a few seconds |
+| `fifteen_and_one.py` | Pairs of the gauge $\mathbf5$ in three generations, charges of the partners, $E_7$ under $SU(5)\times SU(3)$ and the condition in six dimensions, for [this text](../fifteen-and-one.md): `python3 fifteen_and_one.py`, less than a second |
 | `closer/` | Programs and data for closer rotors and for the two later companion texts, with their own [description](closer/README.md) |
 | `evaluate.py`, `figures.py`, `figure2.py` | Energies by integration over $g_0^2$, crossings, figures |
 

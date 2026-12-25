@@ -35,6 +35,7 @@ The five light quarks form $15$ pairs, $15$ antipairs and $24$ mesons. Forty-eig
 | One light singlet among three families gives all charges of squarks and sleptons | Calculated, with a tuned mass and three families put in | [one light singlet](https://github.com/arivero/dualsm/blob/master/papers/ONE-LIGHT-SINGLET.md) |
 | A transition between pairs of charge $\frac13$ and $\frac43$ can vanish only if the binding prefers one chirality | Proved | [charge four thirds](https://github.com/arivero/dualsm/blob/master/papers/CHARGE-FOUR-THIRDS-STRENGTH.md) |
 | A mirror family combined with one common partner gives a complete chiral family, and this could make $2\times2=3+1$ | Failed in the simplest setting. Every bound state brings a chiral partner in a colour sextet or octet | [ticket 24](https://github.com/arivero/dualsm/issues/24) |
+| The same counting on the gauge side: pairs of two $\bar{\mathbf5}$ from different generations have the charges of $Q,u^c,e^c$, and $\frac12n(n-1)=n$ holds for three generations. One neutral field supplies the rest, so the labels are again $5\times3+1$ | Counted. With an orthogonal confining force these are the lightest charged bound states, if $SU(5)$ acts at its scale | [fifteen and one](../2026-12-24-freezing-pairing-field/fifteen-and-one.md) |
 | Squared masses of Goldstone bosons with a family charge obey Koide's relation | An input is needed, $z_0^2$ equal to the mean of the $z_i^2$ | [ticket 24](https://github.com/arivero/dualsm/issues/24) |
 
 Whether one law with few inputs selects all $48$ is an [open ticket](https://github.com/arivero/dualsm/issues/24).
@@ -50,6 +51,8 @@ The difference is also the same for all families whose constituent is heavy. Cor
 **A law without an elementary scalar.** *Question.* In the law with two families of constituents the exchanged scalar fields have the charges of bound states of a fourth family. Could these bound states carry the force themselves? This asks for a self-consistent solution at strong coupling.
 
 **Quarks and leptons from the same rule.** *Question.* If the light partner $S$ has a scalar companion, the pairs contain fermions with the charges of quarks and leptons. $S$ has the charges of the antidiquark $\bar u\bar d$. An antilepton then looks like a baryon, made of a quark and a diquark.
+
+**Why 32 labels.** *Guess on top of a known condition.* A force $Sp(2k)$ in six dimensions with one antisymmetric field has no gauge anomaly for exactly sixteen flavours, that is for the vector of $SO(32)$. Five quarks in three colours and one neutral constituent fill this number, and a sixth quark does not fit ([details](../2026-12-24-freezing-pairing-field/fifteen-and-one.md#5-where-so32-itself-appears)). The first step is a compact space of two dimensions on which this force keeps the five quarks light and confines.
 
 **A sum rule for squarks and sleptons as Goldstone bosons.** *Calculated.* If their squared masses come from gauge fields, they obey $\mathrm{Tr}\thinspace(B-L)M^2=0$ in each family, as in models where gauge fields transmit the breaking of supersymmetry. The reason is that $B-L$ has no mixed anomaly with the gauge groups. A common shift of all squared masses respects the rule only if the right-handed sneutrino is counted.
 

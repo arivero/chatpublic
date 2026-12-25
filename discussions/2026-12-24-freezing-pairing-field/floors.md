@@ -114,6 +114,8 @@ Five quarks are light compared with the top quark: $d,s,b$ with the charge $-\fr
 * **The same 54** are the Goldstone bosons of $SU(10)\to SO(10)$, five flavours bound by a force in a real representation. This names a type of binding force for constituents without colour. For coloured constituents a force of the group $Sp(2k)$ gives the same labels ([dualsm](https://github.com/arivero/dualsm/blob/master/papers/FULL-BAND.md)).
 * **The coincidence $3+2=3+2$** says that there are as many generations as colours and that exactly one up quark is heavy. The electric charge of the light quarks is $\frac65$ of the hypercharge of the gauge group plus $\frac1{15}$. The factor $\frac65$ prevents an identification of the two towers. With the top quark there are six flavours, $3+2+1$. The confining force of the [supersymmetric version](mirror-mixing.md) has six constituents, which divide in the same way into colour, weak isospin and one neutral field.
 
+* **The pairs have a twin too.** Two fields of the gauge $\mathbf5$ from different generations make a product with the charges of $Q,u^c,e^c$, and there are three such products for three generations. [Another page](fifteen-and-one.md) compares this with the pairs of the five quarks.
+
 In the pairing construction one leaning field $X_A$ among three generations, with a small coupling to the down quarks, leaves exactly these five quarks light. [Three equal fields would lean together](nature.md), so the count is no explanation. A top quark with a larger coupling selects its own doublet, and then the twin tower follows.
 
 ## 6. The gap
