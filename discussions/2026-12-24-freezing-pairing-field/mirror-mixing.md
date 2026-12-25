@@ -108,6 +108,8 @@ The masses of nature are taken at $4\times10^{12}$ GeV ([1112.3112](https://arxi
 
 **The five light quarks.** The right-handed fields of $u$ and $c$ are bound states here, and those of $d$, $s$ and $b$ are elementary. The [pairs of light quarks](supersymmetry.md#5-the-pairs-of-the-five-light-quarks) show the same split $2+3$ for another reason, so this is a parallel only. The top quark is a mixture, elementary and bound in comparable parts for $m$ near $\Delta$.
 
+**Six places.** A theory $Sp(2N)'$ with one field $T$ confines in this way for every $N$, if it has exactly six fundamental fields ([source](https://arxiv.org/abs/hep-ph/9705411), section 2, read). Give $D'$ the number $n_c$ of colours and $L'$ the number $n_w$ of weak colours, and let the other fields be neutral. The light fields $Q,U,E$ have the charges of the pairs $L'D'$, $D'D'$ and $L'L'$, and $D,L$ have the charges opposite to $D',L'$. A pair $D'D'$ has the colour charge opposite to $D'$, as an antiquark should, only for $n_c=3$. The colour anomaly of the family is then proportional to $n_w-2$. So $n_w=2$, the pair $L'L'$ has no weak charge, and one neutral field takes the last place. Six is filled as $3+2+1$. The division $5+1$ under $SU(5)$ is [known](https://arxiv.org/abs/hep-ph/9510342) (section 1, read). This is a remark on numbers. It takes for granted that colour and the weak force are two groups $SU(n)$.
+
 ## 4. Published models with bound families
 
 **Two composite families.** Let each family have its own $SU(2)'$. For $m\gg\Delta$ the fields $Q,U,E$ and their mirrors drop out, with $Q=-(\lambda/m)L'D'$, $U=-(\lambda/m)D'D'$ and $E=-(\lambda/m)L'L'$. The Higgs couplings turn, up to signs, into
