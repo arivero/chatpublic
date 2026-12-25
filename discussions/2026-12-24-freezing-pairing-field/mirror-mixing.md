@@ -7,8 +7,9 @@
 * **One force for three generations of mirrors.** The [supersymmetric theory](supersymmetry.md) has a confining force that makes the mirrors heavy. Its bound states come in three copies, which differ by the number of a constituent without charges. So the three generations of mirrors get masses of different size, $\Delta$, $\eta\Delta$ and $\eta^2\Delta$, with a small number $\eta$.
 * **One mass term.** The gauge symmetries allow a mass $m$ between three light fields and their mirrors. These are the quark doublet $Q$, the antiquark $U$ of up type and the charged antilepton $E$. For the antiquark $D$ of down type and the lepton doublet $L$ they forbid it, because the mirrors of $D$ and $L$ carry the confining force.
 * **What it does.** Where the pairing is stronger than $m$, the light fields keep apart from their mirrors. This family stays largely elementary, and the Higgs field gives it masses of full size. Where the pairing is weaker, $Q,U,E$ become bound states, and each of them costs a small factor.
-* **The result.** With $m$ near $\Delta$ one family is heavy. Up quarks get the pattern $1:\eta^2:\eta^4$, down quarks and charged leptons $1:\eta:\eta^2$, and neutrinos mix strongly. For $\eta=0.05$ and random factors of order one, nine mass ratios and mixing angles look like a typical draw.
-* **The scale.** An estimate of proton decay puts $\Delta$ near $10^{16}$ GeV or higher. The gauge couplings meet the [condition of the tower](tower.md) at $5\times10^{13}$ GeV, and with superpartners near a TeV at $10^{16}$ GeV. So this picture asks for light superpartners.
+* **The result.** With $m$ near $\Delta$ one family is heavy. Up quarks get the pattern $1:\eta^2:\eta^4$, down quarks and charged leptons $1:\eta:\eta^2$, and neutrinos mix strongly.
+* **The small number.** It can come from strong coupling. If the force becomes strong at the mass of the heavy fields behind its couplings, and these couplings are of order one, the usual estimate gives $\eta=1/4\pi=0.08$. With this value and random couplings, nine mass ratios and mixing angles of quarks and charged leptons look like a typical draw.
+* **Protons.** They decay mainly into a positive muon and a neutral kaon. The limit on this decay puts $\Delta$ above about $6\times10^{16}$ GeV. The gauge couplings meet the [condition of the tower](tower.md) at $5\times10^{13}$ GeV, and with superpartners near a TeV at $10^{16}$ GeV. So this picture fits better with light superpartners.
 
 The mixing with heavy partners, the pattern and the bound states are known since the 1990s. That the partners are the mirrors of a lattice theory is our suggestion.
 
@@ -24,7 +25,7 @@ All fields are left-handed. $Q,U,E,D,L$ are the light fields. The names of the o
 | $S'$ | none | doublet | completes the six doublets of the force |
 | $\tilde D,\tilde L$ | equal to $D,L$ | none | partners of the second copy |
 
-The mirrors and their partners are the $27$ fields that [make one another heavy](supersymmetry.md). With the light fields there are $42$. We assume a matter parity, which forbids the couplings $UDD$, $QLD$, $LLE$ and $LH_u$. We add the mass term and the two Higgs doublets of a supersymmetric theory, $H_u$ for up quarks and $H_d$ for down quarks and charged leptons. Terms with two Higgs-like doublets are left out,
+The mirrors and their partners are the $27$ fields that [make one another heavy](supersymmetry.md). With the light fields there are $42$. We assume a matter parity, which forbids the couplings $UDD$, $QLD$, $LLE$ and $LH_u$. We add the mass term and the two Higgs doublets of a supersymmetric theory, $H_u$ for up quarks and $H_d$ for down quarks and charged leptons. Terms with two Higgs-like doublets are left out (see section 6),
 
 $$
 W=Y_u\thinspace QUH_u+Y_d\thinspace QDH_d+Y_e\thinspace LEH_d+m\thinspace(Q\tilde Q+U\tilde U+E\tilde E)+W_{\rm pair},
@@ -63,11 +64,15 @@ With one heavy state $Z=1/\varepsilon^2$. The zero of such a propagator [points 
 
 ## 3. Three generations and one force
 
-Replace $SU(2)'$ by $Sp(6)'$ and add one neutral field $T$, an antisymmetric tensor of this group. This is the [larger version](supersymmetry.md#3-one-force-for-three-generations) of the theory. It binds $L'T^nD'$, $D'T^nD'$, $L'T^nL'$, $D'T^nS'$ and $L'T^nS'$ with $n=0,1,2$, which is enough for three generations of mirrors. A coupling with $T^n$ contains the factor $1/M^n$, where $M$ is the mass of still heavier fields. By the estimate of section 2 each $T$ then costs $\eta=f/M$, and the generations are paired with the strengths
+Replace $SU(2)'$ by $Sp(6)'$ and add one neutral field $T$, an antisymmetric tensor of this group. This is the [larger version](supersymmetry.md#3-one-force-for-three-generations) of the theory. It binds $L'T^nD'$, $D'T^nD'$, $L'T^nL'$, $D'T^nS'$ and $L'T^nS'$ with $n=0,1,2$, which is enough for three generations of mirrors. A coupling with $T^n$ contains the factor $1/M^n$, where $M$ is the mass of still heavier fields. By the estimate of section 2 each $T$ then costs the factor
 
 $$
-\Delta_n=\eta^n\Delta,\qquad n=0,1,2 .
+\eta=\frac fM=\frac{\Lambda}{4\pi M},
 $$
+
+and the generations are paired with strengths of the order $\Delta_n=\eta^n\Delta$ for $n=0,1,2$, with $\Delta=\lambda f$.
+
+**The small number can come from strong coupling.** The heavy fields of mass $M$ carry the force themselves and slow down its growth. Below $M$ the force grows faster, and so $\Lambda$ typically stays close to $M$ ([source](https://arxiv.org/abs/hep-ph/9705411), section 3, read). For $\Lambda=M$ and couplings of order one this gives $\eta=1/4\pi=0.08$.
 
 The mass term becomes a matrix $m_{ij}\thinspace Q_i\tilde Q_j$, and similar ones for $U$ and $E$. Let all its elements be of the same order $m$. Nothing distinguishes the three light families at this stage. The light states are the three combinations that the mirrors do not reach, and their elementary parts have the sizes
 
@@ -77,27 +82,27 @@ $$
 
 A family is largely elementary where $\Delta_n$ is larger than $m$. **For one heavy family $m$ has to lie between $\Delta_1$ and a few times $\Delta_0$.** Then the factors are of the order $1,\eta,\eta^2$, up to the ratio $\Delta/m$ in the last two.
 
-The table takes $m=\Delta$ and $\eta=0.05$, chosen to fit. Larger $m$ fits as well, but it lowers the mass of the top quark. All matrices $m$ and $Y$ get random complex elements of order one. We calculated the light states and their couplings for $20000$ draws ([program](code/families.py)).
+The table takes $\eta=1/4\pi$ and $m=2\Delta$. The second value is a choice. All couplings, the matrices $m$, $\lambda$ and $Y$, are random complex numbers of order one. We calculated the light states and their couplings for $20000$ draws ([program](code/families.py)).
 
 | | Order | Median and range of $68\%$ | Nature |
 |:--|:--|:--|:--|
-| $m_c/m_t$ | $\eta^2$ | $0.0043$, $0.0013$ to $0.017$ | $0.0034$ |
-| $m_u/m_t$ | $\eta^4$ | $0.9$, $0.3$ to $3$, times $10^{-5}$ | $0.7\times10^{-5}$ |
-| $m_s/m_b$ | $\eta$ | $0.042$, $0.022$ to $0.082$ | $0.022$ |
-| $m_d/m_b$ | $\eta^2$ | $0.0011$, $0.0005$ to $0.0022$ | $0.0011$ |
-| $m_\mu/m_\tau$ | $\eta$ | $0.042$, $0.022$ to $0.082$ | $0.059$ |
-| $m_e/m_\tau$ | $\eta^2$ | $0.0011$, $0.0005$ to $0.0022$ | $0.0003$ |
-| $V_{us}$ | $\eta$ | $0.05$, $0.02$ to $0.12$ | $0.22$ |
-| $V_{cb}$ | $\eta$ | $0.06$, $0.03$ to $0.15$ | $0.04$ |
-| $V_{ub}$ | $\eta^2$ | $0.003$, $0.001$ to $0.007$ | $0.004$ |
+| $m_c/m_t$ | $\eta^2$ | $0.006$, $0.001$ to $0.02$ | $0.0034$ |
+| $m_u/m_t$ | $\eta^4$ | $1.0$, $0.2$ to $5$, times $10^{-5}$ | $0.7\times10^{-5}$ |
+| $m_s/m_b$ | $\eta$ | $0.05$, $0.02$ to $0.11$ | $0.022$ |
+| $m_d/m_b$ | $\eta^2$ | $0.0011$, $0.0004$ to $0.003$ | $0.0011$ |
+| $m_\mu/m_\tau$ | $\eta$ | $0.05$, $0.02$ to $0.11$ | $0.059$ |
+| $m_e/m_\tau$ | $\eta^2$ | $0.0011$, $0.0004$ to $0.003$ | $0.0003$ |
+| $V_{us}$ | $\eta$ | $0.05$, $0.015$ to $0.15$ | $0.22$ |
+| $V_{cb}$ | $\eta$ | $0.07$, $0.03$ to $0.18$ | $0.04$ |
+| $V_{ub}$ | $\eta^2$ | $0.003$, $0.001$ to $0.009$ | $0.004$ |
 
-The masses of nature are taken at $4\times10^{12}$ GeV ([1112.3112](https://arxiv.org/abs/1112.3112), Table I). The electron is lighter than in $93\%$ of the draws, and $V_{us}$ is larger than in $95\%$. Taken together, nature is an average draw: with the correlations included, $55\%$ of the draws lie farther from the centre. A test with random factors is weak. It says that one number gives the right orders of magnitude.
+The masses of nature are taken at $4\times10^{12}$ GeV ([1112.3112](https://arxiv.org/abs/1112.3112), Table I). With the correlations included, $81\%$ of the draws lie farther from the centre than nature. For $\eta$ between $0.05$ and $0.08$ and $m$ between $\Delta$ and $4\Delta$ this share stays between $47\%$ and $87\%$. For $\eta=1/4\pi$ and $m=\Delta/2$ it is $6\%$. The electron is lighter than in $89\%$ of the draws, and $V_{us}$ is larger than in $91\%$. A test with random couplings is weak. It says that strong coupling at one scale gives the right orders of magnitude.
 
-**The weakest point** is the mixing of quarks. The orders of magnitude give $V_{cb}\approx V_{us}\sqrt{1+\Delta^2/m^2}$, and nature has $V_{cb}=0.18\thinspace V_{us}$. The random factors have to supply the difference.
+**The weakest point** is the mixing of quarks. The orders of magnitude give $V_{cb}\approx V_{us}\sqrt{1+\Delta^2/m^2}$, and nature has $V_{cb}=0.18\thinspace V_{us}$. So small a ratio occurs in $12\%$ of the draws.
 
-**The pattern is known.** A [paper of 1995](https://arxiv.org/abs/hep-ph/9511446) obtains it by mixing the fields $Q,U,E$ of each family with superheavy partners (eqs. 3 to 12, read). Its small factor is the $\varepsilon$ of section 2, and the heavy family mixes least. There the partners and three ratios of masses are put in. It was [noticed later](https://arxiv.org/abs/hep-ph/0009174) that one number near $0.04$ with the charges $2,1,0$ for $Q,U,E$ and $0$ for $D,L$ is enough (eqs. 29 and 30, read). Here the partners are the mirrors. The numbers $2,1,0$ count the constituents $T$, and $D$ and $L$ have none because their mirrors carry the force.
+**The pattern is known.** A [paper of 1995](https://arxiv.org/abs/hep-ph/9511446) obtains it by mixing the fields $Q,U,E$ of each family with superheavy partners (eqs. 3 to 12, read). Its small factor is the $\varepsilon$ of section 2, and the heavy family mixes least. There the partners and three ratios of masses are put in. It was [noticed later](https://arxiv.org/abs/hep-ph/0009174) that one number near $0.04$ with the charges $2,1,0$ for $Q,U,E$ and $0$ for $D,L$ is enough, together with random factors (eqs. 29 and 30, read). Here the partners are the mirrors. The numbers $2,1,0$ count the constituents $T$, and $D$ and $L$ have none because their mirrors carry the force.
 
-**Why $D$ and $L$ should keep apart.** In the [source paper](https://arxiv.org/abs/2612.33953) the pairing field is a rotor and the mirrors carry no new force. There the gauge symmetries allow a mass between $D$ or $L$ and their mirrors too. If all fields mixed alike, down quarks and charged leptons would follow $\eta^2$ and $\eta^4$ too. For the same $\eta$ and $m$ the strange quark would be five times and the down quark a hundred times too light, and neutrinos would mix little.
+**Why $D$ and $L$ should keep apart.** In the [source paper](https://arxiv.org/abs/2612.33953) the pairing field is a rotor and the mirrors carry no new force. There the gauge symmetries allow a mass between $D$ or $L$ and their mirrors too. If all fields mixed alike, down quarks and charged leptons would follow $\eta^2$ and $\eta^4$ too. For the same $\eta$ and $m$ the strange quark would be four times and the down quark a hundred times too light, and neutrinos would mix little.
 
 **The five light quarks.** The right-handed fields of $u$ and $c$ are bound states here, and those of $d$, $s$ and $b$ are elementary. The [pairs of light quarks](supersymmetry.md#5-the-pairs-of-the-five-light-quarks) show the same split $2+3$ for another reason, so this is a parallel only. The top quark is a mixture, elementary and bound in comparable parts for $m$ near $\Delta$.
 
@@ -115,7 +120,7 @@ These are the couplings of a [model of 2022](https://arxiv.org/abs/2209.15244) (
 
 ## 5. Protons
 
-**By an exchange of constituents.** Two fields $Q$ contain the same constituents as $U$ and $E$ together, $L'D'L'D'$ and $D'D'L'L'$. So they can turn into each other. No symmetry of the force forbids the operator $(c/f^2)\thinspace QQ(UE)^\dagger$, and the usual estimate gives $c$ of order one. In a composite first family it lets a proton decay into a positron and a pion. With the matrix element that we [used before](nature.md#7-which-spacing) the lifetime is
+**By an exchange of constituents.** Two fields $Q$ contain the same constituents as $U$ and $E$ together, $L'D'L'D'$ and $D'D'L'L'$. So they can turn into each other. No symmetry of the force forbids the operator $(c/f^2)\thinspace QQ(UE)^\dagger$, and the usual estimate gives $c$ of order one. In a composite first family it lets a proton decay into a positron and a pion. With the matrix element that we [used before](nature.md#7-which-spacing) the lifetime for this mode is
 
 $$
 \tau=1.0\times10^{26}\ \text{years}\cdot\frac1{c^2}\Bigl(\frac{f}{4.5\times10^{13}\ \text{GeV}}\Bigr)^4 .
@@ -123,9 +128,10 @@ $$
 
 The [measured limit](https://arxiv.org/abs/2010.16098) of $2.4\times10^{34}$ years asks for $f\ge5.6\times10^{15}\sqrt c$ GeV.
 
-* **One force.** The force also generates couplings of strength $y$ among three bound states, such as $(UE+QQ)\tilde D'$ with the colour triplet $\tilde D'=D'S'$. The exchange of the three triplets, with the masses $\Delta_n$, gives $c\approx4\thinspace(y/\lambda)^2$ within a factor of three, for the draws of section 3 and equal couplings. The usual estimate gives $y\approx4\pi$ at the scale $\Lambda$. Below it these couplings weaken quickly by their own loops. At one loop $y^2\approx8\pi^2/(21\ln(\Lambda/\mu))$, and $y$ is about $1$ at the masses of the triplets. So $\Delta=\lambda f$ has to be above about $10^{16}$ GeV. The mass $M=f/\eta$ of the still heavier fields is then above about $2\times10^{17}/\lambda$ GeV. The model of 1998 puts its force above $10^{16}$ GeV for the same reason.
+* **One force.** The force also generates couplings of strength $y$ among three bound states, such as $(UE+QQ)\tilde D'$ with the colour triplet $\tilde D'=D'S'$. The numbers of $T$ in the three add up to four ([eq. 4.13](https://arxiv.org/abs/hep-ph/9705411), read). So the triplet with one $T$ joins a field of the first and one of the second family with full strength, and its mass is only $\eta\Delta$. Its exchange turns two quarks $u$ of a proton into an antiquark $\bar s$ and an antimuon.
+* **The main decay is $p\to\mu^+K^0$.** For the draws of section 3 its amplitude is $60$ times the one of $p\to e^+\pi^0$, within a factor of three. In the usual unified theories without superpartners $e^+\pi^0$ is the main mode. The [measured limit](https://arxiv.org/abs/2208.13188) of $3.6\times10^{33}$ years gives $\Delta\ge7\times10^{16}\thinspace y$ GeV, within a factor of two. The usual estimate gives $y\approx4\pi$ at the scale $\Lambda$. Below it these couplings weaken quickly by their own loops. At one loop $y^2\approx8\pi^2/(21\ln(\Lambda/\mu))$, which is $y\approx0.9$ at the mass $\eta\Delta$. So $\Delta$ has to be above about $6\times10^{16}$ GeV, and $M=f/\eta$ above about $8\times10^{17}/\lambda$ GeV for $\eta=1/4\pi$. A [model of 1998](https://arxiv.org/abs/hep-ph/9807552) puts its force above $10^{16}$ GeV for the same reason.
 * **The model with two composite families** has $f=\varepsilon M'$, with $\varepsilon=0.0027$ from the up quark. It needs $M'$ above $2\times10^{18}\sqrt c$ GeV. If $M'$ is the reduced Planck mass, $2.4\times10^{18}$ GeV, and $c=1$, the lifetime is $4\times10^{34}$ years, just above the limit.
-* **Mirrors near $5\times10^{13}$ GeV** cannot provide a composite first family. With $f$ at this energy the lifetime falls short by eight powers of ten.
+* **Mirrors near $5\times10^{13}$ GeV** cannot provide a composite first family. With $f$ at this energy even the mode $e^+\pi^0$ falls short by eight powers of ten.
 
 **By a coupling to the light fields.** Matter parity and $B-L$ allow the couplings $QL\tilde D$ and $UD\tilde D$ of the partner $\tilde D$ of the triplet. The exchange of the triplet then gives the operators $QQQL$ and $UUDE$, with only one power of the heavy mass. A similar model of 1997 [met this problem](https://arxiv.org/abs/hep-ph/9705411) (end of section 5.1, read). Its authors expect, without a calculation, that the proton decays too fast for every scale below the Planck mass. A symmetry that turns all $D$, $L$ and $H_d$ forbids these couplings. The mass term of the Higgs fields breaks it, and so does a Majorana mass of the neutrinos. The model of 2022 lists neither the generated couplings nor these two (its eqs. 1 and 6), so it needs such a symmetry too.
 
@@ -135,11 +141,12 @@ $$
 2\times10^{16}\ \text{GeV}\cdot\Bigl(\frac{M_Z}{m_S}\Bigr)^{2/9}
 $$
 
-at one loop, with the mass $M_Z$ of the $Z$ boson. The heavy fields of this theory form complete multiplets of $SU(5)$, and they do not change it if the members of a multiplet have equal masses. For $m_S=1$ TeV the energy is $1.2\times10^{16}$ GeV, and there the three couplings are equal within two percent. This is the known unification with supersymmetry. If this energy is the scale $\Delta$ of the pairing, protons and gauge couplings agree on it for light superpartners. A factor of three in $\Delta$ lets $m_S$ reach about $300$ TeV.
+at one loop, with the mass $M_Z$ of the $Z$ boson. The heavy fields of this theory form complete multiplets of $SU(5)$, and they do not change it if the members of a multiplet have equal masses. For $m_S=1$ TeV the energy is $1.2\times10^{16}$ GeV, and there the three couplings are equal within two percent. This is the known unification with supersymmetry. The energy lies a factor of five below the bound on $\Delta$. Without superpartners this factor is a thousand. So the picture fits better with light superpartners. In both cases $\Delta$ has to lie above the meeting point of the couplings, and so the couplings do not fix the lifetime of the proton.
 
 ## 6. What stays open
 
-* Why $m$ is close to $\Delta$. For $m\gg\Delta$ the top quark would be light as well. A mass matrix that is antisymmetric in the family index removes this condition. Its rank is two, so one of three families stays elementary for every size of $m$. With random factors it fits as well as the general matrix up to about $m=2\Delta$.
+* Why $m$ is close to $\Delta$. For $m\gg\Delta$ the top quark would be light as well. In a theory with the single scale $\Lambda$ an allowed mass is at most of the order $\Lambda=4\pi f$, and $\Delta=\lambda f$. So the ratio $m/\Delta$ is at most of the order $4\pi/\lambda$, and a strong coupling $\lambda$ brings it near one. A mass matrix that is antisymmetric in the family index would remove the condition. Its rank is two, so one of three families stays elementary for every size of $m$.
+* **A term that has to be absent.** The bound state $L'S'$ has the same charges as $H_u$, and the force couples it strongly to $U$ and $Q$. A mass term $\tilde LH_u$ would mix the two, and the light quarks would get large masses. For the up and the charm quark this mass has to be smaller than about $10^{-5}\Delta$. Every symmetry that allows the other terms allows this one too. Supersymmetry keeps it at zero if it is zero at the start.
 * Why the bottom quark and the tau lepton are lighter than the top quark. Two Higgs doublets with different shares can do it. (The vanishing self-coupling of the Higgs boson at [high energy](supersymmetry.md#6-the-higgs-boson) asks for equal shares, with superpartners at that energy. The two explanations exclude each other.) There is also [an older way](https://arxiv.org/abs/hep-ph/9510342) (read) with the same force. There the Higgs doublet $H_u$ is a bound state $L'S'$. The force generates its coupling $UQH_u$ to the top quark with full strength, and the bottom quark gets one factor $\eta$. In its simplest form the strange quark comes out heavier than the charm quark.
 * What produces the couplings with $T$, what makes the neutral states $\operatorname{tr}T^2$ and $\operatorname{tr}T^3$ heavy, and whether they stay at zero when supersymmetry is broken. A value of $T$ above $f$ would take the place of $f$ in $\eta$.
 * A lattice version. $D',L',S',\tilde D,\tilde L$ are chiral too and need a regularization of their own.
@@ -154,8 +161,9 @@ at one loop, with the mass $M_Z$ of the $Z$ boson. The heavy fields of this theo
 | Small factors from superheavy partners of $Q,U,E$, the heavy family as the one that mixes least | [Known since 1995](https://arxiv.org/abs/hep-ph/9511446) |
 | Families as bound states with $T^n$ | [Known since 1997](https://arxiv.org/abs/hep-ph/9705411) |
 | The partners as the mirrors, paired by one force with the strengths $1,\eta,\eta^2$, and the reason why $D$ and $L$ do not mix | No earlier source found (searches in two rounds, old models with mirror fermions and lattice papers included). A model with [broken mirror symmetry](https://arxiv.org/abs/1812.02403) gets the hierarchy of quark mixing from heavy mirrors in another way (abstract read) |
-| Masses and mixings | Orders of magnitude with random factors |
-| Proton decay | An estimate. Both kinds of operators are familiar from grand unification |
+| The value $\eta=1/4\pi$ | The usual estimate for strong coupling, good up to factors of order one |
+| Masses and mixings | Orders of magnitude with random couplings |
+| Proton decay, main mode $\mu^+K^0$ | An estimate. The operators are familiar from grand unification. Supersymmetric models with a triplet Higgs field also favour kaons |
 | The scale of the condition on the couplings with superpartners | One loop. At light superpartners it is the known scale of unification |
 
 **Provenance.** Claude Opus 5.6 wrote the text and the program, and a second instance searched the literature. Claude Sonnet 5.6 checked the calculations by hand. Claude Fable 5.2 pointed out the weakest point in section 3. No person has reviewed it.
