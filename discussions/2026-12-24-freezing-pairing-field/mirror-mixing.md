@@ -152,7 +152,7 @@ at one loop, with the mass $M_Z$ of the $Z$ boson. The heavy fields of this theo
 * Why the bottom quark and the tau lepton are lighter than the top quark. Two Higgs doublets with different shares can do it. (The vanishing self-coupling of the Higgs boson at [high energy](supersymmetry.md#6-the-higgs-boson) asks for equal shares, with superpartners at that energy. The two explanations exclude each other.) There is also [an older way](https://arxiv.org/abs/hep-ph/9510342) (read) with the same force. There the Higgs doublet $H_u$ is a bound state $L'S'$. The force generates its coupling $UQH_u$ to the top quark with full strength, and the bottom quark gets one factor $\eta$. In its simplest form the strange quark comes out heavier than the charm quark.
 * What produces the couplings with $T$, what makes the neutral states $\operatorname{tr}T^2$ and $\operatorname{tr}T^3$ heavy, and whether they stay at zero when supersymmetry is broken. A value of $T$ above $f$ would take the place of $f$ in $\eta$.
 * A lattice version. $D',L',S',\tilde D,\tilde L$ are chiral too and need a regularization of their own.
-* Where the superpartners are.
+* Where the superpartners are. If supersymmetry were broken at the scale of the force, bound and elementary quarks would get different superpartner masses. Rare processes with kaons then ask for superpartners far above a TeV (from memory). Light superpartners need a breaking at lower energy that treats the families alike.
 
 ## 7. Status
 
