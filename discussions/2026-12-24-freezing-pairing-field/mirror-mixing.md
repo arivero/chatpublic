@@ -174,6 +174,7 @@ at one loop, with the mass $M_Z$ of the $Z$ boson. The heavy fields of this theo
 | The value $\eta=1/4\pi$ | The usual estimate for strong coupling, good up to factors of order one |
 | The choice $m\approx\Delta$ | An assumption. A much larger $m$ makes the top quark light, and $m=\Delta/2$ disagrees with the second family. An antisymmetric matrix does without it |
 | Masses and mixings | Orders of magnitude with random couplings |
+| Number of free parameters | Not reduced. The theory gives a reason for the sizes, and the factors of order one stay free |
 | Proton decay, main mode $\mu^+K^0$ | An estimate. The operators are familiar from grand unification. Supersymmetric models with a triplet Higgs field also favour kaons |
 | The scale of the condition on the couplings with superpartners | One loop. At light superpartners it is the known scale of unification |
 
