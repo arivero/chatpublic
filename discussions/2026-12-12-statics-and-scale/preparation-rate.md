@@ -42,7 +42,7 @@ Replace $\psi$ by its normalized Gaussian average over a length $l$. The error o
 
 **Corollary.** The survival limit is unchanged for a smoothing length $l_N$ with $N\thinspace l_NL^3\to0$.
 
-For $\log N/L\to s\lt1$ this length can be much larger than the core radius $\epsilon$. It suffices to resolve lengths small compared with $1/(NL^3)$, in units of $\kappa/b$. The core enters only through $L$.
+For $\log N/L\to s\lt1$ this length can be much larger than the core radius $\epsilon$. It suffices to resolve lengths small compared with $1/(NL^3)$, in units of $\kappa/b$. The core enters only through $L$. The power of $L$ is probably larger than necessary, because the error depends only on momenta near $1/l$. An estimate by shells of momentum could lower it. This has not been done.
 
 ## The two inputs come from one equation
 

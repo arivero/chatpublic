@@ -62,7 +62,7 @@ For $\mu=0$ a Goldstone multiplet at a stationary point of $k$ has the masses $0
 
 ## 3. Two vacua
 
-In units of the strong scale the vacua satisfy $\det M-B\tilde B=1$. The function $k$ is stationary at two symmetric points.
+In units of the strong scale the vacua satisfy $\det M-B\tilde B=1$. The function $k$ is stationary at two symmetric points. At the second one this uses, besides the flavour group, the exchange of $B$ and $\tilde B$, which is the charge conjugation of the hypercolour theory.
 
 | | $M=1$, $B=\tilde B=0$ | $M=0$, $B\tilde B=-1$ |
 |:--|:--|:--|
@@ -75,7 +75,7 @@ In units of the strong scale the vacua satisfy $\det M-B\tilde B=1$. The functio
 
 **Beyond leading order.** For $f=\mu=0$ the $R$ symmetry is free of anomalies and unbroken at both points. Its cubic anomaly is $35-72=-37$, the value of the $37$ odd states in each column. They stay massless as the scalar mass grows, as long as no phase transition occurs and the vacuum keeps the symmetry. The unstable direction at the first point breaks baryon number. Which of the two minima is lower depends on $k$.
 
-**Between the two points.** At $M={\rm diag}(0,0,v,v,v,v)$ the unbroken group is $SU(4)\times SU(2)_L\times SU(2)_R$ and the odd states contain $(\bar4;2,1)+(4;1,2)$, the content of one family. Both scalars of these multiplets are Goldstone bosons. This is the pattern of the [1983 preon construction](../references/greenberg_mohapatra_yasue.md). By the third statement $k$ is stationary nowhere on this branch. It grows with $v$. With scalar masses alone the potential falls towards $M=0$, where the family joins the $(6,\bar6)$.
+**Between the two points.** At $M={\rm diag}(0,0,v,v,v,v)$ the unbroken group is $SU(4)\times SU(2)_L\times SU(2)_R$ and the odd states contain $(\bar4;2,1)+(4;1,2)$, the content of one family. Both scalars of these multiplets are Goldstone bosons. This is the pattern of the [1983 preon construction](../references/greenberg_mohapatra_yasue.md). By the third statement $k$ is stationary nowhere on this branch. It grows with $v$, and the exchange of $B$ and $\tilde B$ excludes a slope along the baryon fields. With scalar masses alone the potential falls towards $M=0$, where the family joins the $(6,\bar6)$.
 
 ## 4. Interpolators, residue and volume
 
