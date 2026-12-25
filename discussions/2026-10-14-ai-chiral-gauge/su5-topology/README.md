@@ -42,12 +42,15 @@ The [finite rank proof](rank.md) uses magnetic translations, rational fluxes and
 ## Links, seams and normalization
 
 Use the commuting integer matrices
+
 $$
  A=\operatorname{diag}(1,-1,0,0,0),\qquad
  B=\operatorname{diag}(1,0,-1,0,0),\qquad
  \phi=2\pi/N^2 .
 $$
+
 For each triple $(\mu,\nu,C)=(0,1,A),(2,3,B)$ and $0\le y_j<N$, set
+
 $$
  U_\nu(y)=\exp(i\phi y_\mu C),\qquad
  U_\mu(y)=
@@ -56,39 +59,50 @@ $$
  1,&\text{otherwise}.
  \end{cases}
 $$
+
 Tracelessness gives determinant one. Use the plaquette $U_\mu(y)U_\nu(y+\hat\mu)U_\mu(y+\hat\nu)^{-1}U_\nu(y)^{-1}$. Away from the seam the forward difference of $y_\mu$ gives $\exp(i\phi C)$. At the seam the difference is $1-N$ and the other link supplies $N$. The corner contributes the additional identity $\exp(-2\pi i C)=1$. Cross-plane plaquettes are trivial. Each nontrivial plaquette has two eigenvalues $e^{\pm i\phi}$ and three ones. This proves the chord in item 1 using the [normalized Hilbert–Schmidt norm](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/Gauge/MatrixGroup.lean#L118-L125) and [the strict flag test](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/RG/Masks.lean#L30-L40).
 
 The two plane fluxes through each torus are $2\pi A,2\pi B$ in Hermitian units. On a unit torus their skew-Hermitian curvature is $\mathcal F=2\pi i(A\,dx^0\wedge dx^1+B\,dx^2\wedge dx^3)$. We use
+
 $$
  Q=-\frac1{8\pi^2}\int\operatorname{tr}_{\mathbf5}(\mathcal F\wedge\mathcal F)
    =\operatorname{tr}_{\mathbf5}(AB)=1 .
 $$
+
 This labels the smooth bundle that the links sample, equivalently the product of the two integer fluxes summed over colours. It makes no identification with the sum of an uncalibrated lattice clover. Using $A$ in both planes instead gives **two** units. This distinction matters for the equal-field test in [Eq. (139.17), p. 1135][response].
 
 At depth $k$ the prescribed side is $n=2 B_{\rm cell} M_i L^k$ for a fixed block size $B_{\rm cell}$ and a period multiplier $M_i$. The cutoff parameter is set by the **comparison** inverse coupling $x_k=x_0+k\ell$, with $\ell>0$ fixed. The cap in [Eq. (119.4), p. 957][cap] is
+
 $$
  \tau(x_k)=x_k^{-1/2}\exp[(\log\log x_k)^2]\ \ge\ x_k^{-1/2}.
 $$
+
 The chord is at most $2\pi\sqrt{2/5}/(2n)^2$. Exponential refinement with $L>1$ beats the square-root cost, uniformly in $M_i\ge1$. The Lean ingredients are [mesh](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Vale/Inca.lean#L8-L10), [side doubling](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Cubes/Axis.lean#L9-L13), [the schedule](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Vale/Archer.lean#L49-L56), [its linear argument](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Vale/Palm.lean#L15-L22) and [the threshold function](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/Pressure/Seeds.lean#L25).
 
 ## Occupied sectors
 
 A matter field at $x$ uses $y=2x+\mathbf1$. Its forward shift is
+
 $$
  (T_\mu\psi)(x)=(-1)^{[x_\mu=n-1]}\rho\big(U_\mu(y)U_\mu(y+\hat\mu)\big)\psi(x+\hat\mu).
 $$
+
 The seam signs cancel around squares. For a weight with charges $(a,b)$ under $(A,B)$, each matter square encloses four gauge plaquettes. Hence
+
 $$
  T_0 T_1=e^{2\pi i a/n^2}T_1T_0,\qquad
  T_2 T_3=e^{2\pi i b/n^2}T_3T_2 .
 $$
+
 All other pairs commute. The colour weights are sums of two distinct entries in the $\mathbf{10}$ and negatives of single entries in the $\overline{\mathbf5}$. [Representation](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Matter/Rep.lean#L66-L90) · [Two-link rule](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Cubes/Refine.lean#L13-L24) · [Seam positions](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Anti.lean#L67) · [Spin and shift assembly](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Frame.lean#L26-L75)
 
 Use the [Euclidean spin matrices](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Cliff.lean#L12-L49) with upper-right blocks $-i\sigma_1,-i\sigma_2,-i\sigma_3,I_2$, lower-left adjoints and $\gamma_*=\gamma_0\gamma_1\gamma_2\gamma_3=\operatorname{diag}(I_2,-I_2)$. Write
+
 $$
  L_j=1-\tfrac12(T_j+T_j^\dagger),\quad S_j=(T_j-T_j^\dagger)/(2i),\quad
  H=\gamma_*\left(-1+\sum_{j=0}^3(L_j+i\gamma_j S_j)\right).
 $$
+
 Then $P=(1+\operatorname{sign}H)/2$ and $P_+=(1+\gamma_*)/2$. This uses the [negative Wilson mass](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Operator/Gap.lean#L39-L48), [positive-band convention](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Operator/Series.lean#L139) and [upper reference spins](https://github.com/yang-mills-group/OpenAI-chiral-20261115/blob/986dd35e0c0c930b90b0cd5886fb066ff7126be0/YM/CF/Lattice/Reference.lean#L11). For each weight the rank theorem gives $\operatorname{rank}P=2n^4+ab$. Here are all the weights with $ab\ne0$.
 
 | Multiplet | Colour | $(a,b)$ | Surplus |
