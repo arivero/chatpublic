@@ -15,6 +15,7 @@ These programs belong to the companion text [Could the pairing field move at nat
 | `cube_energy.hpp`, `split_energy.hpp`, `simulate.cpp`, `static.cpp` | Simulation in continuous imaginary time and the cheapest static lattice. The group is set by `CZ`, `CW` (0.28, 0.30 for equal couplings), the sphere by `ORB` and `SHARE` | `CZ=.28 CW=.30 ORB=1 DIMG=12 GROUP=SM TAB=tet12.bin ./simulate 6 4 .66 20 random 60 12 1 0 3 name - 110` |
 | `lean.cpp` | Gauge energy of a cube whose weak parts lean. The last argument reverses the lean along one axis | `TAB=tet12.bin ./lean 1600000 7 .4 4` |
 | `colour_current.py` | [Current response of the coloured scalar pair](../../colour-current.md), hard emission and spacelike moments | `python3 colour_current.py` |
+| `valley.py`, `action_bounds.py` | [Vacuum selection at the same heavy threshold](../../neutral-valley.md), rematched Higgs pole and radial barrier | `python3 valley.py` and `python3 action_bounds.py` |
 | `common_scale.py`, `check_common_scale.py` | [Common-scale matching](../../common-scale.md), correlated errors and direct potential check (mpmath) | `python3 common_scale.py` and `python3 check_common_scale.py` |
 | `running.py`, `higgs_mass.py` | Couplings of the Standard Model at two loops, and the Higgs mass for a self-coupling at the lattice scale | `python3 higgs_mass.py` |
 | `doublet_one_loop.py`, `doublet_neighbours.py` | First correction to the self-coupling of a doublet that only resets | `python3 doublet_neighbours.py` |
