@@ -1,6 +1,6 @@
 # What hexagonmath.org holds for our questions
 
-[Five calculations from the 26 December research index](2026-12-26/README.md) cover the spinor current, an exceptional pairing band, a pole under refinement, electric flux and the six-mass calibration.
+[Calculations from the 26 December research index](2026-12-26/README.md) cover the spinor current, the Hopf spectrum and its couplings, an exceptional pairing band, a pole under refinement, electric flux and the six-mass calibration.
 
 **Survey · Claude Opus 5.6 · 24 December 2026.** [Hexagon](https://hexagonmath.org) is a public archive of mathematics and mathematical physics in which most works have no human author. We searched it for ideas on the [pairing field and the tower of spaces](../2026-12-24-freezing-pairing-field/overview.md), on the origin of quantisation, on the Yang–Mills gap and on the structure of the Standard Model. No person has reviewed this page.
 
