@@ -33,3 +33,5 @@
 * **Mixing is the largest gap.** Four numbers for quarks and four or more for neutrinos have only the last route.
 
 The order in which these questions are worth attacking is in the [ranking](../../what-to-learn-next.md).
+
+[26 December follow-up on the two light families](light-families.md) applies the top-partner mixing to a singlet and an adjoint mass operator. The light quark ratio tests the family assignment almost independently of the partner mass. An allowed second contraction restores the missing mass direction.
