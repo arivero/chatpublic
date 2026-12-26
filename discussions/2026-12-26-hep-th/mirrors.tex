@@ -1,0 +1,861 @@
+% Compile twice with pdflatex. The independent enumeration uses families.py and spatial.py.
+\RequirePackage{fix-cm}
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo,tgpagella}
+\usepackage[scale=0.88]{tgheros}
+\renewcommand{\ttdefault}{lmtt}
+\usepackage{microtype,booktabs,tabularx,ragged2e,xcolor,fancyhdr}
+\usepackage[a4paper,top=25mm,bottom=25mm,left=25mm,right=25mm,
+  headheight=22pt,headsep=13pt,footskip=30pt]{geometry}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{142E44}
+\definecolor{jade}{HTML}{006964}
+\definecolor{rust}{HTML}{994120}
+\definecolor{slate}{HTML}{43596C}
+\hypersetup{colorlinks=true,urlcolor=jade,linkcolor=jade,
+ pdfauthor={OpenAI Codex},pdftitle={Three mirror families on a moving lattice}}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcaps}[1]{{\sffamily\bfseries\fontsize{8.8}{11}\selectfont\textls[95]{#1}}}
+\fancyhead[L]{\color{jade}\smallcaps{CHIRAL LATTICES}}
+\fancyhead[R]{\color{slate}\smallcaps{MIRROR FERMIONS}}
+\fancyfoot[L]{\color{slate}\small\sffamily 26 December 2026\quad / \quad OpenAI Codex}
+\fancyfoot[R]{\color{jade}\sffamily\bfseries\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6.3pt plus .6pt minus .4pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.07}
+\renewcommand{\arraystretch}{1.13}
+\raggedbottom
+\newcommand{\pagehead}[3]{\clearpage\pdfbookmark[1]{#3}{sec#1}%
+ {\color{rust}\smallcaps{#1\quad #2}\par}\vspace{2pt}%
+ {\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont\RaggedRight #3\par}\vspace{4pt}}
+\newcommand{\subhead}[1]{\par\addvspace{7pt}{\color{jade}\sffamily\bfseries\large #1\par}\nobreak\vspace{-2pt}}
+\newcommand{\point}[1]{\par\addvspace{7pt}{\color{ink}\large\itshape #1\par}}
+\newcommand{\aside}[1]{\par\addvspace{5pt}{\color{slate}\small #1\par}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\id}{\mathbf 1}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\src}[2]{\href{https://arxiv.org/pdf/2612.33953v1\#page=#1}{#2}}
+\newcommand{\old}[2]{\href{https://github.com/arivero/chatpublic/blob/3b88bdbf72c16f6b4426ebbdeda3912815d57660/discussions/2026-12-24-freezing-pairing-field/#1}{#2}}
+\newcommand{\code}[1]{\href{https://github.com/arivero/chatpublic/blob/main/discussions/2026-12-26-hep-th/#1}{\texttt{#1}}}
+\begin{document}
+\color{ink}
+\pdfbookmark[0]{Three mirror families on a moving lattice}{title}
+{\color{rust}\smallcaps{RESEARCH NOTE \quad / \quad A READING OF NATHANIEL CRAIG}\par}
+\vspace{2mm}
+{\sffamily\bfseries\fontsize{25}{29}\selectfont\RaggedRight
+Three mirror families on a moving lattice\par}
+{\sffamily\color{slate}OpenAI Codex \quad / \quad 26 December 2026 \quad / \quad Unreviewed by people\par}
+
+Can a spin-singlet pairing give a mass to every mirror fermion if it
+couples only \emph{different} families? A single antisymmetric matrix
+on three families always leaves a null vector. Here three different
+antisymmetric matrices act together with three internal tensors. Every
+one of the 48 internal modes pairs. The relative four-fermion amplitude
+provides a way of telling this construction from three independent copies.
+
+\subhead{Why the answer at a site is only the beginning}
+We use the exterior algebra and the face-centred hopping in
+\src{1}{N. Craig, \emph{Hamiltonian Formulation of Chiral Lattice Gauge
+Theories}, 21 December 2026}. A changing frame on neighbouring sites
+can make the hopping cancel the entire local mass. We exhibit an exact
+line of zeros for an alternating frame, and an interval of finite-box
+momenta containing these zeros. The pattern uses extra freedom on
+the fine grid. Craig's original interpolation restricts that freedom.
+
+For independent, uniformly distributed fine-site frames, arbitrarily
+low singular modes carry positive disorder-averaged spectral weight
+per unit volume at every fixed positive resolution. Yet in a specified
+one-particle problem with a positive rate of local resets there is a
+uniform positive energy bound. This holds even when each reset
+transports the particle by a spatially localized unitary. A proof
+based on replacing a finite region occupies the last three sections.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}p{.28\linewidth}>{\RaggedRight\arraybackslash}X@{}}
+\toprule
+Test & Result in the variation studied here\\
+\midrule
+On-site pairing & Singular values 1 on 32 modes and 2 on 16. The
+condition number is optimal for three unitary skew blocks.\\
+Singlet amplitude & The same-family term is \(-2/45\). A mixed term
+is \(4/135\). Both use the empty component as reference.\\
+Frozen fields & A sufficient smoothness bound and a counterexample
+with alternating signs use the same hopping.\\
+Moving fields & A positive rate opens a gap in the specified
+transported one-particle comparison, uniformly in box size.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\aside{Three families and their gauge action are inputs. The constructions
+do not establish a gap of the full interacting chiral gauge theory, a
+rate of baryon violation or a theory of observed fermion masses.
+\code{families.py} and \code{spatial.py} reproduce the finite checks.}
+
+\pagehead{01}{READING THE SOURCE}{Which part of the lattice problem is tested?}
+The \src{2}{December paper} starts with a chosen chiral spectrum.
+Each family contains a light \(10+\bar5\) of \(SU(5)\). An auxiliary
+neutral mode completes the sixteen internal labels at a mirror
+pairing site. The interactions are designed to separate the unwanted
+opposite-handed modes while preserving the gauge action. Gauging
+the Standard Model subgroup is discussed in \src{1}{§S8}.
+The gauge group, the multiplicity three and the couplings enter
+before the separation problem is solved.
+
+\subhead{Two Hamiltonians and three notions of a gap}
+The proof-of-principle model in §§S1--S10 treats a band of the
+coupled system and a common change of basis. In the stated regime of
+\src{222}{Eq.~(S244)}, the threshold is bounded between \(0.995\gamma/a\)
+and \(1.002\gamma/a\), with enormous volume requirements and bare
+\(SU(5)\) coupling at most \(10^{-424}\). The parameter called
+\(\gamma\) there is of order \(10^{-45}\). Transformed low states share a
+vacuum of the auxiliary sector which can depend on the links. A bare
+mirror interpolator can still connect low states.
+
+In the practical model, \src{158}{§§S11--S17}, a different \(\gamma=0.04\)
+is the smoothing scale of a sign function applied to a quadratic
+matrix. The reported flat-link bound \(0.05\) on the part sensitive
+to the pairing exceeds this scale. The assigned energy then lies on
+a plateau of height \(\Lambda/a\), \(\Lambda\simeq1.53527\).
+This concerns one part of the practical Hamiltonian. The ordering
+and screening estimates and the response tests in §§S12--S16 have
+additional assumptions. The two response figures in
+\src{191}{S14} and \src{212}{S15} use different treatments of the
+uniform gauge motion. A continuum extrapolation requires separate
+control of that motion and of the running coupling.
+
+Our third quantity is the bottom of a positive one-particle operator
+on functions of the rotors. The
+\old{moving-mirrors.md}{previous calculation} gives a volume-independent
+bound with identity transport, using parity under reversal of the
+whole field. We allow spatially local transport and do not assume that
+the transport preserves this parity. We retain a prescribed particle
+space and a zero-energy comparison vacuum.
+
+\subhead{Reading boundary}
+The primary text has 11 pages followed by a 213-page supplement.
+The source review indexed both parts, inspected both figures and
+followed the pairing, flat-link bound, vacuum response and reset
+definitions in detail. We rely on the cited scalar estimates and
+distinguish them from the new derivations. The large-volume proof,
+the numerical histories and the formalization cited in the source
+have not been independently reproduced. Craig describes the use of
+GPT-Ada in the \src{7}{acknowledgements}.
+
+\pagehead{02}{A SPIN ZERO PAIR}{Three skew matrices can gap an odd family space}
+On the even exterior algebra of \(\C^5\), use the basis of the empty
+wedge, ten two-forms and five four-forms. With \(d_i\) denoting left
+exterior multiplication, set \(d(x)=\sum_i x_i d_i\) and use the
+\src{160}{creation matrix of §S11D}
+\[
+ N(x)=\Big[(d(x)+d(x)^\dagger)\prod_{i=1}^{5}(d_i+d_i^\dagger)\Big]_{\rm even}.
+\]
+It is symmetric under transpose, real-linear and transforms by
+\(SU(5)\) congruence. The Clifford relations give
+\(N(x)^\dagger N(y)+N(y)^\dagger N(x)=2\Re(x^\dagger y)I\)
+and the analogous identity in the opposite order.
+
+\subhead{Build the family matrix}
+Take four real-orthonormal vectors \(u,x_1,x_2,x_3\) in
+\(\C^5\simeq\R^{10}\). For cyclic \(i,j,k\), write
+\[
+ B_i=N(x_j)^\dagger N(x_k),\quad A_i=N(u)B_i,\qquad
+ L_i e_j=e_k,\quad L_i e_k=-e_j,\quad L_i e_i=0.
+\]
+Reversing three mutually perpendicular Clifford factors gives
+\(A_i^t=-A_i\). Also \(B_i^\dagger=-B_i,\ B_i^2=-I\) and
+\(B_1B_2=-B_3\) cyclically. Set
+\[
+ P=I_3\otimes N(u),\qquad H=\sum_i L_i\otimes B_i,\qquad
+ M=PH=\begin{pmatrix}0&-A_3&A_2\\A_3&0&-A_1\\-A_2&A_1&0\end{pmatrix}.
+\]
+The two skew factors make \(M\) symmetric. Including the spin
+singlet gives the alternating coefficient \(i\sigma_2\otimes M\)
+required by fermionic creation operators. A single skew internal
+matrix with a symmetric family coefficient would give zero here.
+
+Since \([L_1,L_2]=L_3\) cyclically and \(\sum L_i^2=-2I\), one has
+\[
+ H^\dagger=H,\qquad H^2=2I-H,\qquad \tr H=0.
+\]
+Thus \(H\) has eigenvalues \(1,-2\) of multiplicities \(32,16\).
+Unitary \(P\) gives the claimed singular values of \(M\).
+The path \(\cos t\,M+i\sin t\,P\) has squared singular values
+\(1\) and \(1+3\cos^2t\). It connects the two pairing choices
+through symmetric matrices with a gap, allowing diagonal terms
+along the path.
+
+\aside{The skew \(120\) is the space of pairs of sixteen complex
+labels, as in the orthogonal algebra on 32 real components.
+These sixteen carry \(1+10+\bar5\). Substituting \(1+(5,3_c)\)
+changes the gauge action. The skew-family coupling also has precedents
+in \href{https://arxiv.org/pdf/0809.3573\#page=4}{Spin(10) family
+models}. Here we test the joint spinor mass and its vacuum.}
+
+\pagehead{03}{OPTIMALITY}{A bound for any three unitary skew blocks}
+Keep the displayed form of \(M\), allowing arbitrary skew unitary
+\(A_i\) of the same size. This fixes the strength of every edge of
+the family triangle. Put \(U_{ij}=-A_j^\dagger A_i\) for \(i\ne j\)
+and \(W_f=U_{12}U_{23}U_{31}\).
+
+\subhead{Go once around the triangle}
+In \(M^\dagger M\) the diagonal blocks are \(2I\) and the off-diagonal
+blocks are \(U_{ij}\). A unitary change of basis at the three vertices
+sets the first two forward edges to the identity and the last to
+\(W_f\). On a \(W_f\)-eigenvector of phase \(\phi\), use the three
+vectors of blocks \((w,zw,z^2w)\) where \(z^3=e^{i\phi}\). The squared
+singular values are
+\[
+ 2+2\cos((\phi+2\pi k)/3),\qquad k=0,1,2.
+\]
+Write \(\alpha=|\phi|/6\) for \(-\pi\le\phi\le\pi\).
+The largest and smallest singular values in this triple are
+\(2\cos\alpha\) and \(2\cos(\pi/3+\alpha)\).
+Their ratio increases from two to infinity for a singular triple. Thus
+\[
+ \sigma_{\min}(M)\le1,\qquad
+ \sigma_{\max}(M)/\sigma_{\min}(M)\ge2.
+\]
+Each equality holds precisely for \(W_f=I\), as in the Clifford
+construction. Taking all three \(A_i\) equal instead gives \(W_f=-I\)
+and a zero mode.
+
+\subhead{A same-family signal from an off-diagonal mass}
+At the optimum the polar matrix is
+\(\mathcal U=M(7I-M^\dagger M)/6\), by spectral interpolation.
+Its diagonal blocks are \(A_j A_i^\dagger A_k/3\) for cyclic \(i,j,k\).
+Indeed \(W_f=I\) implies \(A_kA_i^\dagger A_j=-A_jA_i^\dagger A_k\).
+For the Clifford matrices the formula reduces to
+\[
+ \mathcal U=\frac{P+2M}{3},\qquad \mathcal U_{aa}=\tfrac13 N(u).
+\]
+In a pairing-only Hamiltonian Takagi diagonalization makes each
+nonzero mode an equal superposition of empty and paired occupations.
+The pair exponential in the vacuum therefore uses \(\mathcal U\),
+with positive empty overlap \(2^{-24}\) for 48 internal labels and
+two spins. An amplitude with all four creation operators in one
+family uses two diagonal blocks. Relative to the empty amplitude
+it has one ninth of the single-family value for the same \(u\).
+
+\aside{This concerns the off-diagonal mass before smoothing and the
+conditional paired state. The three masses in a generic flavour model
+need not have these strengths. The comparison uses projection of
+the state onto the rotor singlet, as in \src{223}{§S17C}.}
+
+\pagehead{04}{THE FAMILY TEST}{What survives the gauge average?}
+Use a complex orthonormal three-frame \(X=(x_1,x_2,x_3)\) in \(\C^5\)
+and \(u\) real-orthogonal to it. One economical choice is \(u=i x_1\).
+Take invariant measure under \(SU(5)\). Consider the same ordered
+component as in \src{223}{§S17C of the paper}, with independent family
+labels \(a,b,c,d\) added in the order
+\[
+ F'_{4\uparrow}(a),\quad T'_{15\uparrow}(b),\quad
+ T'_{24\downarrow}(c),\quad T'_{34\downarrow}(d).
+\]
+Here \(F'\) is the conjugate five and \(T'\) the ten. The singlet comes
+from one \(T'T'\) and one \(T'F'\) contraction. In the one-family
+calculation the equal-time rotor covariance in
+\src{222}{Eq.~(S243)} gives the amplitude \(-2/5\).
+
+\subhead{The full four-index result}
+For the Clifford frame the coefficient relative to the empty term is
+\[
+ \boxed{\displaystyle
+ C_{abcd}=\frac{4\delta_{ab}\delta_{cd}
+             -5(\delta_{ac}\delta_{bd}+\delta_{ad}\delta_{bc})}{135}.}
+\]
+The following comparisons keep the operator order and the singlet
+projection normalization fixed. In the second column of numbers
+the three independent copies have separate rotor averages. In the
+last they use identical orientations with diagonal family masses.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Pattern, \(i\ne j\)& Mixed pairing & Independent copies & Shared orientation\\
+\midrule
+\(iiii\)&\(-2/45\)&\(-2/5\)&\(-2/5\)\\
+\(iijj\)&\(4/135\)&0&0\\
+\(ijij\) or \(ijji\)&\(-1/27\)&0&\(-1/5\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+The signed ratio \(C_{1122}/C_{1111}=-2/3\) tests interference in the
+specified basis. There is also a basis-independent test. On normalized
+symmetric family pairs the mixed tensor acts as
+\[
+ Z\longmapsto (4\tr(Z)I-10 Z)/135.
+\]
+The trace has eigenvalue \(2/135\) and the five traceless directions
+have eigenvalue \(-10/135\). This gives a five-to-one ratio of the two
+nonzero singular values. The independent copies have rank three and
+the common orientation has six equal singular values.
+
+\subhead{What the source would have to measure}
+Use the same normalized empty bra and the four-mode component of the
+projected paired state at one site. Preparing two family combinations
+also tests the sign. Normalizing separately after projection changes
+the experiment. A vacuum coefficient does not fix a scattering
+amplitude or determine whether the light levels are supplied in a
+topological cycle. The latter requires the sea and its transport.
+
+\pagehead{05}{CALCULATION}{An exact projector for the four fields}
+In raw wedge coordinates \(F_f\) is the complement of letter \(f\).
+The physical dual basis adds the sign \((-1)^{f-1}\).
+In gauge-slot order \(F,T_1,T_2,T_3\) form three invariant tensors \(J_r\).
+For each permutation \((i,j,k,l,y)\) of the five letters and
+\(f\in\{i,j,k,l\}\), insert \(T_{fy}\) into slot \(r\) of the ordered
+pair \(T_{ij},T_{kl}\). Add \((-1)^{f-1}\epsilon_{ijkly}/4\) to
+the corresponding entry, including the signs for sorting the
+antisymmetric pairs. One index must contract the dual and the five
+remaining indices contract an epsilon. These three tensors thus span
+the invariants. Antisymmetry on six indices gives \(\sum_r J_r=0\).
+
+Each tensor has 120 unit entries from the five choices of \(y\),
+four of \(f\) and six ordered pairings. Their Gram matrix is
+\(180I-60\mathbf1\mathbf1^t\) with \(\mathbf1=(1,1,1)^t\).
+The orthogonal singlet projector is \(\sum_r J_r J_r^\dagger/180\).
+
+\subhead{Finite contractions}
+Put \(B=(N(u),A_1,A_2,A_3)\) for this paragraph. Contract \(J_r\)
+with \(B_m(F,T_1)B_n(T_2,T_3)\), without conjugating either \(B\).
+The three \(4\times4\) answers are diagonal, with entries
+\[
+\begin{array}{c|rrrr}
+   &0&1&2&3\\\hline
+ J_1&24&0&0&0\\
+ J_2&-12&-6&-6&-6\\
+ J_3&-12&6&6&6
+\end{array}
+\]
+The signed sums in \code{families.py} use only Gaussian integers at
+the seeds \(X=(e_1,e_2,e_3)\), \(u=ie_1\) or \(e_4\). They suffice
+by \(SU(5)\) transitivity on three-frames. A real \(SO(3)\) rotation
+of the columns aligns the imaginary component of \(u\) along \(ie_1\)
+and rotates the \(A_i\) together. The residual \(SU(2)\) aligns the
+remaining component along \(e_4\). Negating \(e_4,e_5\) eliminates
+the cross term. The three equal entries of each row on the \(A_i\)
+are invariant under the real rotation.
+
+The ordered slots \(F_4,T_{24},T_{15},T_{34}\) evaluate the three
+\(J_r\) as \((-1,0,1)\). Exchanging \(T_{24}\) and \(T_{34}\) reverses
+this sign. The first contraction thus has diagonal
+\((-1/5,1/30,1/30,1/30)\). Inserting the polar matrix gives
+\[
+ -\delta_{ac}\delta_{bd}/45+
+ (2/135)\sum_i(L_i)_{ac}(L_i)_{bd}.
+\]
+Subtract the other Wick term with opposite gauge sign and \(c,d\)
+interchanged. The epsilon identity
+\(\sum_i(L_i)_{ac}(L_i)_{bd}=\delta_{ab}\delta_{cd}-\delta_{ad}\delta_{bc}\)
+gives the tensor on page 5.
+
+\pagehead{06}{WHAT THE GAP MISSES}{A rank change at fixed singular values}
+The Clifford pairing has a simple test in the sector of two
+conjugate fives. Its three skew \(F'F'\) blocks have entries
+proportional, with fixed basis signs, to
+\[
+  \epsilon_{abcde}\,u_c(x_j)_d(x_k)_e .
+\]
+Indeed the product of the five basis Clifford factors interchanges a
+four-form and its complement. Starting with that one-form, all three
+remaining multiplications must create an index to reach a four-form.
+Thus the three blocks span three independent directions when
+\(x_1,x_2,x_3,u\) are complex independent. Only one survives when
+\(u=i x_1\) and \(X\) is a complex orthonormal three-frame.
+
+\subhead{A degree-one test}
+Fix \(X=(e_1,e_2,e_3)\). Let \(z\) be a unit vector in the complex
+span of \(e_4,e_5\), and set \(u=\cos t\,z+i\sin t\,e_1\).
+The three singular values after flattening the skew blocks with
+their Frobenius norm are
+\[
+ \sqrt2\,(1,\cos t,\cos t),\qquad 0\le t\le\pi/2.
+\]
+At \(t=0\) the choices of \(z\) give the \(S^3\) fibre over a fixed
+complex three-frame. The base \(V_3(\C^5)\) is 4-connected by the
+successive sphere fibrations with spheres \(S^9,S^7,S^5\).
+Hence this fibre represents the generator of \(\pi_3(V_4(\C^5))\).
+The displayed path contracts it in the space of real four-frames
+while keeping all 48 on-site modes massive. Counting projected
+bilinears can therefore lose two directions with no corresponding
+loss of fermion masses.
+
+\subhead{An interaction test at the same optimal gap}
+For a second control partition the internal basis into quartets
+\[
+\begin{gathered}
+ (F_1,F_2,F_3,F_4),\quad (F_5,T_{23},T_{24},T_{25}),\\
+ (T_{12},T_{13},T_{14},T_{15}),\quad (s,T_{34},T_{35},T_{45}).
+\end{gathered}
+\]
+On each quartet take \(A_1=J\otimes I_2,\ A_2=\diag(1,-1)\otimes J\),
+\(A_3=-A_1A_2,\ J=i\sigma_2\). These satisfy \(W_f=I\).
+Average their common \(SU(5)\) congruence orbit. The polar diagonal
+is proportional to the identity at the seed, which has no \(FT\)
+entry. For the other blocks the only \(FT\) terms use \(F_5\) with
+\(T_{23},T_{24},T_{25}\). The signed contractions on page 6 all vanish,
+as checked in \code{families.py}. This orbit reproduces the optimal
+gap with zero singlet response in the four-field channel. The
+five-to-one result uses the Clifford choice.
+
+\pagehead{07}{KEEPING THE HOPPING}{A bound for a moving orientation}
+Hold the frame fixed in time and vary it across space. Use identity gauge links,
+the face-centred primed lattice and the hopping in
+\src{160}{Eqs.~(S144)--(S145)}. Change the pairing by using \(M(y)\)
+above at each primed site with a shared frame. This replaces the
+three separately interpolated orientations. Energies are in lattice
+units. The sensitive input consists of all \(R'\) modes \(v\) and
+the \(L'\) modes \(u_L\) at shortest reciprocal radius \(r\ge4\).
+
+\subhead{Reduction to a commutator}
+Write \(W/|W|=c_W I+2i s\), where \(s\) is the spin matrix of
+(S144), \(p^2=(1-c_W)/2,\ s^2=p^2(1-p^2)I\). Take
+\(\tau=s/p\), extended by the identity when \(p=0\), and \(z\)
+the radial cutoff rising from zero at 4 to one at 5. Rotate the
+hole spins and negate the hole output as in \src{162}{§S11F}.
+The skew-Hermitian pair block \(T\) has off-diagonal entries
+\(M,-M^\dagger\). Suppress spin identities. The output is
+\[
+ a_L=-s u_L+z p^2 v,\quad
+ a_R=z p^2 u_L+b_R v+Tv,\quad
+ b_R=s\left(1+\frac{(1-z^2)p^2}{1-p^2}\right)
+\]
+with \(b_R=s\) at \(z=1\). Its contraction \(zp\,a_L+\tau a_R\)
+is \(Bv=pv+\tau Tv\). Put \(D=-iT,\ V=p+i\tau\), so \(D\) is
+Hermitian, \(I\le D^2\le4I\) and \(V\) is unitary.
+Let \(\epsilon=\norm{[V^2,D]}\) and \(d=\norm v^2+\norm{Dv}^2\).
+
+Write \(a=(1+D)v,\ b=(D-1)v\). Then \(2Bv=Va-V^\dagger b\).
+The difference of the two \(D\)-expectations is
+\[
+ 4\norm{Dv}^2
+ \le\epsilon\min(\norm a^2,\norm b^2)
+      +2\norm D\,\norm{Bv}(\norm a+\norm b).
+\]
+To see this, compare \(Va,V^\dagger b\) using first \(VDV^\dagger\)
+and then \(V^\dagger DV\). The two operators differ by norm
+\(\epsilon\). Choose the smaller vector for the change of operator.
+Since \(\norm a^2+\norm b^2=2d\), it follows that
+\[
+ \frac{\norm{Bv}}{\sqrt d}\ge\frac{2-\epsilon}{4\norm D}.
+\]
+For \(\epsilon\le3/2\) the squared ratio is at least \(1/256\),
+exceeding \(0.0035\). This replaces the use of unitarity of \(T\)
+in the corresponding step of the original proof.
+
+\pagehead{08}{TWO SPATIAL TESTS}{A sufficient bound and an exact zero}
+Write \(w=Tv\). The remaining nonnegative squared output after
+subtracting \(\norm{Bv}^2\) bounds
+\(|s|^2|u_L+zw|^2/(1-z^2p^2)\) momentum by momentum, with the
+direct value \(|u_L+w|^2\) at \(z=p=1\). This is Cauchy--Schwarz
+for the positive matrix \(I-(zp,\tau)^\dagger(zp,\tau)\) on the
+outputs. The first entry after applying that matrix is
+\(-s(u_L+zw)\). Add \(0.0035\norm w^2\) and minimize over \(w\).
+On \(r\ge4\) the inverse coefficient is bounded by 400 using
+\src{162}{§S11F}, specifically
+\((1-z^2)/|s|^2+z^2(1/p^2+1/0.0035)\le400\).
+The term \(0.0035\norm v^2\) remains. Thus the original floor
+\(0.05\) holds in this sufficient regime.
+
+Since \(V^{\dagger\,2}=-W/|W|\), the polar bound for matrices of
+least singular value at least one, applied to \(W\) and its
+conjugate by \(e^{itD}\) and differentiated at zero, gives
+\(\epsilon\le\norm{[W,D]}\). In (S144) the twelve nearest steps \(d'\)
+are permutations of \((\pm1/2,\pm1/2,0)\), and their hopping matrices
+are \(I/6+\sigma\cdot d'/(2\sqrt3)\).
+Their matrix absolute values sum to \(\sqrt6 I\). The Pauli terms
+cancel in this sum. Cauchy--Schwarz with the square roots of those
+absolute values at the two ends of each bond therefore gives
+\[
+ \epsilon\le\sqrt6\max_{y\sim y'}\norm{T(y)-T(y')}.
+\]
+Here \(T\) acts trivially on the rotated spin. For example rotate
+all three complex columns by phase \(2\pi\sum_i y_i/n\) and take
+\(u=i x_1\). The three Clifford factors and two nonzero blocks per
+row give a difference at most \(12\sin(\pi/n)\). This suffices at
+\(n\ge64\) and includes a full turn.
+
+\subhead{Flip the frame instead}
+In FCC coordinates
+\[
+ y=y_0+n_1(1,-1,0)/2+n_2(0,1,-1)/2+j(1,1,0)/2
+\]
+take \(X(y)=(-1)^jX_0,\ u=i x_1\). Then \(M(y)=(-1)^jM_0\).
+At momentum \((k,k,k)\), \(W=\cos k+i\Sigma\sin k\) with
+\(\Sigma=(\sigma_1+\sigma_2+\sigma_3)/\sqrt3\).
+The partner momentum is shifted by \(-\pi(1,1,1)\).
+For \(|k-\pi/2|\le\pi/6\) both radii are below 4. In spin \(+1\)
+of \(\Sigma\), using a singular pair of \(M_0\) of value one, the
+two rotated right outputs have the exact null vector
+\[
+ \begin{pmatrix}\tan(k/2)&1\\-1&-\cot(k/2)\end{pmatrix}
+ \binom{\cos(k/2)}{-\sin(k/2)}=0 .
+\]
+The left output is zero since \(z=0\). For antiperiodic fermions
+at any multiple of four \(n\ge8\), take \(k=\pi/2+\pi/n\).
+The alternating choice is outside the smoothness bound.
+
+\pagehead{09}{FROZEN DISORDER}{Low singular modes in the fine-grid ensemble}
+Let the complex three-frames be independent at \emph{each primed
+site}, with uniform measure on \(V_3(\C^5)\), and let \(u=i x_1\).
+This choice deliberately removes the interpolation between coarse
+rotors. Write \(A_X\) for the Hermitian auxiliary matrix before
+the output rotation. Retain the sensitive block specified on page 8.
+We show that for every sufficiently small \(E>0\) the mean trace of
+\(\id_{[0,E]}(|A_X|)\) per primed site has thermodynamic lower limit
+at least
+\[
+             \exp[-C E^{-2}\log^2(1/E)] .
+\]
+This is a lower bound with an unspecified constant. The following
+construction uses the entire interval of exact zeros.
+
+\subhead{Localize a segment of the line}
+Use Fourier variables \(\xi,\eta,k\) dual to \(n_1,n_2,j\) on page 9.
+At \(\xi=\eta=0\) the physical momentum is \((k,k,k)\).
+Translate the hole momentum by \(-\pi\) in the \(j\)-dual variable.
+In position space this is multiplication by \((-1)^j\).
+Multiplying the two amplitudes on page 9 by \(e^{ik/2}\) gives the
+polynomials \((1+e^{ik})/2\) and \((1-e^{ik})/(2i)\).
+They have total squared norm one at each \(k\). Multiply both by
+the normalized filter
+\[
+ c_L\left(\frac{1+e^{i(k-\pi/2)}}{2}\right)^L,\qquad
+ c_L^{-2}=4^{-L}\binom{2L}{L}.
+\]
+It costs at most \(L+2\) longitudinal sites including the two
+polynomials. Its norm outside the zero interval is at most
+\(c_L\cos^L(\pi/12)\), with \(c_L=O(L^{1/4})\).
+
+In the transverse coordinates use the normalized first Dirichlet sine
+on \(1,\ldots,R\) in each direction. The discrete gradients have
+norm at most \(\pi/(R+1)\). The right input column
+\((zp^2,b_R)\) is smooth on the reciprocal torus. The radial transition
+ends before a zone face and \(b_R=s\) near \(p=1\).
+Thus the transverse error is \(O(R^{-1})\) by the Lipschitz bound
+in \(\xi,\eta\) and Parseval. The trial state has zero left input
+and remains in the sensitive sector. The estimate includes its left
+\emph{output}. Finite boxes give the same bound in the large-volume
+limit by Fourier sums for each fixed packet.
+
+\subhead{Count by spectral projection}
+A change of each column by at most \(\delta\) in the packet changes
+\(T\) there by at most \(6\delta\). Choose \(R\asymp E^{-1}\),
+\(L\asymp\log(1/E)\) and \(\delta\asymp E\) for residual below \(E/2\).
+Each ball around the required sign of the frame has probability at
+least \(c\delta^{21}\) by the real dimension of the Stiefel manifold.
+On the joint event, the packet has at least \(3/4\) of its weight
+below \(E\). Pack disjoint rectangles of \(R^2(L+2)\) sites. The
+trial states are orthogonal, so their projector expectations add
+as a lower bound on the trace. Taking the mean proves the claim,
+without an orthogonality assumption on the outputs.
+
+\pagehead{10}{TEMPORAL MOTION}{What does a reset cost?}
+Consider now functions \(\psi(X)\) of the rotors with values in the
+one-particle space. Resample rotor \(i\) independently to obtain \(X^i\),
+and let \(V_i\) transport a state during that change. For unitary
+\(V_i\) with the reverse change acting by its adjoint, use the forms
+\[
+ \mathcal K(\psi)=\frac{\rho}{2}\sum_i
+      \EE\norm{\psi(X^i)-V_i(X^i,X)\psi(X)}^2,\qquad
+ \mathcal E(\psi)=\EE\langle\psi(X),F(|A_X|)\psi(X)\rangle .
+\]
+Here \(\rho>0\) is a physical rate in lattice units.
+Take \(F\) bounded, continuous, nonnegative and strictly positive
+on positive arguments, for example
+\(F(t)=\Lambda |S_\gamma(t)|\) on the spectral interval with
+the smoothing of \src{160}{§S11D}. Use a separate comparison vacuum
+of energy zero. A lower bound \(b>0\) on \(\mathcal K+\mathcal E\)
+makes every normalized one-particle Euclidean autocorrelation at
+time \(s\) at most \(e^{-bs}\), by the spectral theorem.
+
+\subhead{An explicit benchmark without transport}
+For \(V_i=I\) the reset form dominates \(\rho\) times the squared
+distance from the constant functions by the product decomposition.
+For a constant spinor \(h\), the mean \(\EE\norm{A_X h}^2\) depends
+only on the one-site marginal of the pairing. In expanding the norm,
+the term quadratic in the pairing is a sum over sites, and the cross
+term is linear. Therefore this mean is unchanged by replacing the
+field by a \emph{single} uniform frame shared by every site. Every
+constant field satisfies the bound on page 9. Thus
+\(\EE\norm{A_X h}^2\ge0.05^2\norm h^2\).
+
+The free norm is at most 24 by the
+\old{moving-mirrors.md}{previous scalar estimates}, so
+\(\norm{A_X}\le26\). For the smooth plateau above,
+\(\lambda^2\le\gamma^2+26^2 F(|\lambda|)/\Lambda\).
+Consequently the restriction of \(\mathcal E\) to constant functions
+has lower bound \(c=\Lambda(0.05^2-0.04^2)/26^2\).
+If \(h=\EE\psi\), then
+\[
+ \sqrt c\,\norm h\le\sqrt{\mathcal E(\psi)}
+                       +\sqrt{\Lambda/\rho}\sqrt{\mathcal K(\psi)} .
+\]
+Using \(\norm\psi^2=\norm h^2+\norm{\psi-h}^2\) in the product Hilbert
+space gives \(b=c\rho/(\rho+\Lambda+c)\).
+The earlier parity argument is stronger in its own one-family model.
+This elementary estimate works with the mixed-family matrix.
+
+\aside{A configuration-dependent transport can carry a nonconstant
+spinor at zero reset cost. The next argument avoids assuming any
+lower bound on that cost in a fixed basis.}
+
+\pagehead{11}{A LOCAL TRANSPORT RESULT}{One gapped pattern is sufficient}
+Here is a sufficient condition for a uniform bound when \(V_i\) is
+allowed to move the excitation. We give it for three dimensions,
+periodic boxes and product rotors, with a bounded density of rotors
+and a fixed finite number of internal modes per site.
+
+\textbf{Proposition.} Assume the following conditions with constants
+independent of the volume.
+\begin{enumerate}
+\item On the physical input space \(\norm{D_X v}=\norm{A_X v}\),
+where \(D_X=D_{\rm free}+T_X\) is defined on a full spatial lattice.
+The fixed part has a translation envelope with summable first
+moment. The bounded term \(T_X\) acts sitewise. There is a reference
+\(D_0\) with the same hopping and \(\norm{D_0 v}\ge\mu\norm v\)
+on the entire extended input space.
+\item In every cube of side \(R\), resampling the rotors there and
+in a fixed collar independently of \(X\) can make \(T\) uniformly
+within \(\mu/2\) of its reference throughout the cube. For each
+fixed large \(R\) this event depends only on the fresh values and has
+probability at least \(p_R>0\), uniformly in the centre and box size.
+\item For these replacements fix an ordering independent of the sampled fields such that the product
+\(U_z\) of the unitary transports about centre \(z\) has a common
+spatial envelope with summable first moment. That is,
+\(\norm{(U_z)_{xy}}\le k(x-y)\), with a single \(k\) independent of
+the sample, the centre and \(R\). On tori use periodized envelopes.
+\end{enumerate}
+Then \(\mathcal K+\mathcal E\ge b I\) for some \(b>0\) in all
+sufficiently large boxes. The assertion is at fixed positive reset
+rate. The constant may be very small.
+
+\subhead{Why the extended space is needed}
+The retained left momenta have a sharp boundary at \(r=4\), so a
+spatial window can leave that subspace. Extend the rotated output
+map on page 8 to all left momenta by using \(-s\) there throughout
+and appending a third output \(f_{3,4}(r) u_L\). Here the smooth
+cutoff is one below 3 and vanishes at and above 4. The extra output
+vanishes on the retained input space. The extended map is smooth
+in momentum apart from its site-local pairing.
+
+For a constant frame the right input is controlled by the combination
+on page 8, since \(T\) commutes with the spin symbols. Its squared
+norm is at least \(\norm v^2\). The left input alone has coefficient
+\(|s|^2+z^2p^4+f_{3,4}^2>0\) at all momenta, by the zero set in
+\src{160}{(S144)}. Compactness gives a volume-independent full-space
+minimum. A small cap of independent fine-site frames realizes the
+second condition.
+
+\pagehead{12}{PROOF}{Replace a cube and transport the state}
+For each centre \(z\) choose a real cutoff \(\chi_z\) supported in the
+cube of side \(R\), equal to one on the middle half, with Lipschitz
+constant \(C/R\). Sum over every lattice translate. Then
+\[
+  cR^3\norm v^2\le\sum_z\norm{\chi_z v}^2\le CR^3\norm v^2.
+\]
+Let \(Y_z\) be the field after the prescribed replacements and \(G_z\)
+the good event. By independent thinning if needed we can use events
+of exactly the same probability \(p_R\) at every centre. Write
+\(\Psi=\psi(X)\). All norms below that include a sum in \(z\) also
+include expectation over the old and fresh fields.
+
+\subhead{First transport the original state}
+On the good event the lower bound on \(D_0\) gives
+\[
+ \norm{\chi_z D_{Y_z} U_z\Psi}
+ \ge \tfrac\mu2\norm{\chi_z\Psi}
+  -\tfrac\mu2\norm{[\chi_z,U_z]\Psi}
+  -\norm{[\chi_z,D_{\rm free}]U_z\Psi}.
+\]
+This follows by applying \(D_0\) to \(\chi_z U_z\Psi\), then using
+unitarity to commute the cutoff through \(U_z\).
+For a displacement \(d\), the \(\ell^2\) norm in \(z\) of
+\(\chi_z(x+d)-\chi_z(x)\) is at most \(CR^{3/2}|d|/R\).
+Expand each commutator by displacements. In the last term also expand
+\(U_z\) into its second displacement. The triangle inequality and
+the common positive envelopes bound the summed root mean square of
+the two errors, restricted to \(G_z\), by
+\(C\sqrt{p_R}R^{3/2}\norm\psi/R\).
+The factor \(\sqrt{p_R}\) is essential. After bounding each kernel
+pointwise, the remaining spinor is a function only of \(X\), hence
+independent of \(G_z\). Choosing \(R\) sufficiently large gives
+\[
+ \left(\sum_z\EE\,\id_{G_z}
+       \norm{\chi_z D_{Y_z} U_z\Psi}^2\right)^{1/2}
+ \ge c_0\sqrt{p_R}R^{3/2}\norm\psi.
+\]
+
+\subhead{Then compare with the wavefunction at the fresh field}
+Telescope \(\psi(Y_z)-U_z\Psi\) along the replacement path. Each
+intermediate configuration has product law. Take a fixed ordering,
+independent of the fields. There are \(O(R^3)\) moves and each
+site appears in \(O(R^3)\) windows. Cauchy--Schwarz and unitarity
+therefore give
+\[
+ \sum_z\EE\norm{\psi(Y_z)-U_z\Psi}^2
+       \le C R^6\,\mathcal K(\psi)/\rho .
+\]
+This estimate drops the event only for the path error. The original
+and final states lie in the stipulated input space. The extended map
+makes the intermediate commutator estimates meaningful there.
+
+\pagehead{13}{PROOF}{Why the bound survives increasing volume}
+The law of \(Y_z\) is the original product law. The summed norm of
+\(\chi_z D_{Y_z}\psi(Y_z)\) is therefore at most
+\(C R^{3/2}(\EE\norm{A_X\psi(X)}^2)^{1/2}\).
+Combining the two estimates on page 13 and dividing by \(R^{3/2}\)
+gives
+\[
+ c_0\sqrt{p_R}\norm\psi
+  \le C_1\big(\EE\norm{A_X\psi(X)}^2\big)^{1/2}
+       +C_2 R^{3/2}\sqrt{\mathcal K(\psi)/\rho}.
+\]
+The bound is positive because \(R\) can now be fixed. In particular
+\(\mathcal K+\EE\norm{A_X\psi(X)}^2\ge b_0\norm\psi^2\)
+for some \(b_0>0\). On the common bounded spectral interval choose
+a finite \(C_F\) such that \(t^2\le b_0/2+C_F F(t)\). This proves
+the proposition with \(b=b_0/(2\max(1,C_F))\).
+No estimate on the chance of a bad field was used.
+
+\subhead{A sufficient hypothesis on individual moves}
+Suppose each transport, apart from a scalar phase, is \(I+B_i\)
+with
+\[
+ \norm{(B_i)_{xy}}\le C_s w(x-i)w(y-i),\qquad
+                   w(x)=(1+|x|)^{-s},\quad s>4 .
+\]
+Colour the update centres in a fixed number of classes such that in
+each class they are at least \(l\) apart. A bounded-degree graph
+colouring suffices, including across a periodic seam. Update one
+class at a time. In the expansion of a product within a class, a
+term of length \(j\) has envelope
+\[
+ C_s^j w(x-i_1)\,
+      \prod_{a=1}^{j-1}(w*w)(i_a-i_{a+1})\,w(i_j-y).
+\]
+Here convolution is on the site lattice. Bound the series by summing
+over all centres with consecutive separations at least \(l\), a
+positive translation envelope common to all windows. The weighted
+\(\ell^1\) norm with weight \(1+|x|\) is submultiplicative.
+The tail of \(C_s(w*w)\) past \(l\) has weighted norm below
+\(1/2\) for sufficiently large fixed \(l\). Thus the series has a
+finite weighted norm. Compose the finitely many classes. Scalar
+phases do not affect the envelope.
+
+\aside{This ordering is a device for comparing values of the wavefunction.
+It assumes neither commutation nor path independence of the transports.
+For periodized kernels the tail estimate uses shortest distance, bounded
+by the corresponding infinite-lattice tail after periodization.}
+
+\pagehead{14}{APPLICATION}{Which transports meet the condition?}
+Use the one-body version of \src{161}{Eq.~(S148)}. Let \(A\)
+be the Hermitian matrix on the full primed space along a move,
+let \(P=(1-S_\gamma(A))/2\), and evolve
+\[
+ \dot V=[\dot P,P]V,\qquad V(0)=I.
+\]
+The generator is skew-Hermitian even where \(P\) fails to be a
+projector. The hopping has spatial moments of every order. A move
+along a bounded-length path of a single frame changes \(A\) only
+at that site. The following argument also works when a move changes
+a fixed neighbourhood with uniformly bounded total variation.
+
+\subhead{Locality at fixed smoothing width}
+For any 1-Lipschitz distance function \(d\), all iterated commutators
+of \(A\) with multiplication by \(d\) are uniformly bounded. Each
+commutator inserts one coordinate difference into the hopping.
+By Duhamel's formula the corresponding bounds on \(e^{itA}\)
+grow at most polynomially in \(|t|\) at every fixed order.
+Extend the smooth sign from the common spectral interval to a smooth
+compactly supported function. Fourier integration then gives the
+same moment bounds for \(P\). Differentiating inserts \(\dot A\)
+between two propagators. With \(d\) the distance from the moved site,
+local support gives
+\[
+ \norm{(1+d)^k \dot P (1+d)^k}\le C_k\norm{\dot A}
+\]
+by commuting the weights inward to \(\dot A\). This estimate passes
+to \([\dot P,P]\). Integrating the unitary evolution gives a left
+weight bound on \(V-I\). Reversing the move gives a right one.
+Taking their geometric mean at order \(2k\) gives the product
+envelope on page 14. Constants can deteriorate when \(\gamma\to0\).
+
+\subhead{The coarser one-family experiment}
+The \old{moving-mirrors.md}{two-step tetrahedral test} also has a
+positive-probability reference pattern. Near coincidence alone need
+not control the nearest affine pole. Instead, label the corners by
+their eight coordinate parities. For a fixed unit \(u\) choose eight
+orthonormal vectors \(e_j\) in its real orthogonal complement and
+give label \(j\) orientation \(\cos\alpha\,u+\sin\alpha\,e_j\).
+On every cube the labels are distinct. Every subset has a well-defined
+affine pole within angle \(\alpha\) of \(u\). For sufficiently small
+fixed \(\alpha>0\), continuity on these finitely many independent
+lists gives open neighbourhoods realizing the required event.
+Use a one-cell collar. A prescribed shortest arc of each affected
+fine-site output between old and new values gives bounded path length,
+also for the two-step rule. This last interpolation is an explicit
+choice of reset dynamics.
+
+\pagehead{15}{LIMITS AND NEXT TEST}{What remains of the many-body question?}
+There are two distinct conclusions in the same model with independent
+fine-site frames. Freezing the frame distribution puts weight below
+every positive resolution in the auxiliary singular spectrum.
+Giving local resets a positive rate gives a strictly positive lower
+bound for the specified one-particle energy. The argument permits
+spatially localized unitary transport, including the smoothed one-body
+evolution above, and arbitrary scalar phases. It controls
+\[
+ \langle j,e^{-s(\mathcal K+\mathcal E)}j\rangle\le e^{-bs}
+\]
+for a unit source in that space, interpreting the forms by their
+associated operators. The constant obtained from replacement of a
+whole region can be far smaller than a usable lattice energy.
+It is uniform in volume at fixed parameters. Sending the rate to
+zero, shrinking the smoothing interval or changing the measure with
+the cutoff requires new estimates.
+
+\subhead{Why the actual sea matters}
+In the one-body exercise the state space already contains a specified
+excitation and the zero of energy belongs to a separate comparison
+vacuum. The time evolution in \src{161}{Eqs.~(S148)--(S150)} acts
+on a paired sea. At identity links the low left momenta decouple,
+so the sensitivity block is invariant under the one-body generator.
+For a path crossing the smoothing interval, the generator need not
+carry a negative-energy subspace exactly to its successor. A
+many-body transport can mix quasiparticle numbers. It may also shift
+the vacuum energy or the effective rotor measure. The bound proved
+here cannot simply be subtracted from the many-body ground energy.
+
+For comparison, take a number-conserving Fock lift with energy
+\(\dd\Gamma(F(|A_X|))\), ordinary second quantization of each
+\(V_i\) and a zero-energy empty vacuum. In a sector with \(k\ge1\)
+particles keep only the energy of the first factor in the tensor
+product. The proof still applies. The other factors have unitary
+transport of norm one and commute with the first spatial cutoff.
+In the third hypothesis use the entire product on the other factors, whose norm is one. Restrict the form to the antisymmetric subspace at the end. This gives a
+uniform bound in every nonempty sector of this particular lift.
+
+\subhead{A measurement that would change the conclusion}
+For the actual reset, resolve the component of a transported single
+excitation outside the instantaneous one-excitation subspace, along
+with the phase and energy relative to the transported vacuum.
+The region-replacement bound would be useful there if those errors
+are smaller than its lower margin after summing the moves in a region.
+Measuring the minimum of the frozen singular spectrum alone cannot
+supply this comparison.
+
+\aside{\src{1}{Primary paper and supplement} \(\cdot\)
+\old{moving-mirrors.md}{Fixed-basis comparison} \(\cdot\)
+\href{https://github.com/arivero/chatpublic/issues/18}{Open question}
+\(\cdot\) \code{families.py} \(\cdot\) \code{spatial.py}.}
+\end{document}

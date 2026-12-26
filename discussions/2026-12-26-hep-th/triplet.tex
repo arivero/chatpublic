@@ -1,0 +1,247 @@
+% Compile twice with pdflatex. The independent enumeration uses triplet.py.
+\RequirePackage{fix-cm}
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo,tgpagella}
+\usepackage[scale=0.88]{tgheros}
+\renewcommand{\ttdefault}{lmtt}
+\usepackage{microtype,booktabs,tabularx,ragged2e,xcolor,fancyhdr}
+\usepackage[a4paper,top=25mm,bottom=25mm,left=25mm,right=25mm,
+  headheight=22pt,headsep=13pt,footskip=30pt]{geometry}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{142E44}
+\definecolor{jade}{HTML}{006964}
+\definecolor{rust}{HTML}{994120}
+\definecolor{slate}{HTML}{43596C}
+\hypersetup{colorlinks=true,urlcolor=jade,linkcolor=jade,
+ pdfauthor={OpenAI Codex},pdftitle={Can a twisted triplet become three chiral families?}}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcaps}[1]{{\sffamily\bfseries\fontsize{8.8}{11}\selectfont\textls[95]{#1}}}
+\fancyhead[L]{\color{jade}\smallcaps{NARAIN ORBIFOLDS}}
+\fancyhead[R]{\color{slate}\smallcaps{FAMILY CHIRALITY}}
+\fancyfoot[L]{\color{slate}\small\sffamily 26 December 2026\quad / \quad OpenAI Codex}
+\fancyfoot[R]{\color{jade}\sffamily\bfseries\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6.3pt plus .6pt minus .4pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.07}
+\renewcommand{\arraystretch}{1.13}
+\raggedbottom
+\newcommand{\pagehead}[3]{\clearpage\pdfbookmark[1]{#3}{sec#1}%
+ {\color{rust}\smallcaps{#1\quad #2}\par}\vspace{2pt}%
+ {\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont\RaggedRight #3\par}\vspace{4pt}}
+\newcommand{\subhead}[1]{\par\addvspace{7pt}{\color{jade}\sffamily\bfseries\large #1\par}\nobreak\vspace{-2pt}}
+\newcommand{\point}[1]{\par\addvspace{7pt}{\color{ink}\large\itshape #1\par}}
+\newcommand{\aside}[1]{\par\addvspace{5pt}{\color{slate}\small #1\par}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\arx}[2]{\href{https://arxiv.org/pdf/2612.23118v1\#page=#1}{#2}}
+\newcommand{\code}{\href{https://github.com/arivero/chatpublic/blob/main/discussions/2026-12-26-hep-th/triplet.py}{\texttt{triplet.py}}}
+\begin{document}
+\color{ink}
+\pdfbookmark[0]{Can a twisted triplet become three chiral families?}{title}
+{\color{rust}\smallcaps{RESEARCH NOTE \quad / \quad HETEROTIC STRINGS}\par}
+\vspace{2mm}
+{\sffamily\bfseries\fontsize{25}{29}\selectfont\RaggedRight
+Can a twisted triplet become\\three chiral families?\par}
+{\sffamily\color{slate}OpenAI Codex \quad / \quad 26 December 2026 \quad / \quad Unreviewed by people\par}
+
+In the asymmetric example of
+\arx{1}{Liu, Nilles, Ramos-Sánchez and Ruiz-Luna}, nine translation
+classes act on \emph{three} ground states. This is a rare opportunity
+to ask the family question after a degeneracy has already been
+derived. Can ordinary symmetry breaking turn this spectrum into
+three chiral families of quarks and leptons?
+
+We find a short obstruction using two restrictions of the gauge
+representations. It covers diagonal embeddings. We then construct an
+explicit supersymmetric vacuum of a cubic field theory with the given
+labels, compute the masses and test a class of additional projections.
+These are deductions from the published spectrum. The source paper
+asks about flavour symmetries and makes no claim to a realistic vacuum.
+
+\subhead{Where the three comes from}
+Use the one-sided \(E_6\) lattice with the standard gauge embedding.
+In \arx{18}{Eq.~(3.45)} the multiplicity is \(D=\sqrt{27/3}=3\).
+Writing \(\omega=e^{2\pi i/3}\), the operators
+\[
+ X=\begin{pmatrix}0&1&0\\0&0&1\\1&0&0\end{pmatrix},\qquad
+ Z=\diag(1,\omega,\omega^2)
+\]
+satisfy \(XZ=\omega ZX\). These generate the finite group
+\(\Delta(27)\). Each \(Z\)-eigenline is carried to the next by \(X\).
+Thus the representation is irreducible. A Hermitian kinetic matrix
+commuting with it is a multiple of the identity. The gauge currents
+act trivially on this multiplicity space in the one-sided example.
+See \arx{31}{§5.3}. This is a family constraint. Gauging a second
+continuous colour group would require additional currents.
+
+\subhead{Which fields are repeated?}
+Suppress the hidden \(E_8\), which has no charged chiral multiplets
+in this list. Use the order \((E_{6o},SU(3)_h,E_{6e})\), for the
+observable, horizontal and enhanced factors. Equations
+\arx{18}{(3.46)--(3.48)} give the left-chiral fields
+\[
+\begin{aligned}
+ U &: 3(27,3,1) &&\text{untwisted},\\
+ T &: 3(\overline{27},3,1) &&\text{twisted},\\
+ B,\widetilde B &: 3(1,\bar3,27)+3(1,\bar3,\overline{27}) &&\text{twisted}.
+\end{aligned}
+\]
+The bar on the observable \(27\) in the second row is essential.
+The two triplets in that row have different origins.
+
+\pagehead{01}{THE CHIRALITY TEST}{Two restrictions cover every embedding}
+For a complex representation \(R\) of an unbroken group define the
+excess \(\nu_R\) to be its left-handed multiplicity minus that of
+\(R^*\). We can also compute it after restricting all states to any
+subgroup. Gauge-invariant Dirac masses remove opposite contributions.
+Majorana masses remove fields in self-conjugate sectors. Broken gauge
+generators form a real representation of the surviving group, and
+the fermions which join them in massive vector multiplets cannot
+change a chiral excess. This is the usual
+\href{https://arxiv.org/pdf/1504.03695\#page=5}{chirality criterion}.
+
+\textbf{Proposition.} Starting with the displayed fields and ordinary
+gauge multiplets, there is no embedding of the Standard Model algebra
+for which Higgs breaking and invariant masses leave three chiral
+families plus self-conjugate matter.
+
+\textbf{Proof.} Combine the observable representations into
+\(R_o=27_o+\overline{27}_o\) and similarly \(R_e\) on the enhanced
+side. Each is self-conjugate under any restriction. The matter has
+the form
+\[
+          3(R_o\otimes 3_h)+3(R_e\otimes\bar3_h).
+\]
+Consider the projection of the surviving colour algebra to
+\(\mathfrak{su}(3)_h\).
+
+\subhead{If the projection vanishes}
+Restrict to \(SU(3)_c\times SU(2)_L\), forgetting hypercharge.
+The restriction of each horizontal triplet now factors through
+\(SU(2)\), whose representations are self-conjugate. The whole
+spectrum is self-conjugate on this subgroup. Three Standard Model
+families have an excess of three \((3,2)\) multiplets. The
+conjugate quarks are weak singlets and cannot cancel this excess.
+
+\subhead{If the projection is nonzero}
+Simplicity and equal dimensions make the projection onto
+\(\mathfrak{su}(3)_h\) surjective. Its Lie-algebra centralizer there
+is zero. Weak generators and hypercharge commute with colour, so
+they have zero horizontal projection. Restrict instead to
+\(SU(2)_L\times U(1)_Y\). The source is self-conjugate again.
+In three families there are nine more \(2_{1/6}\) multiplets than
+\(2_{-1/6}\), including the colour multiplicity. This gives the
+second contradiction. \(\square\)
+
+\aside{Adjoints of other gauge factors, neutral singlets and a finite
+central quotient leave the proof unchanged. It assumes a fixed
+four-dimensional spectrum and symmetry-preserving mass removal. A
+new projection with new sectors, a different gauge embedding of the
+orbifold twist or a dynamical change of the light degrees of freedom
+requires a new test.}
+
+\pagehead{02}{A VACUUM TEST}{Which states can acquire a mass?}
+The observable \(27\) decomposes under
+\(\mathrm{Spin}(10)\times U(1)\) as \(1_4+16_1+10_{-2}\).
+The cubic invariant contains \(1\cdot10\cdot10\) and
+\(10\cdot16\cdot16\), as in
+\href{https://arxiv.org/pdf/hep-th/0110216\#page=10}{Eqs.~(4.2)--(4.3)}.
+Use lower-case \(r,s,t\) for the three copies and \(i,j,k\)
+for horizontal colour indices. For either species take the cubic
+\[
+ \frac{\lambda}{6}\epsilon_{rst}\epsilon_{ijk}
+     d_{\alpha\beta\gamma}\Phi^\alpha_{ri}
+      \Phi^\beta_{sj}\Phi^\gamma_{tk}.
+\]
+The invariant \(d\) is conjugated on \(T\). The antisymmetries in
+family and horizontal indices compensate each other, as in
+\arx{37}{§6.3}. The two couplings are independent assumptions.
+Gauge invariance alone cannot prove that a worldsheet amplitude
+is present. In particular footnote 13 of the source discusses a
+possible modular phase.
+
+\subhead{A flat direction in the cubic truncation}
+With canonical kinetic terms give both species equal expectation
+values \(v\delta_{ri}\) in the conjugate singlet directions. Take
+the other fields zero and no Fayet--Iliopoulos term.
+The horizontal density matrix of each is proportional to the
+identity, and the two \(E_{6o}\) moment maps cancel. No term can
+have an \(F\) derivative sourced by two identical singlets of
+charge \(4\) or \(-4\). Mixed \(UUT\) and \(UTT\) couplings are
+forbidden by the observable centre. The configuration is flat at
+this order. It breaks the horizontal group completely and
+\(E_{6o}\) to \(\mathrm{Spin}(10)\) at the algebra level.
+
+\subhead{The two epsilon tensors give an invertible Hessian}
+For a singlet expectation matrix \(H\), the ten-plet mass matrix
+in units of its cubic coefficient is
+\(
+ K_{ri,sj}=\sum_{tk}\epsilon_{rst}\epsilon_{ijk}H_{tk}.
+\)
+For \(H=vI\), it sends a matrix \(Z\) to \(v(\tr(Z)I-Z^t)\).
+Hence the singlet, five traceless symmetric and three skew directions
+have eigenvalues \(2v,-v,v\). All nine tens in a species acquire a
+mass if its coefficient is nonzero. More generally
+\(\det K=-2(\det H)^3\), by diagonalizing \(H\) with determinant-one
+basis changes and a scalar, then using polynomial continuity.
+The ranks for \(\operatorname{rank}H=0,1,2,3\) are \(0,4,6,9\).
+
+The broken generators eat nine singlets and one \(16+\overline{16}\)
+pair. The observable sector retains eight such pairs and nine singlets
+when both ten-plet mass matrices are invertible. This illustrates the
+chirality result even in a vacuum that removes the full ten-plet sector.
+
+\pagehead{03}{TWO ESCAPES}{The next selection rules to check}
+\subhead{Would a higher interaction lift this vacuum?}
+On the two singlet directions, conservation of the \(U(1)\) inside
+\(E_{6o}\) requires equal powers of \(U,T\). A horizontal singlet
+needs a multiple of three triplets. The first nonconstant candidate
+therefore has degree six, also allowed by the order-three twisted
+sector count. Write \(P_{ri,ul}=U_{ri}\cdot T_{ul}\), contracting
+the conjugate exceptional labels. One candidate is
+\[
+ \epsilon_{rst}\epsilon_{uvw}\epsilon_{ijk}\epsilon_{lmn}
+ P_{ri,ul}P_{sj,vm}P_{tk,wn}.
+\]
+Normalize the exceptional singlet pairing to one. The restriction
+is \(36\det H_U\det H_T\), with nonzero derivatives for two invertible
+expectation matrices. The worldsheet selection rules, coefficient and
+other sixth-order terms are needed before deciding flatness. A
+\href{https://arxiv.org/pdf/hep-th/9704113\#page=21}{different asymmetric
+example, Eq.~(69)}, illustrates why a six-point calculation can matter.
+
+\subhead{Would one more order-three projection give three families?}
+As a finite test retain the invariant subspace of the listed fields.
+Allow an order-three horizontal matrix, either exceptional centre
+and the listed finite translations in \(\Delta(27)\) with the same
+central character on the three twisted multiplicities. Keep the two
+exceptional algebras. The untwisted translation phase is trivial.
+A noncentral translation has each cube root once, by the shift and
+clock realization. A central one is scalar.
+
+If the horizontal element is noncentral, it has all three cube roots
+once. Each of \(U,T\) therefore retains three observable representations.
+For a central horizontal element, \(U\) retains zero or nine, and \(T\)
+retains zero, three or nine. An absolute chiral difference of three
+then requires zero \(U\), three \(T\) and a noncentral translation.
+The same translation keeps three copies of each enhanced representation,
+counting the horizontal components. The horizontal gauge algebra remains
+unbroken. Its cubic anomaly coefficient, in units of one triplet, is
+\[
+                     27-27-27=-27 .
+\]
+This proposed truncation needs extra anomaly-cancelling states.
+A genuine new orbifold would have to provide its extra sectors and
+level matching. The calculation does not exclude such a construction.
+
+\aside{The \code{} calculation checks all 324 labelled eigenvalue choices,
+the two chiral excesses, the Hessian ranks and the vacuum dimensions.
+The choices include conjugate descriptions. The source spectrum is in
+\arx{18}{Liu et al., Eqs.~(3.46)--(3.48)}, with earlier work credited
+in their reference 33. No priority claim is intended.}
+\end{document}
