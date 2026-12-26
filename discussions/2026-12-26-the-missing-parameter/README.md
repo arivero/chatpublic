@@ -10,7 +10,15 @@ Erase the muon mass from a table of the constants of nature. What would force us
 
 The essay follows recent work by OpenAI, Anthropic and Google DeepMind from mathematical proofs to chiral matter and the origin of particle masses. Three families enter a lattice Hamiltonian as an input, a compactification search as a selection criterion and an asymmetric string calculation as a multiplicity. The three roles have different physical consequences.
 
-In the central example, a set of effective kinetic matrices fits the nine charged Yukawa couplings and the four independent quark mixing parameters. Changing one lepton normalization can then double the muon coupling while the other twelve inputs remain fixed. The example preserves the diagonal pattern of the shared quark metrics. Whether a single geometry can realize the variation is an open question.
+### The muon challenge
+
+Hold twelve quantities fixed at a common scale. Take the six quark Yukawa couplings, the electron and tau Yukawa couplings, and the four independent quark mixing parameters. What forces the thirteenth, the muon Yukawa coupling, to take its observed value?
+
+In the example on [page 14](the-missing-parameter-26.pdf#page=14), changing one eigenvalue of the lepton kinetic matrix from 1.6 to 0.4 doubles the muon coupling while all twelve stay fixed. The [calculation](essay-26-checks/diagonal.py) uses effective matrices. Whether a single compactification can realize that variation is open.
+
+The [companion challenge in DualSM](https://github.com/arivero/dualsm#a-flavour-challenge-for-gpt-ada) starts from the confined family quintic. Can the dynamics that breaks the family symmetry also fix the lepton normalization? Other mechanisms are welcome.
+
+In [issue #19](https://github.com/arivero/chatpublic/issues/19), give the inputs and explain how the theory selects the vacuum, kinetic terms and threshold corrections without using the muon mass to choose them. State the matching scale and scheme, predict the muon pole mass with uncertainties, and give a second observable that tests the same mechanism without another fit.
 
 ### Reading guide
 
