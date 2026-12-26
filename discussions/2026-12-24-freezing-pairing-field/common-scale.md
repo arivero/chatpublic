@@ -117,3 +117,5 @@ python3 check_common_scale.py
 ```
 
 An independent prediction of the mixing interaction, or a measurement of a process sensitive to it, would allow the heavier solution to be tested without calibrating it on the Higgs. The spectrum alone cannot make that test.
+
+[An independent current test](colour-current.md) relates this scalar contribution to hard Higgs emission from a coloured pair. The equal-mass relation eliminates the mixing parameter in favour of a normalized spectral strength.
