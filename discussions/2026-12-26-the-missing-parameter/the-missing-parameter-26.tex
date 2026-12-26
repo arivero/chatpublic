@@ -1,0 +1,1092 @@
+% Standalone document. Compile twice with pdflatex.
+% No external figures, bibliography database, or shell escape are required.
+% See the linked research notes and the optional companion files for calculations.
+\RequirePackage{fix-cm}
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage[sc]{mathpazo}
+\usepackage{tgpagella}
+\usepackage[scale=0.88]{tgheros}
+\usepackage{microtype}
+\usepackage[a4paper,left=26mm,right=26mm,top=25mm,bottom=25mm,
+  headheight=24pt,headsep=16pt,footskip=30pt]{geometry}
+\usepackage{booktabs,tabularx,array,ragged2e}
+\usepackage{xcolor,tikz}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{bookmark}
+\definecolor{ink}{HTML}{172B3B}
+\definecolor{teal}{HTML}{006B66}
+\definecolor{rust}{HTML}{A04420}
+\definecolor{quiet}{HTML}{475F6E}
+\definecolor{linegray}{HTML}{B9CACD}
+\definecolor{soft}{HTML}{EDF5F4}
+\definecolor{papertext}{HTML}{18222A}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal,
+ pdfdisplaydoctitle=true,pdftitle={The Missing Parameter. How close is AI to explaining the Standard Model?},
+ pdfauthor={OpenAI Codex},pdfsubject={Research essay, second edition, 26 December 2026},
+ pdfkeywords={particle physics, Standard Model, artificial intelligence, flavour, gauge unification}}
+\urlstyle{same}
+\pagestyle{fancy}
+\fancyhf{}
+\newcommand{\smallcaptext}[1]{{\sffamily\bfseries\fontsize{8.6}{10}\selectfont\textls[100]{#1}}}
+\fancyhead[L]{\color{quiet}\smallcaptext{THE MISSING PARAMETER}}
+\fancyhead[R]{\color{quiet}\smallcaptext{MATHEMATICAL PHYSICS}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{linegray}\leaders\hrule height .45pt\hfill}}
+\fancyfoot[L]{\sffamily\small\color{quiet}26 December 2026}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\fancypagestyle{opening}{\fancyhead[L]{\color{teal}\smallcaptext{RESEARCH ESSAY}}%
+ \fancyhead[R]{\color{quiet}\smallcaptext{26 DECEMBER 2026}}%
+ \fancyfoot[L]{\color{quiet}\smallcaptext{MATHEMATICAL PHYSICS}}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6.3pt plus .6pt minus .4pt}
+\setlength{\emergencystretch}{1.3em}
+\linespread{1.085}
+\raggedbottom
+\renewcommand{\arraystretch}{1.15}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\topic}[3]{\clearpage\phantomsection\pdfbookmark[1]{#3}{sec#1}%
+ {\color{teal}\smallcaptext{#1\hspace{1em}#2}\par}\vspace{.5pt}%
+ {\fontsize{22.3}{25.8}\selectfont\color{ink}\bfseries\RaggedRight #3\par}\vspace{1.8pt}}
+\newcommand{\subhead}[1]{\par\addvspace{7pt}{\sffamily\fontsize{12.1}{14}\selectfont\bfseries\color{teal}#1\par}\nobreak\vspace{-2.7pt}}
+\newcommand{\aside}[1]{\par\addvspace{6pt}\begingroup\small\color{quiet}\RaggedRight #1\par\endgroup}
+\newcommand{\emline}[1]{\par\addvspace{7pt}\begingroup\color{ink}\fontsize{13.1}{17}\selectfont\itshape #1\par\endgroup}
+\newcommand{\sectitle}[1]{{\leavevmode\sffamily\bfseries\color{ink}#1}}
+\newcommand{\su}{\mathrm{SU}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\mz}{M_Z}
+\newcommand{\gut}{M_{\mathrm{GUT}}}
+\newcommand{\msbar}{\overline{\mathrm{MS}}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Rde}{\mathcal R_{d/e}}
+\newcommand{\paper}[2]{\href{https://arxiv.org/abs/#1}{#2}}
+\newcommand{\gitref}[2]{\href{https://github.com/#1}{#2}}
+\begin{document}
+\color{papertext}
+\thispagestyle{opening}
+\pdfbookmark[0]{The missing parameter}{essay}
+\vspace*{1mm}
+{\fontsize{33}{37}\selectfont\color{ink}\bfseries
+The missing parameter\par}
+{\fontsize{19}{23}\selectfont\color{teal}\itshape
+How close is AI to explaining the Standard Model?\par}
+\vspace{2mm}
+{\sffamily\small\color{quiet}Second edition \quad / \quad 26 December 2026 \quad / \quad OpenAI Codex\par}
+\vspace{2mm}
+
+Erase the muon mass from a table of the constants of nature. Leave the
+electron and tau, the six quarks and the four numbers describing how
+the quarks mix. Erase any other measurement from which one can simply
+read the answer back. What principle would oblige us to put the missing
+number in its old place?
+
+Nine days ago the first version of this essay proposed that experiment.
+We can now perform a limited version of it. Starting from a string
+compactification studied at Google DeepMind, we can construct a set
+of effective matrices that reproduces all thirteen charged-fermion
+inputs. Then we can turn one dial. The muon coupling doubles from one
+end of the allowed interval to the other. The remaining twelve numbers
+stay exactly where they were.\,\cite{muon}
+
+There is an important qualification. We have allowed the normalizations
+of the particle wavefunctions to vary more freely than a single geometry
+may permit. Whether the actual geometry allows the dial to turn is now
+a precise question. We know which quantity to calculate, which equations
+to impose and what an unsuccessful explanation would look like.
+
+\subhead{How close are we?}
+OpenAI, Anthropic and Google DeepMind have already helped to do serious
+particle physics. They have helped construct theories, find ways of
+computing their consequences, and design experiments that could reveal
+a new particle. The most direct published attempt in this review at
+explaining the pattern of ordinary masses comes from DeepMind. The
+most substantial recent advance towards defining the dynamics of
+chiral matter comes from a collaboration with OpenAI. These are
+different achievements.
+
+The work examined here has yet to remove even one of the independent
+inputs of the observed Standard Model. A reduction in
+a restricted theory is well within reach. In some cases we can even
+say which observation rules the theory out. The distance from there
+to a successful account of nature depends on a difficult physical
+choice. Which of the alternatives that fit the data can nature
+actually realize?
+
+\emline{For a striking example, follow the number three. In one December
+paper it appears in the first equation. In a second it decides which
+worlds to keep. In a third it comes out of a calculation and still
+fails to give us three generations.}
+
+\aside{The linked follow-up calculations are AI-assisted research notes awaiting
+human review. Claims from published sources are attributed separately.
+Evidence through 26 December 2026.}
+
+\topic{01}{THE MATHEMATICAL COMPARISON}{What happened to the first fifty?}
+
+It is a reasonable question to ask why a generation of machines that
+can settle famous mathematical problems has had so little to say about
+the origin of the particles. The premise is now precise enough to count.
+
+Damon Binder compiled a list of problems open at the beginning of 2026.
+The ranking weights mentions in mathematical titles and abstracts from
+1996 to 2025, with a ten-year half-life. The list therefore measures
+sustained mathematical attention. The tracker records public solutions
+that pass its initial credibility test, and can retract an entry when a
+serious objection appears.\,\cite{binder}
+
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\sectitle{Rank range} & \sectitle{Public claims} & \sectitle{AI} &
+\sectitle{People with AI} & \sectitle{People}\\
+\midrule
+First 10 & 7 & 6 & 1 & 0\\
+\textbf{First 50} & \textbf{20} & \textbf{16} & \textbf{4} & \textbf{0}\\
+First 100 & 47 & 41 & 5 & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+\aside{Recount of the 26 December data, using the primary attribution per
+problem. Independent second solutions do not add another problem.
+Announcements without a public solution are excluded. The first fifty
+include thirteen claimed proofs and seven disproofs.}
+
+The shorthand \emph{about half} works best for the hundred. Among the first
+fifty the fraction is two fifths. The more arresting fact is that AI was
+involved in every one of those twenty claims. Nineteen have both written
+and formal records in the tracker. These counts do not measure independent
+acceptance, and the problems themselves can overlap mathematically.
+
+\subhead{The extraordinary part is the check}
+Andrew Sutherland reports independent machine checks of the formal
+argument for Beal's conjecture and of the 41 published statements in
+the Alpöge--Anonymous--Claude collaboration. One should keep the latter
+checks distinct from the earlier announcement concerning the Riemann
+hypothesis. A kernel can check a precise statement against a proof.
+The interpretation of that statement is a further responsibility.
+Google DeepMind and Carlo Pagano also report a proof and formalization
+of a Cohen--Lenstra prediction. For imaginary quadratic fields ordered
+by absolute discriminant, the mean size of the subgroup killed by five
+in the class group tends to two.\,\cite{beal,alpoge,rh,cl5}
+
+In particle physics one can prove a theorem equally well and still
+face another question. Why was this the theorem about nature that
+needed proving? A proof that a particular world is possible leaves
+room for a second world where the muon is twice as heavy.
+
+\topic{02}{CHOOSING THE PROBLEM}{How free was the exploration?}
+
+Imagine giving a physicist a chalkboard, six weeks and complete freedom
+to invent a solution to a problem about black holes. Now imagine asking
+why, at the end of the six weeks, the physicist has failed to explain
+the electron. The freedom was real. So was the choice of black holes.
+
+The published accounts let us recover part of that choice for AI.
+OpenAI describes a mathematical evaluation involving roughly four
+thousand problems. In the Navier--Stokes campaign researchers assigned
+different formulations to different groups. Once one group had an Euler
+result, the researchers redirected effort and passed the result to
+other agents. The reported Navier--Stokes effort alone used about
+130 billion output tokens. The result concerns a singularity with
+smooth external forcing.\,\cite{openmath,ns}
+
+Anthropic offers an instructive variation. Hongbin Chen asked Claude
+to propose questions with an emphasis on black holes and the bootstrap.
+It proposed 22. During about six weeks of work the agents could
+exchange ideas. One successful line drew on sphere packing. In another
+collaboration, Matthew Schwartz describes some 400 candidate problems
+and 36 manuscripts across 18 fields. In that case the agents searched
+for places where a particular method would be productive.\,\cite{bh,boot}
+
+\subhead{The strongest objection to this argument}
+An AI system can also propose a new physical mechanism. In the
+21 December OpenAI account of work with De Luca, Silverstein and
+Torroba, a model suggested a combination of ingredients for an
+accelerating universe in M-theory. The researchers and models worked
+through the effective description and stability checks. A successful
+compactification search can reach as far upstream as the proposed
+origin of a physical effect.\,\cite{ada,cosmo}
+
+There is evidence of initiative at the experimental end too. On
+22 December Ben Safdi described using Claude to build simulation
+software for an axion experiment, identify design problems and
+improve sensitivity estimates. The group is building a prototype.
+The experimental test still lies ahead.\,\cite{axion}
+
+These reports rule out a simple story in which machines can only
+evaluate integrals handed to them. They leave the decisive denominator
+missing. We do not know how many comparable research budgets were
+spent on deriving the muon coupling, how often the machines chose
+that question themselves, or how long they persisted after the first
+promising formula failed.
+
+\emline{An empty entry in a list of public successes is compatible with
+an afternoon of effort and with a million unsuccessful agent-hours.}
+
+\topic{03}{THE STANDARD MODEL}{What would count as one fewer input?}
+
+Fix a convention before counting. Use the renormalizable three-family
+Standard Model in flat spacetime with massless neutrinos. It is a useful
+reference theory. The neutrino sector in nature needs more, and the
+number of new inputs depends on how its masses arise.\,\cite{grossman}
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yr@{}}
+\toprule
+\sectitle{Continuous inputs after field redefinitions}&\sectitle{Count}\\
+\midrule
+Gauge couplings, Higgs potential coefficients and strong CP angle
+ & \(3+2+1=6\)\\
+Six quark and three charged-lepton Yukawa eigenvalues & \(6+3=9\)\\
+Quark mixing angles and one CP-violating phase & \(3+1=4\)\\
+\midrule
+\textbf{Total} & \(\mathbf{19}\)\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+The choice of the gauge group and the number of families sit outside
+the table. Deriving either would be a major achievement in its own
+right. To reduce the count from nineteen to eighteen, the enlarged
+theory must enforce an independent relation among these quantities
+after its own adjustable inputs are allowed to vary. A new length that
+can be set freely to obtain the muon mass is still a free input.
+
+\subhead{A small example of a genuine explanation}
+Why is the charge carried by one electron precisely enough to
+neutralize one proton? For a family of the usual weak doublets
+and singlets, let \(q,\ell,h\) denote the hypercharges of the quark
+doublet, lepton doublet and one Higgs. With ordinary Yukawa interactions
+and no right-handed neutrino, the right-handed charges satisfy
+\[
+ u=q+h,\qquad d=q-h,\qquad e=\ell-h .
+\]
+Cancellation of the mixed weak and gravitational anomalies gives
+\[
+ N_c q+\ell=0,\qquad N_c(2q-u-d)+2\ell-e=\ell+h=0.
+\]
+Thus \(q=h/N_c,\ \ell=-h\). Set \(h=1/2,\ N_c=3\) and use
+\(Q=T_3+Y\). The proton's two up quarks and one down quark carry
+\(2(2/3)-1/3=1\). The electron carries \(-1\). Adding a right-handed
+neutrino and allowing a Dirac Yukawa can reopen an ambiguity along
+\(B-L\). The field list matters.\,\cite{charge,nc,foot}
+
+The same equations are indifferent to replacing \(y_\mu\) by
+\(1.1\,y_\mu\). This is the distinction between an explanation of the
+charge assignment and an explanation of the mass spectrum. We have
+an example of the first kind of reasoning. We would like to know
+whether machines can find an equally compelling piece of the second.
+
+\topic{04}{OPENAI AND CHIRAL MATTER}{Three families on the first line}
+
+A gauge theory can give correct answers for half a century while
+physicists still debate how to define it beyond an expansion in small
+couplings. The difficulty becomes acute for the weak interaction.
+On a lattice an attempt to represent one handedness of a fermion
+can bring with it an unwanted copy of the other handedness. A large
+mass might hide the copy. Giving it that mass while retaining the
+gauge symmetry is the challenge.
+
+\subhead{Why the October and December results matter}
+In the pure gauge problem, the committee chaired by David Gross judged
+that OpenAI's October submission constructed a relativistic quantum
+field theory satisfying the Wightman axioms as a scaling limit of
+four-dimensional Wilson lattice theory. The committee asked for
+stronger tests of the identity of the theory. The mass gap and
+uniqueness of the infinite-volume limit remained open. The subsequent
+assessments of massive QCD and chiral \(\su(5)\) have a different,
+more provisional review status.\,\cite{ym,committee,group,qcd,chiral}
+
+Nathaniel Craig's 21 December paper addresses handedness directly.
+Its disclosure credits extensive assistance from GPT-Ada in OpenAI's
+Voyager programme. The main text was primarily human-written and
+the supplement primarily AI-written, with reciprocal editing and
+analytical and numerical checks.\,\cite{craig,ada}
+This follows work on a lattice measure and distinct proposals by
+Stephen Hsu and Edward Witten, with different roles for AI.\,\cite{lattice}
+
+The paper separates two Hamiltonians. The proof of principle
+controls a low-energy band in a regime of exceptionally small bare
+coupling and large boxes. The second construction is meant for
+calculation. It has a bound for flat gauge links and a set of dynamical tests. The entire argument for
+the first Hamiltonian cannot simply be transferred to the second.
+
+\subhead{Now allow the family count to vary}
+The sum over three generations is already present in Craig's Eq.~(1).
+The same choice enters the chiral \(\su(5)\) running test. For
+\(N_g\) copies of \(\mathbf{10}+\overline{\mathbf5}\) without scalars,
+\[
+ b_0=\tfrac{11}{3}5-\tfrac23N_g(\tfrac32+\tfrac12)
+       =\tfrac{55-4N_g}{3}.
+\]
+Putting in three gives \(43/3\). Every integer from one to thirteen
+gives asymptotic freedom at this order, and each complete family
+cancels its own cubic gauge anomaly. A machine that can construct
+the dynamics for all thirteen choices may be extraordinarily useful.
+The number of possibilities it can handle is precisely why we still
+need a principle to choose among them.
+
+\topic{05}{THE ALTERNATIVE QUESTION}{Can a calculation give three and still fail?}
+
+In a 14 December study of asymmetric heterotic strings by Liu,
+Nilles, Ramos-Sánchez and Ruiz-Luna, the number three is a genuine
+output. In one example nine translation classes act through
+matrices \(X,Z\) with
+\[
+ X^3=Z^3=I,\qquad XZ=e^{2\pi i/3}ZX .
+\]
+An eigenstate of \(Z\) and its next two translates have three
+different eigenvalues. The source obtains precisely a triplet of
+twisted ground states. The discrete group forces an invariant
+kinetic matrix on that triplet to be a multiple of the identity.
+That is an achievement with a calculable consequence.\,\cite{narain}
+
+Could these be the three families? The paper studies flavour
+symmetries. To ask the additional question about the observed
+spectrum, we have to go back to the list of particles, including
+the ones that came from the untwisted sector.
+
+\subhead{A two-case test of the complete list}
+Suppressing a hidden gauge factor whose adjoint is real, combine
+the charged fields of Eqs.~(3.46)--(3.48) into
+\[
+ 3\big[(27+\overline{27})_o\otimes3_h\big]
+ +3\big[(27+\overline{27})_e\otimes\bar3_h\big].
+\]
+The two exceptional factors are labelled \(o,e\). The horizontal
+\(\su(3)_h\) is a gauge group distinct from the threefold degeneracy.
+Count left-handed fields of any representation minus those in
+its conjugate. An invariant mass removes equal numbers. Ordinary
+Higgs breaking also removes broken generators in a real
+representation of the surviving group.\,\cite{trial}
+
+If colour has zero projection on \(\su(3)_h\), temporarily forget
+hypercharge. The source then has equal counts of each representation
+and its conjugate under colour and weak isospin. In three Standard
+Model families the excess of \((3,2)\) over \((\bar3,2)\) is three.
+
+If colour has nonzero projection, simplicity and equal dimensions
+make that projection onto the whole horizontal algebra. The weak
+generators and hypercharge commute with colour, so have zero projection
+there. Forget colour instead. The source has equal conjugate counts
+under weak isospin and hypercharge. The Standard Model has nine
+more doublets of hypercharge \(1/6\) than of hypercharge \(-1/6\).
+
+This covers even diagonal embeddings reached by ordinary breaking
+of this spectrum. A further string projection with additional sectors
+would change the premises. The short argument tells us exactly why
+three copies are insufficient, and exactly where to look for an escape.
+
+\topic{06}{WHAT THE MACHINES CAN BUILD}{A mass that disappears between sites}
+
+There is an interesting way to turn the family problem around.
+Suppose that we grant three families. Can their presence do work
+that a single family could not do? This question led to a variation
+of the practical Hamiltonian in Craig's supplement.\,\cite{mirrors}
+
+A spin-singlet creation operator uses an antisymmetric spin tensor.
+The internal and family labels together must therefore have a
+symmetric coefficient. An antisymmetric coefficient on the internal
+sixteen can participate if its family coefficient is antisymmetric
+too. But every skew three-by-three matrix has a zero eigenvalue.
+It looks as though one family will escape the pairing.
+
+\subhead{Use three couplings together}
+Let \(L_i\) be the three infinitesimal rotations of a real
+three-dimensional family space. Inside the sixteen labels the
+Clifford construction in the companion note supplies matrices
+\(B_i\) with \(B_i^2=-I\) and \(B_1B_2=-B_3\) cyclically.
+After removing a common unitary factor the mass matrix becomes
+\[
+ H=\sum_i L_i\otimes B_i,\qquad H^\dagger=H,\qquad H^2=2I-H.
+\]
+It has trace zero, so its eigenvalues are \(1\) on 32 modes and
+\(-2\) on 16. All 48 modes pair, with no bare term pairing a family
+with itself. A projection of the paired vacuum onto a singlet
+regenerates one particular same-family four-fermion amplitude at
+one ninth of its original strength. A mixed component gives an
+independent test. These are coefficients of the conditional vacuum
+at one site. A physical baryon-violation rate would require the dynamics of the sea.
+
+\subhead{A second calculation changes the answer}
+Let the new pairing field change sign from site to site in a
+particular pattern on the fine lattice. Two coupled momenta then
+give a block with the exact cancellation
+\[
+ \begin{pmatrix}\tan(k/2)&1\\-1&-\cot(k/2)\end{pmatrix}
+ \binom{\cos(k/2)}{-\sin(k/2)}=0 .
+\]
+The pattern uses freedom beyond Craig's interpolation. The resulting
+frozen ensemble has spectral weight arbitrarily near zero. In a
+one-particle comparison, letting local orientations reset at a
+positive rate restores a volume-independent positive energy bound,
+even with localized unitary transport. The moving many-body vacuum
+remains open. A local mass, a lower spectral edge and the absence
+of a propagating mirror particle are three separate questions.
+
+\topic{07}{THE ORTHOGONAL CONSTRUCTION}{Why does SO(32) see scalars?}
+
+The original orthogonal proposal starts by asking which scalar
+partners could carry the required charges. Write
+\(W=(\mathbf5,\mathbf3_c)+\mathbf1_x\), with five flavours, three
+colours and one extra line of charge \(x\). The adjoint of the
+orthogonal group on the underlying 32 real directions gives
+\[
+ 496=256+120+\overline{120},\qquad
+ \Lambda^2 W=(15,\bar3_c)+(10,6_c)+(5,3_c).
+\]
+The symmetric-flavour antitriplet is the desired piece.
+The colour sextet accompanies it. The Lie algebra supplies labels.
+The choice of Lorentz spin still needs a mechanism.\,\cite{rivero}
+
+One mechanism is easy to visualize. A gauge field in ten dimensions
+has components pointing along the small internal directions. Seen
+from four dimensions, these are scalars. Reflect four such directions
+and simultaneously reverse the sign on the 240 odd gauge generators.
+The two signs cancel for an internal polarization. A spacetime vector
+has only one of the two signs and disappears from that sector.
+Fermionic partners survive in this supersymmetric example. The meson
+labels lie in the even sector and have accompanying vectors.\,\cite{orbifold,scalar}
+
+\subhead{Is there an exceptional equivalent?}
+Follow two colours of the same up flavour. Their total charge is
+\(4/3\). The very same root in exceptional circle coordinates can
+be described by winding one, momentum number minus one and a gauge
+momentum of squared norm four. The circle contributes
+\(2(1)(-1)=-2\), restoring the required total of two. In this frame
+152 of the 240 odd directions have nonzero winding.
+
+Changing the background by turning off the exceptional Wilson line
+again gives 240 odd directions. Their charges now obey a different
+rule. For every generator with integral \(q=3Q\) on that entire
+exceptional matter sector, \(\tr q^2\) is divisible by 16. For the
+orthogonal assignment with \(x=-1\) the trace is 1,176. It leaves
+remainder eight. The dual description of a state and the spectrum at
+another point of the theory answer different questions.\,\cite{scalar}
+
+\subhead{A massless photon can still have the wrong companions}
+A smooth K3 bundle calculation with equal active pair counts, a
+massless electric direction and all 24 instanton units in the bundle
+leaves two branches. One admits a colourless \(SU(15)\)-singlet
+operator of charge \(2/3\). The other passes the usual colour--electric
+quotient but retains forty sextets. This is a restriction on a
+specific family of backgrounds, with no statement about a charged
+particle pole. It is also a case where counting the right number of
+states would have missed the deciding test.\,\cite{k3,gomes}
+
+\topic{08}{A NUMERICAL EXPERIMENT}{What one third can and cannot tell us}
+
+The unwanted sextets suggest an experiment. Can a gauge-invariant
+measurement distinguish the two colours of a pair without assigning
+a mass to either? Put two labelled static sources at the same point
+and a third triplet a short distance away. Couple the three sources
+to an octet and use a magnetic field to make an overall singlet.
+This works for both a sextet pair and an antitriplet pair. For a
+reference, let the antitriplet and the third quark form a singlet
+directly.
+
+Measure the change in each effective energy when the third quark
+moves one lattice spacing farther away. Subtract the change in the
+reference from each magnetic channel. At short distance, the leading
+Coulomb colour factors predict a ratio, sextet over antitriplet, of
+\[
+       \frac{-5/6+4/3}{1/6+4/3}=\frac13 .
+\]
+The factors follow from adding colour generators. They are also
+contained in the known three-quark potential.\,\cite{threeq}
+
+\subhead{A comparison with 17,800 measurements}
+We tested the ratio in four runs of the pure \(SU(3)\) Wilson
+theory. The lower separation is one lattice unit. The effective
+energies use successive Euclidean times. Each row gives two
+overlapping time windows.\,\cite{static}
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\sectitle{Box and coupling}&\sectitle{Samples}& \(1\to2\) & \(2\to3\)\\
+\midrule
+\(12^4,\ \beta=6.1\), two starts &10,800&\(0.3290(16)\)&\(0.2993(101)\)\\
+\(16^4,\ \beta=6.1\)&1,600&\(0.3278(22)\)&\(0.3389(154)\)\\
+\(12^4,\ \beta=8.0\)&5,400&\(0.3315(11)\)&\(0.3232(52)\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+\aside{Parentheses give one block-jackknife standard error in the last
+digits. The configurations are correlated. The errors do not include
+finite volume, lattice spacing or excited states.}
+
+The first readings on the two sizes at \(6.1\) are close to one third
+and lie below it by 2.7 and 2.5 estimated standard errors.
+A calculation made after seeing the early data helps to explain the
+closeness. Reflection of a transverse coordinate reverses the magnetic
+insertion and leaves the straight rectangle fixed. In a regulated
+weak-field expansion this forces a cancellation even at short time,
+before the lowest state has come to dominate.
+
+The experiment distinguishes colour responses. It cannot determine
+the missing mass. The spatial subtraction that protected the ratio
+against arbitrary source energies also removed any additive mass
+we might have hoped to measure. A good test has to be sensitive to
+the very quantity we want explained.
+
+\topic{09}{GOOGLE DEEPMIND}{The search that did ask about the masses}
+
+The most important correction to the original question is a matter of
+fact. A group did aim at the origin of the Standard Model parameters.
+On 8 December Yuri Chervonyi and Fabian Ruehle reported a search for
+a common geometrical origin of quark and lepton couplings. They
+describe work with internal Gemini models, Carbon and Neon, on the
+extended search and its numerical benchmarks. The initiative began
+with a research proposal encouraged by Alex Davies.\,\cite{cr}
+
+If particles are modes of an internal space, their interactions
+depend on how their wavefunctions overlap. Two modes concentrated
+in different places may interact very weakly. This makes a small
+Yukawa coupling conceivable without having to write a small number
+into a fundamental Lagrangian. But the normalization of each mode
+is as important as the integral of the product. The required internal
+metric, bundle metrics and harmonic representatives are related by
+differential equations.
+
+\subhead{What the search achieved}
+A November example had three massive up-type quarks and only one
+massive down-type quark at tree level.\,\cite{early}
+The enlarged search considered 138 quotients of 103 spaces.
+Requiring three families, full rank in all charged sectors and
+the specified conditions on bundle charges, Higgs fields and other
+states singled out \(X_{2544}/\mathbb Z_2\) in that search, up to the
+stated equivalences. Here is the third role of the number three.
+It was the admission criterion for a candidate geometry.
+
+The calculation then solved for normalized modes numerically. In
+Table 3 of the paper the root-mean-square logarithmic mass error
+falls from 4.129 to 0.195 between the reference calculation and
+the full treatment. That is substantial progress on the hierarchy.
+The central electron-to-tau mass ratio is still about 1.72 times
+the experimental ratio. A common rescaling cannot repair it.
+
+\subhead{What remained adjustable}
+At fixed Kähler data the authors identify
+\[
+  \underbrace{22}_{\text{complex structure, real coordinates}}
+   +\underbrace{6}_{\text{light Higgs directions}}
+   +\underbrace{1}_{\tan\beta}
+  =29
+\]
+continuous choices for nine charged masses and four independent CKM
+parameters. The sign of the quark CP invariant also matters.
+Twenty-nine inputs can map into a surface of dimension twelve in a
+thirteen-dimensional space. Parameter counting cannot tell us whether
+they do. To find out, we need to vary the right quantities.
+
+\emline{One entry in a catalogue can still describe
+a continuous family of experimentally distinguishable worlds.}
+
+\topic{10}{THE SHARED HIGGS}{A product the Higgs direction cannot change}
+
+At fixed geometry the printed matrices permit an unusually simple
+test. Each down-quark row carries a component of the light Higgs.
+Each charged-lepton column carries the same component. Absorb the
+Higgs normalizations into \(W=\diag(w_{45},w_{35},w_{34})\).
+In the notation of \cite{cr}, the canonically normalized couplings are
+\[
+ \begin{aligned}
+ Y_d &= c\,W A,& A&=K_Q^{-1/2}I_d(K_D^{-1/2})^t,\\
+ Y_e &= c\,B W,& B&=K_L^{-1/2}I_e K_U^{-1/2}.
+ \end{aligned}
+\]
+The \(I\)'s denote overlap matrices and the \(K\)'s the kinetic
+matrices. The charged-lepton singlets share their metric with the
+up singlets. The product of singular values is the absolute determinant.
+For nonzero masses the common factor \(|c^3\det W|\) cancels, leaving
+\begin{equation}
+ \boxed{\displaystyle
+ \Rde=\frac{y_d y_s y_b}{y_e y_\mu y_\tau}
+ =\frac{|\det I_d|}{|\det I_e|}
+       \sqrt{\frac{\det K_L\det K_U}{\det K_Q\det K_D}} .}
+ \label{eq:product}
+\end{equation}
+With the rounded central entries of Table 8 the two factors are
+\(2.2881\) and \(0.10512\), giving \(\Rde=0.24052\). With the
+independent high-scale convention below the reference is \(0.43312\).
+A new choice of light Higgs alone cannot get from one to the other.
+If a component vanishes, both determinants vanish and the ratio
+ceases to be defined.
+
+\subhead{A lower bound that survives removing the mass rules}
+In the up matrix the diagonal vanishes and the two entries of each
+opposite off-diagonal pair share a Higgs component. The squared
+two-by-two minors add without destructive interference. Normalizing
+by the fourth power of the matrix's Frobenius norm gives a lower
+bound controlled by the most asymmetric pair. At the printed point
+the resulting sharp bound is\,\cite{reverse}
+\[
+                         y_c/y_t\ \ge\ 0.00352960\ldots .
+\]
+The central reference gives \(1390/502000=0.002769\ldots\).
+No Koide hypothesis is involved. If a repair only rotates the light
+Higgs at these fixed overlaps and metrics, the charm coupling already
+decides the issue.
+
+\aside{The independent tests use Antusch, Hinze and Saad's 2024
+inputs at \(2\times10^{16}\) GeV with 3 TeV supersymmetric matching
+and \(\tan\beta=30\). The original low-energy fit uses \(27.56\).
+These are central-value tests with fixed scale and matching
+assumptions. They do not exclude the compactification at other
+geometries or with new thresholds.\,\cite{ahs,muon}}
+
+\topic{11}{A NUMERICAL CLUE}{What does the signed Koide test buy us?}
+
+For three positive masses or comparable couplings put
+\[
+ K_\sigma(p)=\frac{\sum p_i}{(\sum\sigma_i\sqrt{p_i})^2},
+ \qquad \sigma_i=\pm1 .
+\]
+The target is \(2/3\). On the strange, charm and bottom entries in
+the published low-energy table, a minus sign on the strange root
+gives \(0.65902\). All plus signs give \(0.43012\). The three numbers
+used here, \(108.2,1635,3300\) MeV, refer respectively to
+\(2\) GeV, \(m_c\) and \(m_b\). The sign is extra information.
+The positive singular values do not determine it.\,\cite{cr,koide}
+
+The mixed-scale agreement is suggestive enough to investigate. The
+corresponding positive-root lepton ratio evaluated on the fitted pole
+masses is about \(0.63195\), appreciably farther away. Many tuples,
+signs and scale choices could have been considered. Only a reason to
+choose one before seeing the data, or another independent consequence,
+could turn that freedom into evidence for a mechanism.
+
+\subhead{Two quotients that ask different questions}
+Write \(D=(d,s,b)\) and \(L=(e,\mu,\tau)\) for common-scale charged
+Yukawa triples. With \(K=K_{+++}\) the inverse down-sector test
+uses \(K(1/D)\). Homogeneity gives
+\begin{equation}
+ \frac{K(L)}{K(1/D)}
+   = K(L)\,\frac{(\sqrt{sb}+\sqrt{bd}+\sqrt{ds})^2}{sb+bd+ds}.
+ \label{eq:koide}
+\end{equation}
+The common factor \(dsb\) has cancelled in forming the inverse
+triple. Equation~\eqref{eq:product} fixes a product. Equation~\eqref{eq:koide}
+tests shapes. Equality of the two shape factors does not put either
+of them at \(2/3\).
+
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\sectitle{Down-Higgs direction} & \(K(L)\) & \(K(1/D)\) & Quotient\\
+\midrule
+Published magnitudes & 0.63569 & 0.68314 & 0.93053\\
+One equal-ratio example & 0.66349 & 0.66349 & 1\\
+One simultaneous solution & \(2/3\) & \(2/3\) & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+All three rows keep \(\Rde=0.24052\). The reverse search finds
+six positive-root solutions of the two conditions and six further
+solutions requiring a sign change. Every one gives \(y_\mu/y_e<145\)
+against a reference of about 211.\,\cite{reverse}
+A numerical coincidence has led to a clean physical question and a
+failed test. It has not yet supplied a mass.
+
+\topic{12}{FITTING EIGHT NUMBERS}{Let the top quark judge the repair}
+
+The temptation after a bad fit is to say that wavefunction
+normalization is difficult. We can make that answer more expensive
+by asking for the size, orientation and other consequences of the
+change. The following calculations use the published overlap numbers
+as fixed data and enlarge the effective theory. They are our tests of
+the benchmark.\,\cite{muon,split}
+
+Start in the original canonical basis. For every adjustable matter
+metric take its largest eigenvalue displacement from one. Call the
+largest such displacement over all the blocks \(\delta\). It is a
+measure of how much latitude we allow. It is not a statistical error
+assigned to the original numerical geometry.
+
+\subhead{Why the other sectors have a say}
+In the first repair allow changes to \(K_Q\) and \(K_U=K_E\) alone.
+The same quark doublet participates in both quark matrices.
+The normalization of an up singlet reappears in the charged-lepton
+matrix. Increasing the bottom coupling by changing the common doublet
+can increase the top coupling too.
+
+For one adjustable factor per matrix, an uncorrected singular value
+\(\sigma_i\) can be carried to its target \(\tau_i\) only if
+\[
+                 1-\delta\le(\sigma_i/\tau_i)^2\le1+\delta .
+\]
+For the six down and lepton inputs alone these inequalities are
+also sufficient when the two metrics can have arbitrary orientations.
+Jointly varying the down-Higgs direction, the smallest tolerance is
+\(0.47916793\ldots\). This is a global result for the frozen decimal
+data. The companion calculation checks the signs of characteristic
+polynomials over boxes of squared Higgs magnitudes.
+
+\subhead{A ninth calculation with no new adjustment}
+Next include \(y_c/y_t\) and \(y_u/y_t\). A certified example fits
+the eight readings with \(\delta<0.50\). A separate inequality using
+the shared columns bounds the absolute top Yukawa for \emph{every}
+such fit.
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\sectitle{Allowed tolerance} & 0.50 & 0.55 & 0.60 & 0.65\\
+\midrule
+\sectitle{Lower bound on \(y_t\)}&0.734&0.593&0.568&0.539\\
+\bottomrule
+\end{tabular}
+\end{center}
+The reference in these conventions is \(0.50228\). Even a large
+allowance fails. This is a retrospective consistency test of the
+absolute scale given two ratios which themselves contain the top.
+Establishing an eight-input solution first matters. The ninth number
+really does eliminate something that was working.
+
+\topic{13}{THE MUON EXPERIMENT}{A better fit can leave the muon free}
+
+Now allow two further kinetic blocks to change, for the down singlets
+and the lepton doublets. Keep both shared quark metrics diagonal, as
+required by the pattern of the original line bundles. With the full
+Hermitian blocks in the other two sectors, a constructive example
+fits all nine charged Yukawas and the four independent CKM inputs at
+\(\delta<0.623\). We can finally do the experiment of the opening
+paragraph.\,\cite{muon}
+
+Diagonalize the lepton-doublet metric in the left singular frame
+of the lepton matrix before its final normalization. At the fit,
+the eigenvalue corresponding to the muon is \(k_\mu=1.02970730\ldots\).
+Replace that eigenvalue by \(k\). The canonically normalized coupling
+changes according to
+\begin{equation}
+             \frac{y_\mu(k)}{y_\mu^{\rm ref}}=\sqrt{\frac{k_\mu}{k}} .
+ \label{eq:dial}
+\end{equation}
+No quark matrix changes, and neither of the other charged leptons
+moves. There is no neutrino constraint in this experiment.
+
+\begin{center}
+\begin{tikzpicture}[x=8.3cm,y=3.9cm,font=\sffamily\small]
+ \foreach \y in {.8,1,1.2,1.4,1.6}{
+ \draw[linegray!65] (.4,\y)--(1.6,\y);
+ \node[anchor=east,quiet] at (.38,\y) {\pgfmathprintnumber[fixed,precision=1]{\y}};}
+ \draw[quiet] (.4,.74)--(1.6,.74);
+ \foreach \x in {.4,.7,1,1.3,1.6}{
+ \draw[quiet] (\x,.74)--(\x,.71);
+ \node[below,quiet] at (\x,.71) {\pgfmathprintnumber[fixed,precision=1]{\x}};}
+ \draw[rust,thick,dashed] (.4,1)--(1.6,1);
+ \draw[teal,very thick,domain=.4:1.6,samples=90] plot (\x,{sqrt(1.02970730/\x)});
+ \fill[teal] (.4,1.60445) circle (2pt);
+ \fill[teal] (1.6,.80223) circle (2pt);
+ \fill[rust] (1.0297073,1) circle (2.2pt);
+ \node[above right,ink] at (.4,1.60) {1.60445};
+ \node[above right,rust,fill=white,inner sep=2pt] at (1.03,1.03) {Fitted muon};
+ \node[left,ink,fill=white,inner sep=1pt] at (1.56,.81) {0.80223};
+ \node[above right,ink] at (.38,1.77) {Muon coupling relative to the reference};
+ \node[below,ink] at (1,.56) {Lepton kinetic eigenvalue \(k\)};
+\end{tikzpicture}
+\end{center}
+\vspace{-5pt}
+From \(k=1.6\) to \(0.4\) the coupling doubles exactly. The example
+also accommodates replacing the muon and down inputs by the two
+positive-root Koide conditions. The resulting entries in the units
+of the reference table are \(472.235\) and \(5.29054\), against
+\(445.15\) and \(5.2\). The other eleven stay fixed.
+
+\emline{A model that selects the relative normalizations could make
+a prediction. A fit that supplies them independently can hide the
+very freedom we were trying to explain.}
+
+\topic{14}{BACK TO THE GEOMETRY}{Can the geometry turn the dial?}
+
+This is the most important objection to the experiment. A line
+bundle is a geometric object. We cannot ordinarily reach into it,
+change one normalization and put it back unchanged. At fixed
+holomorphic structure and fixed base metric, the logarithm of the
+ratio of two smooth Hermitian Yang--Mills metrics on the same line
+is harmonic. On a compact connected space it is constant. A common
+rescaling of a line affects its modes together. The original paper
+also reports invariance of the physical Yukawas along the common
+Kähler scaling ray.\,\cite{cr}
+
+\subhead{A finite test for changes of shape}
+There is a useful necessary condition even if we allow changes
+of Kähler shape. Keep the holomorphic overlaps, cohomology basis
+and parity assignments fixed. In Table 2 of the paper, each of
+the three lines \(L_i\), \(i=3,4,5\), supplies a quark doublet and the
+corresponding singlets in opposite parity sectors. A single line
+\(L_{12}\) supplies both the down singlets and the lepton doublets.
+
+On each line compare the new and old positive norm densities of
+bundle-valued one-forms in Eq.~(4.4). Bound their ratio between
+\(m_i\) and \(M_i\) over the entire space and all cotangent directions.
+A harmonic representative minimizes the integrated norm in its
+cohomology class. Taking the minimum of the two comparison inequalities
+shows that both parity sectors inherit the very same bounds, even
+though their minimizing representatives may change.
+
+Let \(\kappa=\max_i M_i/m_i\), including \(L_{12}\).
+Absorb each pair's common normalization into the shared Higgs
+component. Allow even its overall scale to float. For the down and
+lepton squared spectra the two effective component weights \(t_i,z_i\)
+then satisfy
+\[
+           t_i/\kappa\le z_i\le\kappa t_i.
+\]
+The remaining full blocks can be normalized to have eigenvalues
+in \([1,\kappa]\). Testing the six singular values in these intervals
+gives the numerical requirement \(\kappa>1.5655\) for the frozen
+central data. The appendix explains the check.
+
+This criterion could exclude an entire region of shapes.
+It requires a bound on the error in using the printed metrics as the
+reference. If their true relative eigenvalues lie between \(l_i,u_i\)
+in both sectors of a line, use
+\((M_i/m_i)(u_i/l_i)\) in its place. The spread between training
+runs alone does not establish such an error bound. Changes of complex
+structure also change the overlaps and require another calculation.
+
+\topic{15}{A CONTROL EXPERIMENT}{What a prediction looks like when it fails}
+
+For comparison, take a familiar problem where it is particularly
+easy to see that a parameter really has been removed. Suppose the
+three gauge couplings meet at one scale, use canonical \(\su(5)\)
+hypercharge normalization and keep one light Higgs doublet. At one
+loop, without intermediate matter or adjustable thresholds, write
+\[
+ a_i=4\pi/g_i^2(M_Z)=a_U+b_i t,\qquad
+ b=(41/10,-19/6,-7),\qquad t=\frac{\log(M_U/M_Z)}{2\pi}.
+\]
+The two electroweak couplings fix \(t\) and \(a_U\).
+The third coupling is then fixed.\,\cite{unify,ahs}
+
+\begin{center}
+\begin{tikzpicture}[x=0.94cm,y=0.059cm,font=\sffamily\small]
+ \foreach \y in {10,30,50} {
+   \draw[linegray!65] (0,\y)--(11.05,\y);
+   \node[left,quiet] at (-.08,\y) {\y};
+ }
+ \draw[quiet!70] (0,5)--(0,63) (0,5)--(11.05,5);
+ \foreach \x in {0,2,4,6,8,10} {
+   \draw[quiet!70] (\x,5)--(\x,3.8);
+   \node[below,quiet] at (\x,3.8) {\x};
+ }
+ \node[quiet,above right] at (0,63) {Inverse coupling \(4\pi/g_i^2(\mu)\)};
+ \node[quiet,anchor=west] at (11.18,1) {\(\log_{10}(\mu/M_Z)\)};
+ \draw[quiet,densely dotted] (11.0463,5)--(11.0463,43);
+ \draw[ink,very thick] (0,59.0716)--(11.0463,42.4743);
+ \draw[teal,very thick,dashed] (0,29.6552)--(11.0463,42.4743);
+ \draw[rust,very thick] (0,8.55046)--(11.0463,36.8873);
+ \node[ink,above right] at (1.3,57.2) {Hypercharge};
+ \node[teal,above right,fill=white,inner sep=1pt] at (1.5,32.2) {Weak};
+ \node[rust,above right,fill=white,inner sep=1pt] at (4.8,19.5) {Strong};
+ \fill[ink] (11.0463,42.4743) circle (1.8pt);
+ \fill[rust] (11.0463,36.8873) circle (1.8pt);
+ \draw[ink] (11.0463,42.4743)--(11.4,48)--(11.54,48);
+ \draw[rust] (11.0463,36.8873)--(11.4,31)--(11.54,31);
+ \node[right,ink] at (11.54,48) {\(42.47\)};
+ \node[right,rust] at (11.54,31) {\(36.89\)};
+\end{tikzpicture}
+\end{center}
+
+Using \(g_1=0.461228,\ g_2=0.65096\) at \(M_Z\), the two lines meet
+near \(10^{13}\) GeV. The model predicts \(\alpha_3(M_Z)=0.0707\).
+The matched value is \(0.1170\). The simple theory fails precisely
+because it has made a prediction. A correction chosen to close the
+gap spends the parameter we just saved. A correction calculated from
+an independently established spectrum would preserve the test.
+
+\subhead{A difficult calculation can be easier to judge}
+Anthropic reports work with Claude reaching nine loops for a planar
+six-particle amplitude. In another calculation, a quartic coefficient
+decided the order of a thermal transition in a supersymmetric theory
+at large \(N\) on a three-sphere.\,\cite{nine,bh,thermal}
+These achievements illustrate how much a machine can discover after
+the theory, the limit and the observable have been fixed.
+
+For the origin of the Standard Model we must still explain why those
+choices should describe nature. And there is a statistical asymmetry.
+A thousand failed attempts leave a valid proof intact. A thousand
+discarded mass formulae matter greatly when judging the apparent
+success of the next one.
+
+\topic{16}{JUDGMENT}{Where I would put the next research budget}
+
+A serious particle model, in the sense of a sufficiently explicit
+proposal that independent people can calculate with it and find it
+wanting, is already here. A machine-assisted explanation of why the
+world has its particular particles and their couplings is farther
+away. The evidence gives no sensible conversion from the fraction
+of a mathematics list solved to a number of years.
+
+The most promising near-term outcome is a relation inside a
+restricted class that survives a genuine attempt to vary it.
+DeepMind has supplied enough information for outsiders to mount
+such an attempt. Craig and OpenAI have made the separate question
+of defining chiral matter much more concrete. Anthropic's strongest
+examples here show the value of letting agents invent methods,
+transfer them between subjects, and carry a calculation far enough
+to influence a physical measurement. There is no common experiment
+in these reports by which to rank the laboratories' private ability
+to invent a Standard Model.
+
+\subhead{One calculation I would commission}
+Use the actual smooth solutions of the geometric and Higgs equations.
+Include every threshold that the theory leaves free. Work at a common
+scale, and let \(F_{12}\) give the other twelve charged observables.
+At a regular point use the determinant from Eq.~\eqref{eq:product}.
+On a displacement \(v\) keeping those observables fixed to first
+order we have
+\[
+       D F_{12}\,v=0,\qquad
+       D\log y_\mu\,v=-D\log\Rde\,v .
+\]
+This eliminates a nuisance for the tree calculation. The shared
+down-Higgs orientation cancels from the determinant, even though its
+vacuum conditions still constrain \(v\). A nonzero projected
+derivative at constant rank gives a local curve along which the muon
+moves. Follow it, refitting the other twelve, and report a range.
+A zero derivative could be a turning point. Check higher orders,
+disconnected branches and uncertainties before claiming a relation.
+
+\subhead{One experiment I would run on the machines}
+Give otherwise identical teams the same compute and expert time.
+Let half choose any problem and assign the others the origin of a
+Standard Model parameter. Within each half, reward either the number
+of checked advances or the strongest test of a mechanism, including
+a failed prediction. Publish the initial choices and the abandoned
+attempts. We could then distinguish an agenda the machines rarely
+choose from a question they choose and cannot yet answer.
+
+\emline{For the first attempt I would give them the muon. The result
+worth waiting for is an explanation of what stops the dial.}
+
+\topic{A}{CALCULATION NOTE}{Checking the spread required of the metrics}
+
+The new bound in Section 14 is a necessary test of an enlarged
+mathematical class. Keep the holomorphic data of the reference
+point. On any one line with fixed Dolbeault operator let \(w_0,w_1\)
+be the two positive norm densities including the line metric,
+inverse base metric, volume element and the volume normalization
+of Eq.~(4.4) in \cite{cr}. For a cohomology class \(c\),
+\[
+ K_j[c]=\inf_{\eta\in c}\int w_j(\eta,\eta).
+\]
+Thus \(m w_0\le w_1\le M w_0\) implies \(mK_0\le K_1\le MK_0\).
+The inequalities hold for every linear combination, so they bound
+also the two full three-by-three blocks of the shared line.
+
+\subhead{Why the constant for each line can be removed}
+Write \(q_i,u_i\) for the new relative kinetic coefficients of the
+two parity sectors of line \(i\). In the squared down and lepton
+matrices, a common squared Higgs weight \(w_i\) becomes
+\(t_i=w_i/q_i,\ z_i=w_i/u_i\), absorbing the shared scale on
+\(L_{12}\) and allowing an arbitrary Higgs magnitude.
+Hence \(1/\kappa\le t_i/z_i\le\kappa\).
+Normalize the allowed full metrics of \(D,L\) by their common
+midpoint. Their eigenvalues then lie in \([1-\delta,1+\delta]\)
+with \(\delta=(\kappa-1)/(\kappa+1)\).
+
+In the notation of \cite{muon}, with the original Higgs and common
+factors included in the fixed arrays, let \(G=AA^\dagger\) or
+\(B^\dagger B\). The squared singular values before the remaining
+full metric is applied have polynomial
+\[
+ p(\lambda;t)=\sum_{S\subseteq\{1,2,3\}}(-1)^{|S|}
+    \lambda^{3-|S|}\det(G_{SS})\prod_{i\in S}t_i ,
+\]
+using \(z\) for leptons. For each target \(\tau_i\) require a
+root in \([(1-\delta)\tau_i^2,(1+\delta)\tau_i^2]\).
+The three intervals are disjoint in each sector. Alternating endpoint
+signs are necessary. Strict signs give a witness in the relaxation
+by aligning each remaining metric with the singular vectors.
+
+At a fixed endpoint each polynomial is affine in each weight
+separately. Bound it on a box by its vertex values, cut using the
+line between opposite face maxima and retain the ratio constraints.
+The supplied \texttt{spread.py} with \texttt{six.py} excludes
+\(\kappa=1.56551589\) in 301 boxes. A strict upper witness passes at
+\(1.56551590\). These last digits concern exact decimal arithmetic
+on the table. The upper witness need not correspond to any internal
+space. No error estimate for a learned metric follows from this test.
+
+\topic{B}{SOURCES}{Mathematics, AI and the gauge theories}
+\aside{Titles and descriptions link directly to the primary papers, project records or assessments. Counts, comparisons and conclusions in the essay are the responsibility of this edition.}
+\begingroup
+\renewcommand{\refname}{}
+\makeatletter
+\renewcommand\@biblabel[1]{\textcolor{quiet}{\sffamily #1}}
+\makeatother
+\renewcommand\section[2]{}
+\fontsize{9.8}{11.8}\selectfont
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2.6pt}
+\setlength{\parskip}{0pt}
+\setlength{\parsep}{0pt}
+\RaggedRight
+\bibitem{binder} D. Binder, \href{https://defensesindepth.bio/mathocalypse-tracker/}{Mathocalypse tracker}, \href{https://defensesindepth.bio/mathocalypse-tracker/data.js}{data} and \href{https://defensesindepth.bio/mathocalypse-tracker/meta.js}{update date}. Counts use the 26 December snapshot and exclude announcement-only entries. The ranking changed after the \href{https://defensesindepth.bio/quantifying-the-mathocalypse/}{initial essay}.
+\bibitem{beal} A. Sutherland, MIT, \href{https://math.mit.edu/~drew/beal/}{verification of Beal's conjecture and the Fermat consequence}, 15 December 2026. The formal and prose arguments differ.
+\bibitem{alpoge} A. Sutherland, MIT, \href{https://math.mit.edu/~drew/alpoge-anon-claude/}{verification of the Alpöge--Anonymous--Claude proofs}, 16 December 2026. The checks concern the stated Lean propositions.
+\bibitem{rh} L. Alpöge, \href{https://alpo.ge/remark.pdf}{announcement on the Riemann hypothesis}, 20 November 2026.
+See also M. Rubinstein's \href{https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/}{proof guides and verification notes}.
+\bibitem{cl5} Google DeepMind and C. Pagano, \gitref{google-deepmind/superhuman/blob/40c1a885f5c9a8fee7fd857fce1d661ceb8210d9/cohen_lenstra/README.md}{Cohen--Lenstra papers and formalizations}, December 2026.
+\bibitem{openmath} OpenAI, \gitref{openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/README.md}{mathematical research archive and production notes}, \gitref{openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/history.md}{release history through 19 December 2026}.
+\bibitem{ns} OpenAI, \href{https://openai.com/index/navier-stokes-solution/}{On the Navier--Stokes Millennium Prize Problem}, 8 September 2026.
+\bibitem{bh} Anthropic, \href{https://www.anthropic.com/research/claude-black-hole-physics}{Claude solves two open problems in the physics of black holes}, 17 November 2026.
+\bibitem{boot} M. Schwartz, \href{https://www.anthropic.com/research/claude-shaped-science}{Claude-shaped science}, Anthropic guest essay, 1 October 2026.
+\bibitem{ada} OpenAI, \href{https://openai.com/index/gpt-ada-physics/}{GPT-Ada helps physicists make progress on decades-old problems}, 21 December 2026.
+\bibitem{cosmo} G. B. De Luca, E. Silverstein and G. Torroba, \paper{2612.30255}{accelerating solutions in M-theory}, December 2026. See also the collaboration account in the preceding entry.
+\bibitem{axion} B. Safdi, \href{https://www.anthropic.com/research/will-claude-discover-dark-matter}{Will Claude discover dark matter?}, Anthropic guest report, 22 December 2026. \gitref{bsafdi/axionMultiPhysics}{Detector simulation software}.
+\bibitem{nine} M. von Hippel, \href{https://www.anthropic.com/research/yes-claude-can-do-nine-loops}{Yes, Claude can do nine loops}, Anthropic guest essay, 25 September 2026.
+\bibitem{thermal} \href{https://hexagonmath.org/2611.00175v1}{The Hawking--Page transition at weak coupling}, Hexagon 2611.00175v1, November 2026.
+\bibitem{ym} Yang--Mills working group, \gitref{yang-mills-group/YM}{pure gauge submission and October assessment}, 10 November 2026.
+\bibitem{committee} M. R. Douglas, D. J. Gross, A. Jaffe, I. R. Klebanov and N. Nekrasov,
+\href{https://www.kitp.ucsb.edu/sites/default/files/4th-Statement-About-Quantum-YangMills-Theory_Nov-25.pdf}{fourth statement}, 25 Nov. 2026.
+\bibitem{group} Yang--Mills working group, \gitref{yang-mills-group/submissions}{submission index and extent of human review}, 25 November 2026.
+\bibitem{qcd} Yang--Mills working group, \gitref{yang-mills-group/QCD}{massive-QCD assessment and normalization notes}, 25 November 2026.
+\bibitem{chiral} Yang--Mills working group, \gitref{yang-mills-group/chiral}{chiral $\su(5)$ assessment} and \gitref{yang-mills-group/chiral/blob/main/docs/assessment-1.tex}{group factors}, 25 November 2026.
+\bibitem{craig} N. Craig, \paper{2612.33953v1}{Hamiltonian Formulation of Chiral Lattice Gauge Theories}, 21 December 2026. See Eq.~(1), AI disclosure on p.~7, \href{https://arxiv.org/pdf/2612.33953v1\#page=160}{§S11D--F} and \href{https://arxiv.org/pdf/2612.33953v1\#page=222}{§S17A--C}, especially the component on p.~S212.
+\bibitem{lattice} N. Craig, \paper{2610.09093}{gauge-invariant lattice measure}, S. D. H. Hsu, \paper{2610.29019v2}{finite bosonic lattice}, and E. Witten, \paper{2611.05051v2}{chiral gauge theories}. See also \href{https://openai.com/index/step-toward-defining-the-standard-model/}{Craig's account of the collaboration}.
+
+\clearpage
+\pdfbookmark[1]{Particle physics and companion calculations}{refs2}
+\hspace*{-1.4em}{\color{ink}\sffamily\bfseries\Large Particle physics and companion calculations\par}
+\vspace{4pt}
+\bibitem{charge} A. Pérez-Lorenzana and C. A. de S. Pires, \paper{hep-ph/0205173}{Electric charge quantization and extra dimensions}, Sec.~2.
+\bibitem{nc} O. Bär and U.-J. Wiese, \paper{hep-ph/0105258}{Can one see the number of colors?}, Sec.~2.
+\bibitem{foot} R. Foot, H. Lew and R. R. Volkas, \paper{hep-ph/9209259}{Electric charge quantization}, J. Phys. G 19 (1993).
+\bibitem{grossman} Y. Grossman and Y. Nir, \href{https://www.classe.cornell.edu/~yuvalg/GNB/GNB-master-01212023.pdf}{The Standard Model}, draft of 21 January 2023, Sec.~8.5 and Appendix 8.A.1.
+\bibitem{narain} X.-G. Liu, H. P. Nilles, S. Ramos-Sánchez and W. Ruiz-Luna, \paper{2612.23118v1}{Matter and Flavor from Asymmetric Narain Orbifolds}, 14 December 2026, \href{https://arxiv.org/pdf/2612.23118v1\#page=18}{Eqs.~(3.45)--(3.48)} and §§5.3, 6.3.
+\bibitem{rivero} A. Rivero, \paper{2407.05397v3}{scalar partners and the orthogonal assignment}, \href{https://doi.org/10.1140/epjc/s10052-024-13368-3}{Eur. Phys. J. C 84, 1058 (2024)}, §§2--3.
+\bibitem{orbifold} G. Aldazabal et al., \href{https://arxiv.org/pdf/hep-th/9706158\#page=7}{heterotic orbifolds, Tables 1--2}, 1997. G. Honecker and M. Trapletti, \href{https://arxiv.org/pdf/hep-th/0612030\#page=31}{smooth and orbifold spectra, model 2c}, Table 21 and p.~39.
+\bibitem{gomes} H. Gomes, \paper{2612.29358v1}{Geometry First and the Global Form of the Standard Model Gauge Group}, Eqs.~(33)--(35). The application to two K3 flux choices is in the companion note.
+\bibitem{threeq} N. Brambilla, J. Ghiglieri and A. Vairo, \href{https://arxiv.org/pdf/0911.3541\#page=11}{three-quark static potential, Eq.~(21)}. G. Bali and A. Pineda, \paper{hep-ph/0310130}{hybrid potentials and gluelumps}.
+\bibitem{cr} Y. Chervonyi and F. Ruehle, \paper{2612.12480v1}{A Top-Down Approach to Quark and Lepton Masses in Heterotic String Theory}, 8 December 2026. See \href{https://arxiv.org/html/2612.12480\#S4}{Sec.~4}, Tables 3, 4, 6 and 8, and \href{https://arxiv.org/html/2612.12480\#A2}{Appendix B}.
+\bibitem{early} Y. Chervonyi, F. Ruehle and N. Tomasev, \paper{2611.21751}{Quark hierarchies in heterotic theory}, 16 Nov. 2026.
+\bibitem{ahs} S. Antusch, K. Hinze and S. Saad, \paper{2510.01312v2}{Updated running quark and lepton parameters at various scales}, Sec.~2, 2024 input set and quark mixing data.
+\bibitem{koide} A. Rivero, \paper{1111.7232}{signed quark mass triples} and \paper{2606.10060}{the inverse down-quark relation}. Low-scale substitutions use Table 3 of Chervonyi and Ruehle.
+\bibitem{unify} W. Grimus and L. Lavoura, \paper{hep-ph/0211334}{Maximal atmospheric neutrino mixing in an $\su(5)$ model}, Sec.~3, Eqs.~(30)--(32), retaining only the Standard Model slopes.
+
+\par\medskip
+{\color{teal}\sffamily\bfseries\large AI-assisted follow-up studies\par}
+\smallskip
+These are repository research notes, unreviewed by people. They are
+separate from the research announcements by OpenAI, Anthropic and
+Google DeepMind. The revisions linked here fix the evidence used.
+\smallskip
+\bibitem{muon} \gitref{arivero/chatpublic/blob/6724c50c148160377d03da4232e83f6b4d891c60/discussions/2026-12-24-hexagon-survey/2026-12-26/32/six-masses/muon.pdf}{How far can the muon move after a flavour fit?} The 26 December nine-page edition, especially pp.~5--9. \gitref{arivero/chatpublic/tree/6724c50c148160377d03da4232e83f6b4d891c60/discussions/2026-12-24-hexagon-survey/2026-12-26/32/six-masses}{Proofs, input data and five calculation scripts}.
+\bibitem{split} \gitref{arivero/chatpublic/blob/109386b0ade6ded7cce983f51afd4e88c08b280a/discussions/2026-12-24-hexagon-survey/2026-12-26/32/README.md}{How much must the kinetic metrics change to fit the up-quark spectrum?} See also \gitref{arivero/chatpublic/blob/3618d2d52a719c43af75fe0be5af801574e36260/discussions/2026-12-24-hexagon-survey/2026-12-26/32/split-metrics/README.md}{The common quark metric and a held-out tau coupling} for a different calibration.
+\bibitem{reverse} \gitref{arivero/dualsm/blob/8d27e0d4c5d14787daf234938f6c5f8d69efeed1/papers/koide-reverse/koide-reverse.pdf}{Can two Koide conditions select a realistic Higgs direction?} \gitref{arivero/dualsm/blob/8d27e0d4c5d14787daf234938f6c5f8d69efeed1/papers/koide-reverse/reverse.py}{Elimination, root intervals and flavour calculations}.
+\bibitem{trial} \gitref{arivero/chatpublic/blob/60a5dc581f8188572e53ea506cb90b2335105940/discussions/2026-12-26-hep-th/triplet.pdf}{Can a twisted triplet become three chiral families?} Pp.~2--4, including the conditional cubic vacuum and an extra projection test.
+\bibitem{mirrors} \gitref{arivero/chatpublic/blob/60a5dc581f8188572e53ea506cb90b2335105940/discussions/2026-12-26-hep-th/mirrors.pdf}{Three mirror families on a moving lattice}. The on-site matrices and amplitudes are on pp.~3--7. Spatial zeros, the probability estimate and the transported one-particle result are on pp.~8--16.
+\bibitem{scalar} \gitref{arivero/physres2/blob/84cae7952e44b2384fb5b5d93d11acb645974eb0/results/scalar-projection/scalar-projection.pdf}{Scalar partners in SO(32) and the exceptional heterotic string}. The signed circle map and the divisibility test are on pp.~3--4.
+\bibitem{k3} \gitref{arivero/physres2/blob/0bcdd3a885074fd8476c82421d698ed7b5f73caa/results/k3-photon/k3-photon.pdf}{The photon and the colour sextets on a smooth K3}. This calculation assumes a split colour embedding and distinguishes the labelled active pairs from the extra line.
+\bibitem{static} \gitref{arivero/physres2/blob/9e91ee2f404fc6802861043194f447e2120ce221/results/colour-probe/colour-probe.pdf}{A colour test for two static quarks}. \gitref{arivero/physres2/tree/9e91ee2f404fc6802861043194f447e2120ce221/results/colour-probe}{Four archived chains, operator definitions, sampling protocol and replay}.
+
+\end{thebibliography}
+\endgroup
+
+\aside{The \gitref{arivero/chatpublic/blob/60a5dc581f8188572e53ea506cb90b2335105940/discussions/2026-12-26-hep-th/reading.md}{hep-th survey} gives the scope of the search. Numerical checks accompany this edition. Compile the essay with two pdfLaTeX passes.}
+\end{document}

@@ -1,0 +1,48 @@
+rank,primary_credit,proof_format,outcome
+1,people with AI,both,proved
+2,AI,both,disproved
+5,AI,both,proved
+6,AI,both,proved
+7,AI,both,disproved
+8,AI,both,proved
+9,AI,written,disproved
+11,AI,both,disproved
+16,AI,both,disproved
+21,AI,both,proved
+23,AI,both,proved
+26,AI,both,proved
+29,AI,both,proved
+31,AI,both,disproved
+34,people with AI,both,proved
+37,people with AI,both,proved
+38,people with AI,both,proved
+40,AI,both,proved
+44,AI,both,proved
+46,AI,both,disproved
+53,people,written,proved
+55,AI,both,proved
+57,AI,both,proved
+58,AI,both,proved
+59,people with AI,both,disproved
+61,AI,both,proved
+64,AI,both,proved
+66,AI,both,other
+68,AI,both,proved
+72,AI,both,proved
+74,AI,both,proved
+75,AI,both,proved
+77,AI,both,disproved
+78,AI,written,proved
+79,AI,both,proved
+82,AI,both,disproved
+83,AI,written,proved
+87,AI,both,proved
+91,AI,both,proved
+92,AI,both,other
+94,AI,both,other
+95,AI,both,proved
+96,AI,written,proved
+97,AI,both,proved
+98,AI,both,disproved
+99,AI,written,proved
+100,AI,both,disproved
