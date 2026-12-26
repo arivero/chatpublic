@@ -11,7 +11,9 @@ These notes pursue questions from [the research index](https://github.com/ariver
 | [24 · A doublet with unit Hopf charge](24/README.md) | Reversing two cycles changes the readout probability from one half to one. The full exceptional tangent band has vanishing second Chern number on four-spheres. |
 | [25 · A squashed Hopf quotient](25/README.md) | Two marked scalar readings recover the quotient after fixing the base radius. A determinant tie at order 16 can be resolved by a charged level or a flat gauge probe. |
 | [27 · A pole under refinement](27/README.md) | A fixed spectral window retains weight. Isolating a single cutoff pole needs a stronger estimate. The finite interface calculation distinguishes spectral weights from susceptibility shares. |
+| [28 · A negative Wilson loop](28/README.md) | The next two terms in a 62-link loop distinguish surfaces of opposite signs. The same loop has plaquette covariances of both signs. |
 | [29 · Electric flux from oriented counts](29/README.md) | On an anisotropic Wilson box the triality signal survives where an adjoint estimate has large variance. The test includes a transfer calculation and a synthetic count experiment. |
+| [30 · Stress on a small Wilson torus](30/README.md) | Adding one spatial momentum shell and the diagonal mode lowers a visible line at weak coupling. The gap bound uses zero electric flux and fixed spatial resolution. |
 | [31 · Fifteen pion readings](31/README.md) | Nine contrasts test a six-mass calibration. Explicit bounds distinguish information available in the source formulae from the covariance needed for a physical measurement. |
 | [33 · Measuring a moment collision](33/README.md) | The light-channel sample cost grows as the inverse eighth power of a splitting under fixed Gaussian blur. An independent heavy current distinguishes the two minimal spectra at fixed resolution. |
 
