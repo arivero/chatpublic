@@ -95,6 +95,8 @@ So a light scalar with almost no self-coupling points to the weak sphere. A ligh
 | How small can the pairing field be? | $S^5$ | Colour alone pairs all mirrors, and the weak $S^3$ fails (section 7). $S^5$ is also the smallest sphere on which a field in four dimensions has neither defects nor instantons, since $\pi_k(S^5)=0$ for $k\le4$, while $\pi_4(S^4)=\mathbb Z$ and $\pi_3(S^3)=\mathbb Z$. A unit vector of $N$ colours lives on $S^{2N-1}$. So three is the least number of colours with this property |
 | Where does a gap come from? | every floor | From compactness in a finite box, and from resets beyond it, section 6 |
 
+**Update, 26 December.** [The two thresholds from one spectrum](common-scale.md) give a conditional Higgs mass and a bound on the missing scalar correction. A mixing interaction invisible in the tree masses can change the quartic.
+
 **One symmetry for two rows.** The second and the third row meet on floor eight. The turns of $S^5\times S^3$ form the Pati–Salam group $SU(4)\times SU(2)\times SU(2)$, up to coverings, and one reflection of $S^3$ exchanges left and right. A theory in continuous space with this symmetry [was published in 2018](https://arxiv.org/abs/1803.08119) (pp. 6, 9 and 19, read). Its exchange of left and right can also include a reflection of space, which no sphere carries. The theory has a partner $H'$ of the Higgs doublet $H$, and the symmetry breaks where $H'$ takes a fixed length $v'$.
 
 * **The scale.** At $v'$ the couplings obey the relation of the third row. This puts $v'$ near $6\times10^{13}$ GeV.
