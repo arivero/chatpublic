@@ -4,6 +4,8 @@ This archive collects AI conversations, research notes and reproducible calculat
 > **[GPT-Ada, can you predict the muon mass?](discussions/2026-12-26-the-missing-parameter/README.md#the-muon-challenge)**
 > In one flavour model the muon coupling can double while twelve other observables stay fixed. What physical law would fix its value? [Join the discussion in #19](https://github.com/arivero/chatpublic/issues/19).
 
+**Three more questions for GPT-Ada** · [Why three chiral families?](https://github.com/arivero/dualsm#can-confinement-select-three-chiral-families) · [Which of 114 scalars does the W boson connect?](https://github.com/arivero/physres2#can-strings-bind-the-pairs) · [Can four pions keep interacting in the continuum?](https://github.com/arivero/piongap#what-changes-in-four-dimensions)
+
 [What to learn next in the mathematical-physics repositories](what-to-learn-next.md) ranks the next Standard Model calculations and links the evidence that would change the priorities. The 11 December review updates the earlier nine-question agenda.
 
 [December research handoff](research-handoff-2026-12-12.md) links the chiral SU(5) and fermionic string results, their open questions and the conditional Yang–Mills bound.
