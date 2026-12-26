@@ -5,6 +5,7 @@ These programs belong to the companion text [Could the pairing field move at nat
 | File | What it does | Command used |
 |:--|:--|:--|
 | `gap_bound.py` | The bound on the commutator of eq. (S151) for three interpolation rules. A value below 1 proves the mirror gap for every static field | `python3 gap_bound.py cube,4 cube,3 cube,2 tet,2 tet,9 pyr,8` |
+| `reset_probe.cpp` | [Support and single resets](../../moving-mirrors.md) on the 27-rotor field. See the note for compilation and data | `/tmp/reset-probe data/rotor27.txt` |
 | `mirror.cpp` | Smallest singular value of the pairing matrix at flat links, random samples, and the probability of bad fields by subset simulation | `./mirror 6 2 tet S9 51 subset 840 18` |
 | `response.py`, `response_random.py`, `tangent_test.py` | The response of eq. (S153) in uniform and random fields, and a finite-difference test | `python3 response_random.py 8 4 cube S9 1` |
 | `finite_g.py` | Energy of a cube to all orders in $g$ against the lowest order | `python3 finite_g.py 1 2 .55 orb random 40 10 2` |

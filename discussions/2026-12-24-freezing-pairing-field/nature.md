@@ -40,6 +40,8 @@ The table gives $aV_C/g^2$ for the Standard Model group with equal couplings and
 
 ## 2. Are the mirrors still heavy?
 
+**26 December.** [The effect of physical resets](moving-mirrors.md) gives a volume-independent bound for a single excitation in a fixed fermion basis, two further tail runs and the support of an exceptional mode. Transport in the many-body model remains open.
+
 The mirror fermions have an energy $\Lambda/a=1.54/a$ as long as the smallest singular value $\sigma$ of the pairing matrix (eqs. S144, S145) exceeds $0.04$. We computed $\sigma$ with two programs.
 
 **Every field.** The source paper proves $\sigma\ge0.05$ for its rule. The proof bounds the change of $Y$ from one position to the next. Its bound is $0.9921$ and has to stay below 1. We get the same number, and $1.23$ and $1.70$ for cubes with nodes $3a$ and $2a$ apart. So the proof ends at the spacing of the source paper. Tetrahedra need a distance of nine steps.
