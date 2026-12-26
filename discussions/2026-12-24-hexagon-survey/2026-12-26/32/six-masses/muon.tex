@@ -78,7 +78,9 @@ The example is constructive. Relax the limit slightly to \(0.60\).
 Changing one eigenvalue then moves the muon coupling from
 \(0.80727\ldots\) to \(1.61454\ldots\) times the central value,
 keeping the other twelve inputs fixed. The upper endpoint is
-exactly twice the lower one.
+exactly twice the lower one. Requiring both shared metrics to remain
+diagonal still permits this factor of two at \(\delta<0.623\), as the
+last page shows.
 
 \point{A fit of all thirteen numbers and the loss of a constraint
 on the muon occur in the same example.}
@@ -435,8 +437,8 @@ The other eleven targets, including quark mixing, remain fixed.
 \subhead{The physical question left by the fit}
 The \crp{3}{line-bundle structure of the original calculation}
 constrains the family metrics, in particular the diagonal quark-doublet
-metric. Our enlarged example allows off-diagonal entries and freely
-chosen unit Higgs directions. Its positive metrics need not arise
+metric. Our first example allows off-diagonal entries in all
+four metrics and freely chosen unit Higgs directions. Its positive metrics need not arise
 from a common compactification. Even the tighter two-metric
 exclusion is conditional on keeping the other inputs fixed.
 A physical explanation must determine which of these variations
@@ -449,4 +451,55 @@ low-energy mass relation has been inferred.
 test}. Use the central numbers and conventions above when comparing
 the printed decimals. The reconstructed values are illustrative,
 not claims of experimental precision.}
+
+\pagehead{08}{RESTORING THE BLOCK PATTERN}{Do diagonal quark metrics fix the muon?}
+The off-diagonal entries of \(Q\) and \(U\) in the preceding fit might
+seem essential to the result. We therefore repeat the test with
+\(Q,U\) real diagonal and positive. The down-singlet and
+lepton-doublet sectors retain their full blocks, as in the
+\href{https://arxiv.org/html/2612.12480v1\#S1}{line-bundle assignment}.
+The two shared factors can no longer be reconstructed by the
+unrestricted inverse on page 7.
+
+\subhead{Solve three equations before fitting the CKM matrix}
+Fix \(Q,h,v\) from \code{diagonal.py}. Write \(G=M^\dagger Q^\dagger Q M\)
+and \(z_i=U_{ii}^2\). The three elementary symmetric functions of
+the prescribed up spectrum squared must obey
+\[
+ c_1=\sum_i G_{ii}z_i,\quad
+ c_2=\sum_{i<j}\det G_{\{i,j\},\{i,j\}}z_i z_j,\quad
+ c_3=(\det G)z_1 z_2 z_3 .
+\]
+An interval contraction analogous to page 6 gives a positive root.
+The script uses a radius \(10^{-40}\), a centre displacement below
+\(10^{-41}\) and a contraction bound \(1/2\). With
+\(S=Q M U^2 M^\dagger Q^\dagger\) and the target squared values
+\(\lambda_i\), form the exact left projectors
+\[
+ P_i=\prod_{j\ne i}\frac{S-\lambda_j I}{\lambda_i-\lambda_j}.
+\]
+Normalize a nonzero column of each and apply the listed phases.
+This gives the unitary \(O\) on the left of the up SVD.
+The right singular frame is immaterial for mixing. Use the same
+construction of \(D,L\) as on page 7.
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Metric &\multicolumn{3}{c}{Eigenvalues to six decimals}\\
+\midrule
+\(K_Q\), family order &0.918614&1.622175&0.377825\\
+\(K_U\), family order &1.359833&1.286179&1.622175\\
+\(K_D\)&1.622175&0.393474&0.377825\\
+\(K_L\) in \(e,\mu,\tau\) order&0.398892&1.029707&0.377825\\
+\bottomrule
+\end{tabular}
+\end{center}
+All thirteen targets fit with \(\delta<0.623\). Changing the
+middle lepton metric eigenvalue between 1.6 and 0.4 gives
+multipliers \(0.80223\ldots\) and \(1.60445\ldots\), rounded.
+The two simultaneous Koide replacements on page 8 also fit at
+this tolerance. The unresolved input is the correlation between the
+allowed blocks and the Higgs directions as the actual geometry varies.
+The original block pattern alone leaves this freedom.
 \end{document}
