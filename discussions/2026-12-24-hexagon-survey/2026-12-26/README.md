@@ -1,0 +1,13 @@
+# Five calculations from the 26 December research index
+
+These notes pursue five questions from [the research index](https://github.com/arivero/chatpublic/issues/35). Each links the relevant source statements, gives an independent calculation and specifies the remaining physical assumptions. The checks are reproducible. The archive deposits have received a selective reading, with no general verification of their proofs.
+
+| Question | What the calculation distinguishes |
+|---|---|
+| [20 · Spinor states and winding](20/README.md) | Two gauge currents miss one coset. A conjugate spinor pair couples to a normalized Cartan current. Most of the even spinor weights carry winding in the exceptional frame. |
+| [24 · A doublet with unit Hopf charge](24/README.md) | Reversing two cycles changes the readout probability from one half to one. The full exceptional tangent band has vanishing second Chern number on four-spheres. |
+| [27 · A pole under refinement](27/README.md) | A fixed spectral window retains weight. Isolating a single cutoff pole needs a stronger estimate. The finite interface calculation distinguishes spectral weights from susceptibility shares. |
+| [29 · Electric flux from oriented counts](29/README.md) | On an anisotropic Wilson box the triality signal survives where an adjoint estimate has large variance. The test includes a transfer calculation and a synthetic count experiment. |
+| [31 · Fifteen pion readings](31/README.md) | Nine contrasts test a six-mass calibration. Explicit bounds distinguish information available in the source formulae from the covariance needed for a physical measurement. |
+
+The [separate four-dimensional model for PhysRes2 #20](https://github.com/arivero/physres2/blob/5b43d03df15da66ac5a0c6630195fb8f1488b378/results/projection-twenty/README.md) uses additional gauge and spectator fields to separate the colour sextets. Its vector-mass relation tests that specific extension. The circle map alone leaves the light spectrum undetermined.
