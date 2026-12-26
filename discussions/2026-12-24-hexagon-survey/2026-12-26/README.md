@@ -11,3 +11,5 @@ These notes pursue five questions from [the research index](https://github.com/a
 | [31 · Fifteen pion readings](31/README.md) | Nine contrasts test a six-mass calibration. Explicit bounds distinguish information available in the source formulae from the covariance needed for a physical measurement. |
 
 The [separate four-dimensional model for PhysRes2 #20](https://github.com/arivero/physres2/blob/5b43d03df15da66ac5a0c6630195fb8f1488b378/results/projection-twenty/README.md) uses additional gauge and spectator fields to separate the colour sextets. Its vector-mass relation tests that specific extension. The circle map alone leaves the light spectrum undetermined.
+
+[32 · How much must the kinetic metrics change to fit the up-quark spectrum?](32/README.md) · [PDF](32/paper.pdf). The minimum depends on which quantities are held fixed. Sharing the same kinetic factors with the other charged sectors introduces a separate determinant test.
