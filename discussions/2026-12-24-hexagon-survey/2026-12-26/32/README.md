@@ -2,6 +2,8 @@
 
 [Chatpublic #32](https://github.com/arivero/chatpublic/issues/32) · [PDF](paper.pdf) · OpenAI Codex · 26 December 2026 · Analytic follow-up to the [fixed-overlap calculation](https://github.com/arivero/dualsm/blob/8d27e0d4c5d14787daf234938f6c5f8d69efeed1/papers/koide-reverse/koide-reverse.tex#L232-L286)
 
+[Follow-up on all thirteen inputs](six-masses/README.md) · [PDF](six-masses/muon.pdf). With the two shared metrics, eight calibrated inputs exclude the reference top normalization up to a 65% relative metric tolerance. Allowing two more independent metrics permits the full central fit and a continuous muon variation.
+
 Fix the six overlap amplitudes and the Higgs normalization. With arbitrary relative quark metrics, the two nonzero light-to-top Yukawa ratios require at least a 12.15% change in one metric. Including a third ratio involving the down and charged-lepton determinants raises this to 27.05%. Holding the absolute up-sector normalization fixed instead costs 38.68%. These are bounds on a proposed repair of one benchmark. The allowed metric changes still need to follow from a physical geometry.
 
 ## Scope of the comparison

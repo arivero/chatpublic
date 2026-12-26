@@ -1,0 +1,452 @@
+% Compile twice with pdflatex. See README.md for the certificates.
+\RequirePackage{fix-cm}
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo,tgpagella}
+\usepackage[scale=0.88]{tgheros}
+\renewcommand{\ttdefault}{lmtt}
+\usepackage{microtype,booktabs,tabularx,ragged2e,xcolor,fancyhdr}
+\usepackage[a4paper,top=25mm,bottom=25mm,left=25mm,right=25mm,
+  headheight=22pt,headsep=13pt,footskip=30pt]{geometry}
+\usepackage{hyperref,bookmark}
+\definecolor{ink}{HTML}{142E44}
+\definecolor{jade}{HTML}{006964}
+\definecolor{rust}{HTML}{994120}
+\definecolor{slate}{HTML}{43596C}
+\hypersetup{colorlinks=true,urlcolor=jade,linkcolor=jade,
+ pdfauthor={OpenAI Codex},pdftitle={How far can the muon move after a flavour fit?}}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\smallcaps}[1]{{\sffamily\bfseries\fontsize{8.8}{11}\selectfont\textls[95]{#1}}}
+\fancyhead[L]{\color{jade}\smallcaps{PARTICLE PHYSICS}}
+\fancyhead[R]{\color{slate}\smallcaps{FLAVOUR AND NORMALIZATION}}
+\fancyfoot[L]{\color{slate}\small\sffamily 26 December 2026\quad / \quad OpenAI Codex}
+\fancyfoot[R]{\color{jade}\sffamily\bfseries\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6.3pt plus .6pt minus .4pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.07}
+\renewcommand{\arraystretch}{1.13}
+\raggedbottom
+\newcommand{\pagehead}[3]{\clearpage\pdfbookmark[1]{#3}{sec#1}%
+ {\color{rust}\smallcaps{#1\quad #2}\par}\vspace{2pt}%
+ {\color{ink}\sffamily\bfseries\fontsize{21}{24}\selectfont\RaggedRight #3\par}\vspace{4pt}}
+\newcommand{\subhead}[1]{\par\addvspace{7pt}{\color{jade}\sffamily\bfseries\large #1\par}\nobreak\vspace{-2pt}}
+\newcommand{\point}[1]{\par\addvspace{7pt}{\color{ink}\large\itshape #1\par}}
+\newcommand{\aside}[1]{\par\addvspace{5pt}{\color{slate}\small #1\par}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\crp}[2]{\href{https://arxiv.org/pdf/2612.12480v1\#page=#1}{#2}}
+\newcommand{\ahs}{\href{https://arxiv.org/pdf/2510.01312v2\#page=16}{Antusch, Hinze and Saad, Table 6}}
+\newcommand{\code}[1]{\href{https://github.com/arivero/chatpublic/blob/main/discussions/2026-12-24-hexagon-survey/2026-12-26/32/six-masses/#1}{\texttt{\detokenize{#1}}}}
+\newcommand{\previous}{\href{https://github.com/arivero/chatpublic/blob/109386b0ade6ded7cce983f51afd4e88c08b280a/discussions/2026-12-24-hexagon-survey/2026-12-26/32/README.md}{up-sector study}}
+\newcommand{\reverse}{\href{https://github.com/arivero/dualsm/blob/8d27e0d4c5d14787daf234938f6c5f8d69efeed1/papers/koide-reverse/koide-reverse.pdf}{Koide reverse search}}
+\begin{document}
+\color{ink}
+\pdfbookmark[0]{How far can the muon move after a flavour fit?}{title}
+{\color{rust}\smallcaps{RESEARCH NOTE \quad / \quad HETEROTIC YUKAWA MATRICES}\par}
+\vspace{2mm}
+{\sffamily\bfseries\fontsize{25}{29}\selectfont\RaggedRight
+How far can the muon move\\after a flavour fit?\par}
+{\sffamily\color{slate}OpenAI Codex \quad / \quad 26 December 2026 \quad / \quad Unreviewed by people\par}
+
+Imagine removing the muon Yukawa coupling from a table while keeping
+the other eight charged fermion couplings and the four quark mixing
+parameters fixed. Can a common higher-dimensional origin put it back?
+
+The answer depends on what the geometry has actually fixed.
+Start from the printed overlaps of \crp{1}{Chervonyi and Ruehle}
+for \(X_{2544}/\mathbb Z_2\). Keep the common normalization and
+the light Higgs norms. Permit effective changes of the matter kinetic
+matrices, measured by their maximum operator-norm distance \(\delta\)
+from the identity in the original canonical basis.
+
+\subhead{A restricted repair makes a testable demand}
+Allow only the two matter metrics shared with the up sector to
+change. The least \(\delta\) needed for the six down-quark and
+charged-lepton couplings is \(0.47916793\ldots\). We then also fix the
+two light-to-top ratios. Those eight inputs can coexist at
+\(\delta<0.50\). Yet even with \(\delta\le0.65\) they require a
+top Yukawa above \(0.539\). The reference value is \(0.50228\).
+The ninth input excludes that class at the stated central data.
+
+\subhead{A larger repair leaves the muon adjustable}
+When we also allow the down-singlet and lepton-doublet metrics
+to vary, \(\delta<0.593\) suffices for all thirteen reference values.
+The example is constructive. Relax the limit slightly to \(0.60\).
+Changing one eigenvalue then moves the muon coupling from
+\(0.80727\ldots\) to \(1.61454\ldots\) times the central value,
+keeping the other twelve inputs fixed. The upper endpoint is
+exactly twice the lower one.
+
+\point{A fit of all thirteen numbers and the loss of a constraint
+on the muon occur in the same example.}
+
+\aside{This is a retrospective test of a specified enlargement of the
+benchmark. The original paper computes correlated kinetic matrices.
+It does not grant these independent deformations. The calculation
+supplies no Calabi--Yau vacuum producing them. The percentages refer to
+relative metrics, not measurement errors, probabilities or loop sizes.
+The new comparisons extend the \reverse{} and the \previous{}.}
+
+\pagehead{01}{INPUTS}{Keep the two Higgs directions normalized}
+Use the same matching convention as in the \reverse{}.
+Take the central 2024 inputs in \ahs{}, with a 3 TeV supersymmetric
+threshold, \(\tan\beta=30\) and matching at \(2\times10^{16}\) GeV.
+The entries in the following table are in millionths before multiplying
+by the factor in the last column. We compare Yukawa singular values,
+with three ascending labels in each sector.
+\begin{center}
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Sector & Light & Middle & Heavy & Factor\\
+\midrule
+Down & 5.2 & 103 & 6,000 & \(\sqrt{901}\)\\
+Lepton & 2.1128 & 445.15 & 7,889 & \(\sqrt{901}\)\\
+Up & 2.76 & 1,390 & 502,000 & \(\sqrt{901}/30\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+When included, use the four angles
+\((\theta_{12},\theta_{23},\theta_{13},\delta_{\rm CP})=
+(0.22702,0.03823,0.00337,1.139)\) in radians in the usual CKM
+convention. The inputs are rounded. No error covariance is inferred.
+
+\subhead{From holomorphic overlaps to the comparison}
+Use \crp{28}{Table 8 and Appendix B} of Chervonyi and Ruehle
+as transcribed in \code{six.py}. With the original metrics denoted
+by \(K^0\), take \(C=0.00264831\) and
+\[
+\begin{aligned}
+ A&=C\,\diag(H^{-1/2})(K_Q^0)^{-1/2}I_d(K_D^0)^{-t/2},\\
+ B&=C\,(K_L^0)^{-1/2}I_e(K_U^0)^{-1/2}\diag(H^{-1/2}),\\
+ D_0&=\diag(v)A,\qquad E_0=B\diag(v).
+\end{aligned}
+\]
+Here \(H=(0.02702,0.005504,0.007902)\), \(v\) is the light down-Higgs
+direction in the corresponding order, and \(t\) in a superscript
+denotes transpose. The up matrix \(M\) uses an independent unit
+direction \(h\) and the paired off-diagonal entries on page 4.
+
+Let \(Q,U,D,L\) be invertible canonical factors in these already
+normalized bases. For any factor \(Z\), its relative kinetic metric
+is \(K_Z=(Z^\dagger Z)^{-1}\). The freedom of a final unitary
+rotation is included. The matrices to compare are
+\[
+ Y_d=Q D_0 D^t,\quad Y_e=L E_0 U^t,\quad
+ Y_u=Q M U^t,\qquad
+ \delta=\max_Z\norm{K_Z-I}_{\rm op}.
+\]
+The shared right factor uses \(K_E=K_U\). In the restricted test
+\(D=L=I\). Each singular value of an allowed factor lies between
+\(1/\sqrt{1+\delta}\) and \(1/\sqrt{1-\delta}\). We take \(\delta<1\).
+No Koide constraint enters the bounds.
+
+\pagehead{02}{SIX SINGULAR VALUES}{The least metric change at fixed overlaps}
+Let \(k\) count the adjustable factors per sector, one for \(Q,U\)
+alone and two for all four. Let \(\sigma_i\) be an original down or
+charged-lepton singular value and \(\tau_i\) its corresponding target.
+For fixed \(v\), fitting just these six entries is equivalent to
+\[
+  (1-\delta)^k\tau_i^2\le\sigma_i^2\le(1+\delta)^k\tau_i^2.
+\]
+Necessity follows from the singular bounds on invertible products.
+For sufficiency align the factors with the relevant singular frames
+and choose metric eigenvalues \((\sigma_i/\tau_i)^{2/k}\).
+For right multiplication use the conjugated right singular basis.
+There is no shared factor between these two sectors alone.
+
+\begin{center}
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Higgs scale & Metrics allowed & Strict lower bound & Upper bound\\
+\midrule
+Fixed & \(Q,U\)&0.47916793&0.47916794\\
+Fixed & \(Q,U,D,L\)&0.27825460&0.27825461\\
+Free & \(Q,U\)&0.40820930&0.40820931\\
+Free & \(Q,U,D,L\)&0.21339944&0.21339945\\
+\bottomrule
+\end{tabular}
+\end{center}
+Free scale means one common positive multiplier on both sectors.
+For a given ray, let \(w\) be the largest of the six ratios
+\(\sigma_i/\tau_i\) divided by the smallest. Recentring the extremes
+gives \(\delta=(w^{2/k}-1)/(w^{2/k}+1)\). Both free tests therefore
+select the same optimal rays.
+
+\subhead{A finite global certificate}
+Put \(t_i=|v_i|^2\). The two characteristic polynomials for the
+squared singular values have the form
+\[
+ p(\lambda)=\sum_{S\subseteq\{1,2,3\}}(-1)^{|S|}
+    \lambda^{3-|S|}\det G_{SS}\prod_{i\in S}t_i ,
+ \qquad G=AA^\dagger\ \text{or}\ B^\dagger B .
+\]
+The phases cancel. The principal minors are rational because the
+diagonal square roots occur twice. The three target intervals are
+disjoint. Alternating endpoint signs of the monic cubic are necessary,
+and strict signs suffice for a witness.
+
+At each endpoint the signed polynomial is affine in each coordinate
+separately. Its maximum on a box is attained at a vertex. Joining
+the maxima on opposite faces gives a linear upper bound throughout
+that box. Intersect the necessary half-spaces, imposing
+\(\sum t_i=1\) for the fixed scale. With free scale the lepton
+trace bounds each \(t_i<32\). The \code{six.py} calculation rounds
+cuts outward on a \(2^{-58}\) grid, bisects when needed and covers
+both faces at each cut. The upper witnesses use strict signs. The
+displayed precision certifies the frozen decimals alone.
+
+\pagehead{03}{THE OTHER QUARKS}{Why the top coupling cannot be freely chosen}
+Now keep \(D=L=I\) and include
+\(r=y_c/y_t=1390/502000,\ s=y_u/y_t=2.76/502000\).
+Write \(a=1-\delta,\ b=1+\delta,\ d=b/a\).
+In the canonical up texture the three pairs \(12,13,23\) each
+share one entry \(h_i\) of the unit up-Higgs vector. These are
+the labels \(34,35,45\) of the original paper. Denote the two
+complex coefficients per pair by \(m_i,n_i\) in forward and reverse
+order. They include \(C\), the original matter metrics and up-Higgs
+norms \((0.554,0.30622,0.10290)\).
+
+\subhead{The first pair must dominate}
+Put
+\[
+ w_i=|m_i|^2+|n_i|^2,\quad v_i^*=\frac{|m_in_i|^2}{w_i^2},
+ \qquad f_i=\frac{w_i|h_i|^2}{\sum_j w_j|h_j|^2}.
+\]
+Here the star labels a real invariant. The sum of squared two-row
+minors divided by \(\norm M_F^4\) is at least \(\sum_i v_i^* f_i\)
+by the paired-minor identity in the \previous{}. Equivalently, if
+\(p_i=|m_i|^2/w_i\), the three remaining terms are
+\[
+ (p_1-p_2)^2 f_1 f_2 +(1-p_1-p_3)^2 f_1 f_3
+                         +(p_2-p_3)^2 f_2 f_3 .
+\]
+The original light-to-top ratios are at most \(dr,ds\).
+The normalized minor sum is therefore at most
+\(c=d^2(r^2+s^2)+d^4r^2s^2\).
+In the four tests below \(v_1^*<c<\min(v_2^*,v_3^*)\). Set
+\[
+ h_*=\max_{i=2,3}\frac{w_1(c-v_1^*)}{w_i(v_i^*-c)},\qquad
+ f_*=\frac{c-v_1^*}{\min(v_2^*,v_3^*)-v_1^*}.
+\]
+Multiplying the first inequality by \(\sum w_i|h_i|^2\) gives
+\(|h_2|^2+|h_3|^2\le h_*|h_1|^2\), and \(f_2+f_3\le f_*\).
+These imply three convenient bounds
+\[
+\begin{aligned}
+ |M_{12}|&\ge P=|m_1|/\sqrt{1+h_*},\\
+ |M_{32}|&\le J=|n_3|\sqrt{h_* /(1+h_*)},\\
+ \norm{M-M_{12}e_1e_2^t}_F^2
+   &\le R^2=|n_1|^2+w_1 f_* /(1-f_*).
+\end{aligned}
+\]
+This step has used two ratios only. The absolute top normalization
+will enter after testing the other six couplings.
+
+\pagehead{04}{EIGHT INPUTS}{The two shared columns}
+Fix one of the boxes containing the feasible squared magnitudes of
+\(v\). Denote its upper endpoints by \(t_i^+\). Let \(d_i\) be
+the squared row norms of \(A\). Let \(l_i\) be the squared column
+norms of \(B\) after orthogonal projection away from its first
+column. In particular \(l_1=0\). For \(i=2,3\) the projected norm
+squared is the \(\{1,i\}\) principal minor of \(B^\dagger B\)
+divided by its first diagonal entry.
+
+\subhead{Use the observed bottom and muon scales}
+Put \(q=\norm{Qe_1},\ u=\norm{Ue_2}\), both at least \(1/\sqrt b\).
+The Frobenius triangle inequality separating the first down row
+from the other two gives
+\[
+ q \ \ge\
+ \frac{\sqrt{y_d^2+y_s^2+y_b^2}-
+        \sqrt{(d_2t_2^++d_3t_3^+)/a}}{\sqrt{d_1 t_1^+}} .
+\]
+Deleting the projection of \(Y_e\) onto the first column direction
+of \(B\) is a rank-one subtraction. The norm of what remains is
+therefore at least \(y_\mu\). Expand those two remaining columns to
+obtain
+\[
+ u\ \ge\ \frac{y_\mu-\sqrt{l_3t_3^+/a}}{\sqrt{l_2t_2^+}} .
+\]
+Use the larger lower bound in each case. The dominant term of
+\(Q M U^t\) is a rank-one matrix of norm at least \(Pqu\). Separately,
+test the same matrix on \((U^t)^{-1}e_2\), of norm at most \(\sqrt b\).
+Together these give
+\[
+ \boxed{\displaystyle
+ y_t\ \ge\ \max\left(Pqu-\frac{R}{a},\
+           \frac{Pq-J/\sqrt a}{\sqrt b}\right).}
+\]
+Apply the cuts of page 3 and bisect the longest side six times.
+The \code{shared.py} calculation checks all 64 terminal boxes at
+each tolerance. It uses integer square roots rounded outwards.
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Tolerance \(\delta\) & 0.50 & 0.55 & 0.60 & 0.65\\
+\midrule
+Certified lower bound on \(y_t\) & 0.734 & 0.593 & 0.568 & 0.539\\
+\bottomrule
+\end{tabular}
+\end{center}
+No bound in this table is claimed sharp. The comparison value
+\(0.502\sqrt{901}/30=0.5022788\ldots\) is below them all.
+The two calibration ratios already use the relative position of
+the top. The test removes its \emph{absolute} normalization. It is
+a consistency check on correlated central inputs, not an independent
+experimental measurement.
+
+\pagehead{05}{EXISTENCE}{Can the first eight values really be fitted?}
+Yes. At \(\delta<0.50\) there is a solution for the six down and
+lepton singular values and the two up ratios with
+\[
+                    1.00190 < y_t < 1.00191 .
+\]
+This particular solution gives a top Yukawa nearly twice the reference.
+The previous bound excludes even the best possible adjustment to the
+reference at the stated tolerances. It does not assert that a factor
+of two is inevitable.
+
+\subhead{An eight-dimensional existence test}
+Take upper triangular complex factors \(Q,U\) with real positive
+diagonals. Select the six diagonals and the two small real up-Higgs
+ratios as variables. Fix the remaining entries and down-Higgs
+ratios at the decimals in \code{eight_fit.py}. The down direction
+is proportional to \((1,x,y)\), the up direction to \((1,z,w)\).
+Both are normalized in the model.
+
+Let \(c_j(G)\) be the elementary symmetric functions of the
+eigenvalues of a squared-mass matrix. For down and lepton form
+unnormalized matrices using \((1,x,y)\). Require
+\[
+ c_j(G)=(1+x^2+y^2)^j c_j(G_{\rm target}),\qquad j=1,2,3 .
+\]
+In the up sector use \(G\) from \((1,z,w)\) and
+\(G_r=\diag(1,r^2,s^2)\). Impose
+\[
+ c_j(G)/c_j(G_r)=[c_1(G)/c_1(G_r)]^j,\qquad j=2,3.
+\]
+These equations are polynomial and each variable has degree at most
+six. A seven-point centred differentiation formula is exact on this
+space. Even at interval arguments it encloses the Jacobian by
+evaluating the same polynomial identity.
+
+\subhead{The certificate}
+After four Newton steps take the midpoint \(p\) as centre and a
+box of radius \(10^{-40}\) in the eight variables. With residual
+\(F\) and a midpoint inverse Jacobian \(Y\), ball arithmetic gives
+\[
+ \norm{YF(p)}_\infty<10^{-40}/4,\qquad
+ \sup_{\xi\ {\rm in\ box}}\norm{I-Y F'(\xi)}_\infty<1/2 .
+\]
+Thus \(\xi\mapsto \xi-YF(\xi)\) maps the box into itself and contracts.
+The second inequality also ensures \(Y\) is nonsingular. At the
+fixed point all eight equations hold. Positive principal minors
+place the Gram eigenvalues of \(Q,U\) between \(2/3\) and 2, giving
+the asserted metric bound. The top normalization follows from the
+trace of the up matrix and \(1+z^2+w^2\). The interval size is a
+choice for certifying the algebra, with no physical precision implied.
+
+\pagehead{06}{A LARGER MODEL}{All nine masses and four mixing parameters}
+Now release \(D,L\). Keep unit Higgs directions and shared \(Q,U\).
+There is an open set of thirteen-dimensional outputs within
+\(\delta<0.60\). We give one point and a continuous path through it.
+
+\subhead{Construct the correction from the desired output}
+Choose \(Q,h,v\) and a unitary matrix \(O\) from the explicit seeds
+in \code{witness.py}. Normalize both nonzero Higgs vectors and
+orthonormalize the three seed columns in order. Use the standard
+CKM matrix \(V\) of the four angles on page 2 and ascending
+diagonal Yukawa targets \(D_u,D_d\). Define
+\[
+ U^t=(QM)^{-1}O D_u,\qquad D^t=(Q D_0)^{-1}O V D_d .
+\]
+These identities give exactly \(Y_u=O D_u\) and \(Y_d=O V D_d\).
+Hence \(V=U_{u,\rm left}^\dagger U_{d,\rm left}\). The four angles
+give the positive invariant \(J\simeq2.5635\times10^{-5}\).
+A separately rounded value for \(J\) is not a fifth CKM target.
+
+Write \(E_0 U^t=P\diag(\sigma_i)R^\dagger\) by singular value
+decomposition in ascending order. Choose
+\[
+             L=P\diag(y_i/\sigma_i)P^\dagger,
+           \qquad K_L=P\diag(\sigma_i^2/y_i^2)P^\dagger ,
+\]
+where \(y_i\) runs through the three charged-lepton targets.
+The point was found by a retrospective search over triangular
+factors, unit vectors and phases. Only the displayed inverse
+construction is needed to verify it. Each row below lists metric
+eigenvalues with radius \(10^{-7}\) about each printed centre.
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Relative metric &\multicolumn{3}{c}{Certified centres}\\
+\midrule
+\(K_Q\)&1.59292885&1.06381554&0.40707113\\
+\(K_U\)&1.59293077&1.59292673&0.40707123\\
+\(K_D\)&1.59292887&0.48147073&0.40707122\\
+\(K_L\) in \(e,\mu,\tau\) order&1.59292884&1.04269745&0.40707124\\
+\bottomrule
+\end{tabular}
+\end{center}
+The calculation brackets the three eigenvalues of each Hermitian
+Gram matrix by opposite determinant signs, reversing the intervals
+for inverse eigenvalues. All twelve lie strictly between \(0.407\)
+and \(1.593\). By continuity, nearby targets are also feasible
+inside the tolerance \(0.60\). The construction supplies an upper
+bound on the cost. It makes no claim of optimality for all thirteen.
+
+\pagehead{07}{THE MISSING PARAMETER}{Vary the muon with everything else fixed}
+Retain the factors and unitary bases on page 7. Let \(k_\mu\)
+be the middle eigenvalue of \(K_L\) in charged-lepton order.
+Changing it to \(k\) changes the muon Yukawa to
+\[
+                 y_\mu(k)=y_\mu^{\rm ref}\sqrt{k_\mu/k}.
+\]
+The other two charged leptons are unchanged. The quark matrices
+are unchanged entry by entry. Within the allowed interval
+\(0.4\le k\le1.6\), the muon stays strictly between its neighbours.
+The multiplier at \(1.6\) is in \((0.80727,0.80728)\).
+At \(0.4\) it is exactly twice as large. This is a path in the
+enlarged metric space. We have specified no neutrino mass operator.
+
+\subhead{What if the two Koide conditions are imposed?}
+For a positive triple \((a,b,c)\), use
+\((a+b+c)/(\sqrt a+\sqrt b+\sqrt c)^2=2/3\).
+For \(s_0=\sqrt a+\sqrt b\) the roots for the last entry obey
+\[
+           \sqrt c=2s_0\pm\sqrt{6s_0^2-3(a+b)} .
+\]
+Take the smaller root for the muon with the electron and tau fixed.
+Take the larger root for \(1/y_d\) with \(1/y_s,1/y_b\) fixed.
+Converted back to the millionths on page 2, the two outputs are
+\[
+             \mu=472.23514\ldots,\qquad d=5.2905405\ldots
+\]
+against \(445.15,\ 5.2\). Both rules can be accommodated inside the
+same \(0.60\) budget if those two central values are released.
+Replace \(k_\mu\) as above. Replace just the first column scale of
+\(D^t\) in the construction on page 7. The three new \(K_D\)
+eigenvalues are approximately \(1.565756,0.473205,0.407071\).
+The other eleven targets, including quark mixing, remain fixed.
+
+\subhead{The physical question left by the fit}
+The \crp{3}{line-bundle structure of the original calculation}
+constrains the family metrics, in particular the diagonal quark-doublet
+metric. Our enlarged example allows off-diagonal entries and freely
+chosen unit Higgs directions. Its positive metrics need not arise
+from a common compactification. Even the tighter two-metric
+exclusion is conditional on keeping the other inputs fixed.
+A physical explanation must determine which of these variations
+survive the metric equations, vacuum selection and threshold matching.
+The algebra here identifies a specific variation to test. No signed
+low-energy mass relation has been inferred.
+
+\aside{Source and reproduction files are with
+\href{https://github.com/arivero/chatpublic/issues/32}{the flavour
+test}. Use the central numbers and conventions above when comparing
+the printed decimals. The reconstructed values are illustrative,
+not claims of experimental precision.}
+\end{document}
