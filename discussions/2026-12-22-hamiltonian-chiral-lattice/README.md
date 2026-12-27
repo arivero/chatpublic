@@ -4,6 +4,8 @@
 
 The paper read here is [*Hamiltonian Formulation of Chiral Lattice Gauge Theories*](https://arxiv.org/abs/2612.33953) (21 December 2026, 224 pages). "p. S6" is a page of the supplement, and PDF page = supplement page + 11. The numbers and page references come from a complete reading and were compared with the text a second time. The long estimates of the proof have not been checked. Statements marked as ours are absent from the paper. This note is unreviewed. The [October discussion](../2026-10-14-ai-chiral-gauge/README.md) treats the earlier path-integral construction. The [paper on the freezing of the pairing field](../2026-12-24-freezing-pairing-field/README.md) continues it with simulations of the effective rotor Hamiltonian.
 
+[What the mirror threshold controls in a scalar loop](mirror-loop.md) · [PDF](mirror-loop.pdf) · [LaTeX source](mirror-loop.tex). The companion calculation bounds the difference between two subtracted plaquette responses in the proof-of-principle Hamiltonian. A physical confinement scale and matching to a separate light theory remain open.
+
 ## Short answer
 
 * The paper removes the mirror fermions by pairing them through a unit vector $X\in S^9$. For $SU(5)$ this is claimed as a theorem at bare couplings below $10^{-424}$, uniformly in the volume.
