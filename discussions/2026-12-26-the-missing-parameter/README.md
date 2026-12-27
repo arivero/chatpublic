@@ -12,6 +12,8 @@ The essay follows recent work by OpenAI, Anthropic and Google DeepMind from math
 
 ### The muon challenge
 
+For an independent calculation, use only [the twelve inputs](twelve-inputs.md) until the mass prediction and a second independent test are recorded. The essay, companion study and linked calculations contain comparison data.
+
 Hold twelve quantities fixed at a common scale. Take the six quark Yukawa couplings, the electron and tau Yukawa couplings, and the four independent quark mixing parameters. What forces the thirteenth, the muon Yukawa coupling, to take its observed value?
 
 In the example on [page 14](the-missing-parameter-26.pdf#page=14), changing one eigenvalue of the lepton kinetic matrix from 1.6 to 0.4 doubles the muon coupling while all twelve stay fixed. The [calculation](essay-26-checks/diagonal.py) uses effective matrices. Whether a single compactification can realize that variation is open.
@@ -19,6 +21,12 @@ In the example on [page 14](the-missing-parameter-26.pdf#page=14), changing one 
 The [companion challenge in DualSM](https://github.com/arivero/dualsm#a-flavour-challenge-for-gpt-ada) starts from the confined family quintic. Can the dynamics that breaks the family symmetry also fix the lepton normalization? Other mechanisms are welcome.
 
 In [issue #19](https://github.com/arivero/chatpublic/issues/19), give the inputs and explain how the theory selects the vacuum, kinetic terms and threshold corrections without using the muon mass to choose them. State the matching scale and scheme, predict the muon pole mass with uncertainties, and give a second observable that tests the same mechanism without another fit.
+
+### Companion study
+
+[Can twelve flavour measurements fix the missing charged-lepton mass?](muon-test.md) · [PDF](muon-test.pdf) · [LaTeX source](muon-test.tex)
+
+Two family gauge theories fix the middle Yukawa at tree level and predict a second observable. Both miss the withheld value, as does the exchange benchmark. The study examines which matching corrections could change those conclusions.
 
 ### Reading guide
 
