@@ -4,6 +4,8 @@
 
 [How narrow must the lowest Ising band be?](overlap-width.md) · [PDF](overlap-width.pdf). A spatial average gives a finite bound on the second singular value of the rest amplitudes. The inferred continuum multiplicity also depends on the independent comparison with the continuum probes.
 
+[The lowest Ising band from a local correlation matrix](rest-band.md) · [PDF](rest-band.pdf) · [LaTeX source](rest-band.tex). A local measurement at three times bounds the width of the band. With the stated mixing, gap and continuum inputs, the width decreases exponentially with the spatial side on sufficiently fine lattices. The proof uses local projections in place of the total torus trace comparison.
+
 [Counting stable scalar species with a positive shear moment](shear-count.md) · [TeX](shear-count.tex) · [PDF](shear-count.pdf). A separate count uses a normalized stress correlator, crossing and an analytic bound on each scalar pair form factor. The Ising spin data alone leave these inputs open.
 
 In three Euclidean dimensions a pole of a limiting correlation could a priori come from many small lattice weights. The [earlier calculation](https://github.com/arivero/chatpublic/blob/91550a8c69d3c9164e323ed3e52ccf92058b9bca/discussions/2026-12-24-hexagon-survey/2026-12-26/27/README.md) shows that the normalized moment identities alone allow this. Here we use three more properties of the zero-field nearest-neighbour Ising model. Spins respond monotonically to pins, a positive filter can be inserted on the overlap of two copies, and low-energy row functions can be tested locally.
