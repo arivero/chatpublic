@@ -6,6 +6,8 @@
 
 [The common quark metric and a held-out tau coupling](split-metrics/README.md) · [PDF](split-metrics/split-metrics.pdf). At the split locus a 53.7% tolerance admits the central quark spectrum and CKM matrix but forces the tau below 0.2111. The charged fit needs more than 59.6% and is possible below 62.3% with independently adjustable allowed metric blocks.
 
+[A common Higgs normalization for two heterotic textures](common-normalization/README.md) · [PDF](common-normalization/common-normalization.pdf) · [LaTeX source](common-normalization/common-normalization.tex). For $X_{6770}/\mathbb Z_2$, a sharp charm bound separates the two effective textures at a common Higgs split. The high-scale comparison gives the sharp lower bound on relative normalization when only $\lvert V_{tb}\rvert\ge0.999$ is required of CKM.
+
 Fix the six overlap amplitudes and the Higgs normalization. With arbitrary relative quark metrics, the two nonzero light-to-top Yukawa ratios require at least a 12.15% change in one metric. Including a third ratio involving the down and charged-lepton determinants raises this to 27.05%. Holding the absolute up-sector normalization fixed instead costs 38.68%. These are bounds on a proposed repair of one benchmark. The allowed metric changes still need to follow from a physical geometry.
 
 ## Scope of the comparison
