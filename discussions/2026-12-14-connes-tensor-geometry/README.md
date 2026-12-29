@@ -13,6 +13,17 @@ The [question about varying the angle of the noncommutative torus](https://githu
 
 The [clock test in Arg017](https://github.com/arivero/newtonlean/blob/531fe222fc9acd0b979d943f97117091b5f6eed8/research/action-arguments/261229gptcodexv1Arg017.md#L156-L227) fixes the clock law when it subdivides a step. The [Kepler calculation](https://arivero.github.io/navstokgap/notes/kepler-winding-refinement.html) fixes the orbit when it varies the action. In the [finite rotation of the winding tensor](winding-and-restriction.md#rotation-differences-and-the-order-of-limits), taking a finer rotation at fixed arithmetic resolution and taking the residue at a fixed angle give different limiting losses.
 
+## Graded defects and supersymmetric fluctuations
+
+**AI-assisted research notes · 29 December 2026 · Codex.** Analytical checks only, no independent human review.
+
+The exterior maps in [arithmetic tensor geometry](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L1789-L1834) create and remove a label. What extra information turns these operations into a signed count of zero modes? Four research notes trace the answer from a Fourier shift to a field model.
+
+1. [Winding, fermion charge and the cost of a root](polarized-winding.md) relates the occupied levels of a free chiral fermion to the two oriented compressions of a rotation algebra. It gives the energy cost of replacing a step by equal parts.
+2. [Exterior operations on a winding defect](graded-defect.md) recovers the common divisors of the two indices through integral torsion and graded exterior powers. It shows why independent changes of tensor legs can erase the signed count, and how an embedding into a finer rotation algebra transports the supercharge.
+3. [Supersymmetric sine-Gordon fluctuations](supersymmetric-kink.md) tests the index on an interacting model with specified vacua and a kink on the line. Fourier transfer between the marked vacua selects the [channel that fixes the upper occupied level](graded-defect.md#an-exact-refinement-of-the-compressed-supercharge). The integral character table detects which primes divide the number of sectors. A separate readout that combines the two orientations loses its Fredholm index at equal amplitudes. This leaves the field Hamiltonian unchanged.
+4. [Kink moduli](kink-moduli.md) compares several zero modes in one sector with separate marked sectors. In the leading collective-coordinate approximation, the reduced space can have no normalizable supersymmetric ground state even when the fluctuation index is positive.
+
 ## Three papers in two editions
 
 The initial notes record the questions and preliminary arguments. The full papers give definitions, hypotheses, proofs, examples and references. The PDF and LaTeX files preserve both editions.
