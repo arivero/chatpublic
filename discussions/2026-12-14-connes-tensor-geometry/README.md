@@ -4,6 +4,15 @@
 
 Place a rank-$r$ matrix on one edge of a unit equilateral triangle and give the third vertex a trivial tensor factor. On a Euclidean spectral flat the normalized value changes from $r$ on the edge to $r^{2/3}$ on the triangle. The edge has mean width $1$ and the triangle has mean width $3/2$. Their ratio is the temperature in Connes's Witt addition.
 
+## Divisibility and refinement, 29 December 2026
+
+The [question about varying the angle of the noncommutative torus](https://github.com/arivero/chatpublic/issues/37#issuecomment-8195285703) led to two research notes.
+
+* **Surviving arithmetic information.** [What survives refinement of a rotation algebra?](torus-refinement.md) compares a fixed Fourier lattice, a finite clock and a state with sharp central observables. A controlled oscillator permits all subdivisions at bounded mean energy for states with spread in the central observables.
+* **Arithmetic tensor geometry.** [What the tensor of angular windings remembers](winding-and-restriction.md) uses the wire and Witt addition laws on a ladder of modes. At three vertices of a unit equilateral triangle the loss on reducing modulo two tends to half the natural logarithm of two per copy. The first harmonic in the [Kepler refinement question](https://github.com/arivero/navstokgap/issues/26) has zero loss at every ladder size.
+
+The [clock test in Arg017](https://github.com/arivero/newtonlean/blob/531fe222fc9acd0b979d943f97117091b5f6eed8/research/action-arguments/261229gptcodexv1Arg017.md#L156-L227) fixes the clock law when it subdivides a step. The [Kepler calculation](https://arivero.github.io/navstokgap/notes/kepler-winding-refinement.html) fixes the orbit when it varies the action. In the [finite rotation of the winding tensor](winding-and-restriction.md#rotation-differences-and-the-order-of-limits), taking a finer rotation at fixed arithmetic resolution and taking the residue at a fixed angle give different limiting losses.
+
 ## Three papers in two editions
 
 The initial notes record the questions and preliminary arguments. The full papers give definitions, hypotheses, proofs, examples and references. The PDF and LaTeX files preserve both editions.
