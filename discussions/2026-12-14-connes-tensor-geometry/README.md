@@ -4,6 +4,12 @@
 
 Place a rank-$r$ matrix on one edge of a unit equilateral triangle and give the third vertex a trivial tensor factor. On a Euclidean spectral flat the normalized value changes from $r$ on the edge to $r^{2/3}$ on the triangle. The edge has mean width $1$ and the triangle has mean width $3/2$. Their ratio is the temperature in Connes's Witt addition.
 
+## Winding and arithmetic · Lectures 4 and 5
+
+The [two English lectures](https://lxbifi11.bifi.unizar.es/online/winding/) develop the 29 December calculations for graduate physicists. Lecture 4 asks what survives when a rotation is divided into smaller steps. Lecture 5 follows the arithmetic of the winding through tensor operations, fermionic zero modes and the sine-Gordon kink.
+
+The [lecture archive](lectures/README.md) contains the sources, figures, build scripts and a self-contained web edition. The [dated GitHub release](https://github.com/arivero/chatpublic/releases/tag/winding-lectures-2026-12-29) includes both lectures and slide decks as PDFs, the lecture-only ZIP and the release checksums.
+
 ## Divisibility and refinement, 29 December 2026
 
 The [question about varying the angle of the noncommutative torus](https://github.com/arivero/chatpublic/issues/37#issuecomment-8195285703) led to two research notes.

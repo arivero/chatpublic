@@ -1,0 +1,63 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=23mm,bottom=22mm,left=25mm,right=25mm,headheight=16pt,headsep=6mm,footskip=11mm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,mathpazo,tgpagella}
+\usepackage{tgheros}
+\usepackage{microtype,xcolor,graphicx,booktabs,longtable,array,calc}
+\usepackage{fancyhdr,titlesec,needspace,enumitem}
+\usepackage[unicode=true,bookmarksopen=false]{hyperref}
+\usepackage{bookmark}
+\definecolor{Main}{HTML}{1C292D}
+\definecolor{Sea}{HTML}{006862}
+\definecolor{Ember}{HTML}{9B381E}
+\definecolor{Faint}{HTML}{DCE3DF}
+\definecolor{Quiet}{HTML}{425B5C}
+\hypersetup{colorlinks=true,urlcolor=Sea,linkcolor=Sea,pdftitle={Lecture @@NUM@@ — @@TITLE@@},pdfauthor={AI-assisted lecture notes · Codex},pdflang={en}}
+\urlstyle{same}
+\makeatletter
+\newcommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{1pt}}
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\makeatother
+\newcommand{\real}[1]{#1}
+\newcommand{\passthrough}[1]{#1}
+\color{Main}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{Sea}\textbf{WINDING AND ARITHMETIC}}
+\fancyhead[R]{\sffamily\small\color{Quiet}Mathematical physics\qquad\textbf{@@NUM@@}}
+\fancyfoot[L]{\sffamily\footnotesize\href{@@URL@@}{Online edition and interactive figures}}
+\fancyfoot[R]{\sffamily\small\color{Quiet}Lecture @@NUM@@\qquad\textbf{\thepage}}
+\renewcommand{\headrule}{\color{Faint}\hrule width \headwidth height 0.6pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 0.6pt}
+\setlength{\abovedisplayskip}{5pt plus 2pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt minus 1pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{2.4em}
+\setlist{leftmargin=1.5em}
+\linespread{1.035}
+\widowpenalty=9600\clubpenalty=9600\displaywidowpenalty=9500
+\raggedbottom
+\setcounter{secnumdepth}{1}
+\renewcommand{\thesection}{@@L@@.\arabic{section}}
+\titleformat{\section}{\normalfont\LARGE\bfseries\color{Main}}{\sffamily\large\color{Sea}\thesection}{.8em}{}
+\titleformat{\subsection}{\normalfont\large\bfseries\color{Sea}}{}{0em}{}
+\titleformat{\subsubsection}{\sffamily\normalsize\bfseries\color{Ember}}{}{0em}{}
+\titlespacing*{\section}{0pt}{15pt plus 3pt minus 5pt}{4pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 2pt minus 3pt}{3pt}
+\titlespacing*{\subsubsection}{0pt}{7pt}{0pt}
+\newcommand{\plate}[4]{\par\addvspace{5pt}\noindent\begin{minipage}{\linewidth}
+{\color{Faint}\hrule height .7pt}\vspace{1mm}
+{\sffamily\footnotesize\bfseries\color{Ember}FIGURE #1\hspace{1em}\color{Main}#2}\par
+\vspace{-1mm}\centerline{\includegraphics[height=52mm,width=.9\linewidth,keepaspectratio]{#3}}\vspace{.6mm}
+{\sffamily\small\color{Quiet}\raggedright #4\par}
+\vspace{2mm}{\color{Faint}\hrule height .7pt}\end{minipage}\par\addvspace{4pt}}
+\begin{document}
+\thispagestyle{fancy}
+{\sffamily\bfseries\color{Ember} LECTURE @@NUM@@ \quad\textnormal{29 December 2026}\hfill
+{\normalfont\sffamily\footnotesize\color{Quiet}\href{@@NOTES@@}{Codex research notes}\quad No independent human review}}\par
+\vspace{1.7mm}
+{\fontsize{28}{32}\selectfont\bfseries\raggedright @@TITLE@@\par}
+\vspace{2mm}
+@@BODY@@
+\end{document}

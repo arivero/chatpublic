@@ -1,0 +1,49 @@
+body.projection{font-size:clamp(18px,2.1vw,34px);line-height:1.42}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+main.deck{width:100%;max-width:100%;padding:0}
+.panel{max-width:58em;margin:0 auto;padding:1.3em 2em 3.6em}
+.panel h2{color:var(--fg);font:normal 1.94em/1.1 var(--serif);letter-spacing:-.03em;text-transform:none;margin:.5em 0 .6em}
+.deck-label{color:var(--sea);font:600 .64em/1.4 var(--sans);display:flex;justify-content:space-between;gap:1em;padding-bottom:.7em;border-bottom:1px solid var(--line);letter-spacing:.045em}
+.deck-label span{color:var(--rust);white-space:nowrap}
+.deck-label .by{margin-left:auto;font-weight:400;color:var(--muted)}
+@media (max-width:850px){.deck-label .by{display:none}}
+.points{max-width:41em;font-family:var(--serif);min-width:0}
+.points p{margin:0 0 .85em}.points p:last-child{margin-bottom:0}
+.points strong{color:var(--sea)}
+.points math[display=block]{font-size:1.13em;margin:.55em auto}
+.split .stage{display:grid;grid-template-columns: .95fr 1.38fr;gap:1.4em;align-items:center}
+.split .points{font-size:.92em}
+.split .points math[display=block]{font-size:1.03em}
+.panel .lab{margin:0}
+.panel .lab .explain,.panel .lab figcaption{display:none}
+.panel .graph{margin:0}.panel .graph svg{width:100%;max-height:34vh}
+.panel .value{font-size:clamp(.85rem,1.3vw,1.45rem);margin:.56em .2em}
+.panel .ctrl{min-width:10rem}
+.panel .ctrl label{font-size:.94em}
+.panel .controls{padding:.35rem .7rem;gap:.45rem}
+.toolbar{position:fixed;bottom:0;left:0;right:0;font:500 .92rem var(--sans);background:var(--nav-bg);border-top:1px solid var(--line);padding:.6rem 2.4vw;display:flex;align-items:center;justify-content:space-between;gap:.6em;z-index:5}
+.toolbar button,.toolbar select{font:inherit;color:var(--fg);border:1px solid var(--line);background:var(--bg);border-radius:.23rem;padding:.45rem .7rem;cursor:pointer;min-height:2.35rem}
+.toolbar button:disabled{opacity:.4;cursor:default}
+.actions:not([hidden]),.tools{display:flex;gap:.65rem;align-items:center}
+.toolbar select{max-width:43vw}
+@media (max-height:740px) and (min-width:900px){body.projection{font-size:clamp(18px,1.9vw,29px)}.panel{padding:1em 2em 3.6em}.panel h2{font-size:1.8em}}
+@media(max-width:850px){
+ .split .stage{display:block}.split .points{margin-bottom:1em}
+ .panel{padding:1rem 1rem 8rem}.panel h2{font-size:1.6em}
+ .panel .graph svg{max-height:none}.toolbar{flex-wrap:wrap;font-size:.81rem;padding:.45rem 1rem}
+ .actions{order:3;flex:1 1 98%;justify-content:center}.actions select{flex:1;max-width:calc(100% - 6.5rem)}
+ .panel math[display=block]{min-width:0;max-width:100%;font-size:.94em;overflow:auto}
+ .panel .lab{margin-bottom:1.5rem}
+}
+@media print{
+ @page{size:13.33333in 7.5in;margin:0}
+ html,body.projection{margin:0;padding:0;color:#1c292d;background:white;font-size:23px}
+ body.projection{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .panel,.panel[hidden]{display:block!important;box-sizing:border-box;height:7.46in;max-width:100%;padding:1.3em 2.2em;break-after:page;overflow:visible}
+ .panel:last-of-type{break-after:auto}
+ .panel h2{font-size:2.05em}
+ .split .stage{display:grid}
+ .panel .graph svg{max-height:3.85in}.panel .value{font-size:17px}
+ .toolbar,.controls,.skip-link{display:none!important}
+ .panel .lab{margin:0}
+}
