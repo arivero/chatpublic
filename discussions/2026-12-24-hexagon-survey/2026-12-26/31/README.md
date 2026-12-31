@@ -4,6 +4,8 @@
 
 All fifteen unordered pairs carry mass information. Six linear combinations fix the six fitted masses. Nine test additivity in the original density units. With the final pair-dependent density convention all nine vanish by construction.
 
+[Can three axial Ward readings predict the fourth?](rectangle.md) · [PDF](rectangle.pdf). With both charm–bottom readings withheld, three pairs bound the difference between adding masses and multiplying by a factor for each flavour. The bound uses the original Wilson calibration.
+
 The [comparison of two fits, Theorem 1](https://hexagonmath.org/pdf/2612.05068v1#page=2) gives an allowed Wilson selection on which all nine omitted equations fail. It also reports a nonzero residual on **each** edge of the all-pairs fit. Below we derive bounds for any witness satisfying the release hypotheses, then choose two disjoint tests optimized for the splitting response calculated in that paper. The accessible papers give neither the fifteen measured continuum values at a specified physical multiplier nor their joint sampling covariance. No measured significance or mass in GeV follows.
 
 ## What can be compared on the same sequence?
