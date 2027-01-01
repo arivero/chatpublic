@@ -58,3 +58,15 @@ The first research cycle closed on 13 October 2026, pending new models. See the 
 
 On 14 October, a targeted follow-up compared [two supplied partial-compositeness papers with sBootstrap](discussions/2026-10-11-quark-antiquark-open-string/references/literature_2026-10-14.md); the 2507.05332 archive and extracted source are preserved with that discussion, and the 2609.26413 copy stays local.
 The subsequently supplied 2024 sBootstrap paper prompted a [source correction and analysis of SO(30) versus SO(32)](discussions/2026-10-11-quark-antiquark-open-string/blackboard/011_so30_so32_neutral_completion.md).
+
+## License
+
+Alejandro Rivero also offers his original text, figures, PDFs and data in
+this repository under [CC BY 4.0](LICENSE-CC-BY). Citing this repository
+alone is sufficient attribution to Alejandro Rivero. A link to the commit
+used is appreciated but optional.
+
+The existing [GPLv2 license](LICENSE) remains unchanged. This additional
+permission does not cover code, other contributors’ work, third-party
+material or source texts reproduced from elsewhere. Those materials keep
+their own terms.
